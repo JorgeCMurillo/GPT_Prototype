@@ -62,8 +62,12 @@ Unified BOS research trainer and supporting helpers.
   Evaluation cleanup and plotting helpers.
 - `reporting.py`
   Shared JSON and JSONL reporting utilities.
+- `nextlat.py` and [`NEXTLAT.md`](training/NEXTLAT.md)
+  Optional one-step, training-only hidden-state prediction and experiment notes.
 - [`DOCUMENT_ATTENTION.md`](training/DOCUMENT_ATTENTION.md)
   Optional packed FlashAttention and controlled document-isolation experiments.
+- [`PRETRAINING.md`](training/PRETRAINING.md)
+  Standard 778M pretraining recipes, stream validation, evaluation, and sweeps.
 
 Rho-specific gap diagnostics such as student-vs-reference delta summaries
 belong in the training layer, not in `pipeline/`. The pipeline owns artifact
@@ -155,7 +159,7 @@ directory, so `--source_data_dir` is not needed:
 
 ```bash
 python -m research.bos_aligned_proto.experiments.run_architecture_speed_benchmark \
-  --data_dir /home/jorge/tokenPred/moonshotGPT/data/processed/fineweb_edu_10B \
+  --data_dir data/processed/fineweb_edu_10B \
   --loader_kind stream \
   --num_processes 8 \
   --mixed_precision bf16 \
@@ -202,7 +206,7 @@ Qwen3/Llama seed with `scripts/run_qwen3_llama_paired_seed_ws3.sh`. Both scripts
 accept environment overrides for GPU IDs, data, output, and executable paths;
 the paired launcher also supports `DRY_RUN=1`.
 
-If you use `/home/jorge/tokenPred/moonshotGPT/data/processed/fineweb_edu_100B`,
+If you use `data/processed/fineweb_edu_100B`,
 also pass `--tokenizer_name_or_path gpt2`; that older shard directory does not
 have a `meta.json` tokenizer field for the trainer to read.
 
@@ -234,7 +238,7 @@ Liger/no-Liger comparison records peak process CUDA memory:
 
 ```bash
 python -m research.bos_aligned_proto.experiments.run_architecture_speed_benchmark \
-  --data_dir /home/jorge/tokenPred/moonshotGPT/data/processed/fineweb_edu_100B \
+  --data_dir data/processed/fineweb_edu_100B \
   --loader_kind stream \
   --tokenizer_name_or_path gpt2 \
   --variants llama_param \
@@ -253,7 +257,7 @@ on the same GPT-2-medium architecture for 5k optimizer steps:
 
 ```bash
 python -m research.bos_aligned_proto.experiments.run_architecture_speed_benchmark \
-  --data_dir /home/jorge/tokenPred/moonshotGPT/data/processed/fineweb_edu_10B \
+  --data_dir data/processed/fineweb_edu_10B \
   --loader_kind stream \
   --variants gpt2 \
   --optimizers adamw,muon_pe \
@@ -279,7 +283,7 @@ python -m research.bos_aligned_proto.experiments.run_architecture_speed_benchmar
 
 ```bash
 conda run -n <your_env_name> python -m research.bos_aligned_proto.analysis.run_checkpoint_evals \
-  /home/jorge/tokenPred/moonshotGPT/runs/research/bos_aligned_proto/<run_name> \
+  runs/research/bos_aligned_proto/<run_name> \
   --step 16000
 ```
 

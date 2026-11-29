@@ -214,7 +214,7 @@ def test_cli_smoke_reuses_fake_activation_cache(tmp_path) -> None:
         "--plot-formats",
         "png",
     ]
-    subprocess.run(cmd, cwd="/home/jorge/tokenPred/moonshotGPT", check=True)
+    subprocess.run(cmd, cwd=REPO_ROOT, check=True)
 
     expected = [
         "items.jsonl",
@@ -277,7 +277,7 @@ def test_linear_probe_plot_smoke_from_cli_artifacts(tmp_path) -> None:
         "0",
         "--no-plots",
     ]
-    subprocess.run(cmd, cwd="/home/jorge/tokenPred/moonshotGPT", check=True)
+    subprocess.run(cmd, cwd=REPO_ROOT, check=True)
 
     created = plot_run(tmp_path, formats=("png",), dpi=80)
     names = {path.name for path in created}

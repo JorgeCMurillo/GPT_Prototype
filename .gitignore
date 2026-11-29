@@ -18,6 +18,7 @@ moonshotGPT/data_augmentation/
 moonshotGPT/data/processed/
 moonshotGPT/data/ref_loss/
 moonshotGPT/eval_bundle/
+moonshotGPT/external_models/
 moonshotGPT/ewok_full_jsonl/
 moonshotGPT/ewok_full_jsonl*.zip
 moonshotGPT/*.bin

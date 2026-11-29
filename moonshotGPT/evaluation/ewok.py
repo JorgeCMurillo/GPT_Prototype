@@ -246,7 +246,8 @@ def _summarize_babylm_completion_choice_metrics(records, margin_eps: float):
     macro_metric_keys = ["acc_combined", "mean_signed_m", "mean_abs_m", "tie_rate_m"]
     macro_metric_values = {k: [] for k in macro_metric_keys}
     total_items = 0
-    average_score = 0.0
+    official_scores = []
+    symmetric_scores = []
 
     for domain in ewok_df["Domain"].unique():
         domain_records = [r for r in records if r["domain"] == domain]
@@ -260,7 +261,8 @@ def _summarize_babylm_completion_choice_metrics(records, margin_eps: float):
 
         domain_scores_official[domain] = acc1
         domain_scores_full[domain] = (acc1, acc2)
-        average_score += acc1
+        official_scores.append(acc1)
+        symmetric_scores.append(acc2)
 
         stats = {
             "n": int(len(domain_records)),
@@ -274,8 +276,10 @@ def _summarize_babylm_completion_choice_metrics(records, margin_eps: float):
         for key in macro_metric_keys:
             macro_metric_values[key].append(stats[key])
 
-    avg = average_score / len(ewok_df["Domain"].unique())
-    domain_scores_full["average"] = (avg, avg)
+    domain_scores_full["average"] = (
+        float(np.mean(official_scores)),
+        float(np.mean(symmetric_scores)),
+    )
     domain_margin_stats["average"] = {
         "n": int(total_items),
         "acc_combined": float(np.mean(macro_metric_values["acc_combined"])),

@@ -70,6 +70,9 @@ class TrainConfig:
     muon_nesterov: bool = True
     muon_split_qkv: bool = True
     muon_batch_updates: bool = True
+    nextlat_weight: float = 0.0
+    nextlat_learning_rate: float = 4e-4
+    nextlat_mlp_hidden_size: int = 512
     eval_every: int = 200
     hellaswag_every: int = 500
     hellaswag_batch_size: int = 8
@@ -346,6 +349,18 @@ def build_parser() -> argparse.ArgumentParser:
         help="Batch same-shaped unsplit Muon matrix updates, useful for Llama-style repeated projections.",
     )
     parser.add_argument("--grad_clip", type=float, default=1.0, help="Clip norm (<=0 disables)")
+    parser.add_argument(
+        "--nextlat_weight", type=float, default=0.0,
+        help="Weight of one-step next-hidden-state loss (0 disables NextLat).",
+    )
+    parser.add_argument(
+        "--nextlat_learning_rate", type=float, default=4e-4,
+        help="Peak AdamW learning rate for the training-only NextLat predictor.",
+    )
+    parser.add_argument(
+        "--nextlat_mlp_hidden_size", type=int, default=512,
+        help="Hidden width of the two-layer NextLat predictor.",
+    )
 
     parser.add_argument(
         "--eval_every",

@@ -52,6 +52,11 @@ except ImportError:
     from liger import apply_liger_kernel_if_requested
 
 try:
+    from research.bos_aligned_proto.training.nextlat import NextLatPredictor, nextlat_loss
+except ImportError:
+    from nextlat import NextLatPredictor, nextlat_loss
+
+try:
     from research.bos_aligned_proto.evaluation.ewok import (
         evaluate,
         ewok_df as EWOK_DF,
@@ -276,6 +281,8 @@ def build_llmc_style_optimizer(
     beta2: float,
     device: torch.device,
     allow_fused: bool = True,
+    nextlat_predictor: torch.nn.Module | None = None,
+    nextlat_learning_rate: float = 4e-4,
 ):
     param_dict = {pn: p for pn, p in model.named_parameters() if p.requires_grad}
     decay_params = [p for _, p in param_dict.items() if p.dim() >= 2]
@@ -284,6 +291,15 @@ def build_llmc_style_optimizer(
         {"params": decay_params, "weight_decay": weight_decay, "base_lr": learning_rate},
         {"params": nodecay_params, "weight_decay": 0.0, "base_lr": learning_rate},
     ]
+    if nextlat_predictor is not None:
+        extra_decay = [p for p in nextlat_predictor.parameters() if p.requires_grad and p.ndim >= 2]
+        extra_nodecay = [p for p in nextlat_predictor.parameters() if p.requires_grad and p.ndim < 2]
+        optim_groups.extend([
+            {"params": extra_decay, "weight_decay": weight_decay,
+             "lr": nextlat_learning_rate, "base_lr": nextlat_learning_rate},
+            {"params": extra_nodecay, "weight_decay": 0.0,
+             "lr": nextlat_learning_rate, "base_lr": nextlat_learning_rate},
+        ])
 
     fused_available = "fused" in inspect.signature(torch.optim.AdamW).parameters
     use_fused = fused_available and device.type == "cuda" and allow_fused
@@ -312,6 +328,8 @@ def build_muon_pe_optimizer(
     muon_nesterov: bool,
     muon_split_qkv: bool,
     muon_batch_updates: bool,
+    nextlat_predictor: torch.nn.Module | None = None,
+    nextlat_learning_rate: float = 4e-4,
 ):
     groups = build_muon_pe_param_groups(
         model,
@@ -325,6 +343,16 @@ def build_muon_pe_optimizer(
         muon_nesterov=muon_nesterov,
         split_qkv=muon_split_qkv,
     )
+    if nextlat_predictor is not None:
+        for decay in (True, False):
+            params = [p for p in nextlat_predictor.parameters()
+                      if p.requires_grad and (p.ndim >= 2) == decay]
+            groups.param_groups.append({
+                "params": params, "use_muon": False,
+                "lr": nextlat_learning_rate, "base_lr": nextlat_learning_rate,
+                "betas": (beta1, beta2), "eps": 1e-8,
+                "weight_decay": weight_decay if decay else 0.0,
+            })
     optimizer = MuonWithAuxAdamPE(
         groups.param_groups,
         qkv_split_dims=groups.qkv_split_dims,
@@ -739,6 +767,10 @@ def main(cfg: TrainConfig) -> None:
     muon_nesterov = bool(cfg.muon_nesterov)
     muon_split_qkv = bool(cfg.muon_split_qkv)
     muon_batch_updates = bool(cfg.muon_batch_updates)
+    nextlat_weight = float(cfg.nextlat_weight)
+    nextlat_learning_rate = float(cfg.nextlat_learning_rate)
+    nextlat_mlp_hidden_size = int(cfg.nextlat_mlp_hidden_size)
+    nextlat_enabled = nextlat_weight > 0.0
     eval_every = cfg.eval_every
     hellaswag_every = cfg.hellaswag_every
     hellaswag_batch_size = cfg.hellaswag_batch_size
@@ -791,6 +823,8 @@ def main(cfg: TrainConfig) -> None:
         raise ValueError("Native varlen attention currently requires --model_arch qwen3.")
     if muon_ns_steps <= 0:
         raise ValueError(f"--muon_ns_steps must be > 0, got {muon_ns_steps}.")
+    if nextlat_weight < 0 or nextlat_learning_rate <= 0 or nextlat_mlp_hidden_size <= 0:
+        raise ValueError("NextLat weight must be non-negative, and learning rate/MLP width positive.")
 
     rho_config = Rho1Config(
         ref_loss_dir=rho_ref_loss_dir,
@@ -802,6 +836,8 @@ def main(cfg: TrainConfig) -> None:
     )
     rho_config.validate()
     rho_enabled = rho_config.enabled
+    if nextlat_enabled and rho_enabled:
+        raise ValueError("NextLat with rho masking is not defined; disable one objective.")
     if rho_enabled and loader_kind not in {"stream", "bos_row"}:
         raise ValueError(
             "Rho-1 masking is only supported for loader_kind in {'stream','bos_row'}. "
@@ -949,6 +985,16 @@ def main(cfg: TrainConfig) -> None:
         resume_run_dir, resume_ckpt_dir, resume_step_hint = resolve_resume_paths(resume_from_run)
         resume_state = load_trainer_state(resume_ckpt_dir)
         validate_attention_resume(resume_state, attention_mode)
+        saved_nextlat = resume_state.get("nextlat")
+        saved_head = os.path.isfile(os.path.join(resume_ckpt_dir, "nextlat_predictor.pt"))
+        if saved_head != nextlat_enabled:
+            raise ValueError("Resume NextLat setting does not match the checkpoint predictor state.")
+        if nextlat_enabled and saved_nextlat != {
+            "weight": nextlat_weight,
+            "learning_rate": nextlat_learning_rate,
+            "mlp_hidden_size": nextlat_mlp_hidden_size,
+        }:
+            raise ValueError("Resume NextLat configuration does not match the checkpoint.")
         out_dir = resume_run_dir
     else:
         if loader_kind == "stream":
@@ -967,6 +1013,8 @@ def main(cfg: TrainConfig) -> None:
         )
         if rho_enabled:
             run_name += rho_config.run_name_suffix()
+        if nextlat_enabled:
+            run_name += f"_nextlat_h1_w{nextlat_weight:g}_lr{nextlat_learning_rate:g}_d{nextlat_mlp_hidden_size}"
         if attention_mode != "sdpa":
             run_name += f"_{attention_mode}"
         out_dir = os.path.join(experiments_dir, run_name)
@@ -1127,6 +1175,10 @@ def main(cfg: TrainConfig) -> None:
         print(f"lr@warmup_end               = {lr_warmup_end}")
         print(f"lr@final_step               = {lr_final}")
         print(f"optimizer                   = {optimizer_name}")
+        if nextlat_enabled:
+            print(f"nextlat one-step weight      = {nextlat_weight:g}")
+            print(f"nextlat predictor peak LR    = {nextlat_learning_rate:g}")
+            print(f"nextlat predictor MLP width  = {nextlat_mlp_hidden_size}")
         if optimizer_name == "muon_pe":
             print(f"muon_lr                     = {muon_lr}")
             print(f"muon_momentum               = {muon_momentum}")
@@ -1344,6 +1396,16 @@ def main(cfg: TrainConfig) -> None:
         model = AutoModelForCausalLM.from_config(config, attn_implementation="sdpa")
     model.config.use_cache = False
     configure_attention(model, attention_mode)
+    nextlat_predictor = None
+    if nextlat_enabled:
+        embedding = model.get_input_embeddings()
+        nextlat_predictor = NextLatPredictor(
+            hidden_size=int(embedding.embedding_dim),
+            mlp_hidden_size=nextlat_mlp_hidden_size,
+        )
+        if resume_mode:
+            predictor_path = os.path.join(resume_ckpt_dir, "nextlat_predictor.pt")
+            nextlat_predictor.load_state_dict(torch.load(predictor_path, map_location="cpu", weights_only=True))
 
     if accelerator.is_local_main_process:
         if model_init_ckpt_dir:
@@ -1363,6 +1425,8 @@ def main(cfg: TrainConfig) -> None:
             beta2=beta2,
             device=device,
             allow_fused=not debug_cfg.disable_fused_adamw,
+            nextlat_predictor=nextlat_predictor,
+            nextlat_learning_rate=nextlat_learning_rate,
         )
     elif optimizer_name == "muon_pe":
         optimizer, n_decay, n_nodecay, muon_qkv_split_tensors = build_muon_pe_optimizer(
@@ -1378,6 +1442,8 @@ def main(cfg: TrainConfig) -> None:
             muon_nesterov=muon_nesterov,
             muon_split_qkv=muon_split_qkv,
             muon_batch_updates=muon_batch_updates,
+            nextlat_predictor=nextlat_predictor,
+            nextlat_learning_rate=nextlat_learning_rate,
         )
         use_fused = False
     else:
@@ -1393,7 +1459,16 @@ def main(cfg: TrainConfig) -> None:
             print(f"Muon split-QKV tensors: {muon_qkv_split_tensors}")
             print(f"Muon batch same-shape updates: {muon_batch_updates}")
 
-    model, optimizer = accelerator.prepare(model, optimizer)
+    if nextlat_predictor is None:
+        model, optimizer = accelerator.prepare(model, optimizer)
+    else:
+        model, nextlat_predictor, optimizer = accelerator.prepare(model, nextlat_predictor, optimizer)
+    nextlat_input_embeddings = (
+        accelerator.unwrap_model(model).get_input_embeddings() if nextlat_predictor is not None else None
+    )
+    nextlat_special_ids = tuple(sorted({int(token_id) for token_id in (
+        tokenizer.bos_token_id, tokenizer.eos_token_id, tokenizer.pad_token_id
+    ) if token_id is not None}))
     resume_opt_step = 0
     resume_tokens_seen_local_total = 0
     resume_skip_microsteps = 0
@@ -1534,6 +1609,11 @@ def main(cfg: TrainConfig) -> None:
             os.makedirs(ckpt_dir, exist_ok=True)
             accelerator.unwrap_model(model).save_pretrained(ckpt_dir)
             tokenizer.save_pretrained(ckpt_dir)
+            if nextlat_predictor is not None:
+                torch.save(
+                    accelerator.unwrap_model(nextlat_predictor).state_dict(),
+                    os.path.join(ckpt_dir, "nextlat_predictor.pt"),
+                )
             torch.save(optimizer.state_dict(), os.path.join(ckpt_dir, "optimizer.pt"))
             save_trainer_state(
                 ckpt_dir,
@@ -1563,6 +1643,11 @@ def main(cfg: TrainConfig) -> None:
                     "packed_index_fingerprint": (str(artifact_fingerprint) if artifact_fingerprint else None),
                     "packing_algo": (str(packing_algo) if packing_algo else None),
                     "virtual_shard_rows": (None if virtual_shard_rows is None else int(virtual_shard_rows)),
+                    "nextlat": ({
+                        "weight": nextlat_weight,
+                        "learning_rate": nextlat_learning_rate,
+                        "mlp_hidden_size": nextlat_mlp_hidden_size,
+                    } if nextlat_predictor is not None else None),
                 },
             )
             print(f"Saved checkpoint to {ckpt_dir}/")
@@ -1716,6 +1801,10 @@ def main(cfg: TrainConfig) -> None:
     # Track mean train loss across all microsteps in each optimizer step.
     opt_step_loss_sum = 0.0
     opt_step_loss_count = 0
+    opt_step_lm_loss_sum = 0.0
+    opt_step_nextlat_loss_sum = 0.0
+    opt_step_nextlat_persistence_sum = 0.0
+    opt_step_nextlat_transitions = 0
     rho_accum = Rho1OptStepAccumulator()
     rho_gap_accum = None
     opt_step_wall_start = None
@@ -1803,10 +1892,15 @@ def main(cfg: TrainConfig) -> None:
             last_report_t = now
             last_report_tokens_local = tokens_seen_local_recent
 
-        with accelerator.accumulate(model):
+        accumulate_modules = (model, nextlat_predictor) if nextlat_predictor is not None else (model,)
+        with accelerator.accumulate(*accumulate_modules):
             with autocast_ctx():
                 with sdpa_kernel(sdpa_backends):
-                    logits = model(input_ids=input_ids, **attention_kwargs).logits
+                    outputs = (
+                        model(input_ids=input_ids, output_hidden_states=True, **attention_kwargs)
+                        if nextlat_enabled else model(input_ids=input_ids, **attention_kwargs)
+                    )
+                    logits = outputs.logits
 
                 # Token-wise NLL over (B*T) positions.
                 token_loss = F.cross_entropy(
@@ -1824,9 +1918,24 @@ def main(cfg: TrainConfig) -> None:
                     gap_accumulator=rho_gap_accum,
                 )
 
-                loss_raw = rho_batch.loss
+                lm_loss_raw = rho_batch.loss
+                loss_raw = lm_loss_raw
+                if nextlat_predictor is not None:
+                    auxiliary_loss, persistence_loss, transition_count = nextlat_loss(
+                        nextlat_predictor,
+                        hidden_states=outputs.hidden_states[-1],
+                        input_ids=input_ids,
+                        input_embeddings=nextlat_input_embeddings,
+                        special_token_ids=nextlat_special_ids,
+                    )
+                    loss_raw = lm_loss_raw + nextlat_weight * auxiliary_loss
+                    valid_transitions = int(transition_count)
+                    opt_step_nextlat_loss_sum += float(auxiliary_loss.detach()) * valid_transitions
+                    opt_step_nextlat_persistence_sum += float(persistence_loss) * valid_transitions
+                    opt_step_nextlat_transitions += valid_transitions
                 loss_raw_item = float(loss_raw.detach().item())
                 opt_step_loss_sum += loss_raw_item
+                opt_step_lm_loss_sum += float(lm_loss_raw.detach())
                 opt_step_loss_count += 1
                 rho_accum.update(rho_batch)
                 rho_kept_tokens_batch = rho_batch.kept_tokens
@@ -1860,11 +1969,21 @@ def main(cfg: TrainConfig) -> None:
 
                 if grad_clip > 0:
                     grad_norm_preclip = float(
-                        accelerator.clip_grad_norm_(model.parameters(), grad_clip)
+                        accelerator.clip_grad_norm_(
+                            list(model.parameters()) + (
+                                list(nextlat_predictor.parameters()) if nextlat_predictor is not None else []
+                            ), grad_clip,
+                        )
                     )
-                    grad_norm_postclip = global_grad_norm_l2(model)
+                    grad_norm_postclip = global_grad_norm_l2(
+                        torch.nn.ModuleList([model, nextlat_predictor])
+                        if nextlat_predictor is not None else model
+                    )
                 else:
-                    grad_norm_preclip = global_grad_norm_l2(model)
+                    grad_norm_preclip = global_grad_norm_l2(
+                        torch.nn.ModuleList([model, nextlat_predictor])
+                        if nextlat_predictor is not None else model
+                    )
                     grad_norm_postclip = None
 
                 debug_grad_norm_preclip = grad_norm_preclip
@@ -1911,6 +2030,16 @@ def main(cfg: TrainConfig) -> None:
                 last_param_norm = param_norm
                 debug_param_norm = param_norm
                 last_train_loss = opt_step_loss_sum / max(1, opt_step_loss_count)
+                last_lm_loss = opt_step_lm_loss_sum / max(1, opt_step_loss_count)
+                last_nextlat_loss = (
+                    opt_step_nextlat_loss_sum / max(1, opt_step_nextlat_transitions)
+                    if nextlat_predictor is not None else None
+                )
+                last_nextlat_persistence = (
+                    opt_step_nextlat_persistence_sum / max(1, opt_step_nextlat_transitions)
+                    if nextlat_predictor is not None else None
+                )
+                last_nextlat_transitions = opt_step_nextlat_transitions if nextlat_predictor is not None else None
                 last_train_loss_micro = loss_raw_item
                 debug_running_loss_mean = last_train_loss
                 rho_summary = rho_accum.finalize()
@@ -1964,6 +2093,10 @@ def main(cfg: TrainConfig) -> None:
                 )
                 opt_step_loss_sum = 0.0
                 opt_step_loss_count = 0
+                opt_step_lm_loss_sum = 0.0
+                opt_step_nextlat_loss_sum = 0.0
+                opt_step_nextlat_persistence_sum = 0.0
+                opt_step_nextlat_transitions = 0
                 rho_accum.reset()
                 rho_gap_accum = None
 
@@ -1998,6 +2131,10 @@ def main(cfg: TrainConfig) -> None:
                         "lr_after_step": lr_after,
                         "train_loss_raw_last": last_train_loss_micro,
                         "train_loss_opt_step_mean": last_train_loss,
+                        "train_lm_loss_opt_step_mean": last_lm_loss,
+                        "nextlat_loss_opt_step_mean": last_nextlat_loss,
+                        "nextlat_persistence_loss_opt_step_mean": last_nextlat_persistence,
+                        "nextlat_valid_transitions": last_nextlat_transitions,
                         "grad_norm_l2_preclip": grad_norm_preclip,
                         "grad_norm_l2_postclip": grad_norm_postclip,
                         "param_norm_l2": param_norm,

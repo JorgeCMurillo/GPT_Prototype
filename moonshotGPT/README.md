@@ -15,6 +15,10 @@ examples appear to support EWoK performance.
 Rho-1 details now live in [`training_utils/README.md`](training_utils/README.md)
 so the root README can stay focused on the broader workflow.
 
+For the standard 778M Qwen3 ClimbMix/FineWeb-Edu runs, data validators,
+evaluation tools, and controlled sweeps, see the
+[pretraining recipes](research/bos_aligned_proto/training/PRETRAINING.md).
+
 ## Current Goal
 
 The practical research loop in this repo is:
