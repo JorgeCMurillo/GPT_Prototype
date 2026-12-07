@@ -74,8 +74,6 @@ and artifact provenance.
 
 - `fineweb.py`
   Builds `train_*.bin` and `val_*.bin` token shards from FineWeb-Edu.
-- `train_gpt2_finewebedu_bin.py`
-  Main GPT-2-style trainer for contiguous token-stream runs.
 - `compute_ref_loss_shards.py`
   Precomputes per-token reference losses for optional rho-1 filtering.
 - `plot_step_metrics.py`
@@ -142,10 +140,12 @@ python fineweb.py \
 
 ### 2. Train a baseline or retained-data run
 
-Baseline GPT-2 Medium example:
+Baseline stream example (Qwen3 via the unified trainer):
 
 ```bash
-accelerate launch --num_processes 8 train_gpt2_finewebedu_bin.py \
+accelerate launch --num_processes 8 -m research.bos_aligned_proto.training.trainer \
+  --loader_kind stream \
+  --model_arch qwen3 \
   --data_dir data/processed/fineweb_edu_100B \
   --micro_batch_size 4 \
   --seq_len 1024 \
@@ -153,6 +153,9 @@ accelerate launch --num_processes 8 train_gpt2_finewebedu_bin.py \
   --max_train_steps 20000 \
   --n_embd 1024 \
   --n_head 16 \
+  --qwen_num_key_value_heads 8 \
+  --qwen_head_dim 64 \
+  --qwen_intermediate_size 3152 \
   --n_layer 24 \
   --mixed_precision bf16 \
   --num_workers 0 \
@@ -183,7 +186,7 @@ completed rho-1 tests.
 
 There are two main evaluation surfaces:
 
-- training-time evaluation from `train_gpt2_finewebedu_bin.py`;
+- training-time evaluation from `research/bos_aligned_proto/training/trainer.py`;
 - post-hoc evaluation from
   `research/bos_aligned_proto/analysis/run_checkpoint_evals.py`.
 
@@ -270,7 +273,7 @@ The current framing is:
 
 ## Where To Start
 
-- If you want the main training entrypoint, open `train_gpt2_finewebedu_bin.py`.
+- If you want the main training entrypoint, open `research/bos_aligned_proto/training/trainer.py`.
 - If you want rho-1 details and findings, open `training_utils/README.md`.
 - If you want BOS-packed training plus maintained attribution tooling, open
   `research/bos_aligned_proto/README.md`.

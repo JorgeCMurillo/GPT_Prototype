@@ -86,10 +86,12 @@ python fineweb.py \
   --out_dir data/processed/fineweb_edu_10B
 ```
 
-Train a baseline GPT-2-style run:
+Train a baseline stream run (e.g., Qwen3 via the unified trainer):
 
 ```bash
-accelerate launch --num_processes 8 train_gpt2_finewebedu_bin.py \
+accelerate launch --num_processes 8 -m research.bos_aligned_proto.training.trainer \
+  --loader_kind stream \
+  --model_arch qwen3 \
   --data_dir data/processed/fineweb_edu_10B \
   --micro_batch_size 4 \
   --seq_len 1024 \
@@ -97,6 +99,9 @@ accelerate launch --num_processes 8 train_gpt2_finewebedu_bin.py \
   --max_train_steps 20000 \
   --n_embd 1024 \
   --n_head 16 \
+  --qwen_num_key_value_heads 8 \
+  --qwen_head_dim 64 \
+  --qwen_intermediate_size 3152 \
   --n_layer 24 \
   --mixed_precision bf16
 ```
@@ -127,8 +132,6 @@ environment wrappers for the machine you are using.
 
 - `moonshotGPT/fineweb.py`
   tokenizes FineWeb/FineWeb-Edu into memmapped train/validation shards.
-- `moonshotGPT/train_gpt2_finewebedu_bin.py`
-  top-level GPT-2-style trainer for contiguous token-stream runs.
 - `moonshotGPT/evaluation/`
   shared benchmark evaluators and reusable evaluation runner.
 - `moonshotGPT/research/bos_aligned_proto/`

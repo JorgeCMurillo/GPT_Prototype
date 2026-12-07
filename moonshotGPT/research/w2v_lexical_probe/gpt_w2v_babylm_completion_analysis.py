@@ -27,7 +27,9 @@ from transformers import AutoTokenizer
 
 from evaluation.ewok import per_token_conditional_log_likelihood, per_token_log_likelihood
 from evaluation.ewok_data import load_ewok_df
-from research.bos_aligned_proto.analysis.trak.checkpoints import build_model_from_checkpoint
+from research.bos_aligned_proto.analysis.attribution.common.checkpoints import (
+    build_model_from_checkpoint,
+)
 from research.w2v_lexical_probe.eval_ewok_word2vec import (
     build_prediction_dataframe as build_word2vec_prediction_dataframe,
 )
