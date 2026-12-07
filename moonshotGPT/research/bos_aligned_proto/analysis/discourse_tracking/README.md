@@ -20,6 +20,148 @@ This package helps you ask a different question first:
 
 Does the text itself look like discourse that should teach identity tracking?
 
+## Results At A Glance: The EARDS Interventions
+
+The short version is:
+
+> Training on text with recurring entities produced the most consistent
+> improvement. The other proposed ingredients sometimes changed the model's
+> overall use of context, but they did not reliably improve the specific
+> variable-swap cases they were meant to help.
+
+`EARDS` is a plain-language description of five kinds of information a model
+may need to carry through a passage:
+
+- **E — entity persistence:** the same people or objects keep reappearing;
+- **A — attributes:** properties stay attached to the right entity;
+- **R — relations and roles:** who did what to whom stays consistent;
+- **D — dynamics:** an entity's state changes over time;
+- **S — internal state:** goals, beliefs, desires, or intentions stay attached
+  to the right agent.
+
+### Main result table
+
+This table reports **true EWoK context-sensitivity accuracy**, not the BabyLM
+completion-choice score. Each number is the average percentage-point difference
+between a model trained on selected text and its matched random-text control.
+Positive means the selected text did better.
+
+The average covers nine tested settings: checkpoints `8k`, `12k`, and `16k`,
+crossed with learning rates `4e-5`, `8e-5`, and `2e-4`. The count in
+parentheses says how many of those nine settings were positive. Each setting
+first averages four paired training-order seeds.
+
+| Intervention | What the selected text emphasizes | All 1,100 EWoK items | Target-difference variable swaps (227 items) | Context-difference variable swaps (217 items) |
+| --- | --- | ---: | ---: | ---: |
+| **E — persistence** | Recurring entities across nearby sentences | **+2.06 pp (9/9)** | **+1.38 pp (9/9)** | **+0.69 pp (6/9)** |
+| A — attributes | Descriptions and properties linked to entities | +0.30 pp (6/9) | -0.99 pp (1/9) | -0.25 pp (2/9; one tie) |
+| R — relations/roles | Directional relations and who occupies each role | -0.65 pp (3/9) | -0.21 pp (3/9) | -0.07 pp (4/9) |
+| D — state dynamics | Explicit changes of state over a passage | +0.69 pp (9/9) | -1.11 pp (0/9) | -0.46 pp (2/9) |
+| S — internal state | Goals, beliefs, desires, and intentions | +0.49 pp (8/9) | -0.53 pp (3/9) | -0.10 pp (5/9; one tie) |
+| Mixed structural | Several EARDS-like pressures at once | +1.16 pp (9/9) | -0.94 pp (2/9) | -0.70 pp (2/9) |
+
+`pp` means percentage points. For example, a change from `52%` to `54%` is
+`+2 pp`.
+
+The average and positive-setting count are compact stability summaries. The
+nine settings are not nine independent experiments, so they should not be read
+as a formal confidence level.
+
+### How to read the result
+
+- **Persistence is the clearest signal.** It was positive on the full benchmark
+  and on the target-difference variable-swap subset in every tested setting.
+- **Attributes did not show targeted evidence.** Its small overall changes were
+  accompanied by mostly negative variable-swap changes.
+- **Relations were unstable.** Some early or low-learning-rate cells improved,
+  but later checkpoints and larger updates were often harmful.
+- **Dynamics improved the broad score but not the intended slice.** All nine
+  full-benchmark cells were positive, while all nine target-difference
+  variable-swap cells were negative. This may be a generic continued-training
+  effect rather than evidence for better state tracking.
+- **Internal-state text showed a weak broad signal.** Eight of nine overall
+  cells were positive, but the targeted subsets moved around zero.
+- **Mixing several signals did not solve the targeting problem.** The mixed
+  selector improved the broad score consistently while usually hurting the
+  variable-swap subsets.
+
+The most defensible interpretation is therefore not "EARDS works." It is:
+
+> Data selection can change context-sensitive behavior, and entity persistence
+> is the strongest coordinate in this experiment. Evidence for the other
+> coordinates is weak, unstable, or confined to the aggregate benchmark.
+
+### What “context sensitivity” means here
+
+Each EWoK item provides two contexts and two possible continuations. The
+context-sensitivity score holds a continuation fixed and asks whether the model
+assigns it a higher probability under the context where it belongs. This tests
+whether changing the preceding context changes the model's judgment in the
+right direction.
+
+That differs from **BabyLM completion choice**, which holds a context fixed and
+asks the model to choose between two continuations. The original intervention
+reports emphasized completion choice; the table above was reaggregated from the
+saved per-item scores using the EWoK context-sensitivity definition in
+[`evaluation/ewok.py`](../../../../evaluation/ewok.py).
+
+`TargetDiff` and `ContextDiff` are EWoK dataset labels, not alternative scoring
+methods. The two rightmost columns still use context-sensitivity accuracy; they
+simply restrict evaluation to items whose targets or contexts are labeled as
+variable swaps.
+
+### Persistence-conditioned combinations
+
+Later experiments required persistence together with relations or dynamics.
+The most promising cell was persistence plus state dynamics (`E+D`) at the
+`12k` checkpoint and learning rate `8e-5`. The same interventions changed sign
+at the higher learning rate, however.
+
+The values below are `overall / target-swap / context-swap`, again in
+treated-minus-control percentage points:
+
+| Combination | At `12k`, LR `8e-5` | At `12k`, LR `2e-4` |
+| --- | ---: | ---: |
+| E + R | +0.36 / +2.15 / +3.46 pp | -0.14 / -1.98 / -1.44 pp |
+| **E + D** | **+3.69 / +2.42 / +2.88 pp** | +0.34 / -2.15 / -1.79 pp |
+| E + R + D | -1.31 / +1.76 / +2.65 pp | -3.61 / -2.37 / -2.36 pp |
+
+This suggests a useful follow-up hypothesis: dynamics or relations may help
+only when they are attached to entities that persist through the passage. It
+does not yet establish that interaction because the effect is highly sensitive
+to update size. The latest eight-epoch compound sweep also completed only the
+`8k` and `12k` checkpoints, not `16k`.
+
+### Why the conclusion remains tentative
+
+The continued-pretraining setup itself can move the result:
+
+- the main selector sweep used `10,000` selected snippets and `10,000` matched
+  controls from one fixed `100,000`-window FineWeb-Edu candidate sample;
+- each arm ran for two epochs with `65,536` tokens per update, versus `491,520`
+  tokens per update in base pretraining;
+- checkpoint weights were loaded into a fresh optimizer rather than continuing
+  the original optimizer state;
+- the four seeds varied training order, but did not create four independently
+  sampled candidate universes or four independently drawn control datasets;
+- in some variable-swap conditions, control accuracy itself spanned roughly
+  `2` to `3.5 pp` across seeds, which is comparable to many reported effects.
+
+These facts make the runs useful as a causal probe, but not yet a robust
+training recipe. A cleaner follow-up would preserve optimizer state and batch
+scale, mix selected text with ordinary replay data, use several independent
+control pools, and directly compare `E`, `D`, and `E+D` in a factorial design.
+
+### Result provenance
+
+- [Selector definitions](./selector_recipes.py)
+- Local main-sweep artifact:
+  `discourse_tracking_selector_ablation_top10k_100k_seed42_multi_ckpt_8k12k16k_lr4e5_8e5_2e4_tok65536_ep2`
+- Local compound-sweep artifact:
+  `discourse_tracking_selector_ablation_compound_top2k_100k_seed42_multi_ckpt_8k12k16k_lr1e5_8e5_2e4_tok65536_ep8_2gpu`
+
+The raw run artifacts are not included in the public checkout.
+
 For an explicit methods-style description of the current package behavior, see
 [METHODS.md](./METHODS.md).
 
@@ -32,12 +174,12 @@ selector's matched control snippets.
 
 | Selector | Hypothesis | Current status |
 | --- | --- | --- |
-| `relation_role` | Directional relation prose should improve asymmetric role-binding: the model should better preserve who acted on whom, who held which role, and which entity belongs in which argument position. | Primary selector for variable-swap and asymmetric role-binding. |
-| `entity_persistence` | Text where the same entity or entity pair remains active across nearby sentences should improve discourse identity tracking, giving the model more practice maintaining referents across context. | Broad identity-continuity baseline; useful but less specific than relation-role binding. |
-| `attribute_rich` | Entity-linked descriptive text should improve entity-property binding: the model should better keep attributes attached to the correct object or agent. | Secondary binding baseline; intentionally distinct from directional relation binding. |
-| `state_update` | Spans with explicit state changes should help the model track how entities, institutions, objects, or processes change over local discourse. | Useful but broad; current recipe is not yet a pure persistent-entity state-update selector. |
-| `internal_state` | Spans with explicit goals, intentions, desires, preferences, or mental-state complements should improve agent-property style tracking, especially where EWoK requires binding an internal state to the right agent. | Primary-ish selector for agent-property / belief-desire-intent behavior; stronger anchors now downweight weak-only perception/affect text. |
-| `mixed_structural` | Snippets combining multiple discourse pressures should test whether broad multi-signal discourse complexity improves EWoK more than a matched control. | Secondary stress test; interpretable as "mixed discourse pressure" rather than one clean mechanism. |
+| `relation_role` | Directional relation prose should improve asymmetric role-binding: the model should better preserve who acted on whom, who held which role, and which entity belongs in which argument position. | Tested; unstable across checkpoint and update size, with no consistent context-sensitivity improvement. |
+| `entity_persistence` | Text where the same entity or entity pair remains active across nearby sentences should improve discourse identity tracking, giving the model more practice maintaining referents across context. | Strongest tested selector: positive overall in all nine main-sweep settings and the only coordinate with a consistently positive target-swap direction. |
+| `attribute_rich` | Entity-linked descriptive text should improve entity-property binding: the model should better keep attributes attached to the correct object or agent. | Tested; small aggregate changes and mostly negative targeted variable-swap changes. |
+| `state_update` | Spans with explicit state changes should help the model track how entities, institutions, objects, or processes change over local discourse. | Tested; positive on the aggregate context-sensitivity score but negative on the target-swap subset in all nine settings. |
+| `internal_state` | Spans with explicit goals, intentions, desires, preferences, or mental-state complements should improve agent-property style tracking, especially where EWoK requires binding an internal state to the right agent. | Tested; weak broad improvement, but targeted variable-swap results remain mixed. |
+| `mixed_structural` | Snippets combining multiple discourse pressures should test whether broad multi-signal discourse complexity improves EWoK more than a matched control. | Tested; positive aggregate movement but mostly negative targeted variable-swap movement. |
 | `role_alternation` | Recurrent entity pairs with changed or reversed roles should be a sharper test of distinguishing `A acted on B` from `B acted on A`. | Deferred follow-up; current pool is sparse/noisy and should not be a primary intervention yet. |
 
 ## Code Layout

@@ -199,6 +199,29 @@ python research/bos_aligned_proto/spatial_synth/train_spatial_relations_causal_l
   --primary-ewok-metric context
 ```
 
+Preliminary updated-template dose sweep, using
+`spatial_relations_contrastive_updated_n5000_seed42.csv`, 400k-token
+natural/synthetic mixes, checkpoints 8k/12k/16k, `lr=1e-5`, 3 epochs,
+`--contrastive-objective rank`, `--rank-temperature 1.0`, and weights
+0.03/0.1:
+
+| condition | EWoK context avg | spatial-relations | notes |
+| --- | ---: | ---: | --- |
+| Mean over all 12 runs | about -0.5 pp | about +9.2 pp | Non-spatial mean was about -1.5 pp. |
+| 5% synthetic mean | -0.39 pp | +9.67 pp | Cleaner than 10% on overall EWoK. |
+| 10% synthetic mean | -0.65 pp | +8.75 pp | Still improves spatial, with slightly higher collateral cost. |
+| Weight 0.03 mean | -0.55 pp | +8.33 pp | Lower spatial gain. |
+| Weight 0.1 mean | -0.49 pp | +10.08 pp | Better spatial gain in this sweep. |
+| Best run: 5% synthetic, weight 0.1, 16k checkpoint | -0.55 pp | +15.5 pp, final 70.5% | Strongest spatial result observed in this setup. |
+
+The main collateral drops were concentrated rather than global:
+`quantitative-properties` averaged -8.3 pp, `physical-dynamics` averaged
+-7.8 pp, and `social-properties` averaged -5.8 pp; each dropped in all 12
+configs. Other domains were roughly flat or improved. Treat these as fast-EWoK
+directional results: the repeated domain drops are worth taking seriously, but
+the sweep should still be confirmed with more seeds or full eval before making
+strong claims.
+
 ## EWoK Metric Conventions
 
 By default, this project reports **EWoK BabyLM completion full-mean** scores

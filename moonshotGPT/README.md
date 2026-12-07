@@ -30,6 +30,44 @@ The practical research loop in this repo is:
 If you are new to the repo and want the maintained attribution path, start with
 `research/bos_aligned_proto/analysis/attribution/`.
 
+## Current EARDS Result
+
+One data-selection experiment asked whether continued training on five kinds of
+discourse-rich text improves a model's ability to use context correctly:
+
+- **E:** recurring entities;
+- **A:** attributes attached to entities;
+- **R:** relations and roles;
+- **D:** changes of state;
+- **S:** goals, beliefs, desires, and other internal states.
+
+The clearest result was **E, entity persistence**. Text in which the same people
+or objects recur across sentences produced the most consistent improvement.
+The other coordinates sometimes improved the full benchmark, but did not
+reliably improve the targeted variable-swap cases.
+
+The table reports selected-text training minus matched-random-control training
+in percentage points of true EWoK context-sensitivity accuracy. Values are
+averaged over nine checkpoint and learning-rate settings; parentheses show the
+number of positive settings. Each setting first averages four paired
+training-order seeds.
+
+| Coordinate | All 1,100 EWoK items | Target-difference variable swaps | Context-difference variable swaps |
+| --- | ---: | ---: | ---: |
+| **E — persistence** | **+2.06 pp (9/9)** | **+1.38 pp (9/9)** | **+0.69 pp (6/9)** |
+| A — attributes | +0.30 pp (6/9) | -0.99 pp (1/9) | -0.25 pp (2/9; one tie) |
+| R — relations/roles | -0.65 pp (3/9) | -0.21 pp (3/9) | -0.07 pp (4/9) |
+| D — state dynamics | +0.69 pp (9/9) | -1.11 pp (0/9) | -0.46 pp (2/9) |
+| S — internal state | +0.49 pp (8/9) | -0.53 pp (3/9) | -0.10 pp (5/9; one tie) |
+
+This is exploratory evidence, not a settled training result: controls varied,
+the intervention used a smaller update batch and fresh optimizer, and the four
+seeds within each selector reused the same candidate universe and matched
+control draw. See the
+[plain-language results and full caveats](research/bos_aligned_proto/analysis/discourse_tracking/README.md#results-at-a-glance-the-eards-interventions)
+for the mixed and persistence-conditioned interventions, metric definitions,
+and artifact provenance.
+
 ## Repo Map
 
 ### Top-level training and analysis scripts
