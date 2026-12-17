@@ -1,0 +1,59 @@
+{
+  "version": "0.1",
+  "status": "pilot_awaiting_user_review",
+  "evaluated": false,
+  "binary_pairs": 30,
+  "binary_contexts": 60,
+  "boundary_sets": 3,
+  "boundary_contexts": 9,
+  "pairs_by_category": {
+    "chronology_order": 16,
+    "duration_timescale": 8,
+    "interval_overlap": 6
+  },
+  "pairs_by_family": {
+    "static_order_nonperiodic": 3,
+    "static_order_periodic": 4,
+    "schedule_updates": 5,
+    "relational_inversion": 1,
+    "comparison_chain": 1,
+    "indirect_order_cue": 2,
+    "explicit_duration": 2,
+    "clock_interval_duration": 2,
+    "duration_updates": 2,
+    "interval_containment_duration": 2,
+    "static_window_overlap": 2,
+    "overlap_updates": 2,
+    "nonnumeric_boundaries": 2
+  },
+  "pairs_by_evidence_type": {
+    "numeric": 19,
+    "nonnumeric": 11
+  },
+  "pairs_by_periodicity": {
+    "nonperiodic": 24,
+    "periodic_anchored": 5,
+    "periodic_vs_nonperiodic": 1
+  },
+  "distinct_context_texts": 67,
+  "reused_context_groups": [
+    [
+      "overlap_static_daytime_window__during",
+      "boundary_interval_point__during"
+    ],
+    [
+      "overlap_static_daytime_window__after",
+      "boundary_interval_point__after"
+    ]
+  ],
+  "source_sha256": "8691851d6ff428bfefabb58242d30dba9e7ad52a2d750439aaf29df6698e4bfe",
+  "validation": "passed: outcome coverage, temporal arithmetic, cyclic wrap-around, interval overlap, transitivity, unique IDs",
+  "file_sha256": {
+    "boundary_probes.jsonl": "244128399df49f2c9d86a2e988aa0f3415987eb2dc6581b12f0452bbcd80ad2c",
+    "pairs.csv": "96892344e096159567284b7416d46b3aa509351c9cdb55e36d6e8451ec84bfda",
+    "pairs.jsonl": "115080d95f7af202ccc92b79a61c6fb663a7a569ae930777ac724edd491950e1",
+    "probes.jsonl": "d1b65fc7e345bb8a6afc1ed5f32a647957106a9f8242164c1e7c4c2900c00931",
+    "review.md": "87e7893a3feeb5fe43f9312adc2cbd078b5aa75131235c0a9894a96e4af9e879",
+    "scenarios.jsonl": "fa45788546658fed84e98fe269c4b85b4dfcbd7f1b24e6e58889a0c27bca173e"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "version": "0.18-rigid-fit-mention-order-pilot",
+  "category": "fit",
+  "pairs": 140,
+  "scenarios": 25,
+  "families": {
+    "1d_clearance": 29,
+    "orientation_clearance": 34,
+    "fitting_around": 29,
+    "containment_capacity": 19,
+    "path_obstruction": 29
+  },
+  "context_diffs": {
+    "antonym": 70,
+    "variable swap": 38,
+    "negation": 19,
+    "other": 7,
+    "number": 6
+  },
+  "target_diffs": {
+    "concept swap": 126,
+    "variable swap": 14
+  },
+  "inference_directions": {
+    "forward": 122,
+    "reverse_diagnostic": 18
+  },
+  "diagnostic_counts": {
+    "reasoning_type": {
+      "physical_relation": 84,
+      "relational_inference": 20,
+      "geometric_reasoning": 32,
+      "semantic_equivalence": 4
+    },
+    "inference_status": {
+      "plausible": 82,
+      "underdetermined": 17,
+      "entailed": 41
+    },
+    "cue_design": {
+      "none": 123,
+      "orientation_override": 13,
+      "one_axis_blocked": 4
+    },
+    "jar_target_polarity": {
+      "has_room": 1,
+      "no_room": 1
+    },
+    "rim_comparative": {
+      "higher": 1,
+      "lower": 1
+    },
+    "lid_target_form": {
+      "can_cannot": 1,
+      "contact": 1
+    },
+    "cube_comparative": {
+      "larger": 1,
+      "smaller": 1
+    },
+    "successful_entity_position": {
+      "first": 5,
+      "second": 5
+    },
+    "context_voice": {
+      "active": 3,
+      "passive": 3
+    },
+    "target_voice": {
+      "active": 3,
+      "passive": 3
+    },
+    "fit_target_form": {
+      "can_cannot": 4,
+      "outcome": 4
+    }
+  },
+  "distinct_context_texts": 247,
+  "max_context_words": 20,
+  "max_target_words": 12,
+  "status": "structured_gold_checked_human_review_pending",
+  "source": "New custom cases; official EWoK physical-relations items were not consulted.",
+  "pairs_sha256": "13646779e21335230c1672d9dcadfb5abacf95668c4f9299a845708ba4285ff7",
+  "generator_sha256": "45790bcc9f29ac36e4883338e5ea2eaa523a38740ef4a3c708902823517b00f4"
+}

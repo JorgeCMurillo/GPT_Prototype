@@ -1,0 +1,413 @@
+pair_id,parent_pair_id,subscenario,field,v0_2,v0_3
+AF02e,,with_vs_against_motion,Context1,A cyclist coasts on a flat path when a brief wind blows from behind.,A cyclist coasts slowly on a flat path when a strong gust hits from behind.
+AF02e,,with_vs_against_motion,Context2,A cyclist coasts on a flat path when a brief wind blows head-on.,A cyclist coasts slowly on a flat path when a strong gust hits head-on.
+AF03h,,motion_inertia,Target1,The ball keeps rolling down the alley.,The ball keeps rolling at nearly the same speed.
+AF03h,,motion_inertia,Target2,The ball slows down right away.,The ball slows down noticeably right away.
+AF03l,AF03h,motion_inertia,Target1,The ball kept rolling down the alley.,The ball kept rolling at nearly the same speed.
+AF03l,AF03h,motion_inertia,Target2,The ball slowed down right away.,The ball slowed down noticeably right away.
+AF04c,,accelerating_force_magnitude,Context1,"A fan on medium blows a beach ball across a floor, then switches to high.","A fan on medium starts a beach ball rolling, then immediately switches to high."
+AF04c,,accelerating_force_magnitude,Context2,"A fan on medium blows a beach ball across a floor, then switches to low.","A fan on medium starts a beach ball rolling, then immediately switches to low."
+AF06d,,reverse_force_inference,Context1,Maya pushes Leo on a swing. Suddenly the swing goes much higher than before.,Maya pushes Leo’s swing twice from rest for equal durations. The second time it goes much higher.
+AF06d,,reverse_force_inference,Context2,Maya pushes Leo on a swing. Suddenly the swing goes much lower than before.,Maya pushes Leo’s swing twice from rest for equal durations. The second time it goes much lower.
+AF06d,,reverse_force_inference,Target1,Maya started pushing harder.,Maya pushed harder the second time.
+AF06d,,reverse_force_inference,Target2,Maya started pushing more gently.,Maya pushed more gently the second time.
+AF07c,,starting_inertia,Context1,A steady fan blows on an empty soda can lying sideways on a table.,A fan blows briefly on an empty soda can lying sideways on a table.
+AF07c,,starting_inertia,Context2,A steady fan blows on a full soda can lying sideways on a table.,A fan blows briefly on a full soda can lying sideways on a table.
+AF08a,,stopping_inertia,Target1,A gentle pull slows the wagon quickly.,A gentle backward pull slows the wagon quickly.
+AF08a,,stopping_inertia,Target2,A gentle pull barely slows the wagon.,A gentle backward pull barely slows the wagon.
+AF08b,,stopping_inertia,Context1,Light red and heavy blue pucks glide equally fast on ice. Eva brakes both equally.,Light red and heavy blue pucks glide equally fast on ice. Eva applies equal braking forces.
+AF08b,,stopping_inertia,Context2,Light blue and heavy red pucks glide equally fast on ice. Eva brakes both equally.,Light blue and heavy red pucks glide equally fast on ice. Eva applies equal braking forces.
+AF08c,,stopping_inertia,Context1,An empty merry-go-round spins steadily at the park.,This time the merry-go-round is empty instead of crowded. It starts at the same speed with the same braking force.
+AF08c,,stopping_inertia,Context2,A crowded merry-go-round spins steadily at the park.,This time the merry-go-round is crowded instead of empty. It starts at the same speed with the same braking force.
+AF08c,,stopping_inertia,Target1,A gentle pull slows it quickly.,It takes less time to stop.
+AF08c,,stopping_inertia,Target2,A gentle pull barely slows it.,It takes more time to stop.
+AF08d,AF08b,stopping_inertia,Context1,Light red and heavy blue pucks glide equally fast on ice. Eva brakes both equally.,Light red and heavy blue pucks glide equally fast on ice. Eva applies equal braking forces.
+AF08d,AF08b,stopping_inertia,Context2,Light blue and heavy red pucks glide equally fast on ice. Eva brakes both equally.,Light blue and heavy red pucks glide equally fast on ice. Eva applies equal braking forces.
+AF10a,,combined_same_direction,Context1,"Ana pushes a cart steadily. Then Ben joins her, pushing equally in the same direction.","Ana keeps pushing a cart steadily. Then Ben joins her, pushing equally in the same direction."
+AF10a,,combined_same_direction,Context2,Ana pushes a cart steadily. Ben walks beside her without touching the cart.,Ana keeps pushing a cart steadily. Ben walks beside her without touching the cart.
+AF10b,,combined_same_direction,Context1,"On ice, kids pull identical sleds forward equally: two on the red sled, one on the blue.","On ice, children pull identical sleds forward equally hard: two on the red sled, one on the blue."
+AF10b,,combined_same_direction,Context2,"On ice, kids pull identical sleds forward equally: two on the blue sled, one on the red.","On ice, children pull identical sleds forward equally hard: two on the blue sled, one on the red."
+AF10d,AF10a,combined_same_direction,Context1,"Ana pushed a cart steadily. Then Ben joined her, pushing equally in the same direction.","Ana kept pushing a cart steadily. Then Ben joined her, pushing equally in the same direction."
+AF10d,AF10a,combined_same_direction,Context2,Ana pushed a cart steadily. Ben walked beside her without touching the cart.,Ana kept pushing a cart steadily. Ben walked beside her without touching the cart.
+AF11a,,balanced_equilibrium,Context1,Maya and Eli pull opposite ends of a sled on ice equally hard.,Maya and Eli pull opposite ends of a stationary sled on ice equally hard.
+AF11a,,balanced_equilibrium,Context2,Maya pulls her end of a sled on ice while Eli lets go.,Maya pulls her end of a stationary sled on ice while Eli lets go.
+AF11d,AF11a,balanced_equilibrium,Context1,Maya and Eli pull opposite ends of a sled on ice equally hard.,Maya and Eli pull opposite ends of a stationary sled on ice equally hard.
+AF11d,AF11a,balanced_equilibrium,Context2,Maya pulls her end of a sled on ice while Eli lets go.,Maya pulls her end of a stationary sled on ice while Eli lets go.
+AF12a,,unbalanced_net_direction,Context1,Maya and Eli pull from both ends of a rope. Maya pulls harder than Eli.,Maya and Eli pull from both ends of a stationary rope. Maya pulls harder than Eli.
+AF12a,,unbalanced_net_direction,Context2,Maya and Eli pull from both ends of a rope. Eli pulls harder than Maya.,Maya and Eli pull from both ends of a stationary rope. Eli pulls harder than Maya.
+AF12b,,unbalanced_net_direction,Context1,Ana and Ben push opposite ends of a cart. Ana pushes harder than Ben.,Ana and Ben push opposite ends of a stationary cart. Ana pushes harder than Ben.
+AF12b,,unbalanced_net_direction,Context2,Ana and Ben push opposite ends of a cart. Ben pushes harder than Ana.,Ana and Ben push opposite ends of a stationary cart. Ben pushes harder than Ana.
+AF12c,,unbalanced_net_direction,Context1,Sam and Nora pull opposite ends of a sled on ice. It slides toward Sam.,Sam and Nora pull opposite ends of a stationary sled on ice. It slides toward Sam.
+AF12c,,unbalanced_net_direction,Context2,Sam and Nora pull opposite ends of a sled on ice. It slides toward Nora.,Sam and Nora pull opposite ends of a stationary sled on ice. It slides toward Nora.
+AF12d,AF12a,unbalanced_net_direction,Context1,Maya and Eli tug opposite ends of a rope. Maya tugs with more force than Eli.,Maya and Eli tug opposite ends of a stationary rope. Maya tugs with more force than Eli.
+AF12d,AF12a,unbalanced_net_direction,Context2,Maya and Eli tug opposite ends of a rope. Eli tugs with more force than Maya.,Maya and Eli tug opposite ends of a stationary rope. Eli tugs with more force than Maya.
+AF12e,AF12b,unbalanced_net_direction,Context1,"Opposite ends of a cart are pushed by Ana and Ben, harder by Ana than by Ben.","Opposite ends of a stationary cart are pushed by Ana and Ben, harder by Ana than by Ben."
+AF12e,AF12b,unbalanced_net_direction,Context2,"Opposite ends of a cart are pushed by Ana and Ben, harder by Ben than by Ana.","Opposite ends of a stationary cart are pushed by Ana and Ben, harder by Ben than by Ana."
+AF12f,AF12c,unbalanced_net_direction,Context1,Sam and Nora pull opposite ends of a sled on ice. It slides toward Sam.,Sam and Nora pull opposite ends of a stationary sled on ice. It slides toward Sam.
+AF12f,AF12c,unbalanced_net_direction,Context2,Sam and Nora pull opposite ends of a sled on ice. It slides toward Nora.,Sam and Nora pull opposite ends of a stationary sled on ice. It slides toward Nora.
+AF13b,,aligned_vs_opposing,Context1,"On ice, pairs pull equally: together on the red sled, against each other on the blue.","Two sleds rest on ice. Pairs pull equally: together on the red sled, against each other on the blue."
+AF13b,,aligned_vs_opposing,Context2,"On ice, pairs pull equally: together on the blue sled, against each other on the red.","Two sleds rest on ice. Pairs pull equally: together on the blue sled, against each other on the red."
+AF13c,,aligned_vs_opposing,Context1,Two matched tugboats pull a floating barge equally hard in the same direction.,Two matched tugboats pull a stationary barge equally hard in the same direction.
+AF13c,,aligned_vs_opposing,Context2,Two matched tugboats pull a floating barge equally hard in opposite directions.,Two matched tugboats pull a stationary barge equally hard in opposite directions.
+AF14a,,size_vs_mass,Context1,Maya pushes two blocks on ice equally: the small light red one and big heavy blue one.,Maya pushes two blocks on ice equally hard: the small light red one and big heavy blue one.
+AF14a,,size_vs_mass,Context2,Maya pushes two blocks on ice equally: the small light blue one and big heavy red one.,Maya pushes two blocks on ice equally hard: the small light blue one and big heavy red one.
+AF14b,,size_vs_mass,Context1,Maya pushes two blocks on ice equally: the big light red one and small heavy blue one.,Maya pushes two blocks on ice equally hard: the big light red one and small heavy blue one.
+AF14b,,size_vs_mass,Context2,Maya pushes two blocks on ice equally: the big light blue one and small heavy red one.,Maya pushes two blocks on ice equally hard: the big light blue one and small heavy red one.
+AF14d,,size_vs_mass,Context1,A dog tugs a leash tied to a huge light rolling suitcase.,A dog gently tugs a leash tied to a huge light wheeled suitcase at rest.
+AF14d,,size_vs_mass,Context2,A dog tugs a leash tied to a small heavy rolling suitcase.,A dog gently tugs a leash tied to a small heavy wheeled suitcase at rest.
+AF14e,AF14a,size_vs_mass,Context1,Maya pushes two blocks on ice equally: the big heavy blue one and small light red one.,Maya pushes two blocks on ice equally hard: the big heavy blue one and small light red one.
+AF14e,AF14a,size_vs_mass,Context2,Maya pushes two blocks on ice equally: the big heavy red one and small light blue one.,Maya pushes two blocks on ice equally hard: the big heavy red one and small light blue one.
+AF14f,AF14b,size_vs_mass,Context1,Maya pushes two blocks on ice equally: the small heavy blue one and big light red one.,Maya pushes two blocks on ice equally hard: the small heavy blue one and big light red one.
+AF14f,AF14b,size_vs_mass,Context2,Maya pushes two blocks on ice equally: the small heavy red one and big light blue one.,Maya pushes two blocks on ice equally hard: the small heavy red one and big light blue one.
+AF15a,,total_effort_vs_net_force,Context1,"On ice, two adults push against both sides of a sled equally hard.","On ice, two adults push against both sides of a stationary sled equally hard."
+AF15a,,total_effort_vs_net_force,Context2,"On ice, one child gives one end of a sled a single gentle push.","On ice, one child gives one end of a stationary sled a single gentle push."
+AF15b,,total_effort_vs_net_force,Context1,"On ice, equal hard pulls oppose on the red sled, while one gentle pull tugs the blue.","Two sleds rest on ice. Equal hard pulls oppose on the red sled, while one gentle pull tugs the blue."
+AF15b,,total_effort_vs_net_force,Context2,"On ice, equal hard pulls oppose on the blue sled, while one gentle pull tugs the red.","Two sleds rest on ice. Equal hard pulls oppose on the blue sled, while one gentle pull tugs the red."
+AF15c,,total_effort_vs_net_force,Context1,"On a calm lake, two adults shove a canoe from facing sides with equal effort.","On a calm lake, two adults shove a stationary canoe simultaneously with equal and opposite forces."
+AF15c,,total_effort_vs_net_force,Context2,"On a calm lake, one child gives one end of a canoe a light tap.","On a calm lake, one child gives one end of a stationary canoe a light tap."
+AF15d,AF15b,total_effort_vs_net_force,Context1,"On ice, one gentle pull tugs the blue sled, while equal hard pulls oppose on the red.","Two sleds rest on ice. One gentle pull tugs the blue sled, while equal hard pulls oppose on the red."
+AF15d,AF15b,total_effort_vs_net_force,Context2,"On ice, one gentle pull tugs the red sled, while equal hard pulls oppose on the blue.","Two sleds rest on ice. One gentle pull tugs the red sled, while equal hard pulls oppose on the blue."
+AF15e,AF15c,total_effort_vs_net_force,Context1,"On a calm lake, two adults shove a canoe from facing sides with equal effort.","On a calm lake, two adults shove a stationary canoe simultaneously with equal and opposite forces."
+AF15e,AF15c,total_effort_vs_net_force,Context2,"On a calm lake, one child gives one end of a canoe a light tap.","On a calm lake, one child gives one end of a stationary canoe a light tap."
+AF15f,AF15a,total_effort_vs_net_force,Context1,"On ice, two adults push against both sides of a sled equally hard.","On ice, two adults push against both sides of a stationary sled equally hard."
+AF15f,AF15a,total_effort_vs_net_force,Context2,"On ice, one child gives one end of a sled a single gentle push.","On ice, one child gives one end of a stationary sled a single gentle push."
+CR02c,,ejection_recoil,Context1,"In separate canoes, Maya throws a pack forward while Leo throws one backward.","In separate stationary canoes, Maya throws a pack forward while Leo throws one backward."
+CR02c,,ejection_recoil,Context2,"In separate canoes, Leo throws a pack forward while Maya throws one backward.","In separate stationary canoes, Leo throws a pack forward while Maya throws one backward."
+CR02d,,ejection_recoil,Context1,"Sam turns a garden hose on full blast, shooting water out the nozzle.",Sam holds a garden hose loosely and turns it on full blast.
+CR02d,,ejection_recoil,Context2,"Sam shuts a garden hose off, stopping all water from leaving the nozzle.",Sam holds a garden hose loosely and leaves it turned off.
+CR02g,CR02c,ejection_recoil,Context1,"In separate canoes, Maya throws a pack forward while Leo throws one backward.","In separate stationary canoes, Maya throws a pack forward while Leo throws one backward."
+CR02g,CR02c,ejection_recoil,Context2,"In separate canoes, Leo throws a pack forward while Maya throws one backward.","In separate stationary canoes, Leo throws a pack forward while Maya throws one backward."
+CR02h,CR02d,ejection_recoil,Context1,"Sam turns a garden hose on full blast, shooting water out the nozzle.",Sam holds a garden hose loosely and turns it on full blast.
+CR02h,CR02d,ejection_recoil,Context2,"Sam shuts a garden hose off, stopping all water from leaving the nozzle.",Sam holds a garden hose loosely and leaves it turned off.
+CR03c,,reaction_force_direction,Target1,The tugboat feels backward resistance from the barge.,The barge exerts a backward force on the tugboat.
+CR03c,,reaction_force_direction,Target2,The tugboat feels forward resistance from the barge.,The barge exerts a forward force on the tugboat.
+CR03e,CR03c,reaction_force_direction,Target1,The tugboat feels backward resistance from the barge.,The barge exerts a backward force on the tugboat.
+CR03e,CR03c,reaction_force_direction,Target2,The tugboat feels forward resistance from the barge.,The barge exerts a forward force on the tugboat.
+CR03f,CR03b,reaction_force_direction,Target1,The door presses backward against Eli's hands.,The door exerts a backward force on Eli's hands.
+CR03f,CR03b,reaction_force_direction,Target2,The door pulls forward on Eli's hands.,The door exerts a forward force on Eli's hands.
+CR04c,,reverse_recoil_inference,Context1,"On skateboards, Sam and Eva toss heavy balls; Sam rolls backward while Eva rolls forward.","On stationary skateboards, Sam and Eva toss heavy balls; Sam rolls backward while Eva rolls forward."
+CR04c,,reverse_recoil_inference,Context2,"On skateboards, Sam and Eva toss heavy balls; Eva rolls backward while Sam rolls forward.","On stationary skateboards, Sam and Eva toss heavy balls; Eva rolls backward while Sam rolls forward."
+CR04g,CR04c,reverse_recoil_inference,Context1,"On skateboards, Sam and Eva toss heavy balls; while Eva rolls forward, Sam rolls backward.","On stationary skateboards, Sam and Eva toss heavy balls; while Eva rolls forward, Sam rolls backward."
+CR04g,CR04c,reverse_recoil_inference,Context2,"On skateboards, Sam and Eva toss heavy balls; while Sam rolls forward, Eva rolls backward.","On stationary skateboards, Sam and Eva toss heavy balls; while Sam rolls forward, Eva rolls backward."
+CR05d,,impact_motion_transfer,Context1,A sliding puck hits the resting red puck and misses the blue.,Two pucks rest. A sliding puck hits the red puck and misses the blue.
+CR05d,,impact_motion_transfer,Context2,A sliding puck hits the resting blue puck and misses the red.,Two pucks rest. A sliding puck hits the blue puck and misses the red.
+CR05e,CR05d,impact_motion_transfer,Context1,A sliding puck hits the resting red puck and misses the blue.,Two pucks rest. A sliding puck hits the red puck and misses the blue.
+CR05e,CR05d,impact_motion_transfer,Context2,A sliding puck hits the resting blue puck and misses the red.,Two pucks rest. A sliding puck hits the blue puck and misses the red.
+CR06c,,incoming_speed_transfer,Context1,A fast marble strikes the resting red block; a slow matching marble strikes the blue.,Matching blocks rest. A fast marble hits the red block squarely; a slow matching marble hits the blue squarely.
+CR06c,,incoming_speed_transfer,Context2,A fast marble strikes the resting blue block; a slow matching marble strikes the red.,Matching blocks rest. A fast marble hits the blue block squarely; a slow matching marble hits the red squarely.
+CR06d,,incoming_speed_transfer,Context1,"A white pool ball hits a resting red ball, sending it far away.","A white pool ball hits a resting red ball squarely, sending it far away."
+CR06d,,incoming_speed_transfer,Context2,"A white pool ball hits a resting red ball, barely budging it.","A white pool ball hits a resting red ball squarely, barely budging it."
+CR06e,CR06c,incoming_speed_transfer,Context1,A slow matching marble strikes the resting blue block; a fast marble strikes the red.,Matching blocks rest. A slow matching marble hits the blue block squarely; a fast marble hits the red squarely.
+CR06e,CR06c,incoming_speed_transfer,Context2,A slow matching marble strikes the resting red block; a fast marble strikes the blue.,Matching blocks rest. A slow matching marble hits the red block squarely; a fast marble hits the blue squarely.
+CR07b,,head_on_momentum_outcome,Context1,"Matching train cars roll head-on and latch: the red moves fast, the blue slowly.","Matching train cars roll head-on and latch. Before impact, the red moves fast, the blue slowly."
+CR07b,,head_on_momentum_outcome,Context2,"Matching train cars roll head-on and latch: the blue moves fast, the red slowly.","Matching train cars roll head-on and latch. Before impact, the blue moves fast, the red slowly."
+CR07c,,head_on_momentum_outcome,Context1,"Two matching skaters glide head-on, grab each other, and stop completely.","Two equal-weight skaters glide head-on, grab each other, and stop immediately."
+CR07c,,head_on_momentum_outcome,Context2,"Two matching skaters glide head-on, grab each other, and keep sliding.","Two equal-weight skaters glide head-on, grab each other, and keep sliding."
+CR07d,,head_on_momentum_outcome,Context1,"Matching skaters Eli and Maya glide head-on and hug, pushing Maya backward as Eli moves forward.","Equal-weight skaters Eli and Maya glide head-on and hug, pushing Maya backward as Eli moves forward."
+CR07d,,head_on_momentum_outcome,Context2,"Matching skaters Eli and Maya glide head-on and hug, pushing Eli backward as Maya moves forward.","Equal-weight skaters Eli and Maya glide head-on and hug, pushing Eli backward as Maya moves forward."
+CR07e,CR07b,head_on_momentum_outcome,Context1,"Matching train cars collide head-on and lock: the red moves fast, the blue slowly.","Matching train cars collide head-on and lock. Before impact, the red moves fast, the blue slowly."
+CR07e,CR07b,head_on_momentum_outcome,Context2,"Matching train cars collide head-on and lock: the blue moves fast, the red slowly.","Matching train cars collide head-on and lock. Before impact, the blue moves fast, the red slowly."
+CR09c,,recoil_mass_asymmetry,Context1,"On calm water, a stretched cord pulls an empty red boat and loaded blue boat together.",Matching boats start at rest. A stretched cord pulls an empty red boat and loaded blue boat together.
+CR09c,,recoil_mass_asymmetry,Context2,"On calm water, a stretched cord pulls an empty blue boat and loaded red boat together.",Matching boats start at rest. A stretched cord pulls an empty blue boat and loaded red boat together.
+CR09c,,recoil_mass_asymmetry,Target1,The red boat drifts faster.,The red boat initially drifts faster.
+CR09c,,recoil_mass_asymmetry,Target2,The blue boat drifts faster.,The blue boat initially drifts faster.
+CR09d,,recoil_mass_asymmetry,Context1,"On ice skates, two skaters of equal weight push off each other.","Starting from rest on ice, two skaters of equal weight push off each other."
+CR09d,,recoil_mass_asymmetry,Context2,"On ice skates, two skaters push off, one weighing much more.","Starting from rest on ice, two skaters push off, one weighing much more."
+CR09h,CR09c,recoil_mass_asymmetry,Context1,"On calm water, a stretched cord pulls an empty red boat and loaded blue boat together.",Matching boats start at rest. A stretched cord pulls an empty red boat and loaded blue boat together.
+CR09h,CR09c,recoil_mass_asymmetry,Context2,"On calm water, a stretched cord pulls an empty blue boat and loaded red boat together.",Matching boats start at rest. A stretched cord pulls an empty blue boat and loaded red boat together.
+CR09h,CR09c,recoil_mass_asymmetry,Target1,The blue boat drifts more slowly.,The blue boat initially drifts more slowly.
+CR09h,CR09c,recoil_mass_asymmetry,Target2,The red boat drifts more slowly.,The red boat initially drifts more slowly.
+CR10d,,striker_and_target_mass,Context1,A red steel ball and blue plastic ball roll equally fast. Each hits a wooden pin.,Same-sized red steel and blue plastic balls roll equally fast and hit matching resting wooden pins squarely.
+CR10d,,striker_and_target_mass,Context2,A blue steel ball and red plastic ball roll equally fast. Each hits a wooden pin.,Same-sized blue steel and red plastic balls roll equally fast and hit matching resting wooden pins squarely.
+CR10e,,striker_and_target_mass,Context1,Hollow red and solid blue blocks rest on ice; identical pucks hit both equally fast.,Same-sized hollow red and solid blue wooden blocks rest on ice; identical pucks hit both equally fast.
+CR10e,,striker_and_target_mass,Context2,Hollow blue and solid red blocks rest on ice; identical pucks hit both equally fast.,Same-sized hollow blue and solid red wooden blocks rest on ice; identical pucks hit both equally fast.
+CR10h,CR10b,striker_and_target_mass,Target1,The box does not stay in place.,The box slides far away.
+CR10j,CR10d,striker_and_target_mass,Context1,A blue plastic ball and red steel ball roll equally fast. Each hits a wooden pin.,Same-sized blue plastic and red steel balls roll equally fast and hit matching resting wooden pins squarely.
+CR10j,CR10d,striker_and_target_mass,Context2,A red plastic ball and blue steel ball roll equally fast. Each hits a wooden pin.,Same-sized red plastic and blue steel balls roll equally fast and hit matching resting wooden pins squarely.
+CR11a,,reverse_mass_from_interaction,Context1,"On a skateboard, Nora tosses a closed box firmly forward and rolls far back.","On a stationary skateboard, Nora tosses a closed box forward at medium speed and rolls back briskly."
+CR11a,,reverse_mass_from_interaction,Context2,"On a skateboard, Nora tosses a closed box firmly forward and barely moves.","On a stationary skateboard, Nora tosses a closed box forward at medium speed and barely moves."
+CR11b,,reverse_mass_from_interaction,Context1,A compressed spring pushes two carts apart; the red rolls faster than the blue.,A compressed spring pushes two resting carts apart; the red rolls faster than the blue.
+CR11b,,reverse_mass_from_interaction,Context2,A compressed spring pushes two carts apart; the blue rolls faster than the red.,A compressed spring pushes two resting carts apart; the blue rolls faster than the red.
+CR11c,,reverse_mass_from_interaction,Context1,"A rolling soccer ball hits a sealed crate, sending it sliding far.","A fast soccer ball hits a resting sealed crate squarely on a smooth floor, sending it sliding far."
+CR11c,,reverse_mass_from_interaction,Context2,"A rolling soccer ball hits a sealed crate, barely budging it.","A fast soccer ball hits a resting sealed crate squarely on a smooth floor, barely budging it."
+CR11e,CR11b,reverse_mass_from_interaction,Context1,A compressed spring pushes two carts apart; the red rolls faster than the blue.,A compressed spring pushes two resting carts apart; the red rolls faster than the blue.
+CR11e,CR11b,reverse_mass_from_interaction,Context2,A compressed spring pushes two carts apart; the blue rolls faster than the red.,A compressed spring pushes two resting carts apart; the blue rolls faster than the red.
+CR11g,CR11a,reverse_mass_from_interaction,Context1,"On a skateboard, Nora tosses a closed box firmly forward and rolls far back.","On a stationary skateboard, Nora tosses a closed box forward at medium speed and rolls back briskly."
+CR11g,CR11a,reverse_mass_from_interaction,Context2,"On a skateboard, Nora tosses a closed box firmly forward and barely moves.","On a stationary skateboard, Nora tosses a closed box forward at medium speed and barely moves."
+CR12d,,cushioning_and_peak_force,Context1,"From equal height, the red ball drops onto foam and the blue onto concrete.",Matching balls drop from equal height. The red drops onto foam and the blue onto concrete.
+CR12d,,cushioning_and_peak_force,Context2,"From equal height, the blue ball drops onto foam and the red onto concrete.",Matching balls drop from equal height. The blue drops onto foam and the red onto concrete.
+CR12e,CR12d,cushioning_and_peak_force,Context1,"From equal height, the blue ball drops onto concrete and the red onto foam.",Matching balls drop from equal height. The blue drops onto concrete and the red onto foam.
+CR12e,CR12d,cushioning_and_peak_force,Context2,"From equal height, the red ball drops onto concrete and the blue onto foam.",Matching balls drop from equal height. The red drops onto concrete and the blue onto foam.
+CR13c,,giving_way_kinematics,Target1,The sled feels a smaller impact force.,The sled feels a smaller average stopping force.
+CR13c,,giving_way_kinematics,Target2,The sled feels a larger impact force.,The sled feels a larger average stopping force.
+CR13d,,giving_way_kinematics,Context1,"Catching identical fast balls, Leo draws back on impact while Nora stays stiff.","Catching identical balls moving equally fast, Leo draws back on impact while Nora stays stiff."
+CR13d,,giving_way_kinematics,Context2,"Catching identical fast balls, Nora draws back on impact while Leo stays stiff.","Catching identical balls moving equally fast, Nora draws back on impact while Leo stays stiff."
+CR13e,,giving_way_kinematics,Context1,"Matching carts crash equally fast; the red takes longer to stop, the blue stops instantly.","Matching carts stop separately from equal speeds; the red takes longer to stop, the blue stops almost instantly."
+CR13e,,giving_way_kinematics,Context2,"Matching carts crash equally fast; the blue takes longer to stop, the red stops instantly.","Matching carts stop separately from equal speeds; the blue takes longer to stop, the red stops almost instantly."
+CR13e,,giving_way_kinematics,Target1,The blue cart feels a stronger impact.,The blue cart feels a greater average stopping force.
+CR13e,,giving_way_kinematics,Target2,The red cart feels a stronger impact.,The red cart feels a greater average stopping force.
+CR13f,CR13e,giving_way_kinematics,Context1,"Matching carts crash equally fast; the red takes longer to stop, the blue stops instantly.","Matching carts stop separately from equal speeds; the red takes longer to stop, the blue stops almost instantly."
+CR13f,CR13e,giving_way_kinematics,Context2,"Matching carts crash equally fast; the blue takes longer to stop, the red stops instantly.","Matching carts stop separately from equal speeds; the blue takes longer to stop, the red stops almost instantly."
+CR13f,CR13e,giving_way_kinematics,Target1,The red cart feels a gentler impact.,The red cart feels a smaller average stopping force.
+CR13f,CR13e,giving_way_kinematics,Target2,The blue cart feels a gentler impact.,The blue cart feels a smaller average stopping force.
+CR13j,CR13e,giving_way_kinematics,Context1,"Matching carts crash equally fast; the blue stops instantly, the red takes longer to stop.","Matching carts stop separately from equal speeds; the blue stops almost instantly, the red takes longer to stop."
+CR13j,CR13e,giving_way_kinematics,Context2,"Matching carts crash equally fast; the red stops instantly, the blue takes longer to stop.","Matching carts stop separately from equal speeds; the red stops almost instantly, the blue takes longer to stop."
+CR13j,CR13e,giving_way_kinematics,Target1,The blue cart feels a stronger impact.,The blue cart feels a greater average stopping force.
+CR13j,CR13e,giving_way_kinematics,Target2,The red cart feels a stronger impact.,The red cart feels a greater average stopping force.
+CR14c,,reverse_impact_duration_inference,Context1,"Matching carts crash equally fast; the red feels a gentle jolt, the blue a harsh one.","Matching carts stop separately from equal speeds; the red feels a small average stopping force, the blue a large one."
+CR14c,,reverse_impact_duration_inference,Context2,"Matching carts crash equally fast; the blue feels a gentle jolt, the red a harsh one.","Matching carts stop separately from equal speeds; the blue feels a small average stopping force, the red a large one."
+CR14g,CR14c,reverse_impact_duration_inference,Context1,"Matching carts crash equally fast; the red feels a gentle jolt, the blue a harsh one.","Matching carts stop separately from equal speeds; the red feels a small average stopping force, the blue a large one."
+CR14g,CR14c,reverse_impact_duration_inference,Context2,"Matching carts crash equally fast; the blue feels a gentle jolt, the red a harsh one.","Matching carts stop separately from equal speeds; the blue feels a small average stopping force, the red a large one."
+CR15c,,collision_size_vs_mass,Context1,A huge lightweight ball rolls steadily into a resting wooden pin.,A huge lightweight ball rolls briskly into a resting wooden pin.
+CR15c,,collision_size_vs_mass,Context2,A small hefty ball rolls steadily into a resting wooden pin.,A small hefty ball rolls briskly into a resting wooden pin.
+CR15g,CR15c,collision_size_vs_mass,Context1,A huge lightweight ball rolls steadily into a resting wooden pin.,A huge lightweight ball rolls briskly into a resting wooden pin.
+CR15g,CR15c,collision_size_vs_mass,Context2,A small hefty ball rolls steadily into a resting wooden pin.,A small hefty ball rolls briskly into a resting wooden pin.
+CR15g,CR15c,collision_size_vs_mass,Target1,The wooden pin does not fly backward.,The wooden pin does not fly far backward.
+CR15g,CR15c,collision_size_vs_mass,Target2,The wooden pin does not stay in place.,The wooden pin does not stay near its starting spot.
+CR15h,CR15c,collision_size_vs_mass,Context1,A huge lightweight ball rolls steadily into a resting wooden pin.,A huge lightweight ball rolls briskly into a resting wooden pin.
+CR15h,CR15c,collision_size_vs_mass,Context2,A small hefty ball rolls steadily into a resting wooden pin.,A small hefty ball rolls briskly into a resting wooden pin.
+CR16a,,initiator_vs_recoil_mass,Context1,Hefty Maya and lightweight Eli sit in rolling chairs. Maya shoves Eli away.,Hefty Maya and lightweight Eli sit still in matching rolling chairs. Maya shoves Eli away.
+CR16a,,initiator_vs_recoil_mass,Context2,Lightweight Maya and hefty Eli sit in rolling chairs. Maya shoves Eli away.,Lightweight Maya and hefty Eli sit still in matching rolling chairs. Maya shoves Eli away.
+CR16b,,initiator_vs_recoil_mass,Context1,Ana tugs a rope between her loaded boat and Ben's empty boat on calm water.,Matching boats start at rest. Ana tugs a rope between her loaded boat and Ben's empty boat.
+CR16b,,initiator_vs_recoil_mass,Context2,Ana tugs a rope between her empty boat and Ben's loaded boat on calm water.,Matching boats start at rest. Ana tugs a rope between her empty boat and Ben's loaded boat.
+CR16b,,initiator_vs_recoil_mass,Target1,Ben's boat drifts faster than Ana's.,Ben's boat initially drifts faster than Ana's.
+CR16b,,initiator_vs_recoil_mass,Target2,Ana's boat drifts faster than Ben's.,Ana's boat initially drifts faster than Ben's.
+CR17b,,recoil_side_vs_action,Context1,Sam sits in a floating canoe. He pushes against a dock right behind him.,Sam sits in a still canoe. He pushes against a dock right behind him.
+CR17b,,recoil_side_vs_action,Context2,Sam sits in a floating canoe. He pulls on a dock right behind him.,Sam sits in a still canoe. He pulls on a dock right behind him.
+CR17g,CR17b,recoil_side_vs_action,Context1,Sam sits in a floating canoe. He shoves against a dock right behind him.,Sam sits in a still canoe. He shoves against a dock right behind him.
+CR17g,CR17b,recoil_side_vs_action,Context2,Sam sits in a floating canoe. He tugs on a dock right behind him.,Sam sits in a still canoe. He tugs on a dock right behind him.
+CR17h,CR17b,recoil_side_vs_action,Context1,Sam sits in a floating canoe. He pushes against a dock right behind him.,Sam sits in a still canoe. He pushes against a dock right behind him.
+CR17h,CR17b,recoil_side_vs_action,Context2,Sam sits in a floating canoe. He pulls on a dock right behind him.,Sam sits in a still canoe. He pulls on a dock right behind him.
+CR18b,,rebound_vs_stick_impulse,Context1,"Equal-weight balls hit identical doors equally fast: one rebounds off red, one sticks to blue.","Equal-weight balls hit the centers of identical stationary doors equally fast: one rebounds off red, one sticks to blue."
+CR18b,,rebound_vs_stick_impulse,Context2,"Equal-weight balls hit identical doors equally fast: one rebounds off blue, one sticks to red.","Equal-weight balls hit the centers of identical stationary doors equally fast: one rebounds off blue, one sticks to red."
+CR18b,,rebound_vs_stick_impulse,Target1,The red door swings open farther.,The red door starts swinging open faster.
+CR18b,,rebound_vs_stick_impulse,Target2,The blue door swings open farther.,The blue door starts swinging open faster.
+FR01e,,surface_roughness_drag,Context1,Two matching blocks coast equally fast; the green crosses gritty brick and the yellow crosses smooth marble.,Two matching blocks start coasting equally fast; the green crosses gritty brick and the yellow crosses smooth marble.
+FR01e,,surface_roughness_drag,Context2,Two matching blocks coast equally fast; the yellow crosses gritty brick and the green crosses smooth marble.,Two matching blocks start coasting equally fast; the yellow crosses gritty brick and the green crosses smooth marble.
+FR01f,FR01e,surface_roughness_drag,Context1,Two matching blocks coast equally fast; the yellow crosses smooth marble and the green crosses gritty brick.,Two matching blocks start coasting equally fast; the yellow crosses smooth marble and the green crosses gritty brick.
+FR01f,FR01e,surface_roughness_drag,Context2,Two matching blocks coast equally fast; the green crosses smooth marble and the yellow crosses gritty brick.,Two matching blocks start coasting equally fast; the green crosses smooth marble and the yellow crosses gritty brick.
+FR02c,,lubrication_and_surface_films,Context1,Ben pushes a wooden drawer along bare wooden rails. He lets go.,Ben pushes a wooden drawer along bare wooden rails. He lets go halfway in.
+FR02c,,lubrication_and_surface_films,Context2,Ben pushes a wooden drawer along waxed wooden rails. He lets go.,Ben pushes a wooden drawer along waxed wooden rails. He lets go halfway in.
+FR02c,,lubrication_and_surface_films,Target2,The drawer glides all the way in.,The drawer glides much farther.
+FR02e,,lubrication_and_surface_films,Context1,Identical foam boards slide equally fast. The red crosses dry vinyl while the blue crosses wet vinyl.,Identical foam boards start sliding equally fast. The red crosses dry vinyl while the blue crosses wet vinyl.
+FR02e,,lubrication_and_surface_films,Context2,Identical foam boards slide equally fast. The blue crosses dry vinyl while the red crosses wet vinyl.,Identical foam boards start sliding equally fast. The blue crosses dry vinyl while the red crosses wet vinyl.
+FR02g,FR02e,lubrication_and_surface_films,Context1,Identical foam boards slide equally fast. The red crosses dry vinyl while the blue crosses wet vinyl.,Identical foam boards start sliding equally fast. The red crosses dry vinyl while the blue crosses wet vinyl.
+FR02g,FR02e,lubrication_and_surface_films,Context2,Identical foam boards slide equally fast. The blue crosses dry vinyl while the red crosses wet vinyl.,Identical foam boards start sliding equally fast. The blue crosses dry vinyl while the red crosses wet vinyl.
+FR02h,FR02a,lubrication_and_surface_films,Context1,Maya pushes a heavy skillet skimming across a bare steel counter.,Maya pushes a heavy skillet skimming across a bare steel counter. She lets go.
+FR02h,FR02a,lubrication_and_surface_films,Context2,Maya pushes a heavy skillet skimming across an oil-coated steel counter.,Maya pushes a heavy skillet skimming across an oil-coated steel counter. She lets go.
+FR02i,FR02c,lubrication_and_surface_films,Context1,Ben pushes a wooden drawer along bare wooden rails. He lets go.,Ben pushes a wooden drawer along bare wooden rails. He lets go halfway in.
+FR02i,FR02c,lubrication_and_surface_films,Context2,Ben pushes a wooden drawer along waxed wooden rails. He lets go.,Ben pushes a wooden drawer along waxed wooden rails. He lets go halfway in.
+FR03e,,reverse_sliding_surface_inference,Context1,"Identical disks slide equally fast on two tracks: the white stops soon, the black coasts far.","Identical disks start sliding equally fast on two tracks: the white stops soon, the black coasts far."
+FR03e,,reverse_sliding_surface_inference,Context2,"Identical disks slide equally fast on two tracks: the black stops soon, the white coasts far.","Identical disks start sliding equally fast on two tracks: the black stops soon, the white coasts far."
+FR03g,FR03e,reverse_sliding_surface_inference,Context1,"Identical disks slide equally fast on two tracks: the black coasts far, the white stops soon.","Identical disks start sliding equally fast on two tracks: the black coasts far, the white stops soon."
+FR03g,FR03e,reverse_sliding_surface_inference,Context2,"Identical disks slide equally fast on two tracks: the white coasts far, the black stops soon.","Identical disks start sliding equally fast on two tracks: the white coasts far, the black stops soon."
+FR03i,FR03e,reverse_sliding_surface_inference,Context1,"Identical disks slide equally fast on two tracks: the white stops soon, the black coasts far.","Identical disks start sliding equally fast on two tracks: the white stops soon, the black coasts far."
+FR03i,FR03e,reverse_sliding_surface_inference,Context2,"Identical disks slide equally fast on two tracks: the black stops soon, the white coasts far.","Identical disks start sliding equally fast on two tracks: the black stops soon, the white coasts far."
+FR04b,,starting_threshold_roughness,Context1,A wooden dresser rests on thick rough carpet. Leo pushes it gently.,Leo pushes just hard enough to move a dresser on waxed hardwood. He repeats that push on thick carpet.
+FR04b,,starting_threshold_roughness,Context2,A wooden dresser rests on smooth waxed hardwood. Leo pushes it gently.,Leo pushes just hard enough to move a dresser on thick carpet. He repeats that push on waxed hardwood.
+FR04b,,starting_threshold_roughness,Target1,The dresser resists starting to move.,The dresser stays in place.
+FR04d,,starting_threshold_roughness,Context1,"Resting crates get equal light pushes, the red on coarse carpet and the blue on waxed oak.","Identical resting crates get steadily increasing pushes, the red on coarse carpet and the blue on waxed oak."
+FR04d,,starting_threshold_roughness,Context2,"Resting crates get equal light pushes, the blue on coarse carpet and the red on waxed oak.","Identical resting crates get steadily increasing pushes, the blue on coarse carpet and the red on waxed oak."
+FR04e,FR04d,starting_threshold_roughness,Context1,"Resting crates get equal light pushes, the blue on waxed oak and the red on coarse carpet.","Identical resting crates get steadily increasing pushes, the blue on waxed oak and the red on coarse carpet."
+FR04e,FR04d,starting_threshold_roughness,Context2,"Resting crates get equal light pushes, the red on waxed oak and the blue on coarse carpet.","Identical resting crates get steadily increasing pushes, the red on waxed oak and the blue on coarse carpet."
+FR04g,FR04b,starting_threshold_roughness,Context1,A wooden dresser rests on thick rough carpet. Leo pushes it gently.,Leo pushes just hard enough to move a dresser on waxed hardwood. He repeats that push on thick carpet.
+FR04g,FR04b,starting_threshold_roughness,Context2,A wooden dresser rests on smooth waxed hardwood. Leo pushes it gently.,Leo pushes just hard enough to move a dresser on thick carpet. He repeats that push on waxed hardwood.
+FR09e,,rolling_vs_sliding,Context1,Two carts coast across tile as the blue rolls freely while the red skids on locked wheels.,Identical carts start coasting equally fast across tile. The blue rolls freely while the red skids on locked wheels.
+FR09e,,rolling_vs_sliding,Context2,Two carts coast across tile as the red rolls freely while the blue skids on locked wheels.,Identical carts start coasting equally fast across tile. The red rolls freely while the blue skids on locked wheels.
+FR09g,FR09e,rolling_vs_sliding,Context1,Two carts coast across tile as the blue rolls freely while the red skids on locked wheels.,Identical carts start coasting equally fast across tile. The blue rolls freely while the red skids on locked wheels.
+FR09g,FR09e,rolling_vs_sliding,Context2,Two carts coast across tile as the red rolls freely while the blue skids on locked wheels.,Identical carts start coasting equally fast across tile. The red rolls freely while the blue skids on locked wheels.
+FR10d,,reverse_load_or_rolling_inference,Context1,"Two identical trolleys get equal shoves on stone; Ana's coasts far, Ben's stops short.","Two matching trolleys start coasting equally fast on stone; Ana's coasts far, Ben's stops short."
+FR10d,,reverse_load_or_rolling_inference,Context2,"Two identical trolleys get equal shoves on stone; Ben's coasts far, Ana's stops short.","Two matching trolleys start coasting equally fast on stone; Ben's coasts far, Ana's stops short."
+FR10f,FR10d,reverse_load_or_rolling_inference,Context1,"Two identical trolleys get equal shoves on stone; Ben's stops short, Ana's coasts far.","Two matching trolleys start coasting equally fast on stone; Ben's stops short, Ana's coasts far."
+FR10f,FR10d,reverse_load_or_rolling_inference,Context2,"Two identical trolleys get equal shoves on stone; Ana's stops short, Ben's coasts far.","Two matching trolleys start coasting equally fast on stone; Ana's stops short, Ben's coasts far."
+FR10h,FR10d,reverse_load_or_rolling_inference,Context1,"Two identical trolleys get equal shoves on stone; Ana's coasts far, Ben's stops short.","Two matching trolleys start coasting equally fast on stone; Ana's coasts far, Ben's stops short."
+FR10h,FR10d,reverse_load_or_rolling_inference,Context2,"Two identical trolleys get equal shoves on stone; Ben's coasts far, Ana's stops short.","Two matching trolleys start coasting equally fast on stone; Ben's coasts far, Ana's stops short."
+FR11a,,opposing_sliding_motion,Target1,The crate feels backward resistance from the floor.,Resistance from the floor acts backward on the crate.
+FR11a,,opposing_sliding_motion,Target2,The crate feels forward resistance from the floor.,Resistance from the floor acts forward on the crate.
+FR11b,,opposing_sliding_motion,Target1,The ramp pulls downward against the sliding block.,Friction acts down the ramp.
+FR11b,,opposing_sliding_motion,Target2,The ramp pulls upward against the sliding block.,Friction acts up the ramp.
+FR11c,,opposing_sliding_motion,Target1,The shaggy carpet pulls the bin back toward Nora.,The frictional force on the bin points toward Nora.
+FR11c,,opposing_sliding_motion,Target2,The shaggy carpet pulls the bin away from Nora.,The frictional force on the bin points away from Nora.
+FR11d,,opposing_sliding_motion,Target1,The turf tugs the white puck backward.,Friction acts backward on the white puck.
+FR11d,,opposing_sliding_motion,Target2,The turf tugs the black puck backward.,Friction acts backward on the black puck.
+FR11e,FR11d,opposing_sliding_motion,Target1,The turf tugs the white puck backward.,Friction acts backward on the white puck.
+FR11e,FR11d,opposing_sliding_motion,Target2,The turf tugs the black puck backward.,Friction acts backward on the black puck.
+FR11f,FR11a,opposing_sliding_motion,Target1,The crate feels backward resistance from the floor.,Resistance from the floor acts backward on the crate.
+FR11f,FR11a,opposing_sliding_motion,Target2,The crate feels forward resistance from the floor.,Resistance from the floor acts forward on the crate.
+FR11h,FR11a,opposing_sliding_motion,Target1,The crate does not feel forward resistance.,Resistance from the floor does not act forward on the crate.
+FR11h,FR11a,opposing_sliding_motion,Target2,The crate does not feel backward resistance.,Resistance from the floor does not act backward on the crate.
+FR11i,FR11b,opposing_sliding_motion,Target1,The ramp pulled downward against the sliding block.,Friction acted down the ramp.
+FR11i,FR11b,opposing_sliding_motion,Target2,The ramp pulled upward against the sliding block.,Friction acted up the ramp.
+FR12a,,opposing_attempted_slip,Context1,Maya pushes a stuck heavy crate forward across rough concrete.,Maya pushes a stuck heavy crate forward on rough concrete. It stays put.
+FR12a,,opposing_attempted_slip,Context2,Maya pulls a stuck heavy crate backward across rough concrete.,Maya pulls a stuck heavy crate backward on rough concrete. It stays put.
+FR12a,,opposing_attempted_slip,Target1,The concrete pushes back against the crate.,Resistance from the concrete acts backward on the crate.
+FR12a,,opposing_attempted_slip,Target2,The concrete pulls forward against the crate.,Resistance from the concrete acts forward on the crate.
+FR12b,,opposing_attempted_slip,Context1,Ben pushes a stuck wooden drawer inward into the desk.,Ben pushes a stuck wooden drawer inward but it stays put.
+FR12b,,opposing_attempted_slip,Context2,Ben pulls a stuck wooden drawer outward from the desk.,Ben pulls a stuck wooden drawer outward but it stays put.
+FR12b,,opposing_attempted_slip,Target1,The drawer feels outward resistance from its rails.,Resistance from the rails acts outward on the drawer.
+FR12b,,opposing_attempted_slip,Target2,The drawer feels inward resistance from its rails.,Resistance from the rails acts inward on the drawer.
+FR12c,,opposing_attempted_slip,Context1,A heavy dresser sits stuck on a thick woven rug. Eli pushes it away from him.,Eli tries to push a heavy dresser away from him. It stays put on the thick rug.
+FR12c,,opposing_attempted_slip,Context2,A heavy dresser sits stuck on a thick woven rug. Eli pulls it toward him.,Eli tries to pull a heavy dresser toward him. It stays put on the thick rug.
+FR12c,,opposing_attempted_slip,Target1,The thick rug resists the dresser back toward Eli.,The frictional force from the rug points toward Eli.
+FR12c,,opposing_attempted_slip,Target2,The thick rug resists the dresser away from Eli.,The frictional force from the rug points away from Eli.
+FR12d,,opposing_attempted_slip,Context1,"Facing two stuck boxes on gritty concrete, Sam pushes red forward and pulls blue backward.",Sam pushes the red box forward and pulls the blue box backward. Both stay put on rough concrete.
+FR12d,,opposing_attempted_slip,Context2,"Facing two stuck boxes on gritty concrete, Sam pushes blue forward and pulls red backward.",Sam pushes the blue box forward and pulls the red box backward. Both stay put on rough concrete.
+FR12d,,opposing_attempted_slip,Target1,The ground resists the red box backward.,Friction acts backward on the red box.
+FR12d,,opposing_attempted_slip,Target2,The ground resists the blue box backward.,Friction acts backward on the blue box.
+FR12e,FR12a,opposing_attempted_slip,Context1,A stuck heavy crate is pushed forward across rough concrete by Maya.,A stuck heavy crate is pushed forward on rough concrete by Maya. It stays put.
+FR12e,FR12a,opposing_attempted_slip,Context2,A stuck heavy crate is pulled backward across rough concrete by Maya.,A stuck heavy crate is pulled backward on rough concrete by Maya. It stays put.
+FR12e,FR12a,opposing_attempted_slip,Target1,The concrete pushes back against the crate.,Resistance from the concrete acts backward on the crate.
+FR12e,FR12a,opposing_attempted_slip,Target2,The concrete pulls forward against the crate.,Resistance from the concrete acts forward on the crate.
+FR12f,FR12a,opposing_attempted_slip,Context1,Maya pushes a stuck heavy crate forward across rough concrete.,Maya pushes a stuck heavy crate forward on rough concrete. It stays put.
+FR12f,FR12a,opposing_attempted_slip,Context2,Maya pulls a stuck heavy crate backward across rough concrete.,Maya pulls a stuck heavy crate backward on rough concrete. It stays put.
+FR12g,FR12b,opposing_attempted_slip,Context1,Ben presses a jammed wooden drawer inward into the desk.,Ben presses a jammed wooden drawer inward but it stays put.
+FR12g,FR12b,opposing_attempted_slip,Context2,Ben tugs a jammed wooden drawer outward from the desk.,Ben tugs a jammed wooden drawer outward but it stays put.
+FR12g,FR12b,opposing_attempted_slip,Target1,The drawer feels outward resistance from its rails.,Resistance from the rails acts outward on the drawer.
+FR12g,FR12b,opposing_attempted_slip,Target2,The drawer feels inward resistance from its rails.,Resistance from the rails acts inward on the drawer.
+FR12h,FR12d,opposing_attempted_slip,Context1,"Facing two stuck boxes on gritty concrete, Sam pushes red forward and pulls blue backward.",Sam pushes the red box forward and pulls the blue box backward. Both stay put on rough concrete.
+FR12h,FR12d,opposing_attempted_slip,Context2,"Facing two stuck boxes on gritty concrete, Sam pushes blue forward and pulls red backward.",Sam pushes the blue box forward and pulls the red box backward. Both stay put on rough concrete.
+FR12h,FR12d,opposing_attempted_slip,Target1,The ground resists the blue box forward.,Friction acts forward on the blue box.
+FR12h,FR12d,opposing_attempted_slip,Target2,The ground resists the red box forward.,Friction acts forward on the red box.
+FR13c,,braking_and_propulsion_traction,Target2,The tires spin backward in place.,The tires spin with little forward movement.
+FR14a,,slope_slip_mass_invariance,Context1,"On equal ramps, flat blocks rest: light red on slick ice, heavy blue on rough wood.","On equal ramps, flat blocks are released: light red on slick ice, heavy blue on rough wood."
+FR14a,,slope_slip_mass_invariance,Context2,"On equal ramps, flat blocks rest: light blue on slick ice, heavy red on rough wood.","On equal ramps, flat blocks are released: light blue on slick ice, heavy red on rough wood."
+FR14b,,slope_slip_mass_invariance,Context1,"On equal ramps, flat blocks rest: heavy red on slick ice, light blue on rough wood.","On equal ramps, flat blocks are released: heavy red on slick ice, light blue on rough wood."
+FR14b,,slope_slip_mass_invariance,Context2,"On equal ramps, flat blocks rest: heavy blue on slick ice, light red on rough wood.","On equal ramps, flat blocks are released: heavy blue on slick ice, light red on rough wood."
+FR14e,FR14a,slope_slip_mass_invariance,Context1,"On equal ramps, flat blocks rest: heavy blue on rough wood, light red on slick ice.","On equal ramps, flat blocks are released: heavy blue on rough wood, light red on slick ice."
+FR14e,FR14a,slope_slip_mass_invariance,Context2,"On equal ramps, flat blocks rest: heavy red on rough wood, light blue on slick ice.","On equal ramps, flat blocks are released: heavy red on rough wood, light blue on slick ice."
+FR14f,FR14b,slope_slip_mass_invariance,Context1,"On equal ramps, flat blocks rest: light blue on rough wood, heavy red on slick ice.","On equal ramps, flat blocks are released: light blue on rough wood, heavy red on slick ice."
+FR14f,FR14b,slope_slip_mass_invariance,Context2,"On equal ramps, flat blocks rest: light red on rough wood, heavy blue on slick ice.","On equal ramps, flat blocks are released: light red on rough wood, heavy blue on slick ice."
+FR14g,FR14b,slope_slip_mass_invariance,Context1,"On equal ramps, flat blocks rest: heavy red on slick ice, light blue on rough wood.","On equal ramps, flat blocks are released: heavy red on slick ice, light blue on rough wood."
+FR14g,FR14b,slope_slip_mass_invariance,Context2,"On equal ramps, flat blocks rest: heavy blue on slick ice, light red on rough wood.","On equal ramps, flat blocks are released: heavy blue on slick ice, light red on rough wood."
+FR16a,,traction_vs_drag_direction,Context1,"Two cars skid equally fast with locked brakes, blue on smooth ice and red on rough asphalt.","Two identical cars start skidding equally fast with brakes locked, blue on smooth ice and red on rough asphalt."
+FR16a,,traction_vs_drag_direction,Context2,"Two cars skid equally fast with locked brakes, red on smooth ice and blue on rough asphalt.","Two identical cars start skidding equally fast with brakes locked, red on smooth ice and blue on rough asphalt."
+FR16a,,traction_vs_drag_direction,Target1,The blue car moves faster.,"A moment later, the blue car moves faster."
+FR16a,,traction_vs_drag_direction,Target2,The red car moves faster.,"A moment later, the red car moves faster."
+FR16b,,traction_vs_drag_direction,Context1,"Two cars launch from rest on full gas, blue on rough asphalt and red on smooth ice.","Two identical cars launch from rest at full throttle, blue on rough asphalt and red on smooth ice."
+FR16b,,traction_vs_drag_direction,Context2,"Two cars launch from rest on full gas, red on rough asphalt and blue on smooth ice.","Two identical cars launch from rest at full throttle, red on rough asphalt and blue on smooth ice."
+FR16b,,traction_vs_drag_direction,Target1,The blue car moves faster.,"A moment later, the blue car moves faster."
+FR16b,,traction_vs_drag_direction,Target2,The red car moves faster.,"A moment later, the red car moves faster."
+TH03e,,reverse_thermal_environment_inference,Context1,"Two lukewarm mugs stand in separate rooms: the tan cools down, the gray warms up.","Two equally warm mugs stand in separate rooms: the tan cools down, the gray warms up."
+TH03e,,reverse_thermal_environment_inference,Context2,"Two lukewarm mugs stand in separate rooms: the gray cools down, the tan warms up.","Two equally warm mugs stand in separate rooms: the gray cools down, the tan warms up."
+TH03g,TH03e,reverse_thermal_environment_inference,Context1,"Two lukewarm mugs stand in separate rooms: the gray warms up, the tan cools down.","Two equally warm mugs stand in separate rooms: the gray warms up, the tan cools down."
+TH03g,TH03e,reverse_thermal_environment_inference,Context2,"Two lukewarm mugs stand in separate rooms: the tan warms up, the gray cools down.","Two equally warm mugs stand in separate rooms: the tan warms up, the gray cools down."
+TH03i,TH03e,reverse_thermal_environment_inference,Context1,"Two lukewarm mugs stand in separate rooms: the tan cools down, the gray warms up.","Two equally warm mugs stand in separate rooms: the tan cools down, the gray warms up."
+TH03i,TH03e,reverse_thermal_environment_inference,Context2,"Two lukewarm mugs stand in separate rooms: the gray cools down, the tan warms up.","Two equally warm mugs stand in separate rooms: the gray cools down, the tan warms up."
+TH04d,,barriers_and_insulation,Context1,Two hot cocoa cups sit in chilly air; Maya's has an insulated sleeve and Eli's sits bare.,Two identical cups of equally hot cocoa sit in chilly air; Maya's has an insulated sleeve and Eli's sits bare.
+TH04d,,barriers_and_insulation,Context2,Two hot cocoa cups sit in chilly air; Eli's has an insulated sleeve and Maya's sits bare.,Two identical cups of equally hot cocoa sit in chilly air; Eli's has an insulated sleeve and Maya's sits bare.
+TH04e,TH04d,barriers_and_insulation,Context1,Two hot cocoa cups sit in chilly air; Eli's sits bare and Maya's has an insulated sleeve.,Two identical cups of equally hot cocoa sit in chilly air; Eli's sits bare and Maya's has an insulated sleeve.
+TH04e,TH04d,barriers_and_insulation,Context2,Two hot cocoa cups sit in chilly air; Maya's sits bare and Eli's has an insulated sleeve.,Two identical cups of equally hot cocoa sit in chilly air; Maya's sits bare and Eli's has an insulated sleeve.
+TH05d,,convection_and_airflow,Context1,Two hot pies cool outdoors. The red sits in still air while the blue sits in a breeze.,Two equally hot matching pies cool outdoors. The red sits in still air while the blue sits in a breeze.
+TH05d,,convection_and_airflow,Context2,Two hot pies cool outdoors. The blue sits in still air while the red sits in a breeze.,Two equally hot matching pies cool outdoors. The blue sits in still air while the red sits in a breeze.
+TH05e,TH05d,convection_and_airflow,Context1,Two hot pies cool outdoors. The red sits in still air while the blue sits in a breeze.,Two equally hot matching pies cool outdoors. The red sits in still air while the blue sits in a breeze.
+TH05e,TH05d,convection_and_airflow,Context2,Two hot pies cool outdoors. The blue sits in still air while the red sits in a breeze.,Two equally hot matching pies cool outdoors. The blue sits in still air while the red sits in a breeze.
+TH08b,,melting_and_freezing,Context1,Nora sets a tray of apple juice outdoors on a freezing night.,Nora leaves a shallow tray of apple juice outdoors all night in bitter cold.
+TH08b,,melting_and_freezing,Context2,Nora sets a tray of apple juice outdoors on a warm night.,Nora leaves a shallow tray of apple juice outdoors all night in warm weather.
+TH08d,,melting_and_freezing,Context1,Two frozen pops sit apart; the red sits in cold air and the blue sits in hot air.,Two identical frozen pops start equally cold; the red sits in cold air and the blue sits in hot air.
+TH08d,,melting_and_freezing,Context2,Two frozen pops sit apart; the blue sits in cold air and the red sits in hot air.,Two identical frozen pops start equally cold; the blue sits in cold air and the red sits in hot air.
+TH08e,TH08d,melting_and_freezing,Context1,Two frozen pops sit apart; the blue sits in hot air and the red sits in cold air.,Two identical frozen pops start equally cold; the blue sits in hot air and the red sits in cold air.
+TH08e,TH08d,melting_and_freezing,Context2,Two frozen pops sit apart; the red sits in hot air and the blue sits in cold air.,Two identical frozen pops start equally cold; the red sits in hot air and the blue sits in cold air.
+TH08f,TH08b,melting_and_freezing,Context1,A tray of apple juice is set outdoors on a freezing night by Nora.,A shallow tray of apple juice is left outdoors all night in bitter cold by Nora.
+TH08f,TH08b,melting_and_freezing,Context2,A tray of apple juice is set outdoors on a warm night by Nora.,A shallow tray of apple juice is left outdoors all night in warm weather by Nora.
+TH09c,,evaporation_and_condensation,Context1,Ana places an open pot of broth on a lit hot burner.,Ana leaves an open pot of cool broth on a lit hot burner for a while.
+TH09c,,evaporation_and_condensation,Context2,Ana places an open pot of broth on a burner with no heat.,Ana leaves an open pot of cool broth on a burner with no heat for a while.
+TH11e,,reverse_phase_inference,Context1,"Two wax blocks sit on separate trays: the green melts quickly, the yellow stays hard.","Two identical room-temperature wax blocks sit on separate trays: the green melts quickly, the yellow stays hard."
+TH11e,,reverse_phase_inference,Context2,"Two wax blocks sit on separate trays: the yellow melts quickly, the green stays hard.","Two identical room-temperature wax blocks sit on separate trays: the yellow melts quickly, the green stays hard."
+TH11f,TH11e,reverse_phase_inference,Context1,"Two wax blocks sit on separate trays: the yellow stays hard, the green melts quickly.","Two identical room-temperature wax blocks sit on separate trays: the yellow stays hard, the green melts quickly."
+TH11f,TH11e,reverse_phase_inference,Context2,"Two wax blocks sit on separate trays: the green stays hard, the yellow melts quickly.","Two identical room-temperature wax blocks sit on separate trays: the green stays hard, the yellow melts quickly."
+TH12d,,temperature_gap_rate,Context1,Two hot soup bowls cool apart; the white sits in mild air and the black sits in icy air.,Matching bowls of equally hot soup cool; the white sits in mild air and the black sits in icy air.
+TH12d,,temperature_gap_rate,Context2,Two hot soup bowls cool apart; the black sits in mild air and the white sits in icy air.,Matching bowls of equally hot soup cool; the black sits in mild air and the white sits in icy air.
+TH12e,TH12d,temperature_gap_rate,Context1,Two hot soup bowls cool apart; the black sits in icy air and the white sits in mild air.,Matching bowls of equally hot soup cool; the black sits in icy air and the white sits in mild air.
+TH12e,TH12d,temperature_gap_rate,Context2,Two hot soup bowls cool apart; the white sits in icy air and the black sits in mild air.,Matching bowls of equally hot soup cool; the white sits in icy air and the black sits in mild air.
+TH13b,,volume_and_surface_area,Context1,Eli crushes a frozen ice block into tiny chips on a warm tray.,Eli crushes an ice block and scatters the chips in one layer across a warm tray.
+TH13b,,volume_and_surface_area,Context2,Eli leaves a frozen ice block as one solid cube on a warm tray.,Eli sets an ice block on a warm tray and leaves it in one piece.
+TH13e,,volume_and_surface_area,Context1,Two cool milk pots sit on matching burners; the tan pot is small and the gray pot is huge.,Matching pots of equally cool milk sit over equal flames. The tan holds little and the gray holds a lot.
+TH13e,,volume_and_surface_area,Context2,Two cool milk pots sit on matching burners; the gray pot is small and the tan pot is huge.,Matching pots of equally cool milk sit over equal flames. The gray holds little and the tan holds a lot.
+TH13f,TH13e,volume_and_surface_area,Context1,Two cool milk pots sit on matching burners; the tan pot is small and the gray pot is huge.,Matching pots of equally cool milk sit over equal flames. The tan holds little and the gray holds a lot.
+TH13f,TH13e,volume_and_surface_area,Context2,Two cool milk pots sit on matching burners; the gray pot is small and the tan pot is huge.,Matching pots of equally cool milk sit over equal flames. The gray holds little and the tan holds a lot.
+TH13h,TH13b,volume_and_surface_area,Context1,Eli crushes a frozen ice block into tiny chips on a warm tray.,Eli crushes an ice block and scatters the chips in one layer across a warm tray.
+TH13h,TH13b,volume_and_surface_area,Context2,Eli leaves a frozen ice block as one solid cube on a warm tray.,Eli sets an ice block on a warm tray and leaves it in one piece.
+TH14d,,reverse_rate_or_capacity_inference,Context1,"Two open bowls hold hot soup in a cool room: Maya's cools slowly, Leo's cools fast.","Two identical open bowls hold equally hot soup in a cool room: Maya's cools slowly, Leo's cools fast."
+TH14d,,reverse_rate_or_capacity_inference,Context2,"Two open bowls hold hot soup in a cool room: Leo's cools slowly, Maya's cools fast.","Two identical open bowls hold equally hot soup in a cool room: Leo's cools slowly, Maya's cools fast."
+TH14e,TH14d,reverse_rate_or_capacity_inference,Context1,"Two open bowls hold hot soup in a cool room: Leo's cools fast, Maya's cools slowly.","Two identical open bowls hold equally hot soup in a cool room: Leo's cools fast, Maya's cools slowly."
+TH14e,TH14d,reverse_rate_or_capacity_inference,Context2,"Two open bowls hold hot soup in a cool room: Maya's cools fast, Leo's cools slowly.","Two identical open bowls hold equally hot soup in a cool room: Maya's cools fast, Leo's cools slowly."
+TH14f,TH14d,reverse_rate_or_capacity_inference,Context1,"Two open bowls hold hot soup in a cool room: Maya's cools slowly, Leo's cools fast.","Two identical open bowls hold equally hot soup in a cool room: Maya's cools slowly, Leo's cools fast."
+TH14f,TH14d,reverse_rate_or_capacity_inference,Context2,"Two open bowls hold hot soup in a cool room: Leo's cools slowly, Maya's cools fast.","Two identical open bowls hold equally hot soup in a cool room: Leo's cools slowly, Maya's cools fast."
+TH15a,,insulation_keeps_cold_cold,Context1,Two hot jugs sit in cold air; the green sits under a blanket and the yellow sits exposed.,Two equally hot matching jugs sit in cold air; the green sits under a blanket and the yellow sits exposed.
+TH15a,,insulation_keeps_cold_cold,Context2,Two hot jugs sit in cold air; the yellow sits under a blanket and the green sits exposed.,Two equally hot matching jugs sit in cold air; the yellow sits under a blanket and the green sits exposed.
+TH15a,,insulation_keeps_cold_cold,Target1,The green jug ends up warmer.,The green jug is warmer after a few minutes.
+TH15a,,insulation_keeps_cold_cold,Target2,The yellow jug ends up warmer.,The yellow jug is warmer after a few minutes.
+TH15b,,insulation_keeps_cold_cold,Context1,Two icy jugs sit in warm air; the green sits exposed and the yellow sits under a blanket.,Two equally cold matching jugs sit in warm air; the green sits exposed and the yellow sits under a blanket.
+TH15b,,insulation_keeps_cold_cold,Context2,Two icy jugs sit in warm air; the yellow sits exposed and the green sits under a blanket.,Two equally cold matching jugs sit in warm air; the yellow sits exposed and the green sits under a blanket.
+TH15b,,insulation_keeps_cold_cold,Target1,The green jug ends up warmer.,The green jug is warmer after a few minutes.
+TH15b,,insulation_keeps_cold_cold,Target2,The yellow jug ends up warmer.,The yellow jug is warmer after a few minutes.
+TH15e,TH15a,insulation_keeps_cold_cold,Context1,Two hot jugs sit in cold air; the yellow sits exposed and the green sits under a blanket.,Two equally hot matching jugs sit in cold air; the yellow sits exposed and the green sits under a blanket.
+TH15e,TH15a,insulation_keeps_cold_cold,Context2,Two hot jugs sit in cold air; the green sits exposed and the yellow sits under a blanket.,Two equally hot matching jugs sit in cold air; the green sits exposed and the yellow sits under a blanket.
+TH15e,TH15a,insulation_keeps_cold_cold,Target1,The green jug ends up warmer.,The green jug is warmer after a few minutes.
+TH15e,TH15a,insulation_keeps_cold_cold,Target2,The yellow jug ends up warmer.,The yellow jug is warmer after a few minutes.
+TH15f,TH15b,insulation_keeps_cold_cold,Context1,Two icy jugs sit in warm air; the yellow sits under a blanket and the green sits exposed.,Two equally cold matching jugs sit in warm air; the yellow sits under a blanket and the green sits exposed.
+TH15f,TH15b,insulation_keeps_cold_cold,Context2,Two icy jugs sit in warm air; the green sits under a blanket and the yellow sits exposed.,Two equally cold matching jugs sit in warm air; the green sits under a blanket and the yellow sits exposed.
+TH15f,TH15b,insulation_keeps_cold_cold,Target1,The green jug ends up warmer.,The green jug is warmer after a few minutes.
+TH15f,TH15b,insulation_keeps_cold_cold,Target2,The yellow jug ends up warmer.,The yellow jug is warmer after a few minutes.
+TH15g,TH15b,insulation_keeps_cold_cold,Context1,Two icy jugs sit in warm air; the green sits exposed and the yellow sits under a blanket.,Two equally cold matching jugs sit in warm air; the green sits exposed and the yellow sits under a blanket.
+TH15g,TH15b,insulation_keeps_cold_cold,Context2,Two icy jugs sit in warm air; the yellow sits exposed and the green sits under a blanket.,Two equally cold matching jugs sit in warm air; the yellow sits exposed and the green sits under a blanket.
+TH15g,TH15b,insulation_keeps_cold_cold,Target1,The yellow jug stays colder.,The yellow jug is colder after a few minutes.
+TH15g,TH15b,insulation_keeps_cold_cold,Target2,The green jug stays colder.,The green jug is colder after a few minutes.
+TH17a,,amount_vs_temperature,Context1,"Over ice, Maya pours a bucket of boiling broth and Eli pours a drop of warm broth.","Over separate ice sheets, Maya pours a bucket of boiling broth and Eli pours a drop of warm broth."
+TH17a,,amount_vs_temperature,Context2,"Over ice, Eli pours a bucket of boiling broth and Maya pours a drop of warm broth.","Over separate ice sheets, Eli pours a bucket of boiling broth and Maya pours a drop of warm broth."
+TH17b,,amount_vs_temperature,Context1,"Over ice, Maya pours a bucket of warm broth and Eli pours a drop of boiling broth.","Over separate ice sheets, Maya pours a bucket of warm broth and Eli pours a drop of boiling broth."
+TH17b,,amount_vs_temperature,Context2,"Over ice, Eli pours a bucket of warm broth and Maya pours a drop of boiling broth.","Over separate ice sheets, Eli pours a bucket of warm broth and Maya pours a drop of boiling broth."
+TH17d,,amount_vs_temperature,Context1,Ana places a huge warm stone inside a small cold box. She shuts the lid.,Ana places a large warm stone inside a cold insulated box. She shuts the lid for several minutes.
+TH17d,,amount_vs_temperature,Context2,Ana places a tiny scalding stone inside a small cold box. She shuts the lid.,Ana places a grain-sized scalding stone inside a cold insulated box. She shuts the lid for several minutes.
+TH17f,TH17d,amount_vs_temperature,Context1,Ana places a huge warm stone inside a small cold box. She shuts the lid.,Ana places a large warm stone inside a cold insulated box. She shuts the lid for several minutes.
+TH17f,TH17d,amount_vs_temperature,Context2,Ana places a tiny scalding stone inside a small cold box. She shuts the lid.,Ana places a grain-sized scalding stone inside a cold insulated box. She shuts the lid for several minutes.
+TH17g,TH17d,amount_vs_temperature,Context1,Ana places a huge warm stone inside a small cold box. She shuts the lid.,Ana places a large warm stone inside a cold insulated box. She shuts the lid for several minutes.
+TH17g,TH17d,amount_vs_temperature,Context2,Ana places a tiny scalding stone inside a small cold box. She shuts the lid.,Ana places a grain-sized scalding stone inside a cold insulated box. She shuts the lid for several minutes.
+AR01b,,opposite_vs_matching_ends,Context1,Eli slides one wand magnet's red end toward an identical magnet's blue end.,"Eli releases two nearby identical wand magnets on a track, one red end facing the other's blue end."
+AR01b,,opposite_vs_matching_ends,Context2,Eli slides one wand magnet's red end toward an identical magnet's red end.,"Eli releases two nearby identical wand magnets on a track, one red end facing the other's red end."
+AR02b,,magnet_flip_and_alignment,Target1,The hanging magnet spins around away from it.,The hanging magnet initially swings away from it.
+AR02b,,magnet_flip_and_alignment,Target2,The hanging magnet swings straight in toward it.,The hanging magnet initially swings toward it.
+AR02c,,magnet_flip_and_alignment,Context1,Two magnetic train cars keep pushing away when lined up. Ana flips the rear car around.,Two magnetic train cars keep pushing away when lined up. Ana flips the rear car around and realigns them.
+AR02c,,magnet_flip_and_alignment,Context2,Two magnetic train cars snap cleanly together when lined up. Ana flips the rear car around.,Two magnetic train cars snap cleanly together when lined up. Ana flips the rear car around and realigns them.
+AR02g,AR02b,magnet_flip_and_alignment,Target1,The hanging magnet spins around away from it.,The hanging magnet initially swings away from it.
+AR02g,AR02b,magnet_flip_and_alignment,Target2,The hanging magnet swings straight in toward it.,The hanging magnet initially swings toward it.
+AR02h,AR02c,magnet_flip_and_alignment,Context1,Two magnetic train cars kept pushing away when lined up. Ana flipped the rear car around.,Two magnetic train cars kept pushing away when lined up. Ana flipped the rear car around and realigned them.
+AR02h,AR02c,magnet_flip_and_alignment,Context2,Two magnetic train cars snapped cleanly together when lined up. Ana flipped the rear car around.,Two magnetic train cars snapped cleanly together when lined up. Ana flipped the rear car around and realigned them.
+AR03b,,reverse_orientation_inference,Context1,Ben slides a red-and-blue magnet's red end near a toy train's identical magnet. The train pulls closer.,Ben slides a red-and-blue magnet's red end near a stationary toy train's identical front magnet. The train pulls closer.
+AR03b,,reverse_orientation_inference,Context2,Ben slides a red-and-blue magnet's red end near a toy train's identical magnet. The train rolls away.,Ben slides a red-and-blue magnet's red end near a stationary toy train's identical front magnet. The train rolls away.
+AR03d,,reverse_orientation_inference,Context1,A hanging magnetic wand swings straight in toward a button magnet on the shelf.,A hanging magnetic wand initially swings toward a button magnet on the shelf.
+AR03d,,reverse_orientation_inference,Context2,A hanging magnetic wand spins sharply away from a button magnet on the shelf.,A hanging magnetic wand initially swings away from a button magnet on the shelf.
+AR03j,AR03d,reverse_orientation_inference,Context1,A hanging magnetic wand swung straight in toward a button magnet on the shelf.,A hanging magnetic wand initially swung toward a button magnet on the shelf.
+AR03j,AR03d,reverse_orientation_inference,Context2,A hanging magnetic wand spun sharply away from a button magnet on the shelf.,A hanging magnetic wand initially swung away from a button magnet on the shelf.
+AR04a,,charging_by_rubbing,Context1,"After rubbing a balloon on wool, Maya presses it against a wall.","After rubbing a balloon on wool, Maya presses it against a wall and lets go."
+AR04a,,charging_by_rubbing,Context2,"Holding a fresh neutral balloon, Maya presses it against a wall.","Holding a fresh neutral balloon, Maya presses it against a wall and lets go."
+AR04f,AR04a,charging_by_rubbing,Context1,"After being rubbed on wool, a balloon is pressed against a wall by Maya.","After being rubbed on wool, a balloon is pressed against a wall and released by Maya."
+AR04f,AR04a,charging_by_rubbing,Context2,"While completely neutral, a fresh balloon is pressed against a wall by Maya.","While completely neutral, a fresh balloon is pressed against a wall and released by Maya."
+AR05b,,like_vs_opposite_charges,Context1,"Hanging on strings, a positively charged balloon nears a negatively charged balloon.","Hanging on strings, a positively charged balloon is released beside a negatively charged balloon."
+AR05b,,like_vs_opposite_charges,Context2,"Hanging on strings, a positively charged balloon nears another positively charged balloon.","Hanging on strings, a positively charged balloon is released beside another positively charged balloon."
+AR06b,,reverse_charge_inference,Context1,Two hanging balloons swing closely together as soon as they come near.,Two charged balloons released side by side on strings swing closely together.
+AR06b,,reverse_charge_inference,Context2,Two hanging balloons flare wide apart as soon as they come near.,Two charged balloons released side by side on strings flare wide apart.
+AR06h,AR06b,reverse_charge_inference,Context1,Two hanging balloons swing closely together as soon as they come near.,Two charged balloons released side by side on strings swing closely together.
+AR06h,AR06b,reverse_charge_inference,Context2,Two hanging balloons flare wide apart as soon as they come near.,Two charged balloons released side by side on strings flare wide apart.
+AR07d,,distance_strength_falloff,Context1,Two charged balloons hang over paper scraps; the green hangs far away and the yellow hangs close by.,Two equally charged balloons hang over paper scraps; the green hangs far away and the yellow hangs close by.
+AR07d,,distance_strength_falloff,Context2,Two charged balloons hang over paper scraps; the yellow hangs far away and the green hangs close by.,Two equally charged balloons hang over paper scraps; the yellow hangs far away and the green hangs close by.
+AR07e,AR07d,distance_strength_falloff,Context1,Two charged balloons hang over paper scraps; the yellow hangs close by and the green hangs far away.,Two equally charged balloons hang over paper scraps; the yellow hangs close by and the green hangs far away.
+AR07e,AR07d,distance_strength_falloff,Context2,Two charged balloons hang over paper scraps; the green hangs close by and the yellow hangs far away.,Two equally charged balloons hang over paper scraps; the green hangs close by and the yellow hangs far away.
+AR08d,,action_through_thin_barriers,Context1,Magnets sweep under two boards topped with steel clips; the white is thin and the black is thick.,Identical magnets sweep under two boards topped with steel clips; the white is thin and the black is thick.
+AR08d,,action_through_thin_barriers,Context2,Magnets sweep under two boards topped with steel clips; the black is thin and the white is thick.,Identical magnets sweep under two boards topped with steel clips; the black is thin and the white is thick.
+AR08f,AR08d,action_through_thin_barriers,Context1,Magnets sweep under two boards topped with steel clips; the white is thin and the black is thick.,Identical magnets sweep under two boards topped with steel clips; the white is thin and the black is thick.
+AR08f,AR08d,action_through_thin_barriers,Context2,Magnets sweep under two boards topped with steel clips; the black is thin and the white is thick.,Identical magnets sweep under two boards topped with steel clips; the black is thin and the white is thick.
+AR09c,,reverse_distance_or_barrier_inference,Target1,The magnets sit close by.,The magnets started close by.
+AR09c,,reverse_distance_or_barrier_inference,Target2,The magnets sit far apart.,The magnets started far apart.
+AR09e,,reverse_distance_or_barrier_inference,Context1,"Two charged combs over paper scraps: the tan lifts scraps up, the gray leaves scraps flat.","Two equally charged combs over paper scraps: the tan lifts scraps up, the gray leaves scraps flat."
+AR09e,,reverse_distance_or_barrier_inference,Context2,"Two charged combs over paper scraps: the gray lifts scraps up, the tan leaves scraps flat.","Two equally charged combs over paper scraps: the gray lifts scraps up, the tan leaves scraps flat."
+AR09f,AR09e,reverse_distance_or_barrier_inference,Context1,"Two charged combs over paper scraps: the gray leaves scraps flat, the tan lifts scraps up.","Two equally charged combs over paper scraps: the gray leaves scraps flat, the tan lifts scraps up."
+AR09f,AR09e,reverse_distance_or_barrier_inference,Context2,"Two charged combs over paper scraps: the tan leaves scraps flat, the gray lifts scraps up.","Two equally charged combs over paper scraps: the tan leaves scraps flat, the gray lifts scraps up."
+AR09g,AR09e,reverse_distance_or_barrier_inference,Context1,"Two charged combs over paper scraps: the tan lifts scraps up, the gray leaves scraps flat.","Two equally charged combs over paper scraps: the tan lifts scraps up, the gray leaves scraps flat."
+AR09g,AR09e,reverse_distance_or_barrier_inference,Context2,"Two charged combs over paper scraps: the gray lifts scraps up, the tan leaves scraps flat.","Two equally charged combs over paper scraps: the gray lifts scraps up, the tan leaves scraps flat."
+AR12d,,reverse_response_or_reciprocity_inference,Context1,"On calm water, a magnet boat and a boat carrying a wrapped block drift toward each other.","On calm water, a magnet boat and a boat carrying a wrapped block start drifting toward each other."
+AR12j,AR12d,reverse_response_or_reciprocity_inference,Context1,"On calm water, a magnet boat and a boat carrying a wrapped block drifted toward each other.","On calm water, a magnet boat and a boat carrying a wrapped block started drifting toward each other."
+AR14d,,single_vs_double_flip,Context1,Two magnetic train cars push apart. Ana flips one car around.,Two magnetic train cars push apart. Ana flips one car around and realigns them.
+AR14d,,single_vs_double_flip,Context2,Two magnetic train cars push apart. Ana flips both cars around.,Two magnetic train cars push apart. Ana flips both cars around and realigns them.
+AR14h,AR14d,single_vs_double_flip,Context1,Two magnetic train cars pushed apart. Ana flipped one car around.,Two magnetic train cars pushed apart. Ana flipped one car around and realigned them.
+AR14h,AR14d,single_vs_double_flip,Context2,Two magnetic train cars pushed apart. Ana flipped both cars around.,Two magnetic train cars pushed apart. Ana flipped both cars around and realigned them.

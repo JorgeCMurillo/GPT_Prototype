@@ -1,0 +1,88 @@
+{
+  "version": "0.20-rigid-fit-entailment-wording-pilot",
+  "category": "fit",
+  "pairs": 144,
+  "scenarios": 25,
+  "families": {
+    "1d_clearance": 29,
+    "orientation_clearance": 38,
+    "fitting_around": 29,
+    "containment_capacity": 19,
+    "path_obstruction": 29
+  },
+  "context_diffs": {
+    "antonym": 70,
+    "variable swap": 38,
+    "negation": 19,
+    "other": 7,
+    "number": 10
+  },
+  "target_diffs": {
+    "concept swap": 132,
+    "variable swap": 12
+  },
+  "inference_directions": {
+    "forward": 126,
+    "reverse_diagnostic": 18
+  },
+  "diagnostic_counts": {
+    "reasoning_type": {
+      "physical_relation": 84,
+      "relational_inference": 20,
+      "geometric_reasoning": 36,
+      "semantic_equivalence": 4
+    },
+    "inference_status": {
+      "plausible": 94,
+      "entailed": 50
+    },
+    "cue_design": {
+      "none": 119,
+      "orientation_override": 17,
+      "one_axis_blocked": 8
+    },
+    "jar_target_polarity": {
+      "has_room": 1,
+      "no_room": 1
+    },
+    "rim_comparative": {
+      "higher": 1,
+      "lower": 1
+    },
+    "lid_target_form": {
+      "can_cannot": 1,
+      "contact": 1
+    },
+    "cube_comparative": {
+      "larger": 1,
+      "smaller": 1
+    },
+    "varying_dimension_owner": {
+      "object": 4,
+      "opening": 4
+    },
+    "successful_entity_position": {
+      "first": 5,
+      "second": 5
+    },
+    "context_voice": {
+      "active": 3,
+      "passive": 3
+    },
+    "target_voice": {
+      "active": 3,
+      "passive": 3
+    },
+    "fit_target_form": {
+      "can_cannot": 4,
+      "outcome": 4
+    }
+  },
+  "distinct_context_texts": 255,
+  "max_context_words": 20,
+  "max_target_words": 12,
+  "status": "structured_gold_checked_human_review_pending",
+  "source": "New custom cases; official EWoK physical-relations items were not consulted.",
+  "pairs_sha256": "a4e41c19dd99010124cc493ffa8aa9527c2746dd0821b430ef6bc2ab8c0d496e",
+  "generator_sha256": "e4a7e37ac17d463c7317aebeff1b20f5faa5ba2bc4f786bff402bc87348b0018"
+}

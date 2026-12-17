@@ -1,0 +1,69 @@
+{
+  "version": "0.16-rigid-fit-pilot",
+  "category": "fit",
+  "pairs": 117,
+  "scenarios": 25,
+  "families": {
+    "1d_clearance": 25,
+    "orientation_clearance": 29,
+    "fitting_around": 24,
+    "containment_capacity": 18,
+    "path_obstruction": 21
+  },
+  "context_diffs": {
+    "antonym": 61,
+    "variable swap": 24,
+    "negation": 19,
+    "other": 7,
+    "number": 6
+  },
+  "target_diffs": {
+    "concept swap": 113,
+    "variable swap": 4
+  },
+  "inference_directions": {
+    "forward": 100,
+    "reverse_diagnostic": 17
+  },
+  "diagnostic_counts": {
+    "reasoning_type": {
+      "physical_relation": 70,
+      "relational_inference": 11,
+      "geometric_reasoning": 32,
+      "semantic_equivalence": 4
+    },
+    "inference_status": {
+      "plausible": 69,
+      "underdetermined": 17,
+      "entailed": 31
+    },
+    "cue_design": {
+      "none": 100,
+      "orientation_override": 13,
+      "one_axis_blocked": 4
+    },
+    "jar_target_polarity": {
+      "has_room": 1,
+      "no_room": 1
+    },
+    "rim_comparative": {
+      "higher": 1,
+      "lower": 1
+    },
+    "lid_target_form": {
+      "can_cannot": 1,
+      "contact": 1
+    },
+    "cube_comparative": {
+      "larger": 1,
+      "smaller": 1
+    }
+  },
+  "distinct_context_texts": 223,
+  "max_context_words": 20,
+  "max_target_words": 11,
+  "status": "structured_gold_checked_human_review_pending",
+  "source": "New custom cases; official EWoK physical-relations items were not consulted.",
+  "pairs_sha256": "4bf51a843d0764f4d0dd2db939b35dff08f6ed3cddb22d24a79cea06f1590517",
+  "generator_sha256": "ae37602beef1175cdd065f218f6f7745bbc3e91f0b62912a4d65611d2d6f6884"
+}

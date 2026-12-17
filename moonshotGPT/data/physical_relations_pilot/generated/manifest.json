@@ -1,0 +1,9 @@
+{
+  "version": "0.1-draft",
+  "pairs": 12,
+  "distinct_context_texts": 24,
+  "status": "structured_gold_checked_human_review_pending",
+  "source": "New custom cases; official EWoK physical-relations items were not consulted.",
+  "pairs_sha256": "f70b4e9f6a3514ca4e7fc458ac66fd56ae3c530b52edee1d1bc8a62a9cd11a92",
+  "generator_sha256": "8d0f4383a87e1814cd11aa967bcae96a545e3571a373ab2f01d08ae57615888b"
+}

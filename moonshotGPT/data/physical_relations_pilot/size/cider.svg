@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">How much cider does Mia pour?</title>
+  <desc id="desc">Both vessels start empty. One cup fills the glass in each case. The pitcher is partly full after one cup in the first case and two cups in the second.</desc>
+  <defs>
+    <linearGradient id="cider" x2="0%" y2="100%">
+      <stop stop-color="#ffc455"/><stop offset="1" stop-color="#ea8b1f"/>
+    </linearGradient>
+    <g id="glass" stroke="#255563" stroke-linejoin="round" stroke-width="3">
+      <path d="M-38 -96H38V-8Q38 0 30 0H-30Q-38 0-38-8Z" fill="url(#cider)"/>
+      <path d="M-27 -85V-14" stroke="white" opacity=".6" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="pitcher" fill="none" stroke="#255563" stroke-linejoin="round" stroke-width="3">
+      <path d="M60 -144H76C125 -144 117 -54 60 -46V-60C99 -65 103 -131 76 -131H60Z" fill="#e2f1f1"/>
+      <path d="M-84 -170H60V-11Q60 0 49 0H-49Q-60 0-60-11V-137Z"/>
+      <path d="M-48 -132V-16" stroke="white" opacity=".7" stroke-width="6" stroke-linecap="round"/>
+      <path d="M44 -44H59 M44 -88H59 M44 -132H59" stroke-width="2.5"/>
+    </g>
+    <g id="scene">
+      <rect width="452" height="314" rx="18" fill="#f0f6f5"/>
+      <path d="M44 224H408" stroke="#b1cbcb" stroke-width="2"/>
+      <use xlink:href="#glass" x="116" y="223"/>
+      <path d="M204 53H348V212Q348 223 337 223H239Q228 223 228 212V86Z" fill="#dcedef"/>
+      <g font-size="16" fill="#40616d">
+        <text x="116" y="255">Full glass</text>
+        <text x="288" y="255">Partly full pitcher</text>
+      </g>
+      <text x="116" y="285" font-size="22" font-weight="bold">1 cup</text>
+    </g>
+  </defs>
+  <rect width="960" height="420" fill="#fff" rx="12"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#173c48" text-anchor="middle">
+    <text x="480" y="35" font-size="26" font-weight="bold">How much cider does Mia pour?</text>
+    <text x="480" y="64" font-size="16" fill="#40616d">The glass and pitcher both start empty each time.</text>
+    <g transform="translate(20 86)">
+      <use xlink:href="#scene"/>
+      <text x="226" y="33" font-size="18" font-weight="bold">First case</text>
+      <path d="M228 179H348V212Q348 223 337 223H239Q228 223 228 212Z" fill="url(#cider)"/>
+      <use xlink:href="#pitcher" x="288" y="223"/>
+      <text x="288" y="285" font-size="22" font-weight="bold">1 cup</text>
+    </g>
+    <g transform="translate(488 86)">
+      <use xlink:href="#scene"/>
+      <text x="226" y="33" font-size="18" font-weight="bold">Second case</text>
+      <path d="M228 135H348V212Q348 223 337 223H239Q228 223 228 212Z" fill="url(#cider)"/>
+      <use xlink:href="#pitcher" x="288" y="223"/>
+      <text x="288" y="285" font-size="22" font-weight="bold">2 cups</text>
+    </g>
+  </g>
+</svg>

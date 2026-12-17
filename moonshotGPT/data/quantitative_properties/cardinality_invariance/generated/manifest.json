@@ -1,0 +1,75 @@
+{
+  "version": "0.2",
+  "subcategory": "cardinality_invariance",
+  "status": "contexts_and_targets_awaiting_human_review",
+  "evaluated": false,
+  "core_contexts": 48,
+  "unique_context_texts": 48,
+  "baseline_contexts": 12,
+  "setting_transformation_combinations": 16,
+  "contexts_by_setting": {
+    "loose_objects": 12,
+    "arranged_pieces": 12,
+    "natural_collections": 12,
+    "groups_of_people": 12
+  },
+  "contexts_by_transformation": {
+    "rearrangement": 12,
+    "reorientation": 12,
+    "translation": 12,
+    "regrouping": 12
+  },
+  "contexts_by_relation": {
+    "more": 16,
+    "equal": 16,
+    "fewer": 16
+  },
+  "contexts_by_affected_collection": {
+    "A": 24,
+    "B": 24
+  },
+  "context_word_limit": 20,
+  "max_context_words": 17,
+  "paired_target_expansion": true,
+  "paired_rows": 160,
+  "paired_context_records": 320,
+  "baseline_paired_rows": 40,
+  "aggregate_score_defined": true,
+  "default_scoring_method": "ewok_context_sensitivity",
+  "aggregate_reporter": "../report.py",
+  "pairs_by_contrast": {
+    "greater_less": 32,
+    "equal_greater": 32,
+    "equal_unequal": 64,
+    "equal_less": 32
+  },
+  "pairs_by_perspective": {
+    "A_B": 80,
+    "B_A": 80
+  },
+  "target_templates": [
+    "plain"
+  ],
+  "target_entity_orders": [
+    "A_B",
+    "B_A"
+  ],
+  "max_target_words": 11,
+  "counting_scope": "same individual objects or same team members; arrangement groups are not counted units",
+  "validation": "passed: 48-cell context design, 160 paired rows, target perspective and truth, shared baseline targets, 20-word limit, cardinality invariance",
+  "semantic_review_note": "Structured invariance constraints are authored assumptions; validation does not prove natural-language entailment.",
+  "uncertainty_note": "Settings and transformations are authored development cases, not independent random samples.",
+  "source_sha256": "154a02d3f1cf9a92d4f0359d2f1dcdab803e4d2442dd64942863108fceb69135",
+  "file_sha256": {
+    "contexts.jsonl": "4d51d9e017d56058689737f392316c1dd33b68756a043bbc0361b6d9ef30bf6a",
+    "baselines.jsonl": "e9625a068fdaba0894be14c63f438f0dbae0cdfdaefb3fef4da69f972761c9df",
+    "contexts.csv": "3af5c55559c3f94705599f0506beabbd8e6108cc59a5b93667d0719884d6a72e",
+    "overview.md": "710a3c74aabb9fa0af101cfd344c93aa5164977a4ca32e164d3f057edf056f38",
+    "pairs.jsonl": "d85a25bd18fcd7cc75d60a153df2742f1fb712d89484bfdb0655016c1162a128",
+    "pairs.csv": "d96554341b50bb52e4f8dabb1aa24a24e33fcfafbba2b4d4aa2868bb1904d875",
+    "baseline_pairs.jsonl": "8876eee4f34afb0604833dfc432989df681d14b517e4ce4aff435dbb56cf82c1",
+    "probes.jsonl": "061a274662a1d1837348c9db929d18876dd3833db15ece3cb5218b7cedab17c4",
+    "targets.md": "994a2a466bf95cf5a8bba904f4339ae943aa7b34ffea75a80a00ae8fd4b3ee42",
+    "paired_review.md": "c3a38e3f1e6eef664be6ab0489505901501a55f9cc99aa150db4865b0d6185b9"
+  }
+}

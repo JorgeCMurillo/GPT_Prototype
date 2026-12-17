@@ -1,0 +1,12 @@
+{"baseline_id": "loose_objects__more", "setting_id": "loose_objects", "counted_unit": "buttons", "context": "Alex has 8 buttons; Sam has 6.", "cardinalities": {"A": 8, "B": 6}, "expected_relation": "more"}
+{"baseline_id": "loose_objects__equal", "setting_id": "loose_objects", "counted_unit": "buttons", "context": "Alex has 6 buttons; Sam has 6.", "cardinalities": {"A": 6, "B": 6}, "expected_relation": "equal"}
+{"baseline_id": "loose_objects__fewer", "setting_id": "loose_objects", "counted_unit": "buttons", "context": "Alex has 6 buttons; Sam has 8.", "cardinalities": {"A": 6, "B": 8}, "expected_relation": "fewer"}
+{"baseline_id": "arranged_pieces__more", "setting_id": "arranged_pieces", "counted_unit": "tiles", "context": "Alex has 8 tiles; Sam has 6.", "cardinalities": {"A": 8, "B": 6}, "expected_relation": "more"}
+{"baseline_id": "arranged_pieces__equal", "setting_id": "arranged_pieces", "counted_unit": "tiles", "context": "Alex has 6 tiles; Sam has 6.", "cardinalities": {"A": 6, "B": 6}, "expected_relation": "equal"}
+{"baseline_id": "arranged_pieces__fewer", "setting_id": "arranged_pieces", "counted_unit": "tiles", "context": "Alex has 6 tiles; Sam has 8.", "cardinalities": {"A": 6, "B": 8}, "expected_relation": "fewer"}
+{"baseline_id": "natural_collections__more", "setting_id": "natural_collections", "counted_unit": "pebbles", "context": "Alex has 8 pebbles; Sam has 6.", "cardinalities": {"A": 8, "B": 6}, "expected_relation": "more"}
+{"baseline_id": "natural_collections__equal", "setting_id": "natural_collections", "counted_unit": "pebbles", "context": "Alex has 6 pebbles; Sam has 6.", "cardinalities": {"A": 6, "B": 6}, "expected_relation": "equal"}
+{"baseline_id": "natural_collections__fewer", "setting_id": "natural_collections", "counted_unit": "pebbles", "context": "Alex has 6 pebbles; Sam has 8.", "cardinalities": {"A": 6, "B": 8}, "expected_relation": "fewer"}
+{"baseline_id": "groups_of_people__more", "setting_id": "groups_of_people", "counted_unit": "players", "context": "Alex's team has 8 players; Sam's has 6.", "cardinalities": {"A": 8, "B": 6}, "expected_relation": "more"}
+{"baseline_id": "groups_of_people__equal", "setting_id": "groups_of_people", "counted_unit": "players", "context": "Alex's team has 6 players; Sam's has 6.", "cardinalities": {"A": 6, "B": 6}, "expected_relation": "equal"}
+{"baseline_id": "groups_of_people__fewer", "setting_id": "groups_of_people", "counted_unit": "players", "context": "Alex's team has 6 players; Sam's has 8.", "cardinalities": {"A": 6, "B": 8}, "expected_relation": "fewer"}

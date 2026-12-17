@@ -1,0 +1,42 @@
+{
+  "probe_name": "spatial_everyday_scenes",
+  "version": "1.1",
+  "paired_rows": 35,
+  "contexts": 70,
+  "target_completion_comparisons": 70,
+  "true_false_judgments": 140,
+  "by_category": {
+    "above_below": 5,
+    "left_right": 5,
+    "north_south": 5,
+    "east_west": 5,
+    "close_far": 5,
+    "closer_farther": 5,
+    "front_behind": 5
+  },
+  "by_setting": {
+    "home": 7,
+    "school": 9,
+    "woods": 6,
+    "park": 6,
+    "walking": 4,
+    "driving": 3
+  },
+  "by_label": {
+    "True": 70,
+    "False": 70
+  },
+  "validation": "Passed structural, uniqueness, count, label-balance, and grouping checks. These checks do not prove natural-language entailment.",
+  "manual_review_status": "pending",
+  "evaluation_status": "not_scored",
+  "split": "unassigned",
+  "counting_note": "35 curated scene pairs reuse event families; this is not 35 independent reasoning structures.",
+  "prompt_note": "Matches statement_support_true_false.txt, including final newline; completions include one leading space.",
+  "hashes": {
+    "probes.jsonl": "114e44a3fbf7def8802f273ff220e2bd2e20db55db7c3ce316dd94159677e44a",
+    "probes.csv": "89c87c61cfc81ac006ae7d2fd5dd8d8ca2f4766dd38bff13d0f1c1122abf5b89",
+    "true_false.jsonl": "59d1df55817cab7cb18ba9b2604fc3c827b76bb90058557e24e6a4be26d9d669",
+    "review_examples.md": "bfa329e41b6524d5cd2fd3569c193d879c197e9396ba47d3b5d1e7dfdc0facdb"
+  },
+  "generator_sha256": "fdef7f325abc467cfb9c8e8930bf862814c75ae36992dce9376ad4981d5d03f9"
+}

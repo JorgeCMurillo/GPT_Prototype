@@ -1,0 +1,13 @@
+{"context_id": "final_count__A8__B6", "context": "Alex has 8 coins; Sam has 6.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"A": 8, "B": 6}, "relation_A_to_B": "more"}}
+{"context_id": "final_count__A4__B6", "context": "Alex has 4 coins; Sam has 6.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"A": 4, "B": 6}, "relation_A_to_B": "fewer"}}
+{"context_id": "final_count__A6__B6", "context": "Alex has 6 coins; Sam has 6.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"B": 6, "A": 6}, "relation_A_to_B": "equal"}}
+{"context_id": "final_count__A6__B4", "context": "Alex has 6 coins; Sam has 4.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"B": 4, "A": 6}, "relation_A_to_B": "more"}}
+{"context_id": "final_count__A6__B8", "context": "Alex has 6 coins; Sam has 8.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"B": 8, "A": 6}, "relation_A_to_B": "fewer"}}
+{"context_id": "final_count__A0__B0", "context": "Alex has 0 coins; Sam has 0.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"B": 0, "A": 0}, "relation_A_to_B": "equal"}}
+{"context_id": "final_count__A0__B6", "context": "Alex has 0 coins; Sam has 6.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"A": 0, "B": 6}, "relation_A_to_B": "fewer"}}
+{"context_id": "final_count__A6__B0", "context": "Alex has 6 coins; Sam has 0.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"B": 0, "A": 6}, "relation_A_to_B": "more"}}
+{"context_id": "final_count__A1__B0", "context": "Alex has 1 coins; Sam has 0.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"A": 1, "B": 0}, "relation_A_to_B": "more"}}
+{"context_id": "final_count__A1__B2", "context": "Alex has 1 coins; Sam has 2.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"A": 1, "B": 2}, "relation_A_to_B": "fewer"}}
+{"context_id": "final_count__A1__B1", "context": "Alex has 1 coins; Sam has 1.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"B": 1, "A": 1}, "relation_A_to_B": "equal"}}
+{"context_id": "final_count__A2__B1", "context": "Alex has 2 coins; Sam has 1.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"B": 1, "A": 2}, "relation_A_to_B": "more"}}
+{"context_id": "final_count__A0__B1", "context": "Alex has 0 coins; Sam has 1.", "context_words": 7, "gold": {"basis": "explicit_cardinality", "cardinalities": {"B": 1, "A": 0}, "relation_A_to_B": "fewer"}}

@@ -1,0 +1,96 @@
+{
+  "version": "0.3",
+  "status": "draft_awaiting_human_review",
+  "evaluated": false,
+  "subcategory": "numeric_state_updates",
+  "paired_rows": 120,
+  "context_records": 240,
+  "unique_contexts": 18,
+  "operation_types": 6,
+  "pairs_by_family": {
+    "target_gain": 20,
+    "target_loss": 20,
+    "reference_gain": 20,
+    "reference_loss": 20,
+    "reference_to_target": 20,
+    "target_to_reference": 20
+  },
+  "pairs_by_contrast": {
+    "greater_less": 24,
+    "equal_greater": 24,
+    "equal_unequal": 48,
+    "equal_less": 24
+  },
+  "closure_templates": {
+    "no_other_changes": "No other changes occur.",
+    "nothing_else_changes": "Nothing else changes.",
+    "neither_count_otherwise": "Neither count changes otherwise."
+  },
+  "pairs_by_closure": {
+    "no_other_changes": 40,
+    "nothing_else_changes": 40,
+    "neither_count_otherwise": 40
+  },
+  "contexts_by_closure": {
+    "no_other_changes": 6,
+    "nothing_else_changes": 6,
+    "neither_count_otherwise": 6
+  },
+  "contrast_weights": {
+    "greater_less": 0.25,
+    "equal_greater": 0.25,
+    "equal_unequal": 0.25,
+    "equal_less": 0.25
+  },
+  "event_amount": 2,
+  "event_count": 1,
+  "context_word_limit": 20,
+  "max_context_words": 18,
+  "controls": {
+    "number_form": "digits",
+    "context_entity_order": "A_B",
+    "quantity_offset": 0,
+    "target_entity_orders": [
+      "A_B",
+      "B_A"
+    ],
+    "target_templates": [
+      "plain",
+      "explicit_number"
+    ],
+    "negation_pairs": 0
+  },
+  "aggregation": "equal contrasts; equal unequal-directions; equal operation types; equal perspectives; equal target wordings",
+  "final_count_controls": {
+    "paired_rows": 120,
+    "context_records": 240,
+    "unique_contexts": 6,
+    "evidence_condition": "final_count_control",
+    "matched_to": "source_pair_id and source_context1_id/source_context2_id",
+    "included_in_core_score": false,
+    "files": [
+      "final_count_pairs.jsonl",
+      "final_count_pairs.csv",
+      "final_count_contexts.jsonl",
+      "final_count_probes.jsonl",
+      "final_count_review.md"
+    ]
+  },
+  "source_sha256": "635d36891520c6454e2e218ebcf2ac6d7e19f4a7f3cacab71907b882f38ca845",
+  "final_count_controls_source_sha256": "b916d1d7c435c970296ff2bc75d7feef7db85b949149024df22844b4bfd53b54",
+  "file_sha256": {
+    "pairs.jsonl": "5505a46dcb65c2a63da965272a2481b47a40b7441ec15757b3999854c249bf9d",
+    "pairs.csv": "1b9f29859a19e5ae4470d059c734855b8491abe56eb42f910df26e1b39a4ca23",
+    "contexts.jsonl": "38f9aa7565966fe825e7801fc3026a2a98118fe3d3154e8f89d0e8aaaea34fbd",
+    "probes.jsonl": "82d34b8fa1bc8a7748a0421e9146d1eefc690ad5b890efc6ffce287372e15d1e",
+    "overview.md": "0b192be25e773a1404748e9b06c3c59a350b34b80f3a118b98df2abeab127126",
+    "review.md": "3ff32a63d786a82f24922cc596fd96d49d511abcb5bc273a25156608bb9fa743",
+    "final_count_pairs.jsonl": "da5db292b5cc5aa8838041422d9ae4b64ef07ab30e93e978a75fefe7a1dee045",
+    "final_count_pairs.csv": "1ada3c5bdd3d4add6cab10d5d709c9aa756b68a54c9ba8072cbba86e398f0a35",
+    "final_count_contexts.jsonl": "c659cc03af040f1700ac00fad3ec14bef36d3110613103b8c0b4dcd15da58263",
+    "final_count_probes.jsonl": "0802db41778c9eefabfe18b56a3bc7b0168bd0987acce2dfbad5b3a5626ec746",
+    "final_count_review.md": "06d41a6eab9885fb99a5ee85bc732a86999c3f2c01247871ad420fbd663a01da"
+  },
+  "validation": "passed: full 120-row design, arithmetic, feasible inventories, fixed event within family, all final relations and transitions, perspective, 20-word limit, matched final-count controls",
+  "uncertainty_note": "18 authored context texts; repeated contrasts and target variants are not independent samples. No confidence interval is defined."
+}

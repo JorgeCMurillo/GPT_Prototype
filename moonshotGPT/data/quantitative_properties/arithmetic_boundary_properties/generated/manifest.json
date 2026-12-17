@@ -1,0 +1,88 @@
+{
+  "version": "0.1",
+  "subcategory": "arithmetic_boundary_properties",
+  "status": "draft_awaiting_human_review",
+  "evaluated": false,
+  "unique_contexts": 42,
+  "paired_rows": 124,
+  "context_records": 248,
+  "property_weights": {
+    "identity": 0.25,
+    "multiply_zero": 0.25,
+    "zero_input": 0.25,
+    "self_division": 0.25
+  },
+  "contexts_by_property": {
+    "identity": 24,
+    "multiply_zero": 4,
+    "zero_input": 8,
+    "self_division": 6
+  },
+  "pairs_by_property": {
+    "identity": 80,
+    "multiply_zero": 8,
+    "zero_input": 16,
+    "self_division": 20
+  },
+  "pairs_by_contrast": {
+    "greater_less": 20,
+    "equal_greater": 26,
+    "equal_unequal": 52,
+    "equal_less": 26
+  },
+  "operation_types": 8,
+  "affected_people": [
+    "A",
+    "B"
+  ],
+  "target_templates": [
+    "plain"
+  ],
+  "target_entity_orders": [
+    "A_B",
+    "B_A"
+  ],
+  "context_word_limit": 20,
+  "max_context_words": 19,
+  "division_by_zero_included": false,
+  "exact_integer_division": true,
+  "aggregate_score_defined": true,
+  "default_scoring_method": "ewok_context_sensitivity",
+  "aggregate_reporter": "../report.py",
+  "aggregation": "equal properties; equal operations within property; equal actors; equal available contrast blocks; equal unequal directions; equal target perspectives",
+  "final_count_controls": {
+    "paired_rows": 124,
+    "context_records": 248,
+    "unique_contexts": 13,
+    "evidence_condition": "final_count_control",
+    "matched_to": "source_pair_id and source_context1_id/source_context2_id",
+    "included_in_core_score": false,
+    "files": [
+      "final_count_pairs.jsonl",
+      "final_count_pairs.csv",
+      "final_count_contexts.jsonl",
+      "final_count_probes.jsonl",
+      "final_count_review.md"
+    ]
+  },
+  "source_sha256": {
+    "generate.py": "55bc0badc307b16f5eee616fa4220201a3c96b7b128b816cf47e5b83caced42e",
+    "../state_updates/generate.py": "635d36891520c6454e2e218ebcf2ac6d7e19f4a7f3cacab71907b882f38ca845",
+    "../state_updates/final_count_controls.py": "b916d1d7c435c970296ff2bc75d7feef7db85b949149024df22844b4bfd53b54"
+  },
+  "file_sha256": {
+    "contexts.jsonl": "4b94ecfde31c4d71a78a47e6b91229ce376088855ae856ca9ceb06a2a97c9691",
+    "pairs.jsonl": "1b861dea95377e95d32af1db2c37291a46aa1458927e5e37cdd10b0cf0570069",
+    "pairs.csv": "546156bfa5c424c01bb22590ca66d0ea0dc6ada20f18122f698ac41c79c27f07",
+    "probes.jsonl": "5531eed66c0f9cb1f4ae9d9a07b03e74133e36b489ba967379f447c32f13ac73",
+    "overview.md": "86a7fdedd1861b4687734d2a1895db5d57b899a89064f6d8863ded4cdfc73a02",
+    "review.md": "5cd8d08a8a2611a51bb6604348ae24185b6635c772c0f68303b4d29b1528e7c4",
+    "final_count_pairs.jsonl": "3540eaedccef37e97e3e780a71f4e5dc5cd7cef8b5cd36a4b6f568f52d0f4aee",
+    "final_count_pairs.csv": "c7461bac258fe40d09c3177387aa577cb2431f506c005907481d769b2a7fca7d",
+    "final_count_contexts.jsonl": "e44cfab4163ff8b7a3e61826bdefc357d84bd7427ca458585e55593908c62c86",
+    "final_count_probes.jsonl": "bb80dfe683015e8aa0e6c2a79ad475e0e7b7f33780c0b9b82d5bc692d4092abb",
+    "final_count_review.md": "3875b0de42612dd2850f9dcf9e1c3b5ff1c1a28a306a7a661248df042fc1951a"
+  },
+  "validation": "passed: 42-context design, 124 pairs, exact arithmetic, feasible outcomes, target perspectives, 20-word limit and matched final-count controls",
+  "uncertainty_note": "Authored contexts and repeated comparisons are not independent samples; no confidence interval is defined."
+}

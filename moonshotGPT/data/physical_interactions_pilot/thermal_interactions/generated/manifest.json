@@ -1,0 +1,206 @@
+{
+  "version": "physical_interactions_v0_3",
+  "domain": "physical-interactions",
+  "category": "thermal_interactions",
+  "pairs": 151,
+  "core_pairs": 74,
+  "control_pairs": 77,
+  "skills_count": 5,
+  "subscenarios": 17,
+  "scenarios": 74,
+  "families": {
+    "thermal_interactions": 151
+  },
+  "skills": {
+    "heat_flow_and_equilibrium": {
+      "family": "thermal_interactions",
+      "description": "Tests whether the model understands the direction of spontaneous heat flow and thermal equilibrium\u2014objects in hotter surroundings warm up, objects in cooler surroundings cool down, and two bodies at different temperatures shift toward each other when they touch or mix.",
+      "subscenarios": 3,
+      "scenes": 15,
+      "pairs": 36,
+      "core_pairs": 15,
+      "control_pairs": 21,
+      "weight_share": 0.2
+    },
+    "heat_transfer_modes_and_barriers": {
+      "family": "thermal_interactions",
+      "description": "Tests whether the model understands the three everyday ways heat moves and how grounded barriers slow it\u2014lids, mitts, curtains, and insulated sleeves block heat transfer; moving air, rising steam, and stirring speed it up via convection; and direct sunlight or standing close to a fire transfers radiant heat across open space.",
+      "subscenarios": 4,
+      "scenes": 17,
+      "pairs": 30,
+      "core_pairs": 17,
+      "control_pairs": 13,
+      "weight_share": 0.2
+    },
+    "phase_changes_and_rubbing_heat": {
+      "family": "thermal_interactions",
+      "description": "Tests whether the model understands reversible physical phase changes and mechanical-to-thermal warming\u2014heating melts solids and speeds boiling or evaporation, cooling freezes liquids and condenses warm humid vapor onto cold surfaces, and brisk rubbing warms contacting surfaces without testing mechanical drag or grip.",
+      "subscenarios": 4,
+      "scenes": 17,
+      "pairs": 30,
+      "core_pairs": 17,
+      "control_pairs": 13,
+      "weight_share": 0.2
+    },
+    "thermal_rates_and_capacity": {
+      "family": "thermal_interactions",
+      "description": "Tests whether the model understands what controls how fast an object heats up, cools down, or melts\u2014larger temperature gaps drive faster change, smaller volumes and spread-out or crushed portions change temperature faster than large volumes or compact chunks, and observed speeds reveal the underlying volume, shape, or temperature gap.",
+      "subscenarios": 3,
+      "scenes": 13,
+      "pairs": 26,
+      "core_pairs": 13,
+      "control_pairs": 13,
+      "weight_share": 0.2
+    },
+    "thermal_dissociation": {
+      "family": "thermal_interactions",
+      "description": "Tests whether the model overcomes three classic thermal shortcuts and misconceptions\u2014understanding that insulation keeps cold things cold as well as hot things hot, that the same lukewarm medium warms cold objects while cooling hot ones toward equilibrium, and that a large amount of warm substance holds more thermal energy than a tiny drop of boiling substance.",
+      "subscenarios": 3,
+      "scenes": 12,
+      "pairs": 29,
+      "core_pairs": 12,
+      "control_pairs": 17,
+      "weight_share": 0.19999999999999998
+    }
+  },
+  "hierarchy_levels": [
+    "category",
+    "family",
+    "skill_id",
+    "subscenario_id",
+    "scenario_group_id",
+    "contrast_design_id",
+    "pair_id"
+  ],
+  "weighting": "Equal families -> skills within family -> sub-scenarios within skill -> scenes within sub-scenario -> contrast designs within scene -> paired variants within design",
+  "contrast_designs": {
+    "environment_swap__concept_swap": 8,
+    "role_swap__variable_swap": 44,
+    "temperature_swap__concept_swap": 31,
+    "outcome_swap__antonym": 23,
+    "barrier_swap__concept_swap": 10,
+    "airflow_swap__concept_swap": 2,
+    "position_swap__concept_swap": 2,
+    "motion_swap__concept_swap": 8,
+    "exposure_swap__concept_swap": 3,
+    "proximity_swap__concept_swap": 1,
+    "gap_swap__concept_swap": 6,
+    "volume_swap__concept_swap": 4,
+    "surface_area_swap__concept_swap": 4,
+    "amount_temp_swap__concept_swap": 5
+  },
+  "context_diffs": {
+    "other": 84,
+    "variable swap": 44,
+    "antonym": 23
+  },
+  "target_diffs": {
+    "concept swap": 107,
+    "variable swap": 44
+  },
+  "inference_directions": {
+    "forward": 118,
+    "reverse_diagnostic": 33
+  },
+  "control_counts": {
+    "mention_order": 10,
+    "synonym_predicate": 10,
+    "target_synonym": 10,
+    "target_form": 10,
+    "tense": 10,
+    "context_voice": 5,
+    "target_polarity": 10,
+    "target_clause_order": 7,
+    "context_order": 1,
+    "clause_order": 4
+  },
+  "diagnostic_counts": {
+    "reasoning_type": {
+      "physical_interaction": 122,
+      "property_dissociation": 29
+    },
+    "inference_status": {
+      "entailed": 55,
+      "everyday_default": 96
+    },
+    "review_grade": {
+      "A": 55,
+      "B": 96
+    },
+    "review_status": {
+      "pending_human_review": 151
+    },
+    "cue_design": {
+      "none": 122,
+      "crossed_dimensions": 29
+    },
+    "context_voice": {
+      "passive": 5
+    },
+    "target_form": {
+      "negated": 10
+    },
+    "synonym_predicate": {
+      "synonym": 10
+    },
+    "target_synonym": {
+      "synonym": 10
+    },
+    "target_polarity": {
+      "converse": 10
+    },
+    "mention_order": {
+      "secondary_first": 8,
+      "primary_first": 2
+    },
+    "clause_order": {
+      "secondary_first": 3,
+      "primary_first": 1
+    },
+    "target_clause_order": {
+      "original": 7,
+      "reversed": 7
+    },
+    "cue_alignment": {
+      "aligned": 6,
+      "conflicting": 12
+    },
+    "tense": {
+      "past": 10
+    },
+    "medium": {
+      "liquid": 78,
+      "gas": 30,
+      "solid": 43
+    },
+    "grid": {
+      "spoon_context_by_outcome": 4,
+      "TH15": 4,
+      "TH16": 4,
+      "TH17": 4
+    },
+    "row_factor": {
+      "spoon": 2,
+      "cream": 2,
+      "aligned": 6,
+      "conflicting": 6
+    },
+    "column_factor": {
+      "spoon": 2,
+      "cream": 2,
+      "correct_first": 6,
+      "correct_second": 6
+    }
+  },
+  "distinct_context_texts": 228,
+  "max_context_words": 20,
+  "max_target_words": 9,
+  "status": "v0_3_compiled",
+  "review_labels_sha256": "6ada7294004ede4eac05e3e7eeb2d55a84209917d73319c883ff1c18106c15c0",
+  "source": "New custom cases; official EWoK physical-interactions items were not consulted.",
+  "source_drafts_sha256": {
+    "thermal_interactions": "f994fd6d7a2c293cdfeb42c57775bf4a4b0c4dd04b68d58c7339d272271b3834"
+  },
+  "pairs_sha256": "bd9d779fb270cf0d5013f0999e73e29a20935d705266762d981d7d827e861679",
+  "generator_sha256": "f032f6e7b0d7287261b18ebcc7b425c51c3a38cb91f2f635c8dfa18328b03bc5"
+}

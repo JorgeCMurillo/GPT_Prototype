@@ -1,0 +1,235 @@
+{
+  "version": "0.12-size-updates-pilot",
+  "category": "size",
+  "pairs": 181,
+  "subscenarios": 54,
+  "scenarios": 78,
+  "families": {
+    "1d_extent": 49,
+    "area": 63,
+    "volume": 69
+  },
+  "skills": {
+    "axis_comparison": {
+      "family": "1d_extent",
+      "description": "Track comparative relations along the queried axis.",
+      "subscenarios": 5,
+      "scenes": 5,
+      "pairs": 6,
+      "weight_share": 0.08333333333333333
+    },
+    "alignment": {
+      "family": "1d_extent",
+      "description": "Infer linear extent from endpoints aligned to a shared reference.",
+      "subscenarios": 5,
+      "scenes": 5,
+      "pairs": 11,
+      "weight_share": 0.08333333333333333
+    },
+    "length_invariance": {
+      "family": "1d_extent",
+      "description": "Track changes and conservation of length, width, height and overall size.",
+      "subscenarios": 7,
+      "scenes": 15,
+      "pairs": 26,
+      "weight_share": 0.08333333333333333
+    },
+    "circular_extent_relations": {
+      "family": "1d_extent",
+      "description": "Relate radius, diameter, and circumference qualitatively.",
+      "subscenarios": 4,
+      "scenes": 4,
+      "pairs": 6,
+      "weight_share": 0.08333333333333333
+    },
+    "covering_area": {
+      "family": "area",
+      "description": "Infer area from complete covering and predict covering for similar shapes.",
+      "subscenarios": 4,
+      "scenes": 4,
+      "pairs": 17,
+      "weight_share": 0.08333333333333333
+    },
+    "dimension_area": {
+      "family": "area",
+      "description": "Relate in-plane dimensions to area with other dimensions controlled.",
+      "subscenarios": 6,
+      "scenes": 6,
+      "pairs": 15,
+      "weight_share": 0.08333333333333333
+    },
+    "thickness_area_dissociation": {
+      "family": "area",
+      "description": "Separate thickness changes from changes to surface area.",
+      "subscenarios": 4,
+      "scenes": 4,
+      "pairs": 10,
+      "weight_share": 0.08333333333333333
+    },
+    "area_conservation": {
+      "family": "area",
+      "description": "Track area under tiling, rearrangement, cutting, and removal.",
+      "subscenarios": 4,
+      "scenes": 4,
+      "pairs": 21,
+      "weight_share": 0.08333333333333333
+    },
+    "dimension_volume": {
+      "family": "volume",
+      "description": "Relate 3D dimensions and similar shapes to volume with other axes controlled.",
+      "subscenarios": 3,
+      "scenes": 10,
+      "pairs": 18,
+      "weight_share": 0.08333333333333333
+    },
+    "capacity_and_transfer": {
+      "family": "volume",
+      "description": "Infer capacity and liquid depth from pouring, overflow, cross-section, and unit filling.",
+      "subscenarios": 3,
+      "scenes": 8,
+      "pairs": 16,
+      "weight_share": 0.08333333333333333
+    },
+    "volume_conservation": {
+      "family": "volume",
+      "description": "Track volume under liquid transfer, reshaping, slicing, and cube restacking.",
+      "subscenarios": 4,
+      "scenes": 7,
+      "pairs": 17,
+      "weight_share": 0.08333333333333333
+    },
+    "volume_dissociation": {
+      "family": "volume",
+      "description": "Separate volume from wall thickness, surface area, container height, weight, and fill fraction.",
+      "subscenarios": 5,
+      "scenes": 6,
+      "pairs": 18,
+      "weight_share": 0.08333333333333333
+    }
+  },
+  "hierarchy_levels": [
+    "category",
+    "family",
+    "skill_id",
+    "subscenario_id",
+    "scenario_group_id",
+    "contrast_design_id",
+    "pair_id"
+  ],
+  "weighting": "Equal families -> skills within family -> sub-scenarios within skill -> scenes within sub-scenario -> contrast designs within scene -> paired variants within design",
+  "contrast_designs": {
+    "role_swap__variable_swap": 24,
+    "polarity_flip__concept_swap": 17,
+    "negation__concept_swap": 10,
+    "role_swap__concept_swap": 52,
+    "action_change__concept_swap": 24,
+    "dimension_query_flip__concept_swap": 12,
+    "outcome_flip__concept_swap": 4,
+    "dimension_change__concept_swap": 10,
+    "role_swap__concept_swap__remaining_tiles": 2,
+    "action_assignment_swap__variable_swap": 13,
+    "polarity_flip__variable_swap": 4,
+    "role_swap__variable_swap__remaining_tiles": 1,
+    "role_swap__variable_swap__remaining_ladles": 1,
+    "polarity_flip__concept_swap__aligned": 2,
+    "polarity_flip__concept_swap__conflicting": 3,
+    "quantity_change__concept_swap": 2
+  },
+  "context_diffs": {
+    "variable swap": 93,
+    "antonym": 30,
+    "negation": 10,
+    "other": 48
+  },
+  "target_diffs": {
+    "variable swap": 43,
+    "concept swap": 138
+  },
+  "inference_directions": {
+    "forward": 155,
+    "reverse_diagnostic": 26
+  },
+  "diagnostic_counts": {
+    "reasoning_type": {
+      "relational_inference": 16,
+      "semantic_equivalence": 2,
+      "geometric_reasoning": 82,
+      "conservation": 27,
+      "property_dissociation": 38,
+      "physical_relation": 16
+    },
+    "inference_status": {
+      "entailed": 173,
+      "plausible": 8
+    },
+    "cue_design": {
+      "crossed_dimensions": 15,
+      "none": 142,
+      "query_switch": 12,
+      "irrelevant_dimension": 12
+    },
+    "action_order": {
+      "preserving_first": 4,
+      "reducing_first": 4
+    },
+    "context_voice": {
+      "active": 15,
+      "passive": 15
+    },
+    "target_voice": {
+      "active": 4,
+      "passive": 4
+    },
+    "reference_edge": {
+      "left": 2,
+      "right": 2
+    },
+    "width_comparative": {
+      "wider": 2,
+      "narrower": 2
+    },
+    "clause_order": {
+      "equality_first": 4,
+      "comparison_first": 4
+    },
+    "time_order": {
+      "earlier_first": 5,
+      "later_first": 5
+    },
+    "tile_count_basis": {
+      "used": 2,
+      "remaining": 2
+    },
+    "height_comparative": {
+      "taller": 1,
+      "shorter": 1
+    },
+    "wall_comparative": {
+      "thicker": 1,
+      "thinner": 1
+    },
+    "ladle_count_basis": {
+      "used": 1,
+      "remaining": 1
+    },
+    "pour_target_form": {
+      "fits_not_all": 1,
+      "stays_overflows": 1
+    },
+    "cue_alignment": {
+      "aligned": 2,
+      "conflicting": 2
+    },
+    "synonym_predicate": {
+      "base": 8,
+      "synonym": 8
+    }
+  },
+  "distinct_context_texts": 278,
+  "max_context_words": 20,
+  "max_target_words": 12,
+  "status": "in_progress_1d_extent_area_and_volume_implemented",
+  "source": "New custom cases; official EWoK physical-relations items were not consulted.",
+  "pairs_sha256": "61eae2090131ddb59e662cb0cbff39ace4de5d58ffff211f3d2bf41e22b15e2f",
+  "generator_sha256": "218963695ec9c7ab33df488e5b3a47b0ad72db41abc8a8eefde1faaa6bc9aa01"
+}

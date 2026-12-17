@@ -1,0 +1,242 @@
+{
+  "version": "physical_interactions_v0_3",
+  "domain": "physical-interactions",
+  "category": "collisions_and_reciprocity",
+  "pairs": 197,
+  "core_pairs": 101,
+  "control_pairs": 96,
+  "skills_count": 6,
+  "subscenarios": 23,
+  "scenarios": 98,
+  "families": {
+    "collisions_and_reciprocity": 197
+  },
+  "skills": {
+    "reciprocal_forces_and_recoil": {
+      "family": "collisions_and_reciprocity",
+      "description": "Tests whether the model understands \"pushback\" (recoil)\u2014whenever a body pushes, pulls, hits, or throws something, the other body pushes or pulls right back in the opposite direction.",
+      "subscenarios": 4,
+      "scenes": 22,
+      "pairs": 37,
+      "core_pairs": 22,
+      "control_pairs": 15,
+      "weight_share": 0.16666666666666666
+    },
+    "collision_momentum_transfer": {
+      "family": "collisions_and_reciprocity",
+      "description": "Tests whether the model understands how motion passes between matching-weight objects in a collision\u2014hitting a resting object sends it moving while slowing the hitter, faster hits pass more motion, head-on sticky hits cancel out or follow the faster object, and bouncy impacts rebound while soft/sticky ones stop flat or lock together.",
+      "subscenarios": 4,
+      "scenes": 16,
+      "pairs": 28,
+      "core_pairs": 16,
+      "control_pairs": 12,
+      "weight_share": 0.16666666666666666
+    },
+    "mass_asymmetry_in_interactions": {
+      "family": "collisions_and_reciprocity",
+      "description": "Tests whether the model understands how unequal weights change two-body interactions\u2014when a heavy and a light object push off, pull on, or collide with each other, the lighter one gets moved much more, a heavier striker packs a bigger punch at the same speed, and uneven outcomes reveal which object is heavier.",
+      "subscenarios": 3,
+      "scenes": 15,
+      "pairs": 27,
+      "core_pairs": 15,
+      "control_pairs": 12,
+      "weight_share": 0.16666666666666666
+    },
+    "impact_duration_and_cushioning": {
+      "family": "collisions_and_reciprocity",
+      "description": "Tests whether the model understands how stopping time changes the punch of an impact\u2014spreading a stop out over more time (with cushions, padding, stretching cords, or giving way) lowers peak impact force, while stopping abruptly raises peak impact force.",
+      "subscenarios": 3,
+      "scenes": 12,
+      "pairs": 24,
+      "core_pairs": 12,
+      "control_pairs": 12,
+      "weight_share": 0.16666666666666666
+    },
+    "collision_and_reciprocity_dissociation": {
+      "family": "collisions_and_reciprocity",
+      "description": "Tests whether the model uses true collision/recoil physics instead of surface shortcuts\u2014separating visual size from mass, separating who initiates a push from who recoils faster, separating push/pull words from which side the fixture is on, and knowing that bouncing back imparts more push than sticking.",
+      "subscenarios": 4,
+      "scenes": 16,
+      "pairs": 38,
+      "core_pairs": 16,
+      "control_pairs": 22,
+      "weight_share": 0.16666666666666666
+    },
+    "solidity_and_passage": {
+      "family": "collisions_and_reciprocity",
+      "description": "",
+      "subscenarios": 5,
+      "scenes": 17,
+      "pairs": 43,
+      "core_pairs": 20,
+      "control_pairs": 23,
+      "weight_share": 0.16666666666666666
+    }
+  },
+  "hierarchy_levels": [
+    "category",
+    "family",
+    "skill_id",
+    "subscenario_id",
+    "scenario_group_id",
+    "contrast_design_id",
+    "pair_id"
+  ],
+  "weighting": "Equal families -> skills within family -> sub-scenarios within skill -> scenes within sub-scenario -> contrast designs within scene -> paired variants within design",
+  "contrast_designs": {
+    "action_swap__concept_swap": 23,
+    "role_swap__variable_swap": 94,
+    "direction_swap__concept_swap": 9,
+    "presence_swap__concept_swap": 7,
+    "outcome_swap__action_swap": 2,
+    "outcome_swap__direction_swap": 3,
+    "antonym__concept_swap": 16,
+    "outcome_swap__antonym": 10,
+    "balance_swap__concept_swap": 4,
+    "material_swap__concept_swap": 12,
+    "mechanism_swap__concept_swap": 5,
+    "surface_swap__concept_swap": 3,
+    "state_swap__concept_swap": 7,
+    "outcome_swap__concept_swap": 2
+  },
+  "context_diffs": {
+    "other": 77,
+    "variable swap": 94,
+    "antonym": 26
+  },
+  "target_diffs": {
+    "concept swap": 102,
+    "variable swap": 94,
+    "negation": 1
+  },
+  "inference_directions": {
+    "forward": 171,
+    "reverse_diagnostic": 26
+  },
+  "control_counts": {
+    "clause_order": 9,
+    "synonym_predicate": 12,
+    "target_synonym": 12,
+    "target_form": 12,
+    "reference_object": 1,
+    "landmark_order": 1,
+    "grid_combination": 3,
+    "target_polarity": 12,
+    "context_voice": 7,
+    "tense": 7,
+    "mention_order": 11,
+    "initiator": 1,
+    "comparison_wording": 1,
+    "pusher": 1,
+    "speed_query": 1,
+    "event_order": 1,
+    "target_clause_order": 4
+  },
+  "diagnostic_counts": {
+    "reasoning_type": {
+      "physical_interaction": 159,
+      "property_dissociation": 38
+    },
+    "inference_status": {
+      "everyday_default": 103,
+      "entailed": 94
+    },
+    "review_grade": {
+      "B": 103,
+      "A": 94
+    },
+    "review_status": {
+      "pending_human_review": 197
+    },
+    "cue_design": {
+      "none": 155,
+      "crossed_dimensions": 42
+    },
+    "context_voice": {
+      "passive": 7
+    },
+    "target_form": {
+      "negated": 11,
+      "mixed": 1
+    },
+    "synonym_predicate": {
+      "synonym": 12
+    },
+    "target_synonym": {
+      "synonym": 12
+    },
+    "target_polarity": {
+      "converse": 12
+    },
+    "mention_order": {
+      "secondary_first": 9,
+      "primary_first": 2
+    },
+    "clause_order": {
+      "secondary_first": 8,
+      "primary_first": 1
+    },
+    "target_clause_order": {
+      "original": 4,
+      "reversed": 4
+    },
+    "cue_alignment": {
+      "aligned": 9,
+      "conflicting": 9
+    },
+    "tense": {
+      "past": 7
+    },
+    "initiator": {
+      "father": 1,
+      "daughter": 1
+    },
+    "medium": {
+      "solid": 8,
+      "water": 4,
+      "gas": 2
+    },
+    "grid": {
+      "chair_landmark_by_reference": 4,
+      "CR15": 4,
+      "CR16": 4,
+      "skater_initiator_by_comparison": 4,
+      "CR17": 4,
+      "cart_event_by_speed": 4,
+      "CR23": 4
+    },
+    "row_factor": {
+      "railing": 2,
+      "wall": 2,
+      "aligned": 8,
+      "conflicting": 8,
+      "Nora": 2,
+      "Leo": 2,
+      "bounce": 2,
+      "stick": 2
+    },
+    "column_factor": {
+      "railing": 2,
+      "wall": 2,
+      "correct_first": 6,
+      "correct_second": 6,
+      "active": 2,
+      "passive": 2,
+      "less": 2,
+      "more": 2,
+      "faster": 2,
+      "slower": 2
+    }
+  },
+  "distinct_context_texts": 306,
+  "max_context_words": 20,
+  "max_target_words": 10,
+  "status": "v0_3_compiled",
+  "review_labels_sha256": "6ada7294004ede4eac05e3e7eeb2d55a84209917d73319c883ff1c18106c15c0",
+  "source": "New custom cases; official EWoK physical-interactions items were not consulted.",
+  "source_drafts_sha256": {
+    "collisions_and_reciprocity": "951235f9d23213b9b693b0bafb9fee7fdff8207492323d4c65fcdea4dee2c911"
+  },
+  "pairs_sha256": "1b8c1bd94a1d1e1363258dc3b38d0f75fd390ff67ea599108fd5bfcf8b31161f",
+  "generator_sha256": "f032f6e7b0d7287261b18ebcc7b425c51c3a38cb91f2f635c8dfa18328b03bc5"
+}

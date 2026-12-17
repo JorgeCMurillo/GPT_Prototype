@@ -1,0 +1,522 @@
+{
+  "version": "physical_interactions_v0_3",
+  "domain": "physical-interactions",
+  "category": "physical_interactions",
+  "pairs": 719,
+  "core_pairs": 370,
+  "control_pairs": 349,
+  "skills_count": 26,
+  "subscenarios": 89,
+  "scenarios": 367,
+  "families": {
+    "applied_forces": 91,
+    "collisions_and_reciprocity": 197,
+    "friction": 147,
+    "thermal_interactions": 151,
+    "attraction_and_repulsion": 133
+  },
+  "skills": {
+    "force_direction_and_motion": {
+      "family": "applied_forces",
+      "description": "",
+      "subscenarios": 4,
+      "scenes": 18,
+      "pairs": 25,
+      "core_pairs": 18,
+      "control_pairs": 7,
+      "weight_share": 0.04000000000000001
+    },
+    "force_magnitude": {
+      "family": "applied_forces",
+      "description": "",
+      "subscenarios": 3,
+      "scenes": 9,
+      "pairs": 15,
+      "core_pairs": 9,
+      "control_pairs": 6,
+      "weight_share": 0.04000000000000001
+    },
+    "mass_and_inertia": {
+      "family": "applied_forces",
+      "description": "",
+      "subscenarios": 3,
+      "scenes": 10,
+      "pairs": 17,
+      "core_pairs": 10,
+      "control_pairs": 7,
+      "weight_share": 0.04000000000000001
+    },
+    "combining_and_opposing_forces": {
+      "family": "applied_forces",
+      "description": "",
+      "subscenarios": 4,
+      "scenes": 12,
+      "pairs": 18,
+      "core_pairs": 12,
+      "control_pairs": 6,
+      "weight_share": 0.04000000000000001
+    },
+    "applied_force_dissociation": {
+      "family": "applied_forces",
+      "description": "",
+      "subscenarios": 3,
+      "scenes": 10,
+      "pairs": 16,
+      "core_pairs": 10,
+      "control_pairs": 6,
+      "weight_share": 0.04000000000000001
+    },
+    "reciprocal_forces_and_recoil": {
+      "family": "collisions_and_reciprocity",
+      "description": "Tests whether the model understands \"pushback\" (recoil)\u2014whenever a body pushes, pulls, hits, or throws something, the other body pushes or pulls right back in the opposite direction.",
+      "subscenarios": 4,
+      "scenes": 22,
+      "pairs": 37,
+      "core_pairs": 22,
+      "control_pairs": 15,
+      "weight_share": 0.03333333333333333
+    },
+    "collision_momentum_transfer": {
+      "family": "collisions_and_reciprocity",
+      "description": "Tests whether the model understands how motion passes between matching-weight objects in a collision\u2014hitting a resting object sends it moving while slowing the hitter, faster hits pass more motion, head-on sticky hits cancel out or follow the faster object, and bouncy impacts rebound while soft/sticky ones stop flat or lock together.",
+      "subscenarios": 4,
+      "scenes": 16,
+      "pairs": 28,
+      "core_pairs": 16,
+      "control_pairs": 12,
+      "weight_share": 0.03333333333333333
+    },
+    "mass_asymmetry_in_interactions": {
+      "family": "collisions_and_reciprocity",
+      "description": "Tests whether the model understands how unequal weights change two-body interactions\u2014when a heavy and a light object push off, pull on, or collide with each other, the lighter one gets moved much more, a heavier striker packs a bigger punch at the same speed, and uneven outcomes reveal which object is heavier.",
+      "subscenarios": 3,
+      "scenes": 15,
+      "pairs": 27,
+      "core_pairs": 15,
+      "control_pairs": 12,
+      "weight_share": 0.03333333333333333
+    },
+    "impact_duration_and_cushioning": {
+      "family": "collisions_and_reciprocity",
+      "description": "Tests whether the model understands how stopping time changes the punch of an impact\u2014spreading a stop out over more time (with cushions, padding, stretching cords, or giving way) lowers peak impact force, while stopping abruptly raises peak impact force.",
+      "subscenarios": 3,
+      "scenes": 12,
+      "pairs": 24,
+      "core_pairs": 12,
+      "control_pairs": 12,
+      "weight_share": 0.03333333333333333
+    },
+    "collision_and_reciprocity_dissociation": {
+      "family": "collisions_and_reciprocity",
+      "description": "Tests whether the model uses true collision/recoil physics instead of surface shortcuts\u2014separating visual size from mass, separating who initiates a push from who recoils faster, separating push/pull words from which side the fixture is on, and knowing that bouncing back imparts more push than sticking.",
+      "subscenarios": 4,
+      "scenes": 16,
+      "pairs": 38,
+      "core_pairs": 16,
+      "control_pairs": 22,
+      "weight_share": 0.03333333333333333
+    },
+    "solidity_and_passage": {
+      "family": "collisions_and_reciprocity",
+      "description": "",
+      "subscenarios": 5,
+      "scenes": 17,
+      "pairs": 43,
+      "core_pairs": 20,
+      "control_pairs": 23,
+      "weight_share": 0.03333333333333333
+    },
+    "kinetic_friction_and_stopping": {
+      "family": "friction",
+      "description": "Tests whether the model understands sliding drag once an object is already moving\u2014rough or dry surfaces slow a sliding object down and stop it quickly, whereas smooth or lubricated surfaces let it coast farther and take longer to stop.",
+      "subscenarios": 3,
+      "scenes": 15,
+      "pairs": 28,
+      "core_pairs": 15,
+      "control_pairs": 13,
+      "weight_share": 0.040000000000000015
+    },
+    "static_friction_and_grip": {
+      "family": "friction",
+      "description": "Tests whether the model understands holding grip at rest (static friction)\u2014rough, dry, or high-grip surfaces keep a resting object stuck in place until pushed harder or tilted steeper, whereas smooth, wet, oiled, or soapy surfaces let it budge or slip easily.",
+      "subscenarios": 4,
+      "scenes": 18,
+      "pairs": 34,
+      "core_pairs": 18,
+      "control_pairs": 16,
+      "weight_share": 0.04000000000000001
+    },
+    "load_and_rolling_vs_sliding": {
+      "family": "friction",
+      "description": "Tests what changes friction even when the surface materials stay the same\u2014pressing surfaces together harder increases friction grip and drag (normal force), while rolling on wheels or rollers creates far less resistance than dragging flat or skidding with locked wheels.",
+      "subscenarios": 3,
+      "scenes": 13,
+      "pairs": 26,
+      "core_pairs": 13,
+      "control_pairs": 13,
+      "weight_share": 0.04000000000000001
+    },
+    "friction_direction_and_opposition": {
+      "family": "friction",
+      "description": "Tests whether the model understands the direction of friction\u2014surface resistance and pull always oppose relative sliding or attempted slip, stopping a braking vehicle and letting gripping shoes or tires push a runner or vehicle forward.",
+      "subscenarios": 4,
+      "scenes": 13,
+      "pairs": 29,
+      "core_pairs": 13,
+      "control_pairs": 16,
+      "weight_share": 0.04000000000000001
+    },
+    "friction_dissociation": {
+      "family": "friction",
+      "description": "Tests whether the model applies genuine mechanical friction principles instead of surface shortcuts (with zero unstated material-property lookups)\u2014knowing that ramp slipping depends on surface grip rather than block weight, that dry rigid sliding resistance depends on load rather than wide vs. narrow contact area, and that high friction speeds up propulsion even while slowing sliding.",
+      "subscenarios": 3,
+      "scenes": 13,
+      "pairs": 30,
+      "core_pairs": 13,
+      "control_pairs": 17,
+      "weight_share": 0.04000000000000001
+    },
+    "heat_flow_and_equilibrium": {
+      "family": "thermal_interactions",
+      "description": "Tests whether the model understands the direction of spontaneous heat flow and thermal equilibrium\u2014objects in hotter surroundings warm up, objects in cooler surroundings cool down, and two bodies at different temperatures shift toward each other when they touch or mix.",
+      "subscenarios": 3,
+      "scenes": 15,
+      "pairs": 36,
+      "core_pairs": 15,
+      "control_pairs": 21,
+      "weight_share": 0.040000000000000015
+    },
+    "heat_transfer_modes_and_barriers": {
+      "family": "thermal_interactions",
+      "description": "Tests whether the model understands the three everyday ways heat moves and how grounded barriers slow it\u2014lids, mitts, curtains, and insulated sleeves block heat transfer; moving air, rising steam, and stirring speed it up via convection; and direct sunlight or standing close to a fire transfers radiant heat across open space.",
+      "subscenarios": 4,
+      "scenes": 17,
+      "pairs": 30,
+      "core_pairs": 17,
+      "control_pairs": 13,
+      "weight_share": 0.04000000000000001
+    },
+    "phase_changes_and_rubbing_heat": {
+      "family": "thermal_interactions",
+      "description": "Tests whether the model understands reversible physical phase changes and mechanical-to-thermal warming\u2014heating melts solids and speeds boiling or evaporation, cooling freezes liquids and condenses warm humid vapor onto cold surfaces, and brisk rubbing warms contacting surfaces without testing mechanical drag or grip.",
+      "subscenarios": 4,
+      "scenes": 17,
+      "pairs": 30,
+      "core_pairs": 17,
+      "control_pairs": 13,
+      "weight_share": 0.04000000000000001
+    },
+    "thermal_rates_and_capacity": {
+      "family": "thermal_interactions",
+      "description": "Tests whether the model understands what controls how fast an object heats up, cools down, or melts\u2014larger temperature gaps drive faster change, smaller volumes and spread-out or crushed portions change temperature faster than large volumes or compact chunks, and observed speeds reveal the underlying volume, shape, or temperature gap.",
+      "subscenarios": 3,
+      "scenes": 13,
+      "pairs": 26,
+      "core_pairs": 13,
+      "control_pairs": 13,
+      "weight_share": 0.04000000000000001
+    },
+    "thermal_dissociation": {
+      "family": "thermal_interactions",
+      "description": "Tests whether the model overcomes three classic thermal shortcuts and misconceptions\u2014understanding that insulation keeps cold things cold as well as hot things hot, that the same lukewarm medium warms cold objects while cooling hot ones toward equilibrium, and that a large amount of warm substance holds more thermal energy than a tiny drop of boiling substance.",
+      "subscenarios": 3,
+      "scenes": 12,
+      "pairs": 29,
+      "core_pairs": 12,
+      "control_pairs": 17,
+      "weight_share": 0.04000000000000001
+    },
+    "magnetic_orientation_and_alignment": {
+      "family": "attraction_and_repulsion",
+      "description": "Tests whether the model understands how magnetic orientation controls pulling vs. pushing\u2014opposite ends pull magnets together, matching ends push them apart, turning one magnet around flips attraction into repulsion (and vice versa), and observed snapping vs. pushing apart reveals how the facing ends are oriented.",
+      "subscenarios": 3,
+      "scenes": 13,
+      "pairs": 26,
+      "core_pairs": 13,
+      "control_pairs": 13,
+      "weight_share": 0.04000000000000001
+    },
+    "electrostatic_charge_interactions": {
+      "family": "attraction_and_repulsion",
+      "description": "Tests whether the model understands everyday static-electricity interactions\u2014rubbing insulators like balloons, plastic combs, or spoons on wool or dry hair makes them cling or lift tiny light bits, oppositely charged objects pull together while identically charged objects push apart, and observed clinging, hair lifting, or flaring apart reveals static charge.",
+      "subscenarios": 3,
+      "scenes": 13,
+      "pairs": 26,
+      "core_pairs": 13,
+      "control_pairs": 13,
+      "weight_share": 0.04000000000000001
+    },
+    "distance_and_barriers": {
+      "family": "attraction_and_repulsion",
+      "description": "Tests whether the model understands how distance and everyday non-magnetic barriers govern non-contact magnetic and electrostatic forces\u2014pulls and pushes weaken sharply with distance, act right through thin non-magnetic barriers like paper, plastic, or glass yet fail across thick barriers, and observed movement vs. stillness reveals proximity or barrier thickness.",
+      "subscenarios": 3,
+      "scenes": 13,
+      "pairs": 26,
+      "core_pairs": 13,
+      "control_pairs": 13,
+      "weight_share": 0.04000000000000001
+    },
+    "magnetic_response_and_reciprocity": {
+      "family": "attraction_and_repulsion",
+      "description": "Tests whether the model understands which obvious everyday objects respond to magnets (iron/steel vs. wood/plastic/glass), that magnetic attraction and repulsion are always mutual (a fixed steel door pulls a free magnet toward it, and two free bodies both move toward or away from each other), and that observed movement vs. stillness reveals whether an unknown object is magnetic.",
+      "subscenarios": 3,
+      "scenes": 13,
+      "pairs": 26,
+      "core_pairs": 13,
+      "control_pairs": 13,
+      "weight_share": 0.04000000000000001
+    },
+    "attraction_repulsion_dissociation": {
+      "family": "attraction_and_repulsion",
+      "description": "Tests whether the model overcomes three classic magnetic and electrostatic shortcuts\u2014understanding that plain steel pulls toward a magnet while a same-pole magnet pushes away, that flipping both magnets preserves the original pull or push while flipping one reverses it, and that a statically charged object attracts a neutral object while repelling an identically charged one.",
+      "subscenarios": 3,
+      "scenes": 12,
+      "pairs": 29,
+      "core_pairs": 12,
+      "control_pairs": 17,
+      "weight_share": 0.04000000000000001
+    }
+  },
+  "hierarchy_levels": [
+    "category",
+    "family",
+    "skill_id",
+    "subscenario_id",
+    "scenario_group_id",
+    "contrast_design_id",
+    "pair_id"
+  ],
+  "weighting": "Equal families -> skills within family -> sub-scenarios within skill -> scenes within sub-scenario -> contrast designs within scene -> paired variants within design",
+  "contrast_designs": {
+    "action_swap__concept_swap": 40,
+    "role_swap__variable_swap": 259,
+    "outcome_swap__action_swap": 3,
+    "antonym__concept_swap": 37,
+    "outcome_swap__direction_swap": 4,
+    "force_presence__concept_swap": 7,
+    "outcome_swap__negation": 2,
+    "balance_swap__concept_swap": 7,
+    "motion_change__concept_swap": 1,
+    "outcome_swap__antonym": 82,
+    "force_addition__concept_swap": 2,
+    "force_removal__concept_swap": 1,
+    "outcome_swap__concept_swap": 4,
+    "effort_net_swap__concept_swap": 4,
+    "direction_swap__concept_swap": 16,
+    "presence_swap__concept_swap": 7,
+    "material_swap__concept_swap": 19,
+    "mechanism_swap__concept_swap": 5,
+    "surface_swap__concept_swap": 42,
+    "state_swap__concept_swap": 7,
+    "angle_swap__concept_swap": 2,
+    "force_swap__concept_swap": 5,
+    "load_swap__concept_swap": 1,
+    "contact_swap__concept_swap": 8,
+    "speed_swap__concept_swap": 4,
+    "surface_mass_swap__concept_swap": 5,
+    "load_area_swap__concept_swap": 5,
+    "environment_swap__concept_swap": 8,
+    "temperature_swap__concept_swap": 31,
+    "barrier_swap__concept_swap": 16,
+    "airflow_swap__concept_swap": 2,
+    "position_swap__concept_swap": 2,
+    "motion_swap__concept_swap": 8,
+    "exposure_swap__concept_swap": 3,
+    "proximity_swap__concept_swap": 1,
+    "gap_swap__concept_swap": 6,
+    "volume_swap__concept_swap": 4,
+    "surface_area_swap__concept_swap": 4,
+    "amount_temp_swap__concept_swap": 5,
+    "orientation_swap__concept_swap": 11,
+    "outcome_flip__concept_swap": 4,
+    "charge_swap__concept_swap": 17,
+    "distance_swap__concept_swap": 6,
+    "object_swap__concept_swap": 2,
+    "partner_swap__concept_swap": 5,
+    "flip_count_swap__concept_swap": 5
+  },
+  "context_diffs": {
+    "other": 339,
+    "variable swap": 259,
+    "antonym": 119,
+    "negation": 2
+  },
+  "target_diffs": {
+    "concept swap": 459,
+    "variable swap": 259,
+    "negation": 1
+  },
+  "inference_directions": {
+    "forward": 577,
+    "reverse_diagnostic": 142
+  },
+  "control_counts": {
+    "context_voice": 26,
+    "clause_order": 23,
+    "target_polarity": 47,
+    "synonym_predicate": 45,
+    "target_synonym": 45,
+    "target_form": 48,
+    "tense": 42,
+    "mention_order": 45,
+    "reference_object": 1,
+    "landmark_order": 1,
+    "grid_combination": 5,
+    "initiator": 1,
+    "comparison_wording": 2,
+    "pusher": 1,
+    "speed_query": 1,
+    "event_order": 1,
+    "target_clause_order": 11,
+    "surface_order": 1,
+    "comparison_subject": 1,
+    "travel_direction": 1,
+    "context_order": 1
+  },
+  "diagnostic_counts": {
+    "reasoning_type": {
+      "physical_interaction": 577,
+      "property_dissociation": 142
+    },
+    "inference_status": {
+      "entailed": 268,
+      "everyday_default": 451
+    },
+    "review_grade": {
+      "A": 268,
+      "B": 451
+    },
+    "review_status": {
+      "pending_human_review": 719
+    },
+    "cue_design": {
+      "none": 573,
+      "crossed_dimensions": 146
+    },
+    "context_voice": {
+      "passive": 26
+    },
+    "target_form": {
+      "negated": 47,
+      "mixed": 1
+    },
+    "synonym_predicate": {
+      "synonym": 45
+    },
+    "target_synonym": {
+      "synonym": 45
+    },
+    "target_polarity": {
+      "converse": 47
+    },
+    "mention_order": {
+      "secondary_first": 36,
+      "primary_first": 9
+    },
+    "clause_order": {
+      "secondary_first": 20,
+      "primary_first": 3
+    },
+    "target_clause_order": {
+      "original": 11,
+      "reversed": 11
+    },
+    "cue_alignment": {
+      "aligned": 29,
+      "conflicting": 49
+    },
+    "tense": {
+      "past": 42
+    },
+    "initiator": {
+      "father": 1,
+      "daughter": 1
+    },
+    "lubricant": {
+      "liquid": 9,
+      "semi_solid": 1,
+      "solid": 3
+    },
+    "medium": {
+      "solid": 51,
+      "water": 4,
+      "gas": 32,
+      "liquid": 78
+    },
+    "force_type": {
+      "magnetic": 88,
+      "electrostatic": 45
+    },
+    "grid": {
+      "AF14": 4,
+      "chair_landmark_by_reference": 4,
+      "CR15": 4,
+      "CR16": 4,
+      "skater_initiator_by_comparison": 4,
+      "CR17": 4,
+      "cart_event_by_speed": 4,
+      "CR23": 4,
+      "threshold_surface_by_comparison": 4,
+      "belt_direction_by_subject": 4,
+      "FR14": 4,
+      "FR15": 4,
+      "FR16": 4,
+      "spoon_context_by_outcome": 4,
+      "TH15": 4,
+      "TH16": 4,
+      "TH17": 4,
+      "AR13": 4,
+      "AR14": 4,
+      "AR15": 4
+    },
+    "row_factor": {
+      "aligned": 28,
+      "conflicting": 28,
+      "railing": 2,
+      "wall": 2,
+      "Nora": 2,
+      "Leo": 2,
+      "bounce": 2,
+      "stick": 2,
+      "wood": 2,
+      "tile": 2,
+      "forward": 2,
+      "backward": 2,
+      "spoon": 2,
+      "cream": 2
+    },
+    "column_factor": {
+      "correct_first": 26,
+      "correct_second": 26,
+      "railing": 2,
+      "wall": 2,
+      "active": 2,
+      "passive": 2,
+      "less": 2,
+      "more": 2,
+      "faster": 2,
+      "slower": 2,
+      "better": 2,
+      "worse": 2,
+      "box": 2,
+      "belt": 2,
+      "spoon": 2,
+      "cream": 2
+    }
+  },
+  "distinct_context_texts": 1128,
+  "max_context_words": 20,
+  "max_target_words": 11,
+  "status": "v0_3_compiled",
+  "review_labels_sha256": "6ada7294004ede4eac05e3e7eeb2d55a84209917d73319c883ff1c18106c15c0",
+  "source": "New custom cases; official EWoK physical-interactions items were not consulted.",
+  "source_drafts_sha256": {
+    "applied_forces": "0f488ba10e4d998d88089b8dccb30bbedc40a07947988e3f1c0b68b00eb923db",
+    "collisions_and_reciprocity": "951235f9d23213b9b693b0bafb9fee7fdff8207492323d4c65fcdea4dee2c911",
+    "friction": "c591999cb2c62aa55c9be68e7f937301628ad72a17299b5d146ff64e6d0160be",
+    "thermal_interactions": "f994fd6d7a2c293cdfeb42c57775bf4a4b0c4dd04b68d58c7339d272271b3834",
+    "attraction_and_repulsion": "f250dad468e9091047a333d2da394ee0c25b2f94ae95ae38bc2ac16a29e4f746"
+  },
+  "pairs_sha256": "54d3466264602571a709b5889bc8aad4d07aa1191678d5b38f398552b41dfeb7",
+  "generator_sha256": "f032f6e7b0d7287261b18ebcc7b425c51c3a38cb91f2f635c8dfa18328b03bc5"
+}

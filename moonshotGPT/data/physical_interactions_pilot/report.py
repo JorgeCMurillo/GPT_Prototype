@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""Hierarchical scoring and dataset loader for custom physical interactions.
+
+Mirrors `data.physical_relations_pilot.report` so evaluators and reporters can
+score either the full 5-family `physical_interactions` release (`"all"`) or any
+individual family (`applied_forces`, `collisions_and_reciprocity`, `friction`,
+`thermal_interactions`, `attraction_and_repulsion`) with identical metrics.
+"""
+from collections import defaultdict
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+REPO = Path(__file__).resolve().parents[2]
+if str(REPO) not in sys.path:
+    sys.path.insert(0, str(REPO))
+
+from data.physical_interactions_pilot import generate, controls
+from data.physical_relations_pilot import report as rel_report
+
+DEFAULT_SCORING_METHOD = rel_report.DEFAULT_SCORING_METHOD
+SCORING_METHODS = rel_report.SCORING_METHODS
+SCORE_FIELDS = rel_report.SCORE_FIELDS
+FAMILIES = generate.FAMILIES
+DATASETS = ("all", *FAMILIES)
+
+
+def release_dir(category: str = "all") -> Path:
+    if category == "all":
+        return generate.OUT
+    if category in FAMILIES:
+        return generate.ROOT / category / "generated"
+    raise ValueError(f"Unknown physical_interactions category: {category!r}")
+
+
+def load_dataset(category: str = "all", pairs_path: Path | None = None):
+    """Load and validate a compiled physical-interactions release and its weights."""
+    out_dir = release_dir(category)
+    path = Path(pairs_path) if pairs_path is not None else out_dir / "pairs.jsonl"
+    pair_bytes = path.read_bytes()
+    rows = rel_report.read_records(pair_bytes)
+    weights = generate.validate(rows)
+    if pairs_path is None:
+        manifest = json.loads((out_dir / "manifest.json").read_text(encoding="utf-8"))
+        if manifest["pairs_sha256"] != hashlib.sha256(pair_bytes).hexdigest() or manifest["pairs"] != len(rows):
+            raise ValueError(f"{category}: pairs.jsonl does not match manifest.json")
+    return rows, weights, pair_bytes
+
+
+def hierarchical_weights(rows):
+    return rel_report.hierarchical_weights(rows, generate.HIERARCHY_LEVELS)
+
+
+def score(
+    records,
+    rows,
+    weights=None,
+    *,
+    scoring_method=DEFAULT_SCORING_METHOD,
+    score_reduction="mean",
+):
+    if weights is None:
+        weights = hierarchical_weights(rows)
+    summary, items = rel_report.score(
+        records,
+        rows,
+        weights=weights,
+        scoring_method=scoring_method,
+        score_reduction=score_reduction,
+    )
+    by_id = {r["pair_id"]: r for r in rows}
+    for field in ("tier", "review_grade", "review_status"):
+        groups = defaultdict(list)
+        for item in items:
+            row = by_id[item["pair_id"]]
+            if field in row:
+                item[field] = row[field]
+                groups[row[field] or "unreviewed"].append(item)
+        if groups:
+            summary["diagnostic_slices"][field] = {
+                key: dict(**rel_report._weighted_metrics(group),
+                          scenario_count=len({i["scenario_group_id"] for i in group}),
+                          family_count=len({i["family"] for i in group}))
+                for key, group in groups.items()
+            }
+    decisions = {item["pair_id"]: tuple((v > 0) - (v < 0) for v in (item["margin1"], item["margin2"]))
+                 for item in items}
+    summary["control_checks"] = controls.diagnostics(rows, decisions)
+    return summary, items

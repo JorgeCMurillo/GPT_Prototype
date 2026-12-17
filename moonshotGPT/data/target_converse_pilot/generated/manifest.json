@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "physical_relations_pilot/size/generated/pairs.jsonl": "61eae2090131ddb59e662cb0cbff39ace4de5d58ffff211f3d2bf41e22b15e2f",
+    "spatial_everyday_scenes/generated/probes.jsonl": "114e44a3fbf7def8802f273ff220e2bd2e20db55db7c3ce316dd94159677e44a",
+    "temporal_relations_pilot/generated/pairs.jsonl": "115080d95f7af202ccc92b79a61c6fb663a7a569ae930777ac724edd491950e1",
+    "quantitative_properties/comparison_chains/generated_expanded/pairs.jsonl": "d70ce58d1dba59f752ebd40f354816461d362da699d2c85ef34a713a8a6f3343"
+  },
+  "pairs_sha256": "59ae73c029e28d092a888bfe881f0bc1f3b26a03c45f0d69f7909477983d3ac4",
+  "pairs": 30,
+  "links": 15,
+  "controls": {
+    "size": 4,
+    "spatial": 4,
+    "temporal": 4,
+    "quantitative": 3
+  }
+}

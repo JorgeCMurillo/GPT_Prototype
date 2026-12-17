@@ -1,0 +1,207 @@
+{
+  "version": "physical_interactions_v0_3",
+  "domain": "physical-interactions",
+  "category": "friction",
+  "pairs": 147,
+  "core_pairs": 72,
+  "control_pairs": 75,
+  "skills_count": 5,
+  "subscenarios": 17,
+  "scenarios": 72,
+  "families": {
+    "friction": 147
+  },
+  "skills": {
+    "kinetic_friction_and_stopping": {
+      "family": "friction",
+      "description": "Tests whether the model understands sliding drag once an object is already moving\u2014rough or dry surfaces slow a sliding object down and stop it quickly, whereas smooth or lubricated surfaces let it coast farther and take longer to stop.",
+      "subscenarios": 3,
+      "scenes": 15,
+      "pairs": 28,
+      "core_pairs": 15,
+      "control_pairs": 13,
+      "weight_share": 0.2
+    },
+    "static_friction_and_grip": {
+      "family": "friction",
+      "description": "Tests whether the model understands holding grip at rest (static friction)\u2014rough, dry, or high-grip surfaces keep a resting object stuck in place until pushed harder or tilted steeper, whereas smooth, wet, oiled, or soapy surfaces let it budge or slip easily.",
+      "subscenarios": 4,
+      "scenes": 18,
+      "pairs": 34,
+      "core_pairs": 18,
+      "control_pairs": 16,
+      "weight_share": 0.2
+    },
+    "load_and_rolling_vs_sliding": {
+      "family": "friction",
+      "description": "Tests what changes friction even when the surface materials stay the same\u2014pressing surfaces together harder increases friction grip and drag (normal force), while rolling on wheels or rollers creates far less resistance than dragging flat or skidding with locked wheels.",
+      "subscenarios": 3,
+      "scenes": 13,
+      "pairs": 26,
+      "core_pairs": 13,
+      "control_pairs": 13,
+      "weight_share": 0.2
+    },
+    "friction_direction_and_opposition": {
+      "family": "friction",
+      "description": "Tests whether the model understands the direction of friction\u2014surface resistance and pull always oppose relative sliding or attempted slip, stopping a braking vehicle and letting gripping shoes or tires push a runner or vehicle forward.",
+      "subscenarios": 4,
+      "scenes": 13,
+      "pairs": 29,
+      "core_pairs": 13,
+      "control_pairs": 16,
+      "weight_share": 0.2
+    },
+    "friction_dissociation": {
+      "family": "friction",
+      "description": "Tests whether the model applies genuine mechanical friction principles instead of surface shortcuts (with zero unstated material-property lookups)\u2014knowing that ramp slipping depends on surface grip rather than block weight, that dry rigid sliding resistance depends on load rather than wide vs. narrow contact area, and that high friction speeds up propulsion even while slowing sliding.",
+      "subscenarios": 3,
+      "scenes": 13,
+      "pairs": 30,
+      "core_pairs": 13,
+      "control_pairs": 17,
+      "weight_share": 0.19999999999999998
+    }
+  },
+  "hierarchy_levels": [
+    "category",
+    "family",
+    "skill_id",
+    "subscenario_id",
+    "scenario_group_id",
+    "contrast_design_id",
+    "pair_id"
+  ],
+  "weighting": "Equal families -> skills within family -> sub-scenarios within skill -> scenes within sub-scenario -> contrast designs within scene -> paired variants within design",
+  "contrast_designs": {
+    "surface_swap__concept_swap": 39,
+    "role_swap__variable_swap": 43,
+    "outcome_swap__antonym": 16,
+    "angle_swap__concept_swap": 2,
+    "force_swap__concept_swap": 5,
+    "load_swap__concept_swap": 1,
+    "contact_swap__concept_swap": 8,
+    "direction_swap__concept_swap": 7,
+    "action_swap__concept_swap": 12,
+    "speed_swap__concept_swap": 4,
+    "surface_mass_swap__concept_swap": 5,
+    "load_area_swap__concept_swap": 5
+  },
+  "context_diffs": {
+    "other": 88,
+    "variable swap": 43,
+    "antonym": 16
+  },
+  "target_diffs": {
+    "concept swap": 104,
+    "variable swap": 43
+  },
+  "inference_directions": {
+    "forward": 123,
+    "reverse_diagnostic": 24
+  },
+  "control_counts": {
+    "mention_order": 10,
+    "synonym_predicate": 10,
+    "target_synonym": 10,
+    "target_form": 10,
+    "tense": 10,
+    "context_voice": 5,
+    "target_polarity": 10,
+    "clause_order": 4,
+    "comparison_wording": 1,
+    "surface_order": 1,
+    "grid_combination": 2,
+    "comparison_subject": 1,
+    "travel_direction": 1
+  },
+  "diagnostic_counts": {
+    "reasoning_type": {
+      "physical_interaction": 117,
+      "property_dissociation": 30
+    },
+    "inference_status": {
+      "everyday_default": 110,
+      "entailed": 37
+    },
+    "review_grade": {
+      "B": 110,
+      "A": 37
+    },
+    "review_status": {
+      "pending_human_review": 147
+    },
+    "cue_design": {
+      "none": 117,
+      "crossed_dimensions": 30
+    },
+    "context_voice": {
+      "passive": 5
+    },
+    "target_form": {
+      "negated": 10
+    },
+    "synonym_predicate": {
+      "synonym": 10
+    },
+    "target_synonym": {
+      "synonym": 10
+    },
+    "target_polarity": {
+      "converse": 10
+    },
+    "mention_order": {
+      "secondary_first": 9,
+      "primary_first": 1
+    },
+    "clause_order": {
+      "secondary_first": 4
+    },
+    "cue_alignment": {
+      "aligned": 6,
+      "conflicting": 12
+    },
+    "tense": {
+      "past": 10
+    },
+    "lubricant": {
+      "liquid": 9,
+      "semi_solid": 1,
+      "solid": 3
+    },
+    "grid": {
+      "threshold_surface_by_comparison": 4,
+      "belt_direction_by_subject": 4,
+      "FR14": 4,
+      "FR15": 4,
+      "FR16": 4
+    },
+    "row_factor": {
+      "wood": 2,
+      "tile": 2,
+      "forward": 2,
+      "backward": 2,
+      "aligned": 6,
+      "conflicting": 6
+    },
+    "column_factor": {
+      "better": 2,
+      "worse": 2,
+      "box": 2,
+      "belt": 2,
+      "correct_first": 6,
+      "correct_second": 6
+    }
+  },
+  "distinct_context_texts": 234,
+  "max_context_words": 20,
+  "max_target_words": 11,
+  "status": "v0_3_compiled",
+  "review_labels_sha256": "6ada7294004ede4eac05e3e7eeb2d55a84209917d73319c883ff1c18106c15c0",
+  "source": "New custom cases; official EWoK physical-interactions items were not consulted.",
+  "source_drafts_sha256": {
+    "friction": "c591999cb2c62aa55c9be68e7f937301628ad72a17299b5d146ff64e6d0160be"
+  },
+  "pairs_sha256": "576c92a7e041c99d18a7f59e0e41e7adf479ff5c1d93dff1eff1d7e93ceb255d",
+  "generator_sha256": "f032f6e7b0d7287261b18ebcc7b425c51c3a38cb91f2f635c8dfa18328b03bc5"
+}

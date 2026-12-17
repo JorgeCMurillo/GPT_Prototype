@@ -1,0 +1,40 @@
+{
+  "version": "0.1-basic",
+  "status": "basic_designs_awaiting_wording_review",
+  "paired_rows": 19,
+  "unique_contexts": 9,
+  "pair_context_records": 38,
+  "designs_by_block": {
+    "determined_comparison": 15,
+    "determinacy": 4
+  },
+  "designs_by_contrast": {
+    "greater_less": 3,
+    "equal_greater": 3,
+    "equal_less": 3,
+    "equal_unequal": 6,
+    "determined_undetermined": 4
+  },
+  "determined_patterns": 7,
+  "undetermined_patterns": 2,
+  "premise_count": 2,
+  "entities": {
+    "A": "Alex",
+    "B": "Sam",
+    "C": "Lee"
+  },
+  "context_word_limit": 20,
+  "max_context_words": 16,
+  "max_target_words": 11,
+  "validation": "passed: all 27 rank assignments cover every ordering/tie of three counts; paired target entailment; exact 19-design coverage; 20-word limit",
+  "surface_expansion_implemented": false,
+  "aggregate_scoring_implemented": false,
+  "evaluated": false,
+  "source_sha256": "8e1dc50d62b49bde2b995678d3851c8e8ecf4ada77d3487f4a8f23ee87209912",
+  "file_sha256": {
+    "pairs.jsonl": "d865031f9ac136cec0f9656d497ea37c5cbc3ab9b175817b0ea4ede3dcb36db0",
+    "contexts.jsonl": "6537171ab55733f452112319db897c3eb23869ecfb2620184478a312226d6bf1",
+    "pairs.csv": "a56acea7eae728864848a40a88a096e1f2549581d54b242e38063be5375eed90",
+    "review.md": "8d2638895f879ce787364793b786ce2919e0c569ca4a024bcba586c4da9d0685"
+  }
+}

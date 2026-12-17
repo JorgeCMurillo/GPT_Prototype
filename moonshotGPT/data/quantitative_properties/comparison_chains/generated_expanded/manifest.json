@@ -1,0 +1,76 @@
+{
+  "version": "0.1-expanded",
+  "status": "expanded_awaiting_wording_review",
+  "basic_designs": 19,
+  "paired_rows": 114,
+  "individual_probes": 228,
+  "unique_contexts": 54,
+  "variants_per_design": 6,
+  "name_rotations": {
+    "rotation0": {
+      "A": "Alex",
+      "B": "Sam",
+      "C": "Lee"
+    },
+    "rotation1": {
+      "A": "Sam",
+      "B": "Lee",
+      "C": "Alex"
+    },
+    "rotation2": {
+      "A": "Lee",
+      "B": "Alex",
+      "C": "Sam"
+    }
+  },
+  "premise_orders": {
+    "AB_BC": [
+      0,
+      1
+    ],
+    "BC_AB": [
+      1,
+      0
+    ]
+  },
+  "pairs_by_block": {
+    "determined_comparison": 90,
+    "determinacy": 24
+  },
+  "pairs_by_contrast": {
+    "greater_less": 18,
+    "equal_greater": 18,
+    "equal_less": 18,
+    "equal_unequal": 36,
+    "determined_undetermined": 24
+  },
+  "context_word_limit": 20,
+  "max_context_words": 16,
+  "max_target_words": 11,
+  "conclusion_wording": "basic templates preserved; only entity names substituted",
+  "default_scoring_method": "ewok_context_sensitivity",
+  "aggregate_scoring_implemented": true,
+  "comparison_score": "equal contrast groups; equal routes and unequal directions; average all six variants per basic design",
+  "determinacy_score": "separate headline; equal four basic designs; average all six variants per design",
+  "report_subcategories": {
+    "comparison_chains": "comparison_pairs.jsonl",
+    "comparison_chain_determinacy": "determinacy_pairs.jsonl"
+  },
+  "controls_implemented": false,
+  "evaluated": false,
+  "source_sha256": {
+    "generate.py": "fd64100c25f823c3e9ca1f4b93c2fb0e60c95d4bd01345a14294d877798678ab",
+    "generate_basic.py": "8e1dc50d62b49bde2b995678d3851c8e8ecf4ada77d3487f4a8f23ee87209912"
+  },
+  "file_sha256": {
+    "pairs.jsonl": "d70ce58d1dba59f752ebd40f354816461d362da699d2c85ef34a713a8a6f3343",
+    "contexts.jsonl": "853556e60ec7c1fc0de1b8c684b957df46ce6ab121842e75b2376b0db6ee5568",
+    "comparison_pairs.jsonl": "bc569457e9d8bc355c96f23217f15b9174b09cfe3d791504cfba2334fc9635e4",
+    "determinacy_pairs.jsonl": "5553d84d79ec20ea4174fe1066aa428529c33cff89c7b1a8afdd7736f0eac614",
+    "pairs.csv": "25cefbfcbd247afdeb6e459c2f456fd609bcfb7331d8118324dcd41c4705630d",
+    "probes.jsonl": "8d89cc577beae4e1cad1d7dcbdda20cff5b0c747a5a2584534510fe747a95709",
+    "review.md": "2e11722c13c040c3e6db004a7ee99b7a01b2b7339261b388418db47614d5d47c"
+  },
+  "validation": "passed: exact 19\u00d73\u00d72 design; fixed minimal conclusions; logical possibility sets; C1/T1 and C2/T2 alignment; 20-word limit",
+  "uncertainty_note": "Six presentations of each of 19 basic designs; no independent-sample confidence interval is defined."
+}

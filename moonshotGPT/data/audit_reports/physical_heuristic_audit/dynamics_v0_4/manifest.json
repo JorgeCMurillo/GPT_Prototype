@@ -1,0 +1,31 @@
+{
+  "version": "physical_dynamics_v0_4",
+  "sha256": "ecc6cf198cd471bed6f5ce817a3fa967005d46451fc2841857705133d1d8c5d6",
+  "pairs": 1096,
+  "seed": 42,
+  "spacy": "3.8.7",
+  "sklearn": "1.6.1",
+  "features": [
+    "first_mention",
+    "last_mention",
+    "entity_order",
+    "unigram_overlap",
+    "bigram_overlap",
+    "negation_match",
+    "comparative_match",
+    "nearest_verb",
+    "subject_overlap",
+    "final_clause",
+    "adjective_outcome",
+    "shorter_text"
+  ],
+  "groups": {
+    "gravity_and_slopes": 77,
+    "buoyancy_and_density": 78,
+    "fluid_drag_and_lift": 122,
+    "elasticity_and_restoring_motion": 120,
+    "rotation_rolling_and_pivots": 124,
+    "kinematics_and_inertial_frames": 120
+  },
+  "en_core_web_sm": "3.8.0"
+}

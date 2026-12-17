@@ -1,0 +1,101 @@
+{
+  "version": "0.1",
+  "subcategory": "additive_number_variants",
+  "paired_rows": 720,
+  "context_records": 1440,
+  "unique_contexts": 108,
+  "matched_core_pairs": 120,
+  "additional_pairs": 600,
+  "variant_matches": 600,
+  "event_amounts": [
+    2,
+    3
+  ],
+  "quantity_offsets": [
+    0,
+    8,
+    11
+  ],
+  "offset_selection": {
+    "selected_offset": 11,
+    "method": "Python secrets.choice; one uniform draw, then frozen for regeneration",
+    "requested_range_inclusive": [
+      3,
+      19
+    ],
+    "excluded_existing_offsets": [
+      8
+    ],
+    "candidates": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "pairs_by_variant": {
+    "amount2__offset0": 120,
+    "amount2__offset8": 120,
+    "amount2__offset11": 120,
+    "amount3__offset0": 120,
+    "amount3__offset8": 120,
+    "amount3__offset11": 120
+  },
+  "final_count_controls": {
+    "paired_rows": 720,
+    "context_records": 1440,
+    "unique_contexts": 18,
+    "evidence_condition": "final_count_control",
+    "matched_to": "source_pair_id and source_context1_id/source_context2_id",
+    "included_in_core_score": false,
+    "files": [
+      "final_count_pairs.jsonl",
+      "final_count_pairs.csv",
+      "final_count_contexts.jsonl",
+      "final_count_probes.jsonl",
+      "final_count_review.md"
+    ]
+  },
+  "aggregate_score_defined": true,
+  "default_scoring_method": "ewok_context_sensitivity",
+  "aggregate_reporter": "../../report.py",
+  "aggregation": "equal amounts and offsets; equal contrasts, unequal directions, operation families, perspectives and wordings",
+  "max_context_words": 18,
+  "context_word_limit": 20,
+  "status": "generated_awaiting_human_review",
+  "evaluated": false,
+  "source_sha256": {
+    "generate.py": "5560092dadbbdef1b83c4419e523161e95c88c3d349c29f27b211694c526b471",
+    "offset_selection.json": "efc3e68e64cac20c2273441e8156ce9a083c32be0435dc8c9e3f691aabd2d5c0",
+    "../generate.py": "635d36891520c6454e2e218ebcf2ac6d7e19f4a7f3cacab71907b882f38ca845",
+    "../final_count_controls.py": "b916d1d7c435c970296ff2bc75d7feef7db85b949149024df22844b4bfd53b54"
+  },
+  "file_sha256": {
+    "pairs.jsonl": "8174970907d6e03fbf4144cac8a572e342b9072cc11b5dc164b91a78ac94271c",
+    "pairs.csv": "c148cb88bd91f082b39096addd1fa1541f46db01ad2c21d5c74e68ced9654fb0",
+    "contexts.jsonl": "3e15877d5482184b9f95808bd044d6c953b154acb1780dbf395c22249280db01",
+    "probes.jsonl": "c7537b6c76bb634c05cdd2515cb091fc0f6625e97994ae77dc175c3912900f6f",
+    "variant_matches.jsonl": "a40a13cc37d5adf8a870ef612240f26b9e03d858bbd0763383721dd8fe011b2d",
+    "overview.md": "02b0615e5dfd7c07765c19566c530e1aff1db918c2563eabf518829322e5852f",
+    "review.md": "f245bc260c4ed57a3f2ab91db065a762e196ec0543f49e6201e29744f641602a",
+    "final_count_pairs.jsonl": "2f1f992f27d091a64c214aa62385082936ebf3152a29e7cc28735a867a63dd86",
+    "final_count_pairs.csv": "a5f6038897e253372e7120bc0891c3fd719596102933abb8bd41e11b354e15a1",
+    "final_count_contexts.jsonl": "0841d8a1765d0d968973287657231159c813290cc4e470269b4f4d66065341a2",
+    "final_count_probes.jsonl": "07c3de6c5abc75403e06aa47a2073bb5738f86ecb08a371391cdbe05a55273dc",
+    "final_count_review.md": "4973f2da39497fc2e5b7e6d107d11967668a7389252536f0a11fae41d68f29ac"
+  },
+  "validation": "passed: full 2\u00d73 design; matched endpoints and target choices; exact event arithmetic; feasible inventories; ordering transitions; 20-word limit",
+  "uncertainty_note": "Matched variants reuse authored structures and are not independent samples; no confidence interval is defined."
+}

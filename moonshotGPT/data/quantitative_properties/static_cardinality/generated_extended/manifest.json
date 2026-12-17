@@ -1,0 +1,51 @@
+{
+  "version": "2.0",
+  "status": "generated_awaiting_human_review",
+  "evaluated": false,
+  "subcategory": "static_cardinality_comparison",
+  "paired_rows": 992,
+  "context_records": 1984,
+  "unique_contexts": 172,
+  "pairs_by_contrast": {
+    "greater_less": 200,
+    "equal_greater": 200,
+    "equal_unequal": 392,
+    "equal_less": 200
+  },
+  "negation_pairs": 32,
+  "negation_pairs_by_contrast": {
+    "greater_less": 8,
+    "equal_greater": 8,
+    "equal_unequal": 8,
+    "equal_less": 8
+  },
+  "negation_selection": "coins/digits/offset0/context A_B; shells/words/offset0/context B_A; jars; cartons/context A_B; both target perspectives",
+  "context_word_limit": 20,
+  "max_context_words": 20,
+  "equality_numeric_rule": "hold canonical B fixed and match A to B; equal_unequal covers both greater and less directions",
+  "contrast_weights": {
+    "greater_less": 0.25,
+    "equal_greater": 0.25,
+    "equal_unequal": 0.25,
+    "equal_less": 0.25
+  },
+  "branch_weights": {
+    "explicit_cardinality": 0.5,
+    "structural_cardinality": 0.5
+  },
+  "aggregation": "equal contrasts; equal directions within contrast; equal branches, subtypes, cases, evidence variants; average available target templates within variant",
+  "source_sha256": {
+    "generate.py": "a5d883f1b9f39ccdbfed8823edf094076ba9726f1af9260e7e3c30818569cb2a",
+    "generate_extended.py": "c3abeecffc4009074c29afca6bb34842dee8f540a625a6c13ce0c330bee31f63"
+  },
+  "file_sha256": {
+    "pairs.jsonl": "b0689ec7dcb6cc4f0908efc9e4ec6306007cb9a8364178a4cf5d6bc25a200e56",
+    "pairs.csv": "1ccb272e3ab234f2aadebc2fe0a941d77b23c4df6d008775551f2ed25a8d7e4c",
+    "probes.jsonl": "2789b57b6fd149c8ba9d142168cb4f638d3d699dbc5805ee4a7a09e50131c00d",
+    "contexts.jsonl": "0821ace9520e6cc669f48cb1f05c07d789c4db779a0de49fb4384fcdb86cd200",
+    "overview.md": "c6989cdbb6fc4459842285fa6df5c926cb7baaf8795e77a83ceae740a1a3f6f6",
+    "review.md": "320eb55491510f731a9e054c62154ec9db29259a6a69937e9cae2c216921fd3d"
+  },
+  "validation": "passed: design, gold, negation truth conditions, target perspective, context reuse, 20-word limit",
+  "uncertainty_note": "Variants and reused contexts are not independent situations; no confidence interval is defined."
+}

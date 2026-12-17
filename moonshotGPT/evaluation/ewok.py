@@ -86,6 +86,21 @@ def per_token_log_likelihood(model, tokenizer, input_texts, device=None):
     return token_logprobs, inputs.attention_mask
 
 
+def per_token_unconditional_log_likelihood(model, tokenizer, texts, device=None, batch_size=8):
+    """Score text from the evaluator BOS token with no EWoK context."""
+    all_results = []
+
+    for i in range(0, len(texts), batch_size):
+        batch_texts = texts[i : i + batch_size]
+        batch_log_probs, batch_attn_masks = per_token_log_likelihood(model, tokenizer, batch_texts, device)
+
+        for j in range(len(batch_texts)):
+            valid_length = batch_attn_masks[j].sum().item()
+            all_results.append(batch_log_probs[j, :valid_length])
+
+    return all_results
+
+
 def per_token_conditional_log_likelihood(model, tokenizer, contexts, targets, device=None, batch_size=8):
     device = _resolve_device(model, device)
     all_results = []

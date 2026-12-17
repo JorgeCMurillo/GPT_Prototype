@@ -1,0 +1,7 @@
+{
+  "version": "fit_order_v1",
+  "pairs": 40,
+  "scenarios": 10,
+  "pairs_sha256": "a3f41f2ecac53516bd636864c46733af2b474aa75a29e8ee857ea9cbd57cf19c",
+  "generator_sha256": "61bd24843b6b392f46529001d97f26dd6b4fdee8b779a867e39f4ab10c8904b6"
+}

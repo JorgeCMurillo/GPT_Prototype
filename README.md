@@ -14,6 +14,9 @@ Most active code lives under [`moonshotGPT/`](moonshotGPT/).
 
 ## Start Here
 
+- [Custom benchmarks and shortcut audits](moonshotGPT/data/README.md)
+  for the paired examples, generators, tests and reproducible audits.
+
 - [`moonshotGPT/README.md`](moonshotGPT/README.md)
   for the current end-to-end workflow and repo map.
 - [`moonshotGPT/research/bos_aligned_proto/README.md`](moonshotGPT/research/bos_aligned_proto/README.md)

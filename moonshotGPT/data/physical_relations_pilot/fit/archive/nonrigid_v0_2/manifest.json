@@ -1,0 +1,33 @@
+{
+  "archive_id": "nonrigid_v0_2",
+  "source_version": "0.2-fit-pilot",
+  "status": "archived_excluded_from_active_scoring",
+  "pairs": 15,
+  "scenario_reasons": {
+    "strap_bundle": "Wrapping requires a flexible strap and changes its shape.",
+    "mud_boots": "Mud flow and boot sealing require material assumptions beyond rigid-body geometry.",
+    "hamper_lid": "Clothes can compress or rearrange under the lid.",
+    "stream_stone": "Water level and wetness introduce fluid and surface assumptions beyond rigid-body geometry."
+  },
+  "pair_ids": [
+    "F15a",
+    "F15b",
+    "F15c",
+    "F15d",
+    "F18a",
+    "F18b",
+    "F18c",
+    "F18d",
+    "F19a",
+    "F19b",
+    "F19c",
+    "F19d",
+    "F20a",
+    "F20b",
+    "F20c"
+  ],
+  "original_generator_sha256": "4f109a93ffc0baa1d684e170079bb3ee2e2f87c628693905955510a28bdbd3ec",
+  "original_pairs_sha256": "589584db3d8f4d47709c14ac858636c91c6b6c49c79569a91737d97467c8295e",
+  "pairs_sha256": "9d7fdcb13249118068b74920326d17414e0ae39a97ae011eec6767b865f512a6",
+  "cases_sha256": "8d232ad13e8eff9393e1c109b72225b91d9bf084aa05f09fd3ffe18c1799ec09"
+}

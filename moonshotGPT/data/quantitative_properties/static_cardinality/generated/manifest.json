@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "subcategory": "static_cardinality_comparison",
+  "status": "generated_awaiting_human_review",
+  "evaluated": false,
+  "paired_rows": 192,
+  "base_pairs": 96,
+  "context_records": 384,
+  "unique_contexts": 96,
+  "authored_cases": 11,
+  "paired_rows_by_branch": {
+    "explicit_cardinality": 144,
+    "structural_cardinality": 48
+  },
+  "paired_rows_by_subtype": {
+    "small_cardinality_gap": 48,
+    "large_cardinality_gap": 48,
+    "empty_set_boundary": 48,
+    "injective_matching": 16,
+    "equal_capacity_occupancy": 32
+  },
+  "paired_rows_by_template": {
+    "more_fewer": 96,
+    "greater_smaller_number": 96
+  },
+  "max_context_words": 20,
+  "context_word_limit": 20,
+  "word_count_rule": "whitespace-delimited",
+  "quantity_offsets": [
+    0,
+    3,
+    7
+  ],
+  "empty_set_variants": [
+    [
+      4,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      11,
+      0
+    ]
+  ],
+  "target_templates": [
+    "more_fewer",
+    "greater_smaller_number"
+  ],
+  "branch_weights": {
+    "explicit_cardinality": 0.5,
+    "structural_cardinality": 0.5
+  },
+  "structural_subtype_weights": {
+    "injective_matching": 0.5,
+    "equal_capacity_occupancy": 0.5
+  },
+  "aggregation": "equal templates within variant; equal variants within case; equal cases within subtype; equal subtypes within branch; equal branches",
+  "gold_convention": "Context1 supports Target1; Context2 supports Target2; gold relations are canonical A versus B",
+  "validation": "passed: full factorial design, unique IDs, 20-word limit, structured gold, target reversal, context reuse",
+  "uncertainty_note": "Authored cases and variants are not independent random samples; no confidence interval is defined.",
+  "source_sha256": "a5d883f1b9f39ccdbfed8823edf094076ba9726f1af9260e7e3c30818569cb2a",
+  "file_sha256": {
+    "pairs.jsonl": "5f840af9533b5b7262859909ee986838d3d9f18e332f7ad88c38ddd6725eea0c",
+    "pairs.csv": "a3a4625faadb4d3f782437da78355652f95f9985404b016a645f41e09da5017a",
+    "probes.jsonl": "8686c6ef1ea9ea95b28e62e1a587a61d31f250eeb1f8c1c6c6b6769976653eab",
+    "contexts.jsonl": "47244baabaad1a539ddc492a6c2f96eaa630607a01b69b45e8afb5656ecccfde",
+    "overview.md": "9e1df1f6ff9a7dfe0d3c13e71be2e4603df91fa6a6f78bf9565a94f76dba3426",
+    "review.md": "58733f28ad1706fac2ba34dbb415cbc4e8c7250e1d665137dc6d082aa2c5c3b4"
+  }
+}

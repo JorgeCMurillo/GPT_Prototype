@@ -1,0 +1,46 @@
+{
+  "inputs": {
+    "applied_forces": {
+      "path": "physical_interactions_pilot/applied_forces/applied_forces_v0_1_draft.md",
+      "sha256": "0f488ba10e4d998d88089b8dccb30bbedc40a07947988e3f1c0b68b00eb923db",
+      "pairs": 91,
+      "status": "draft"
+    },
+    "attraction_and_repulsion": {
+      "path": "physical_interactions_pilot/attraction_and_repulsion/attraction_and_repulsion_v0_1_draft.md",
+      "sha256": "f250dad468e9091047a333d2da394ee0c25b2f94ae95ae38bc2ac16a29e4f746",
+      "pairs": 133,
+      "status": "draft"
+    },
+    "collisions_and_reciprocity": {
+      "path": "physical_interactions_pilot/collisions_and_reciprocity/collisions_and_reciprocity_v0_1_draft.md",
+      "sha256": "951235f9d23213b9b693b0bafb9fee7fdff8207492323d4c65fcdea4dee2c911",
+      "pairs": 197,
+      "status": "draft"
+    },
+    "friction": {
+      "path": "physical_interactions_pilot/friction/friction_v0_1_draft.md",
+      "sha256": "c591999cb2c62aa55c9be68e7f937301628ad72a17299b5d146ff64e6d0160be",
+      "pairs": 147,
+      "status": "draft"
+    },
+    "thermal_interactions": {
+      "path": "physical_interactions_pilot/thermal_interactions/thermal_interactions_v0_1_draft.md",
+      "sha256": "f994fd6d7a2c293cdfeb42c57775bf4a4b0c4dd04b68d58c7339d272271b3834",
+      "pairs": 151,
+      "status": "draft"
+    }
+  },
+  "skill": null,
+  "model": "en_core_web_sm",
+  "model_version": "3.8.0",
+  "sample": 25,
+  "repeats": 500,
+  "seed": 42,
+  "code": {
+    "linguistic.py": "e15282b42c62dfa0e3a3be233b0b08f0a86398c530b3173a0f046f816380b1de",
+    "sources.py": "b11eb4169e1c3f26657e53a32bc2037eabeb1084644914f4a5292e9529c44a6a",
+    "lexical_diversity.py": "4f3a2f54a445f23a65882a1219c0ba19ff78d8d7ced729434120ee7c02e9d4de",
+    "syntactic_diversity.py": "db92b661bdb55e981bcd27d9fba651824ca7b9c69727d41516f783f6632f18fb"
+  }
+}

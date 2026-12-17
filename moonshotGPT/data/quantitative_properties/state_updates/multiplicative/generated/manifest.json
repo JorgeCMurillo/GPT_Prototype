@@ -1,0 +1,75 @@
+{
+  "version": "0.1",
+  "status": "draft_awaiting_human_review",
+  "evaluated": false,
+  "subcategory": "multiplicative_state_updates",
+  "unique_contexts": 24,
+  "paired_rows": 80,
+  "context_records": 160,
+  "operation_types": 8,
+  "scale_changes": [
+    "double",
+    "triple",
+    "halve",
+    "reduce_to_third"
+  ],
+  "contexts_by_operation": {
+    "double": 6,
+    "triple": 6,
+    "halve": 6,
+    "reduce_to_third": 6
+  },
+  "pairs_by_contrast": {
+    "greater_less": 16,
+    "equal_greater": 16,
+    "equal_unequal": 32,
+    "equal_less": 16
+  },
+  "target_templates": [
+    "plain"
+  ],
+  "target_entity_orders": [
+    "A_B",
+    "B_A"
+  ],
+  "context_word_limit": 20,
+  "max_context_words": 19,
+  "exact_integer_division": true,
+  "aggregate_score_defined": true,
+  "default_scoring_method": "ewok_context_sensitivity",
+  "aggregate_reporter": "../../report.py",
+  "final_count_controls": {
+    "paired_rows": 80,
+    "context_records": 160,
+    "unique_contexts": 13,
+    "evidence_condition": "final_count_control",
+    "matched_to": "source_pair_id and source_context1_id/source_context2_id",
+    "included_in_core_score": false,
+    "files": [
+      "final_count_pairs.jsonl",
+      "final_count_pairs.csv",
+      "final_count_contexts.jsonl",
+      "final_count_probes.jsonl",
+      "final_count_review.md"
+    ]
+  },
+  "source_sha256": {
+    "multiplicative/generate.py": "9b9e63c5727860cba4286ac0511f25c26e916323da9d42e172923c8a3a8dc6b1",
+    "generate.py": "635d36891520c6454e2e218ebcf2ac6d7e19f4a7f3cacab71907b882f38ca845",
+    "final_count_controls.py": "b916d1d7c435c970296ff2bc75d7feef7db85b949149024df22844b4bfd53b54"
+  },
+  "file_sha256": {
+    "contexts.jsonl": "e1fbefeb560aedce708f51ee407873bc3b9766ad0c2e7fa551147c483093fa95",
+    "pairs.jsonl": "a757a59ee19f390b011342bfa92e3989cc1e356678f3f5160c0a0915aad253dc",
+    "pairs.csv": "a6c66f4fc3c828d474186a4d897b6bdd2c529426820e6951d71551bcd475c63c",
+    "probes.jsonl": "12c97e9170c1234011bfa258aca3cff3596173be27ddbcbede102f878ce396f5",
+    "overview.md": "6c5d764c489a9383ec617b6e8246b3a2ad887fa814a21fdb818949ae189148da",
+    "review.md": "46d4e7ab4ba6c66264122de0c6238dfe315ad4ab60a5f3720300657d1ef0f3df",
+    "final_count_pairs.jsonl": "cb3cff46de4f2cc71dc20a03584b988552f50cc5739c01c6e694f590139175cf",
+    "final_count_pairs.csv": "370eceedd5e713084b64c77bc79c58504aad5d4e56fa6dc40c68842c3efd8680",
+    "final_count_contexts.jsonl": "fc75259f7f6dcb7ee2b47864638f05591c0c27cb4b9f175cb35110b01e2b71f9",
+    "final_count_probes.jsonl": "f1ad40e0931acee545561aeb5b9d112d7cb34d1a6bc418281dc434a5101e4476",
+    "final_count_review.md": "2d2b65317000f2c3d5d14b3f08e45feb3c5e932d2b4d1d86a012bdf649b3115c"
+  },
+  "validation": "passed: exact rational scaling, unchanged nonactor, fixed initial ordering, all three final relations, perspective, 20-word limit, matched final-count controls"
+}
