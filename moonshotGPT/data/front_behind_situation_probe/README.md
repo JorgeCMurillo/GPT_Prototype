@@ -5,7 +5,7 @@ location lists, long tiers, definition prefixes, or answer bridges.
 [Browse examples](generated/examples.md).
 
 The compact v2.0 set has now been evaluated on Qwen3 359M step 19,500:
-[report](../spatial_probe_results/front_behind_situation_probe/qwen3_359m_step19500_v2_0/report.md).
+[report](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/spatial_probe_results/front_behind_situation_probe/qwen3_359m_step19500_v2_0/report.md).
 Balanced event accuracy is 50.00% using mean-token likelihood, with 0.00%
 both-context correctness. Direct controls and observer turns are separate.
 Use `scripts/evaluate_spatial_pairs.py --dataset front_behind --model CHECKPOINT

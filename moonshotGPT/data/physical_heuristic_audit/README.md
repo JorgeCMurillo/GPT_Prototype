@@ -1,10 +1,10 @@
 # Physical benchmark design checks
 
-[Linguistic diversity](../audit_reports/physical_heuristic_audit/all5_v0_3_wording/linguistic/report.md) · [Shortcut results](../audit_reports/physical_heuristic_audit/all5_v0_3_wording/report.md) · [Earlier Physical Relations methods](../physical_relations_pilot/benchmark_audit/README.md) · [Earlier cross-domain tests](../custom_benchmark_audit/README.md)
+[Linguistic diversity](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_heuristic_audit/all5_v0_3_wording/linguistic/report.md) · [Shortcut results](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_heuristic_audit/all5_v0_3_wording/report.md) · [Earlier Physical Relations methods](../physical_relations_pilot/benchmark_audit/README.md) · [Earlier cross-domain tests](../custom_benchmark_audit/README.md)
 
 ## Physical Dynamics
 
-Run `python -m data.physical_heuristic_audit.dynamics --output-dir runs/audits/dynamics` from `moonshotGPT/` to score v0.3 and v0.4 together. The [comparison](../audit_reports/physical_heuristic_audit/dynamics_v0_4/report.md) covers both FD17 and FD20. The script checks the release hashes and reproduces the original grid assertions.
+Run `python -m data.physical_heuristic_audit.dynamics --output-dir runs/audits/dynamics` from `moonshotGPT/` to score v0.3 and v0.4 together. The [comparison](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_heuristic_audit/dynamics_v0_4/report.md) covers both FD17 and FD20. The script checks the release hashes and reproduces the original grid assertions.
 
 ## Physical Interactions and Physical Relations
 
@@ -24,8 +24,8 @@ The [learned cue baseline](learned_cues.py) uses the same held-out folds as the 
 
 Each fold keeps associations with at least two net training-group votes in either direction. For each context and outcome, the baseline adds the signed votes for all present associations. Four compatibility scores support both scoring axes. The model sees neither option position nor gold labels for held-out predictions. It runs separately from the original logistic and tree models. The audit gives half credit to ties for comparability. Check coverage before interpreting that score. A correct association could express genuine everyday knowledge.
 
-- [Review queue](../audit_reports/physical_heuristic_audit/all5_v0_3_wording/review_queue.csv) lists parent successes followed by a control error or an undecided control. The same link can appear for multiple models and axes.
-- [Control checks](../audit_reports/physical_heuristic_audit/all5_v0_3_wording/control_checks.json) includes per-cell decisions for each four-way comparison and totals for every control type. Each of the eight decisions must be correct for the strict test.
+- [Review queue](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_heuristic_audit/all5_v0_3_wording/review_queue.csv) lists parent successes followed by a control error or an undecided control. The same link can appear for multiple models and axes.
+- [Control checks](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_heuristic_audit/all5_v0_3_wording/control_checks.json) includes per-cell decisions for each four-way comparison and totals for every control type. Each of the eight decisions must be correct for the strict test.
 - `models.json` contains the signed training counts under each family’s `learned_cues` field. The fold column of each family CSV selects the matching table. The `heuristics.csv` skill and sub-scenario slices include scores and coverage for this baseline.
 - Inspect the flagged texts together and check the initial conditions, the time of the outcome and whether the alternative can also hold. Use these results to select examples for review. The examples used to design a control provide exploratory evidence, even with held-out folds.
 

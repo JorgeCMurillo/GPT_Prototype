@@ -18,9 +18,9 @@ to run a single category. Defaults are all categories, `--seed 42`,
 `--sample 25`, `--repeats 500` and `--bootstraps 2000`. The local babylm
 environment provides NumPy, scikit-learn, threadpoolctl, spaCy and the
 `en_core_web_sm` English pipeline. No download or GPU is required.
-The [first run](../../audit_reports/physical_relations/benchmark_audit_v1/report.md)
+The [first run](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_relations/benchmark_audit_v1/report.md)
 records exact package versions, input hashes, code hashes and sampling settings
-in its [manifest](../../audit_reports/physical_relations/benchmark_audit_v1/manifest.json).
+in its [manifest](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_relations/benchmark_audit_v1/manifest.json).
 
 ## How to review a result
 

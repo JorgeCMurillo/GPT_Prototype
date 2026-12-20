@@ -165,5 +165,5 @@ establish successful use of that heuristic or identify its internal strategy.
 Changing the word tests lexical sensitivity; the semantic equality cue remains.
 
 Inputs, token likelihoods, per-design metrics, model revision and validation are
-saved in the [wording diagnostic report](../../../runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_chains_wording_20261210/report.md).
+saved in the wording diagnostic report (local file `runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_chains_wording_20261210/report.md`).
 The diagnostic runner is `scripts/evaluate_chain_wording.py` at the repository root.

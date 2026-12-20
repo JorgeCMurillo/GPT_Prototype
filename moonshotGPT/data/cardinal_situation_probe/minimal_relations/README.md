@@ -4,7 +4,7 @@ An additive **direct-initial-relation evidence format** for the cardinal
 families: 46 matched pairs / 92 context judgments, 23 pairs per axis. The
 numeric/named-location inventory, definitions, observer-turn extension and
 all previous evaluation results are unchanged. This block has now been evaluated
-on Qwen3 359M step 19,500: [report](../../spatial_probe_results/cardinal_situation_probe/qwen3_359m_step19500_minimal_v1/report.md).
+on Qwen3 359M step 19,500: [report](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/spatial_probe_results/cardinal_situation_probe/qwen3_359m_step19500_minimal_v1/report.md).
 The generator manifest records generation-time status only. The primary
 minimal-movement scores are 37.50% north/south and 34.38% east/west, with
 static controls, observer turns, and explicit-persistence variants separate.

@@ -65,7 +65,7 @@ The compiler checks all four distinct cells and verifies the core links. Each or
 
 For either scoring axis, `report.score` returns `summary["control_checks"]`. Its `grids` section reports every cell and requires all eight judgments for a pass. The `matched_links` section counts how often a correct parent survives its controls. The `failures` list identifies the corresponding pair IDs. A tie fails the strict test. These diagnostics do not add any points to the overall score.
 
-The [v0.3 shortcut audit](../audit_reports/physical_heuristic_audit/all5_v0_3_wording/report.md) and [per-cell results](../audit_reports/physical_heuristic_audit/all5_v0_3_wording/control_checks.json) measure baseline behavior. The audit's own queue tracks prediction failures. Use the [pair review queue](generated/review_queue.md) for judgments about physical plausibility.
+The [v0.3 shortcut audit](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_heuristic_audit/all5_v0_3_wording/report.md) and [per-cell results](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_heuristic_audit/all5_v0_3_wording/control_checks.json) measure baseline behavior. The audit's own queue tracks prediction failures. Use the [pair review queue](generated/review_queue.md) for judgments about physical plausibility.
 
 ## Recompile & test
 

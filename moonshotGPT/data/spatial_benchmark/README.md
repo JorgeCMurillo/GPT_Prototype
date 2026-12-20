@@ -6,7 +6,7 @@ The additive [shortened v2 manifest](qwen3_step19500_shortened_v2.json) replaces
 left/right with freshly evaluated v1.2 wording and both cardinal axes with
 v1.4 wording, preserving the same six categories and weighting. The other
 three category results are reused unchanged. Its
-[overview](../spatial_probe_results/spatial_benchmark/qwen3_359m_step19500_shortened_v2/evaluation_overview.md)
+[overview](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/spatial_probe_results/spatial_benchmark/qwen3_359m_step19500_shortened_v2/evaluation_overview.md)
 also reports the new minimal relation-first block and compact front/behind
 separately. The original manifest and historical reports below remain unchanged.
 

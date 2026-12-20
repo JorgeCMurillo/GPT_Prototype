@@ -32,8 +32,8 @@ area, and volume, balanced across twelve skills, 54 sub-scenarios, and 78 author
 
 The [audit](benchmark_audit/README.md) covers all three active categories,
 including [support and coupling](support_and_coupling/README.md) with its
-253 pairs across 97 scenes. The [first report](../audit_reports/physical_relations/benchmark_audit_v1/report.md)
-covers 538 pairs across 189 scenes. See the [initial findings](../audit_reports/physical_relations/benchmark_audit_v1/findings.md) for the volume controls to review first.
+253 pairs across 97 scenes. The [first report](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_relations/benchmark_audit_v1/report.md)
+covers 538 pairs across 189 scenes. See the [initial findings](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_relations/benchmark_audit_v1/findings.md) for the volume controls to review first.
 
 ## Support and coupling controls
 

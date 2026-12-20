@@ -4,8 +4,7 @@
 
 The benchmark is organized around what a model must understand. Counts below
 refer to current core releases; paired rows and repeated target variants are
-not independent situations. Human wording review is pending. Initial model
-results for the original categories and comparison chains are linked below.
+not independent situations. Human wording review is pending. The notes below refer to local model runs.
 
 | Ability | Evidence required | Current subcategory | Core pairs | Distinct core contexts |
 | --- | --- | --- | ---: | ---: |
@@ -24,7 +23,7 @@ These custom items are separate from the official EWoK quantitative-properties d
 
 ## Fixed-inventory event contrasts
 
-The optional [expanded design](../../runs/research/quantitative_properties/event_pairs_v1/review.md)
+The optional [expanded design](event_pairs.py)
 integrates new pairs into the existing category scores. Use `--include-event-pairs`
 with `scripts/evaluate_quantitative_properties.py` or the shared `report.py`.
 The original release remains the default. Identify the design in comparisons
@@ -84,7 +83,7 @@ The [comparison-chain set](comparison_chains/README.md) expands the preserved
 name-role rotations and both premise orders provide six variants per design;
 conclusion wording is fixed apart from names. Comparison and determinacy are
 reported separately, with variants averaged within their source design.
-An initial [chain wording diagnostic](../../runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_chains_wording_20261210/report.md)
+An initial chain wording diagnostic (local file `runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_chains_wording_20261210/report.md`)
 compares equality premises expressed as equal numbers, the same number or as many.
 
 The separate [additive number-variants diagnostic](state_updates/number_variants/README.md)
@@ -147,7 +146,7 @@ choice, they compare context-wise target preferences.
 **Context sensitivity is the default for all abilities.** The shared
 [reporter](report.py) implements balanced aggregate scoring and optional matched
 control reporting. An initial model evaluation is available in the
-[Qwen3 report](../../runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_context_controls_20261210/report.md).
+Qwen3 report (local file `runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_context_controls_20261210/report.md`).
 There is no combined
 quantitative-domain score. Do not pool raw rows: static comparison would
 dominate because it has more generated variants.

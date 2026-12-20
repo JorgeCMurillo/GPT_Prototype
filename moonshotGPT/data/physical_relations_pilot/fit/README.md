@@ -226,7 +226,7 @@ The sleeve/pipe scenario now has six variants. They share its existing scenario
 weight; adding wording variants does not increase the scenario's total weight.
 The v0.10 inventory was 84 pairs across the same 24 scenarios. Qwen3 results
 are saved separately for the frozen 82-pair v0.9 and 84-pair v0.10 inputs. The
-[matched wording comparison](../../../runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v010_20261212/wording_comparison.md)
+matched wording comparison (local file `runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v010_20261212/wording_comparison.md`)
 records the F14a/F14e/F14f results under both scoring methods.
 
 Version v0.11 adds 10 minimal contrasting synonym pairs (2 per family) inside
@@ -242,7 +242,7 @@ family or scenario weights:
 The v0.11 inventory was 94 pairs across 24 scenarios (3–6 variants per
 scenario). Existing v0.9/v0.10 Qwen3 results remain attached to their frozen
 inputs. The v0.11 synonym variants are evaluated in a separate
-[94-pair synonym comparison](../../../runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v011_20261212/synonym_comparison.md).
+94-pair synonym comparison (local file `runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v011_20261212/synonym_comparison.md`).
 
 Version v0.12 adds 8 low-shortcut pairs targeting word-level correlations in
 `fitting_around` and `path_obstruction`:
@@ -254,7 +254,7 @@ Version v0.12 adds 8 low-shortcut pairs targeting word-level correlations in
 
 The v0.12 inventory was 102 pairs across 25 scenarios (3–6 variants per
 scenario). Those additions are evaluated in a separate
-[102-pair comparison](../../../runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v012_20261212/addition_comparison.md),
+102-pair comparison (local file `runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v012_20261212/addition_comparison.md`),
 with the earlier input snapshots and results preserved.
 
 Version v0.13 adds four exact same-word-bag context variable swaps:
@@ -273,7 +273,7 @@ All six clearance scenarios and two of the six orientation scenarios now have
 context variable swaps. Family and scenario weights are unchanged; variants
 share their scenario weight. The v0.13 inventory was 106 pairs across the same
 25 scenarios. The four v0.13 additions are evaluated in the
-[106-pair variable-swap comparison](../../../runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v013_20261212/variable_swap_comparison.md);
+106-pair variable-swap comparison (local file `runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v013_20261212/variable_swap_comparison.md`);
 earlier results retain their frozen inputs. Human wording review remains pending.
 
 Version v0.14 adds six numeric two-axis contrasts inside existing orientation
@@ -294,11 +294,11 @@ The other four use `context_manipulation: dimension_change`.
 
 The v0.14 inventory was 112 pairs across the same 25 scenarios and five
 families. Both expanded scenarios now have six variants; each retains its
-existing 1/30 share of the overall score. The [v0.14 evaluation](../../../runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v014_20261212/report.md) includes all six additions.
+existing 1/30 share of the overall score. The v0.14 evaluation (local file `runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v014_20261212/report.md`) includes all six additions.
 
 Version v0.15 adds [diagnostic annotations](../ANNOTATIONS.md) to all 112 pairs.
 Prompts, gold judgments and weights are unchanged from v0.14. The metadata
-changes the dataset hash. The [annotated Qwen3 reports](../../../runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v015_annotations_20261212/README.md)
+changes the dataset hash. The annotated Qwen3 reports (local file `runs/research/physical_relations/qwen3_778m_finewebedu_20b_fit_v015_annotations_20261212/README.md`)
 reuse the frozen v0.14 likelihoods. Earlier runs retain their original inputs and results.
 Human wording review remains pending.
 

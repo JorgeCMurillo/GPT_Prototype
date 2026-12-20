@@ -6,7 +6,7 @@ These paired scenes test one-step predictions about motion and reverse inference
 
 The wording changes cover FD17a/b/g/h and FD20a/b/j/k. Both colors now have the same noun and verb in each comparison. The FD17 contexts say the two blocks drop together. FD20 retains equal speed and the difference in exposed area. The [v0.3 archive](archive/v0_3/pairs.jsonl) and [review history](review_history.csv) preserve the old items and reviews. The eight updated pairs received an editorial check. Their targets, keys and weights are unchanged. Refresh predictions for those eight pairs before comparing releases.
 
-The [shortcut audit](../audit_reports/physical_heuristic_audit/dynamics_v0_4/report.md) compares both grids against v0.3 on both scoring axes. The wording was selected using these probes, so the results are diagnostic.
+The [shortcut audit](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/physical_heuristic_audit/dynamics_v0_4/report.md) compares both grids against v0.3 on both scoring axes. The wording was selected using these probes, so the results are diagnostic.
 
 ## Rolling and sliding in v0.3
 

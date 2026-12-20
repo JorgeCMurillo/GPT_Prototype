@@ -83,7 +83,7 @@ pending, including qualitative close/far judgments.
 ## Baseline evaluation
 
 After the user accepted v1.1, Qwen3 359M step 19,500 was evaluated on physical
-GPU 1 in float32. See the [baseline report](../../runs/research/bos_aligned_proto/spatial_everyday_baseline/qwen3_359m_step19500_v1_1_20260925/report.md).
+GPU 1 in float32. See the baseline report (local file `runs/research/bos_aligned_proto/spatial_everyday_baseline/qwen3_359m_step19500_v1_1_20260925/report.md`).
 Generation-time manifests retain their original pending/not-scored fields;
 the evaluation directory records user acceptance and snapshots the exact inputs.
 

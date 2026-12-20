@@ -6,7 +6,7 @@ Currently implements **3 principles (`family`)**, **12 skills**, **52 sub-scenar
 Constraints: contexts <= 20 words (|C1-C2| <= 2), targets <= 12 words (|T1-T2| <= 2), qualitative only (no digits).
 
 Context1 supports Target1; Context2 supports Target2. Human wording review is pending.
-See the [annotation guide](../../ANNOTATIONS.md) for the provisional reasoning, support and cue labels.
+See the [annotation guide](../../../ANNOTATIONS.md) for the provisional reasoning, support and cue labels.
 
 ## Active principles (3)
 
@@ -2155,7 +2155,7 @@ Review: Exact word-bag swap counterpart to S12j in both contexts and targets, co
 
 **Diagnostics** · `property_dissociation` · `entailed` · `crossed_dimensions` — Full submersion makes external sphere volume decisive even when the wider sphere is lighter.
 
-![Cider poured into the glass and pitcher for S12l and S12m](../cider.svg)
+![Cider poured into the glass and pitcher for S12l and S12m](../../cider.svg)
 
 ### S12l (skill=`volume_dissociation` | sub=`fullness_vs_liquid_volume` | `cider_glass_pitcher_fullness` | design=`quantity_change__concept_swap` | ContextDiff=`other` | TargetDiff=`concept swap` | manip=`quantity_change` | dir=`forward` | words=C:19/19, T:10/9)
 

@@ -44,6 +44,6 @@ CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 \
   --batch-size 16
 ```
 
-Select a free GPU and a new output directory. The default model is Qwen3 359M at 19.5k steps; pass `--model` to change it. The [run report](../../runs/research/bos_aligned_proto/close_far_evidence_probe/qwen3_359m_step19500_v1_1_context_order/report.md) contains the evaluation results.
+Select a free GPU and a new output directory. The default model is Qwen3 359M at 19.5k steps; pass `--model` to change it. The [run report](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/spatial_probe_results/close_far_evidence_probe/qwen3_359m_step19500_v1_1_context_order/report.md) contains the evaluation results.
 
 The original v1.0 context and target strings and probe IDs are preserved; version 1.1 adds context-order metadata and new placement conditions. Earlier evaluation output remains in its original run directory.

@@ -16,8 +16,8 @@ to change them. The local babylm environment includes spaCy and en_core_web_sm,
 scikit-learn, threadpoolctl and NumPy. The command uses the CPU. It does not
 call an LM, write to source datasets or reuse checkpoint predictions.
 
-[Current findings](../audit_reports/custom_benchmark_audit/v2/findings.md) ·
-[Full results](../audit_reports/custom_benchmark_audit/v2/report.md) ·
+[Current findings](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/custom_benchmark_audit/v2/findings.md) ·
+[Full results](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/audit_reports/custom_benchmark_audit/v2/report.md) ·
 [Shared physical audit methods](../physical_relations_pilot/benchmark_audit/README.md)
 
 ## Inputs and design groups

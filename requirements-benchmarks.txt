@@ -1,5 +1,11 @@
--r requirements-dev.txt
+pytest
+numpy
+matplotlib
 scipy
 scikit-learn==1.6.1
 spacy==3.8.7
 threadpoolctl
+
+# Model scoring and tokenizer-based probes
+torch
+transformers

@@ -6,7 +6,7 @@ Covers **5 principles (`family`)** and **25 scenarios (`scenario_group_id`)**, w
 Constraints: contexts <= 20 words (|C1-C2| <= 2), targets <= 12 words (|T1-T2| <= 2), rigid/fixed-shape objects only.
 
 Context1 supports Target1; Context2 supports Target2. Human wording review is pending.
-See the [annotation guide](../../ANNOTATIONS.md) for the provisional reasoning, support and cue labels.
+See the [annotation guide](../../../ANNOTATIONS.md) for the provisional reasoning, support and cue labels.
 
 ## What the 5 principles test
 

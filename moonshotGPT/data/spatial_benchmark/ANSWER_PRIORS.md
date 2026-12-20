@@ -69,8 +69,8 @@ answer pairs for which T1 has the higher score. Averaging signed margins can
 cancel large preferences in opposing directions.
 
 Qwen3 359M step-19,500 alphabetically ordered results:
-[report](../../runs/research/bos_aligned_proto/spatial_benchmark/qwen3_359m_step19500_answer_priors_alphabetical_v2/report.md)
-and [per-pair CSV](../../runs/research/bos_aligned_proto/spatial_benchmark/qwen3_359m_step19500_answer_priors_alphabetical_v2/target_pair_priors.csv).
+report (local file `runs/research/bos_aligned_proto/spatial_benchmark/qwen3_359m_step19500_answer_priors_alphabetical_v2/report.md`)
+and per-pair CSV (local file `runs/research/bos_aligned_proto/spatial_benchmark/qwen3_359m_step19500_answer_priors_alphabetical_v2/target_pair_priors.csv`).
 The six-category average is `b = +0.3768` nats and `b_mean = +0.1026`
 nats/token. Canonical T1 wins 63.89% under sum scoring and 68.75% under
 mean scoring, using the benchmark's hierarchical weights.
@@ -79,7 +79,7 @@ different pairs may still have opposing preferences. These are averages of
 pairwise log ratios, not log ratios of averaged probabilities.
 
 The original, noncanonical
-[report](../../runs/research/bos_aligned_proto/spatial_benchmark/qwen3_359m_step19500_answer_priors_v1/report.md)
+report (local file `runs/research/bos_aligned_proto/spatial_benchmark/qwen3_359m_step19500_answer_priors_v1/report.md`)
 is retained for provenance; its T1/T2 labels follow dataset order.
 The six-category set has 204 unique answer strings / 120 ordered pair forms;
 including supplements gives 216 strings / 126 pair forms. In that original

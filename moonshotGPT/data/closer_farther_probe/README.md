@@ -1,6 +1,6 @@
 # Closer/farther: matched conditions, version 1.2
 
-This batch tests distance decrease, distance increase, and unchanged distance with three answer alternatives. It contains **7,776 contexts**, generated from **12 numeric cases × 4 names × 3 objects × 3 units × 6 condition/outcome combinations × 3 wording lengths**. These are controlled variations of **nine context templates**, not independent scenarios. The Qwen3 19.5k checkpoint has been evaluated; see the [saved report](../../runs/research/bos_aligned_proto/closer_farther_probe/qwen3_359m_step19500_v1_2/report.md). The generated manifest describes generation only; evaluation metadata and exact input snapshots are stored in the separate run directory.
+This batch tests distance decrease, distance increase, and unchanged distance with three answer alternatives. It contains **7,776 contexts**, generated from **12 numeric cases × 4 names × 3 objects × 3 units × 6 condition/outcome combinations × 3 wording lengths**. These are controlled variations of **nine context templates**, not independent scenarios. The Qwen3 19.5k checkpoint has been evaluated; see the [saved report](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/spatial_probe_results/closer_farther_probe/qwen3_359m_step19500_v1_2/report.md). The generated manifest describes generation only; evaluation metadata and exact input snapshots are stored in the separate run directory.
 
 Version 1.2 adds compact and expanded versions to the existing standard sentences. All 2,592 version 1.1 contexts retain their text, targets, and probe IDs as standard versions. Row indices change; join by `probe_id`.
 
@@ -107,7 +107,7 @@ Generation validates arithmetic, positive distances, no overshoot, outcome/unit/
 
 ## Evaluation command
 
-The requested separate binary comparisons are saved in the [binary report](../../runs/research/bos_aligned_proto/closer_farther_probe/qwen3_359m_step19500_v1_2_binary/report.md). Each compares only two targets and includes only contexts where one of those targets is correct: closer/farther, closer/unchanged, and farther/unchanged. Each has 5,184 balanced context judgments. `analyze_binary_choices.py` reuses saved likelihoods; it does not require a GPU:
+The requested separate binary comparisons are saved in the [binary report](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/spatial_probe_results/closer_farther_probe/qwen3_359m_step19500_v1_2_binary/report.md). Each compares only two targets and includes only contexts where one of those targets is correct: closer/farther, closer/unchanged, and farther/unchanged. Each has 5,184 balanced context judgments. `analyze_binary_choices.py` reuses saved likelihoods; it does not require a GPU:
 
 ```bash
 python data/closer_farther_probe/analyze_binary_choices.py \
@@ -117,7 +117,7 @@ python data/closer_farther_probe/analyze_binary_choices.py \
 
 Binary results include accuracy by length and description family, outcome-specific accuracy, choice preferences, and both-context correctness for matched pairs. PMI remains secondary. Each original context participates in two binary comparisons, so results across contrasts are not independent.
 
-The [context-sensitivity report](../../runs/research/bos_aligned_proto/closer_farther_probe/qwen3_359m_step19500_v1_2_context_sensitivity/report.md) holds each target fixed and compares its mean likelihood across the two matched contexts. `analyze_context_sensitivity.py` reuses the same source scores and binary pair table:
+The [context-sensitivity report](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/spatial_probe_results/closer_farther_probe/qwen3_359m_step19500_v1_2_context_sensitivity/report.md) holds each target fixed and compares its mean likelihood across the two matched contexts. `analyze_context_sensitivity.py` reuses the same source scores and binary pair table:
 
 ```bash
 python data/closer_farther_probe/analyze_context_sensitivity.py \

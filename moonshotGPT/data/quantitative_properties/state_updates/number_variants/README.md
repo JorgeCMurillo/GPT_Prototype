@@ -111,7 +111,7 @@ token-level scores. New sequences were evaluated with the same float32/eager
 settings; token reductions and aggregate scores passed reconstruction checks.
 These results suggest sensitivity to the chosen numerical sets, without
 identifying a unique cause. Full scores, matched inputs and provenance are in
-the [evaluation report](../../../../runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_additive_number_variants_20261210/report.md).
+the evaluation report (local file `runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_additive_number_variants_20261210/report.md`).
 
 ## Random-offset follow-up
 
@@ -124,4 +124,4 @@ settings, reusing the prior condition likelihoods exactly.
 | 3 | +11 | 50.78% | 60.94% | 50.00% |
 
 All six conditions and the saved draw are available in the
-[follow-up report](../../../../runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_additive_offset11_20261210/report.md).
+follow-up report (local file `runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_additive_offset11_20261210/report.md`).

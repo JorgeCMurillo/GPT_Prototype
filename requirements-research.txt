@@ -1,5 +1,0 @@
--r requirements.txt
-gensim
-scipy
-trak
-bergson

@@ -6,7 +6,7 @@ Implements **4 principles (`family`)**, **13 skills**, **40 sub-scenarios**, and
 Constraints: contexts <= 20 words (|C1-C2| <= 2), targets <= 12 words (|T1-T2| <= 2), qualitative only (no digits).
 
 Context1 supports Target1; Context2 supports Target2. Human wording review is pending.
-See the [annotation guide](../../ANNOTATIONS.md) for the diagnostic reasoning, support and cue labels.
+See the [annotation guide](../../../ANNOTATIONS.md) for the diagnostic reasoning, support and cue labels.
 
 ## Active principles (4)
 

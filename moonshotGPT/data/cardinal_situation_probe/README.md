@@ -11,7 +11,7 @@ scenes**, without removing cases, pairs, or ordering variants. The 1,344 IDs,
 answers, endpoints, and 4,424 match links are unchanged. Event contexts change;
 the 48 simple-control pairs retain their previous text. Saved v1.2 evaluation
 results remain historical and do not evaluate this revised wording.
-The [v1.4 evaluation](../spatial_probe_results/cardinal_situation_probe/qwen3_359m_step19500_v1_4/report.md)
+The [v1.4 evaluation](https://github.com/JorgeCMurillo/GPT_Prototype/blob/0eac40bc58ee086b3ec3e8ba86becf6fd2ba6176/moonshotGPT/data/spatial_probe_results/cardinal_situation_probe/qwen3_359m_step19500_v1_4/report.md)
 on Qwen3 359M step 19,500 scores 50.00% north/south and 49.83% east/west on
 the balanced event families, using raw mean-token likelihood without PMI.
 Version 1.3 shortened the scenes; v1.4 smooths only the setup sentences,

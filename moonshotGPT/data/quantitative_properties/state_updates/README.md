@@ -8,7 +8,7 @@ This draft contains **120 paired rows, 240 context records, and 18 distinct
 context texts**. Start with [all 18 underlying situations](generated/overview.md)
 or [every paired target variant](generated/review.md).
 An initial model evaluation is saved in the
-[Qwen3 report](../../../runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_context_controls_20261210/report.md).
+Qwen3 report (local file `runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_context_controls_20261210/report.md`).
 Programmatic gold checks do not replace review
 of natural-language entailment. The items are custom, not additions to official EWoK.
 
