@@ -8,6 +8,12 @@ sentences. `Target1` is correct after `Context1`; `Target2` is correct after
 conditional log likelihood. Exact ties are wrong. Direct labels are a separate
 control and are excluded from the applied mean.
 
+The [26 counterexample pairs](counterexamples/generated/review.md) test whether a
+model relies on one object's height. For example, a ball on step 4 is above a
+cone on step 3 and below a cone on step 5. The [two diagnostic sets](counterexamples/)
+cover all five families and have separate scores. The original v1.3 cases and
+scoring below remain unchanged.
+
 | Physical family | Case IDs | Diagnostic question |
 |---|---|---|
 | Static placement | `static_*` | Can the model compare two final positions? |

@@ -1,0 +1,33 @@
+{
+  "version": "1.3-counterexamples-v1",
+  "cases_sha256": "42fa0fb5abef36667e7c99a0561759e771d2f43114216ee88737ff5d89295f28",
+  "components_sha256": "1c0164a18bf2931970b624ae630023374f69ab53fd08e0c2ee7ab09e5bb7ca03",
+  "blocks": {
+    "fixed_target": {
+      "physical_pairs": 15,
+      "rendered_pairs": 2880,
+      "judgments": 5760,
+      "sha256": "1c716afb66cdac085866c036418acd4de8fa09a789fde187f411949b8df2a8bd",
+      "cases_by_family": {
+        "static_placement": 3,
+        "target_crosses": 1,
+        "reference_crosses": 3,
+        "target_moves_without_crossing": 4,
+        "both_move": 4
+      }
+    },
+    "same_band": {
+      "physical_pairs": 11,
+      "rendered_pairs": 2112,
+      "judgments": 4224,
+      "sha256": "ceab1548e2ec9d220ec097f492be969b9b15170c5247ac42b345e6d8112ba8ff",
+      "cases_by_family": {
+        "static_placement": 3,
+        "target_crosses": 1,
+        "reference_crosses": 1,
+        "target_moves_without_crossing": 2,
+        "both_move": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "original": {
+    "designated target": {
+      "accuracy": 0.9,
+      "both_correct": 0.8,
+      "families": {
+        "both_move": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "reference_crosses": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "static_placement": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_crosses": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        }
+      }
+    },
+    "answer subject": {
+      "accuracy": 0.9,
+      "both_correct": 0.8,
+      "families": {
+        "both_move": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "reference_crosses": {
+          "accuracy": 0.75,
+          "both_correct": 0.5
+        },
+        "static_placement": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_crosses": {
+          "accuracy": 0.75,
+          "both_correct": 0.5
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        }
+      }
+    },
+    "sole mover or subject": {
+      "accuracy": 1.0,
+      "both_correct": 1.0,
+      "families": {
+        "both_move": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "reference_crosses": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "static_placement": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_crosses": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        }
+      }
+    },
+    "compare both": {
+      "accuracy": 1.0,
+      "both_correct": 1.0,
+      "families": {
+        "both_move": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "reference_crosses": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "static_placement": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_crosses": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        }
+      }
+    },
+    "cutoff_sweep": {
+      "2": 0.68333333,
+      "3": 0.93333333,
+      "4": 1.0,
+      "5": 0.75
+    }
+  },
+  "fixed_target": {
+    "designated target": {
+      "accuracy": 0.5,
+      "both_correct": 0.0,
+      "families": {
+        "both_move": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "reference_crosses": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "static_placement": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "target_crosses": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        }
+      }
+    },
+    "answer subject": {
+      "accuracy": 0.69166667,
+      "both_correct": 0.38333333,
+      "families": {
+        "both_move": {
+          "accuracy": 0.625,
+          "both_correct": 0.25
+        },
+        "reference_crosses": {
+          "accuracy": 0.66666667,
+          "both_correct": 0.33333333
+        },
+        "static_placement": {
+          "accuracy": 0.66666667,
+          "both_correct": 0.33333333
+        },
+        "target_crosses": {
+          "accuracy": 0.75,
+          "both_correct": 0.5
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 0.75,
+          "both_correct": 0.5
+        }
+      }
+    },
+    "sole mover or subject": {
+      "accuracy": 0.625,
+      "both_correct": 0.25,
+      "families": {
+        "both_move": {
+          "accuracy": 0.625,
+          "both_correct": 0.25
+        },
+        "reference_crosses": {
+          "accuracy": 0.83333333,
+          "both_correct": 0.66666667
+        },
+        "static_placement": {
+          "accuracy": 0.66666667,
+          "both_correct": 0.33333333
+        },
+        "target_crosses": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        }
+      }
+    },
+    "compare both": {
+      "accuracy": 1.0,
+      "both_correct": 1.0,
+      "families": {
+        "both_move": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "reference_crosses": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "static_placement": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_crosses": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        }
+      }
+    },
+    "cutoff_sweep": {
+      "2": 0.575,
+      "3": 0.625,
+      "4": 0.625,
+      "5": 0.575
+    }
+  },
+  "same_band": {
+    "designated target": {
+      "accuracy": 0.5,
+      "both_correct": 0.0,
+      "families": {
+        "both_move": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "reference_crosses": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "static_placement": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "target_crosses": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        }
+      }
+    },
+    "answer subject": {
+      "accuracy": 0.5,
+      "both_correct": 0.0,
+      "families": {
+        "both_move": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "reference_crosses": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "static_placement": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "target_crosses": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        }
+      }
+    },
+    "sole mover or subject": {
+      "accuracy": 0.5,
+      "both_correct": 0.0,
+      "families": {
+        "both_move": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "reference_crosses": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "static_placement": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "target_crosses": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 0.5,
+          "both_correct": 0.0
+        }
+      }
+    },
+    "compare both": {
+      "accuracy": 1.0,
+      "both_correct": 1.0,
+      "families": {
+        "both_move": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "reference_crosses": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "static_placement": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_crosses": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        },
+        "target_moves_without_crossing": {
+          "accuracy": 1.0,
+          "both_correct": 1.0
+        }
+      }
+    },
+    "cutoff_sweep": {
+      "2": 0.60833333,
+      "3": 0.80833333,
+      "4": 0.5,
+      "5": 0.58333333
+    }
+  }
+}

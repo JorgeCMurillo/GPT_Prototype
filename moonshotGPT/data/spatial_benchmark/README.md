@@ -1,5 +1,9 @@
 # Balanced custom spatial benchmark
 
+The [above/below counterexamples](../above_below_situation_probe/counterexamples/)
+test whether a single object's final level can predict the answer. Report each
+diagnostic set separately from the six-category score.
+
 ## Revised-wording evaluation
 
 The additive [shortened v2 manifest](qwen3_step19500_shortened_v2.json) replaces

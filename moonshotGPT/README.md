@@ -19,7 +19,7 @@ Choose a **design** to read what it tests, or open **examples** to read the pair
 
 | Relation | Designs |
 | --- | --- |
-| Above and below | [Definitions](data/above_below_definition_probe/) · [Height and movement](data/above_below_situation_probe/) |
+| Above and below | [Definitions](data/above_below_definition_probe/) · [Height and movement](data/above_below_situation_probe/) · [Counterexamples](data/above_below_situation_probe/counterexamples/) · [26 example pairs](data/above_below_situation_probe/counterexamples/generated/review.md) |
 | Left and right | [Fixed frame](data/left_right_situation_probe/) |
 | Front and behind | [Compact scenes](data/front_behind_situation_probe/) |
 | North, south, east and west | [Definitions](data/cardinal_definition_probe/) · [Situations](data/cardinal_situation_probe/) · [Minimal relations](data/cardinal_situation_probe/minimal_relations/) · [Observer turns](data/cardinal_situation_probe/observer_turn/) |
