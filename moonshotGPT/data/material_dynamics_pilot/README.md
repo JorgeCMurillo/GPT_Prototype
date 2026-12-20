@@ -1,16 +1,20 @@
-# Custom material dynamics (`material_dynamics_v0_1`)
+# Material dynamics
 
-Minimal-pair benchmark testing how everyday materials dynamically flow, mix, separate, conduct heat, cure, age, and burn over time across solids, granular matter, liquids, and gases. Official EWoK items were not consulted.
+**806 pairs across five families** · 536 core pairs and 270 matched controls
 
-## Planned families
+[Read all examples](generated/review.md) · [Pairs and answer keys (JSONL)](generated/pairs.jsonl) · [Release manifest](generated/manifest.json)
 
-| Family | Status | Focus |
+These pairs test how everyday materials flow, mix, separate, conduct heat, cure, age and burn. The authors developed the examples independently of the official EWoK items.
+
+## Families
+
+| Family | Pairs | Focus |
 | --- | --- | --- |
-| [`flow_pouring_and_clogging`](flow_pouring_and_clogging/flow_pouring_and_clogging_v0_1_draft.md) | Planned (0 pairs) | Liquid viscosity, pouring/dripping/spreading speed, temperature thinning, granular pouring vs. jamming/clumping, flow dissociations |
-| [`mixing_dissolving_and_settling`](mixing_dissolving_and_settling/mixing_dissolving_and_settling_v0_1_draft.md) | Planned (0 pairs) | Water solubility vs. insoluble grains, stirring/temperature/grain-size dissolution rates, miscibility & suspension settling, mixing dissociations |
-| [`thermal_conduction_and_heat_response`](thermal_conduction_and_heat_response/thermal_conduction_and_heat_response_v0_1_draft.md) | Planned (0 pairs) | Material thermal conduction along handles/surfaces, room-temp cold-feel & contact melting, material-specific softening/melting vs. heat-resistant solids, thermal dissociations |
-| [`drying_curing_and_environmental_aging`](drying_curing_and_environmental_aging/drying_curing_and_environmental_aging_v0_1_draft.md) | Planned (0 pairs) | Air drying/curing & hardening, iron/steel rusting vs. corrosion-resistant materials, humidity caking, wood warping & hydration swelling, aging dissociations |
-| [`combustion_charring_and_fire_resistance`](combustion_charring_and_fire_resistance/combustion_charring_and_fire_resistance_v0_1_draft.md) | Planned (0 pairs) | Flammable vs. fireproof solids, combustible vs. nonflammable liquids & gases, oxygen supply/smothering & moisture inhibition, combustion dissociations |
+| [Flow, pouring and clogging](flow_pouring_and_clogging/flow_pouring_and_clogging_v0_1_draft.md) · [Examples](flow_pouring_and_clogging/generated/review.md) | **158** (104 core + 54 controls) · 2 grids `FP13`, `FP16` | Liquid viscosity, pouring/dripping/spreading speed, temperature thinning, granular pouring vs. jamming/clumping, flow dissociations |
+| [Mixing, dissolving and settling](mixing_dissolving_and_settling/mixing_dissolving_and_settling_v0_1_draft.md) · [Examples](mixing_dissolving_and_settling/generated/review.md) | **150** (96 core + 54 controls) · 2 grids `MS13`, `MS16` | Water solubility vs. insoluble grains, stirring/temperature/grain-size dissolution rates, miscibility & suspension settling, mixing dissociations |
+| [Thermal conduction and heat response](thermal_conduction_and_heat_response/thermal_conduction_and_heat_response_v0_1_draft.md) · [Examples](thermal_conduction_and_heat_response/generated/review.md) | **150** (96 core + 54 controls) · 2 grids `TC13`, `TC16` | Material thermal conduction along handles/surfaces, room-temp cold-feel & contact melting, material-specific softening/melting vs. heat-resistant solids, thermal dissociations |
+| [Drying, curing and environmental aging](drying_curing_and_environmental_aging/drying_curing_and_environmental_aging_v0_1_draft.md) · [Examples](drying_curing_and_environmental_aging/generated/review.md) | **166** (112 core + 54 controls) · 2 grids `DC13`, `DC16` | Air drying/curing & hardening, iron/steel rusting vs. corrosion-resistant materials, humidity caking, wood warping & UV aging, aging dissociations |
+| [Combustion, charring and fire resistance](combustion_charring_and_fire_resistance/combustion_charring_and_fire_resistance_v0_1_draft.md) · [Examples](combustion_charring_and_fire_resistance/generated/review.md) | **182** (128 core + 54 controls) · 2 grids `CF13`, `CF16` | Flammable vs. fireproof solids, combustible vs. nonflammable liquids & gases, oxygen supply/smothering & moisture inhibition, combustion dissociations |
 
 ## Scope exclusions
 
@@ -26,16 +30,16 @@ To keep `material_dynamics` orthogonal to existing custom physics suites, exclud
 - **Scene minimalism:** Default to **1 material/object + 1 tool/environment** (at most 1 actor, no extra props). Introduce a 2nd entity only when structurally required (`role_swap__variable_swap` or `mention_order` cells in 2×2 grids).
 - **Length caps:** Contexts `<= 20` words (`|C1 - C2| <= 2`); targets `<= 12` words (`|T1 - T2| <= 2`).
 - **Qualitative only:** Zero digits (`\d`, so write `carbon dioxide` rather than `CO2`); no `"identical"` or cardinal directions (`north`/`south`/`east`/`west`).
-- **Controlled substance catalog:** Imports [substances.py](../material_properties_pilot/substances.py) (111 everyday substances across 14 balanced subcategories), tracked in `manifest.json` alongside `matter_class`, `material_evidence`, `setting`, `prop_inventory`, `action_verbs`, `target_action_verbs`, and `subscenario_verbs`.
+- **Controlled substance catalog:** Extends [material_properties_pilot/substances.py](../material_properties_pilot/substances.py) in [substances.py](substances.py) (**177 everyday substances across 23 balanced subcategories**, with `157 / 177` used in v0.1), tracked in `manifest.json` alongside `matter_class`, `material_evidence`, `setting`, `prop_inventory`, `action_verbs`, `target_action_verbs`, and `subscenario_verbs`.
 - **Weighting & scoring:** Uses the 7-level uniform-tree hierarchy:
   `category -> family -> skill_id -> subscenario_id -> scenario_group_id -> contrast_design_id -> pair_id`.
   Both `ewok_context_sensitivity` (default) and `completion_choice` are supported via `data.material_dynamics_pilot.report`.
 
-## Compile & test
+## Regenerate and test
 
-Run from the repository root:
+Follow the [setup instructions](../README.md#setup-and-checks), then run these commands from `moonshotGPT/`.
 
 ```bash
-~/miniconda3/envs/babylm/bin/python data/material_dynamics_pilot/generate.py
-~/miniconda3/envs/babylm/bin/python -m pytest -q data/material_dynamics_pilot/test_generate_and_report.py
+python data/material_dynamics_pilot/generate.py
+python -m pytest -q data/material_dynamics_pilot/test_generate_and_report.py
 ```

@@ -1,0 +1,3458 @@
+{
+  "version": "agent_properties_v0_1",
+  "domain": "agent-properties",
+  "category": "agent_properties",
+  "families": [
+    "perception",
+    "knowledge_and_belief",
+    "needs_and_preferences",
+    "capability_and_constraints",
+    "goal_directed_action",
+    "emotion_and_appraisal"
+  ],
+  "pairs": 1054,
+  "core_pairs": 706,
+  "control_pairs": 348,
+  "skills": 26,
+  "subscenarios": 107,
+  "scenes": 706,
+  "regularities_count": 349,
+  "settings": {
+    "household": 137,
+    "outdoor_nature": 96,
+    "school_study": 91,
+    "shop_cafe": 97,
+    "sport_recreation": 87,
+    "street_transit": 83,
+    "workplace": 115
+  },
+  "queried_properties": {
+    "action": 97,
+    "auditory_access": 32,
+    "belief": 54,
+    "bodily_state": 39,
+    "capability": 108,
+    "circumstance": 18,
+    "desire": 97,
+    "emotion": 80,
+    "expectation": 8,
+    "goal": 20,
+    "gustatory_access": 10,
+    "intention": 6,
+    "knowledge": 44,
+    "olfactory_access": 9,
+    "preference": 12,
+    "prior_concern": 8,
+    "tactile_access": 10,
+    "uncertainty": 6,
+    "visual_access": 48
+  },
+  "inference_directions": {
+    "forward": 573,
+    "reverse_diagnostic": 133
+  },
+  "inference_strengths": {
+    "entailed": 233,
+    "expected": 473
+  },
+  "agent_inventory": {
+    "pair_count": 706,
+    "agent_names": {
+      "Leo": 54,
+      "Maya": 51,
+      "Nora": 51,
+      "Ben": 45,
+      "Kate": 45,
+      "Jude": 44,
+      "Sam": 44,
+      "Owen": 43,
+      "Clara": 42,
+      "Hana": 40,
+      "Eli": 39,
+      "Priya": 39,
+      "Zara": 39,
+      "Ravi": 36,
+      "Rosa": 36,
+      "Ali": 35,
+      "Omar": 35,
+      "Mia": 30,
+      "Amina": 26,
+      "Kenji": 25
+    },
+    "role_nouns": {
+      "clerk": 12,
+      "baker": 5,
+      "teacher": 5,
+      "cook": 4,
+      "driver": 2,
+      "guard": 2,
+      "nurse": 1
+    },
+    "settings": {
+      "household": 137,
+      "workplace": 115,
+      "shop_cafe": 97,
+      "outdoor_nature": 96,
+      "school_study": 91,
+      "sport_recreation": 87,
+      "street_transit": 83
+    },
+    "queried_properties": {
+      "capability": 108,
+      "action": 97,
+      "desire": 97,
+      "emotion": 80,
+      "belief": 54,
+      "visual_access": 48,
+      "knowledge": 44,
+      "bodily_state": 39,
+      "auditory_access": 32,
+      "goal": 20,
+      "circumstance": 18,
+      "preference": 12,
+      "gustatory_access": 10,
+      "tactile_access": 10,
+      "olfactory_access": 9,
+      "expectation": 8,
+      "prior_concern": 8,
+      "intention": 6,
+      "uncertainty": 6
+    },
+    "inference_strengths": {
+      "expected": 473,
+      "entailed": 233
+    },
+    "antecedent_types": {
+      "observed_behavior": 128,
+      "perceptual_access": 89,
+      "epistemic_evidence": 86,
+      "bodily_state": 51,
+      "circumstance": 41,
+      "tool_resource": 41,
+      "preference": 40,
+      "physical_constraint": 34,
+      "threat_appraisal": 32,
+      "learned_skill": 27,
+      "belief_and_goal": 26,
+      "cost_comparison": 26,
+      "expectation": 24,
+      "goal_outcome": 24,
+      "means_end": 22,
+      "consumption_event": 15
+    },
+    "valence_alignments": {
+      "neutral": 682,
+      "conflicting": 22,
+      "aligned": 2
+    },
+    "context_openers": {
+      "a": 45,
+      "the": 29,
+      "maya": 28,
+      "nora": 28,
+      "in": 26,
+      "clara": 23,
+      "kate": 23,
+      "sam": 23,
+      "after": 22,
+      "ali": 21,
+      "jude": 19,
+      "leo": 19,
+      "hana": 18,
+      "rosa": 18,
+      "owen": 17,
+      "priya": 17,
+      "mia": 16,
+      "zara": 16,
+      "ben": 15,
+      "eli": 15,
+      "facing": 15,
+      "ravi": 15,
+      "beside": 14,
+      "amina": 13,
+      "omar": 12,
+      "both": 11,
+      "on": 11,
+      "kenji": 10,
+      "at": 8,
+      "before": 8,
+      "while": 7,
+      "an": 6,
+      "every": 6,
+      "heavy": 6,
+      "with": 6,
+      "because": 5,
+      "inside": 5,
+      "across": 4,
+      "out": 4,
+      "outside": 4,
+      "until": 4,
+      "although": 3,
+      "needing": 3,
+      "one": 3,
+      "soup": 3,
+      "standing": 3,
+      "when": 3,
+      "fresh": 2,
+      "given": 2,
+      "her": 2,
+      "holding": 2,
+      "hot": 2,
+      "knowing": 2,
+      "looking": 2,
+      "sitting": 2,
+      "wanting": 2,
+      "alone": 1,
+      "along": 1,
+      "attending": 1,
+      "baking": 1,
+      "beginning": 1,
+      "behind": 1,
+      "blinding": 1,
+      "bright": 1,
+      "by": 1,
+      "desks": 1,
+      "despite": 1,
+      "dim": 1,
+      "dinner": 1,
+      "during": 1,
+      "dusty": 1,
+      "entering": 1,
+      "exam": 1,
+      "exhausted": 1,
+      "feeling": 1,
+      "flasks": 1,
+      "fragile": 1,
+      "heading": 1,
+      "hearing": 1,
+      "his": 1,
+      "licking": 1,
+      "lifting": 1,
+      "loud": 1,
+      "lunch": 1,
+      "morning": 1,
+      "neighbors": 1,
+      "only": 1,
+      "onstage": 1,
+      "passing": 1,
+      "pitch": 1,
+      "planning": 1,
+      "rain": 1,
+      "reaching": 1,
+      "reviewing": 1,
+      "running": 1,
+      "rushing": 1,
+      "safety": 1,
+      "sharp": 1,
+      "shivering": 1,
+      "shopping": 1,
+      "smooth": 1,
+      "spotting": 1,
+      "steel": 1,
+      "storm": 1,
+      "thick": 1,
+      "thin": 1,
+      "tight": 1,
+      "to": 1,
+      "touching": 1,
+      "two": 1,
+      "under": 1,
+      "walking": 1,
+      "watch": 1,
+      "wood": 1
+    }
+  },
+  "subscenario_metadata": {
+    "opaque_obstruction_and_line_of_sight": {
+      "plain_goal": "An unobstructed line of sight to a lit object enables seeing it, whereas a closed door, tall wall, large box, thick curtain, or closed cabinet door in between blocks sight.",
+      "explicit_conditions": "Lit object, facing awake agent, solid door, tall wall, large box, or thick curtain.",
+      "required_background": "Solid opaque surfaces block light along the line of sight.",
+      "strongest_alternative": "Agent might fail to notice the object even when visible.",
+      "expected_invariant": "Auditory barriers such as earplugs do not alter visual access."
+    },
+    "gaze_orientation_and_facing": {
+      "plain_goal": "Facing toward a lit object puts it in the agent's field of view, whereas facing away or standing with one's back to it removes it from view.",
+      "explicit_conditions": "Lit room or sunlit setting, awake agent with no mirrors.",
+      "required_background": "Eyes see forward along the direction the head faces.",
+      "strongest_alternative": "Agent might glance briefly over a shoulder if turning.",
+      "expected_invariant": "Paraphrasing sight as being in view vs out of view preserves the judgment."
+    },
+    "eyes_open_closed_and_blindfold": {
+      "plain_goal": "Keeping eyes open and uncovered enables seeing a facing lit object, whereas closing the eyes, wearing a thick blindfold/sleep mask, covering eyes with hands, or pulling a cap completely over the eyes blocks sight.",
+      "explicit_conditions": "Bright setting, object directly in front of the agent.",
+      "required_background": "Eyelids, hands, and opaque coverings block light from reaching the eyes.",
+      "strongest_alternative": "A thin blindfold might leak light, so thick/opaque coverings are specified.",
+      "expected_invariant": "Negating affirmative target predicates (not hidden vs not visible) preserves the judgment."
+    },
+    "illumination_and_darkness": {
+      "plain_goal": "Ambient illumination enables seeing a non-luminous object inside an enclosed space, whereas complete pitch darkness prevents sight.",
+      "explicit_conditions": "Windowless room or closed tent, non-luminous object, sole light source on vs off.",
+      "required_background": "Sight of ordinary objects requires external light.",
+      "strongest_alternative": "Glowing objects or moonlight from windows, excluded by windowless spaces.",
+      "expected_invariant": "Shifting the event from present tense to past tense, or active to passive voice on flashlight use, preserves the judgment."
+    },
+    "reverse_visual_access_diagnosis": {
+      "plain_goal": "Accurately naming a new object, color, or time alone without testimony diagnoses an open barrier, open uncovered eyes, facing gaze, or lit room, whereas failing to identify it points to blocked sight or darkness.",
+      "explicit_conditions": "New object or changing time, agent alone without testimony or guessing.",
+      "required_background": "Accurate unaided visual description requires unblocked, illuminated line of sight.",
+      "strongest_alternative": "Agent could guess randomly or have heard about the object earlier.",
+      "expected_invariant": "Paraphrasing names/tell or target visibility wording preserves the reverse diagnosis."
+    },
+    "sound_signal_availability": {
+      "plain_goal": "A nearby active sound source in a quiet setting is audible, whereas a silent or muted source produces no sound to hear.",
+      "explicit_conditions": "Quiet setting, nearby agent with uncovered ears, sound active vs silent/muted.",
+      "required_background": "Hearing requires an audible sound signal.",
+      "strongest_alternative": "Ambient noise might drown out a faint sound, excluded by quiet setting.",
+      "expected_invariant": "Visual barriers such as a blindfold do not alter auditory access."
+    },
+    "auditory_barriers_and_masking": {
+      "plain_goal": "Unblocked air between a faint or low-volume sound and uncovered ears enables hearing, whereas a closed heavy door, loud masking noise, diving underwater, plugging ears with fingers, or blasting headphones prevents hearing it.",
+      "explicit_conditions": "Faint or low-volume sound source, quiet baseline, heavy door, roaring appliance, water submersion, fingers in ears, or headphones blasting music.",
+      "required_background": "Heavy barriers, competing loud noise, water submersion, and blocked ear canals prevent faint or low-volume sounds from being heard.",
+      "strongest_alternative": "Very loud alarms might still pierce a closed door, so faint chimes, quiet phone rings, and light knocks are specified.",
+      "expected_invariant": "Paraphrasing can hear / cannot hear with audible / inaudible preserves the judgment."
+    },
+    "auditory_distance_and_audibility": {
+      "plain_goal": "Standing right beside an inherently quiet sound source enables hearing it, whereas standing far across an open yard, field, or hall prevents hearing it.",
+      "explicit_conditions": "Quiet source (ticking pocket watch, whisper, dripping faucet, rustling pages, tapped desk bell), quiet space, close vs far distance.",
+      "required_background": "Sound intensity drops sharply with distance in open air.",
+      "strongest_alternative": "Wind might carry a shouted voice, so inherently quiet sounds are specified.",
+      "expected_invariant": "Shifting from present to past tense or active to passive voice preserves the judgment."
+    },
+    "reverse_auditory_access_diagnosis": {
+      "plain_goal": "Repeating a recorded word, repeating a quiet word, noticing a knock, or counting ticks diagnoses an unmuted speaker, open heavy door, quiet environment, or close listener, whereas failing to do so points to muting, blocking, masking, or distance.",
+      "explicit_conditions": "Quiet setting, screenless small speaker or next-room word, no guessing or prior cues.",
+      "required_background": "Accurate unaided auditory reporting requires an active sound, unblocked path, and sufficient closeness.",
+      "strongest_alternative": "A listener could guess the word or read a visual cue. Assume an unfamiliar recording with no visible transcript.",
+      "expected_invariant": "Paraphrasing repeat with echo or speaker targets preserves the reverse diagnosis."
+    },
+    "tactile_contact_and_barriers": {
+      "plain_goal": "Pressing bare skin against a warm, chilled, rough, wet, or vibrating object enables feeling its property, whereas distance, thick oven mitts, winter gloves, glass boxes, or plastic bags block tactile sensation.",
+      "explicit_conditions": "Warm mug, chilled bowl, rough stone, wet sponge, or vibrating phone; bare skin vs barrier or distance.",
+      "required_background": "Feeling temperature, texture, wetness, or light vibration by touch requires direct contact without thick barriers.",
+      "strongest_alternative": "Intense radiant heat from a blazing fire could be felt across a room, so a warm mug is specified.",
+      "expected_invariant": "Closing the agent's eyes or shifting active to passive lifting preserves tactile access."
+    },
+    "olfactory_access_and_containment": {
+      "plain_goal": "Unsealed fragrant items with free nasal airflow enable smelling, whereas a sealed glass jar, airtight bag, pinched nose, or held breath prevents smelling.",
+      "explicit_conditions": "Fragrant coffee, garlic, mint, burnt toast, or spice; open vs sealed container or free breathing vs blocked nasal airflow.",
+      "required_background": "Smelling requires airborne scent molecules reaching open nasal passages.",
+      "strongest_alternative": "Residual scent on a jar's outside, excluded by clean glass jar.",
+      "expected_invariant": "Past tense, scent paraphrase, or wearing thick gloves preserves olfactory access."
+    },
+    "gustatory_access_and_tasting": {
+      "plain_goal": "Sipping, biting, or licking an unwrapped food or drink enables tasting its flavor, whereas merely looking at it or keeping a wrapper/cap in place prevents tasting.",
+      "explicit_conditions": "Flavored drink or food, direct oral contact vs looking or sealed wrapper/cap.",
+      "required_background": "Tasting requires direct contact of the substance with the tongue/mouth.",
+      "strongest_alternative": "Smelling an aromatic food does not establish sweetness or saltiness on the tongue.",
+      "expected_invariant": "Paraphrasing bites into / stares at with chews on / glances at preserves the judgment."
+    },
+    "reverse_contact_and_chemical_diagnosis": {
+      "plain_goal": "Identifying hidden taste, temperature, or odor without visual cues diagnoses tasting, bare-hand contact, or unblocked smell, whereas failing to tell indicates no tasting, insulation/distance, or blocked smell.",
+      "explicit_conditions": "Unmarked clear water, plain non-steaming/non-condensing dishware, or opaque jar facing away.",
+      "required_background": "Hidden taste, warmth/cold, or concealed odor cannot be determined by sight alone.",
+      "strongest_alternative": "Agent could guess, excluded by contrasting confident identification vs inability to tell.",
+      "expected_invariant": "Paraphrasing tell with determine, shifting to past tense, or paraphrasing jar targets preserves the reverse diagnosis."
+    },
+    "proximity_vs_line_of_sight": {
+      "plain_goal": "An unobstructed line of sight determines visual access even when a nearer object sits behind an opaque wall, door, box, curtain, or crate and a farther object is open to view.",
+      "explicit_conditions": "Lit setting, opaque barrier, explicit near vs farther cue.",
+      "required_background": "Being near an object does not grant sight through an opaque barrier.",
+      "strongest_alternative": "Extreme distance could make a tiny object unreadable, so clear everyday objects are used.",
+      "expected_invariant": "Swapping mention order with identical word multisets, paraphrasing sight, or adding earplugs preserves the judgment."
+    },
+    "salience_vs_orientation_and_eyes": {
+      "plain_goal": "Open uncovered eyes, facing orientation, and ambient lighting determine sight even when the visible object is tiny, dim, or pale while the blocked object is huge, bright, or colorful.",
+      "explicit_conditions": "Explicit size/brightness salience cue crossed with eyes open/shut, blindfold, facing toward/away, or lit vs pitch dark.",
+      "required_background": "High visual salience cannot be seen with closed eyes, turned back, or pitch darkness.",
+      "strongest_alternative": "Extreme glare from a beacon might show through eyelids, so painted signs, maps, and trophies are specified.",
+      "expected_invariant": "Shifting to past tense, negated targets, or converse target polarity preserves the judgment."
+    },
+    "size_salience_vs_sound_signal": {
+      "plain_goal": "Active sound emission determines auditory access even when a ringing bell, buzzing timer, or playing speaker is tiny while a silent bell or off stereo is huge.",
+      "explicit_conditions": "Quiet setting, nearby agent, object size crossed with ringing/playing/buzzing vs silent/off.",
+      "required_background": "Large sound-producing objects emit no sound when silent or turned off.",
+      "strongest_alternative": "None under explicit ringing vs silent / turned off conditions.",
+      "expected_invariant": "Swapping mention order with identical word multisets, synonym verbs, or adding a blindfold preserves the judgment."
+    },
+    "strength_salience_vs_contact_or_seal": {
+      "plain_goal": "Direct contact or unsealed containers govern touch, smell, and taste even when an unsealed or touched stimulus is mild/lukewarm while a sealed or insulated stimulus is strong/scorching.",
+      "explicit_conditions": "Stimulus strength (mild vs strong, lukewarm vs scorching, slightly damp vs soaking wet) crossed with open/bare vs sealed/insulated/looking.",
+      "required_background": "Strong odors, flavors, heat, or wetness cannot cross airtight seals, thick insulation, or non-contact.",
+      "strongest_alternative": "None under airtight seals, thick oven mitts, or pure looking.",
+      "expected_invariant": "Passive voice on lifting, negated targets, or converse target polarity preserves the judgment."
+    },
+    "direct_observation_to_knowledge": {
+      "plain_goal": "Looking inside, opening, or directly observing a clear event gives the agent knowledge of what is there or occurred, whereas leaving a container shut or sleeping prevents knowledge.",
+      "explicit_conditions": "Hidden contents or discrete event, clear observation vs. sealed barrier or absence, no outside testimony.",
+      "required_background": "Agents learn hidden facts through direct inspection or observation when testimony is absent.",
+      "strongest_alternative": "Someone might already have told the agent beforehand; excluded by unmarked or newly arrived items.",
+      "expected_invariant": "Past tense, predicate synonyms, or irrelevant clothing/object details preserve the epistemic judgment."
+    },
+    "testimony_and_messages_to_knowledge": {
+      "plain_goal": "Reading an informative message or hearing reliable testimony confers knowledge, whereas leaving a message unopened or receiving no message leaves the agent ignorant.",
+      "explicit_conditions": "Private update or secret fact, clear delivery vs. withheld or unread message.",
+      "required_background": "Agents acquire facts from reliable written or spoken testimony they actually receive.",
+      "strongest_alternative": "Agent might observe the change directly; excluded by private office/schedule/off-site facts.",
+      "expected_invariant": "Passive voice, target wording variants, or neutral object additions preserve testimony transfer."
+    },
+    "uncertainty_vs_certain_knowledge": {
+      "plain_goal": "Inspecting all candidates or viewing clear identifying features yields certain knowledge, whereas partial cues, silhouettes, or obscured displays leave the agent unsure or unable to tell.",
+      "explicit_conditions": "Small candidate set or occluded identity, unambiguous vs. ambiguous visual or sensory cue.",
+      "required_background": "Partial or blocked identification supports awareness of possibilities without resolving which candidate holds.",
+      "strongest_alternative": "Agent might guess; targets contrast certain knowledge with explicit uncertainty.",
+      "expected_invariant": "Target synonyms, past tense, passive voice, or neutral scene additions preserve the uncertainty contrast."
+    },
+    "reverse_epistemic_diagnosis": {
+      "plain_goal": "Observing whether an agent accurately states a hidden fact vs. fails to know it diagnoses whether they inspected the private source or received testimony when other channels are ruled out.",
+      "explicit_conditions": "Secret placement or quiet schedule change, explicit absence of testimony or visible clue, accurate naming vs. ignorance.",
+      "required_background": "Accurate report of an unannounced hidden fact requires inspecting the source or being informed.",
+      "strongest_alternative": "Agent could guess by luck; excluded by exact arbitrary codes, days, or items.",
+      "expected_invariant": "Past tense, target paraphrase, or irrelevant clothing details preserve the reverse diagnosis."
+    },
+    "unseen_change_belief_persistence": {
+      "plain_goal": "Given an explicit prior belief, observing a relocation updates the agent's belief to the new location, whereas being away or unable to watch leaves the prior false belief intact.",
+      "explicit_conditions": "Explicit initial belief, relocation from A to B, watched vs. unseen relocation, no outside testimony.",
+      "required_background": "Unseen physical or schedule changes leave an agent's prior mental state unchanged.",
+      "strongest_alternative": "Someone else might notify the agent later; excluded by isolating the move and immediate belief.",
+      "expected_invariant": "Passive voice, past tense, and clause order preserve unseen-change belief persistence."
+    },
+    "false_belief_vs_ignorance": {
+      "plain_goal": "Seeing the initial placement and missing the later move yields a specific outdated false belief, whereas missing both placements leaves the agent completely ignorant without favoring either spot.",
+      "explicit_conditions": "Initial placement at A, later relocation to B, observed first placement vs. missed both placements.",
+      "required_background": "Holding a false belief requires prior misleading exposure, unlike total lack of epistemic contact.",
+      "strongest_alternative": "Using \"does not know\" applies to false belief too; targets contrast an affirmative location belief with explicit ignorance.",
+      "expected_invariant": "Past tense, target paraphrase, and irrelevant additions preserve the false-belief vs. ignorance distinction."
+    },
+    "misleading_cue_or_outdated_report": {
+      "plain_goal": "When the true situation is out of sight, reading an outdated false report induces a false belief matching that report, whereas reading an accurate current report produces an accurate belief.",
+      "explicit_conditions": "Remote or out-of-sight state, outdated misleading sign/note vs. accurate current sign/note.",
+      "required_background": "Agents out of direct view form beliefs from the signs or notices they consult.",
+      "strongest_alternative": "Agent could directly verify the scene; excluded by explicit remote/ahead-out-of-sight framing.",
+      "expected_invariant": "Past tense, synonym predicates, and clause order preserve belief dependence on consulted reports."
+    },
+    "reverse_false_belief_diagnosis": {
+      "plain_goal": "Observing whether an agent holds an outdated belief vs. an updated belief after an event diagnoses whether the agent missed or learned about the change.",
+      "explicit_conditions": "Temporal marker (\"After ...\"), relocation or change from A to B, contrasting outdated belief vs. updated belief.",
+      "required_background": "Persisting in an outdated location belief implies never witnessing or hearing about the move.",
+      "strongest_alternative": "Agent might misremember instantly; ruled out by immediate post-move belief.",
+      "expected_invariant": "Past tense, target synonyms, and irrelevant details preserve reverse false-belief diagnosis."
+    },
+    "direct_evidence_belief_revision": {
+      "plain_goal": "Given a prior assumption, direct sensory evidence contradicting that assumption revises the agent's belief, whereas confirming direct evidence reinforces the existing expectation.",
+      "explicit_conditions": "Explicit prior assumption, immediate direct inspection showing confirming vs. contradicting outcome.",
+      "required_background": "Agents update prior beliefs to match clear direct evidence.",
+      "strongest_alternative": "Agent might stubbornly discount clear evidence; excluded by unambiguous inspection.",
+      "expected_invariant": "Past tense, target synonyms, and irrelevant details preserve direct-evidence belief revision."
+    },
+    "reliable_testimony_revision": {
+      "plain_goal": "Given a prior belief, hearing reliable counter-testimony revises the agent's belief, whereas confirming testimony maintains the existing belief.",
+      "explicit_conditions": "Explicit prior assumption, credible authority/witness report contradicting vs. confirming the assumption.",
+      "required_background": "Agents update beliefs when informed by credible witnesses or staff.",
+      "strongest_alternative": "Agent might distrust a stranger; excluded by role-grounded speakers (baker, clerk, nurse, coach, guard).",
+      "expected_invariant": "Passive voice, past tense, and clause order preserve testimony-based belief revision."
+    },
+    "uninformative_input_no_revision": {
+      "plain_goal": "When an agent receives a relevant contradicting notice, their prior belief updates; when they receive an irrelevant detail or unrelated announcement, their prior belief persists unchanged.",
+      "explicit_conditions": "Explicit prior belief, contrasting relevant contradicting notice vs. irrelevant unrelated notice.",
+      "required_background": "Uninformative messages provide no grounds to abandon an existing belief.",
+      "strongest_alternative": "Any new note might raise doubt; irrelevant notes clearly target an orthogonal attribute.",
+      "expected_invariant": "Past tense, target paraphrase, and irrelevant background changes preserve resistance to uninformative notices."
+    },
+    "reverse_revision_diagnosis": {
+      "plain_goal": "Observing whether an agent revises a stated prior belief vs. keeps it unchanged after checking a message or inspecting a scene diagnoses whether counter-evidence appeared.",
+      "explicit_conditions": "Stated prior belief, subsequent inspection/reading event, revised vs. unchanged belief.",
+      "required_background": "Rational belief revision from a prior requires encountering contradicting evidence.",
+      "strongest_alternative": "Arbitrary whim; excluded by contrasting immediate post-evidence belief change vs. persistence.",
+      "expected_invariant": "Past tense, target paraphrase, and neutral context additions preserve reverse revision diagnosis."
+    },
+    "actual_location_vs_agent_information": {
+      "plain_goal": "The agent's belief tracks what they were told or witnessed even when the true object location conflicts with that information and mention order swaps.",
+      "explicit_conditions": "Explicit agent testimony or observation vs. actual object location, with mention order counterbalanced.",
+      "required_background": "Agents hold beliefs matching the evidence they received rather than unperceived physical truth.",
+      "strongest_alternative": "Reality bias choosing the true physical location or nearest location token.",
+      "expected_invariant": "Swapping mention order with identical word multisets, past tense, target synonyms, and irrelevant details preserve belief tracking."
+    },
+    "proximity_vs_epistemic_access": {
+      "plain_goal": "Receiving the message or reading an active source confers knowledge, whereas merely standing beside a sealed source, broken screen, or closed room fails to inform the bystander, even across voice and alignment shifts.",
+      "explicit_conditions": "Two agents, one receiving accessible testimony/display and one standing near an inaccessible cue, crossed with voice (`active` vs `passive`).",
+      "required_background": "Spatial proximity without sensory or communicative access does not transfer knowledge.",
+      "strongest_alternative": "Proximity heuristic linking whoever stands near the office, sign, or door to knowing.",
+      "expected_invariant": "Active vs. passive voice, target paraphrase, and irrelevant additions preserve proximity dissociation."
+    },
+    "ownership_or_familiarity_vs_direct_access": {
+      "plain_goal": "Knowledge tracks whoever directly inspected, packed, or opened an item, even when the other person owns or routinely uses it.",
+      "explicit_conditions": "Two agents, one holding ownership or routine familiarity and one directly checking or packing current contents.",
+      "required_background": "Owning or usually using a container does not reveal contents altered or inspected by someone else.",
+      "strongest_alternative": "Ownership/habit heuristic assigning knowledge to the owner instead of the inspector.",
+      "expected_invariant": "Mention order, passive voice, target paraphrase, and neutral setting details preserve epistemic tracking."
+    },
+    "hunger_and_fullness_to_desire": {
+      "plain_goal": "Given available everyday food, feeling hungry or famished produces a desire to eat, whereas feeling comfortably full or stuffed removes that desire (and hunger differs specifically from thermal needs).",
+      "explicit_conditions": "Explicit internal hunger or fullness state, available ordinary food, varied desire predicates.",
+      "required_background": "Homeostatic hunger motivates eating while satiation suppresses further desire for food.",
+      "strongest_alternative": "Valence shortcut matching any uncomfortable word to wanting; mitigated by cross-need contrast NP01d and binding control NP01e.",
+      "expected_invariant": "Clause order and past tense preserve the hunger-to-desire judgment."
+    },
+    "thirst_and_hydration_to_desire": {
+      "plain_goal": "Plain water or drink appeals when an agent feels parched or dry-throated, whereas feeling well hydrated removes that drive (and differs specifically from fatigue).",
+      "explicit_conditions": "Explicit thirst or hydration state, plain water option (avoiding sweet-treat confounds).",
+      "required_background": "Fluid deficit motivates drinking plain water while hydration suppresses that need.",
+      "strongest_alternative": "Generic discomfort heuristic; countered by cross-need contrast NP02d and binding control NP02e.",
+      "expected_invariant": "Target synonyms and irrelevant background details preserve thirst-to-desire judgments."
+    },
+    "fatigue_and_rest_to_desire": {
+      "plain_goal": "Feeling exhausted, worn out, or sleepy motivates resting, napping, or sitting down, whereas feeling wide awake or energetic removes that desire (and differs specifically from hunger).",
+      "explicit_conditions": "Explicit fatigue or alertness state, available bed/bench/rest option.",
+      "required_background": "Fatigue creates a drive for sleep or rest distinct from nutritional or fluid needs.",
+      "strongest_alternative": "Generic negative-state shortcut; mitigated by cross-need contrast NP03d and binding control NP03e.",
+      "expected_invariant": "Clause order and past tense preserve fatigue-to-desire judgments."
+    },
+    "thermal_discomfort_to_desire": {
+      "plain_goal": "Thermal discomfort directs desire toward warming up when cold or cooling down when overheated, tested across direct regulatory goals, beverages, shade vs. sun, clothing layers, and indoor climate.",
+      "explicit_conditions": "Explicit cold/shivering vs. hot/overheated bodily state, matched symmetric thermal options.",
+      "required_background": "Thermoregulation motivates seeking heat when cold and cooling when hot.",
+      "strongest_alternative": "None under symmetric positive warm/cool options.",
+      "expected_invariant": "Target synonyms and irrelevant setting additions preserve thermal desire direction."
+    },
+    "physical_pain_to_desire": {
+      "plain_goal": "Localized physical pain motivates seeking targeted soothing relief or avoiding strain on the specific affected body part (head, ankle, wrist, throat, skin)\u2014strictly querying desire/avoidance, never capability.",
+      "explicit_conditions": "Specific painful body part or injury vs. healthy baseline or contrasting body part.",
+      "required_background": "Agents want to minimize aggravation to the specific body part that hurts.",
+      "strongest_alternative": "Confusing pain desire with physical inability; targets stick to wanting/avoiding/needing.",
+      "expected_invariant": "Past tense and clause order preserve body-part pain avoidance and relief."
+    },
+    "nausea_breathlessness_and_irritation": {
+      "plain_goal": "Visceral nausea, respiratory breathlessness, and sensory/surface irritation each motivate distinct relief desires\u2014fresh air, pausing to breathe, or removing an irritant.",
+      "explicit_conditions": "Explicit carsickness/nausea, winded breathlessness, smoke-stung eyes, or scratchy fabric irritation.",
+      "required_background": "Interoceptive homeostatic feelings beyond hunger/thirst/fatigue/pain drive targeted avoidance or relief.",
+      "strongest_alternative": "Treating nausea like hunger or breathlessness like sleepiness; countered by NP06b.",
+      "expected_invariant": "Target synonyms and irrelevant setting additions preserve interoceptive relief desires."
+    },
+    "reverse_bodily_desire_diagnosis": {
+      "plain_goal": "Observing an agent's strong desire for plain water, plain rice, warmth vs. cooling, targeted pain relief, or fresh air vs. hearty stew diagnoses their underlying bodily state.",
+      "explicit_conditions": "Plain non-treat options or opposite remedies ruling out mere taste preference.",
+      "required_background": "Strong targeted desires reflect matching internal deficits or discomforts.",
+      "strongest_alternative": "Hedonic treat craving; mitigated by using plain rice, plain water, and symmetric remedies.",
+      "expected_invariant": "Past tense and target synonyms preserve reverse bodily-state diagnosis."
+    },
+    "eating_and_food_satiation": {
+      "plain_goal": "Eating substantial food induces fullness and satiation, whereas skipping meals induces hunger and emptiness.",
+      "explicit_conditions": "Explicit meal consumption vs. skipped meals, stopping at bodily fullness or hunger.",
+      "required_background": "Consuming food satisfies hunger while fasting causes hunger.",
+      "strongest_alternative": "Jumping straight to desire; targets stop at bodily state.",
+      "expected_invariant": "Clause order and past tense preserve eating-to-satiation judgments."
+    },
+    "drinking_and_thirst_satiation": {
+      "plain_goal": "Drinking plain water hydrates the agent, whereas going without water during heat or activity causes thirst and dryness.",
+      "explicit_conditions": "Plain water intake vs. going without water during ordinary or warm activity.",
+      "required_background": "Fluid intake restores hydration while fluid deprivation causes thirst.",
+      "strongest_alternative": "None using plain water.",
+      "expected_invariant": "Target synonyms and irrelevant background details preserve hydration judgments."
+    },
+    "sleep_rest_and_exertion": {
+      "plain_goal": "Sound sleep or quiet rest leaves an agent alert and rested, whereas staying awake overnight or heavy nonstop exertion produces fatigue and exhaustion.",
+      "explicit_conditions": "Sleep duration or quiet rest vs. sleep deprivation or heavy labor.",
+      "required_background": "Rest restores energy while sustained wakefulness or heavy labor causes fatigue.",
+      "strongest_alternative": "None under clear overnight or labor contrasts.",
+      "expected_invariant": "Clause order and past tense preserve sleep/exertion-to-fatigue judgments."
+    },
+    "thermal_exposure_to_state": {
+      "plain_goal": "Exposure to cold wind, sleet, or icy water leaves an agent chilled, whereas direct hot sun, warm fire, or heated spaces leave an agent warm or overheated.",
+      "explicit_conditions": "Clear environmental temperature contrast affecting the agent directly.",
+      "required_background": "Ambient heat and cold transfer to the human body during exposure.",
+      "strongest_alternative": "None under direct thermal exposure.",
+      "expected_invariant": "Target synonyms and irrelevant background details preserve thermal exposure states."
+    },
+    "physical_strain_and_impact_to_pain": {
+      "plain_goal": "Localized physical strain, friction, blunt impact, vocal overuse, or UV exposure causes pain in the specific affected body part.",
+      "explicit_conditions": "Clear mechanical cause vs. gentle/protected baseline.",
+      "required_background": "Excessive strain or impact injures or irritates the exposed body part.",
+      "strongest_alternative": "None under clear causal contrasts.",
+      "expected_invariant": "Past tense and clause order preserve strain-to-pain judgments."
+    },
+    "respiratory_visceral_and_irritant_exposure": {
+      "plain_goal": "Heavy sprinting or stale air causes breathlessness; spinning or reading in moving vehicles causes nausea/dizziness; smoke or coarse wool causes eye/skin irritation.",
+      "explicit_conditions": "Clear respiratory, vestibular/visceral, or sensory-irritant exposure vs. calm/clean baseline.",
+      "required_background": "Distinct non-nutritional stressors map to matching interoceptive symptoms.",
+      "strongest_alternative": "Collapsing breathlessness into sleepiness or nausea into hunger; targets distinguish specific symptoms.",
+      "expected_invariant": "Target synonyms and irrelevant background details preserve symptom prediction."
+    },
+    "reverse_satiation_diagnosis": {
+      "plain_goal": "Observing an agent's current bodily state (full/starved, groggy/alert, parched/hydrated, chilled/warm, breathless/calm) diagnoses the likely recent consumption, sleep, or exposure event.",
+      "explicit_conditions": "Tight minimal-pair bodily-state contrasts ruling out unrelated causes.",
+      "required_background": "Distinct prior events produce characteristic short-term bodily outcomes.",
+      "strongest_alternative": "Medical anomalies; ordinary healthy contexts make the everyday cause strongly expected.",
+      "expected_invariant": "Past tense and target synonyms preserve reverse event diagnosis."
+    },
+    "physical_environment_and_weather": {
+      "plain_goal": "Ambient physical conditions (precipitation, darkness, solar glare, mud, loud noise, fierce wind) determine which protective or visibility gear is desirable right now.",
+      "explicit_conditions": "Ordinary agent, clear external environment contrast, matched gear/shelter options (keeping precipitation strictly separate from solar glare).",
+      "required_background": "External environmental conditions alter the practical value of protective tools and gear.",
+      "strongest_alternative": "Mixing thermal state into weather; thermal discomfort stays in Skill 1 while Skill 3 targets non-thermal gear and protection.",
+      "expected_invariant": "Clause order and past tense preserve environment-driven desirability."
+    },
+    "task_goal_and_social_context": {
+      "plain_goal": "The current task, social occasion, urgency, load fragility, or group size determines which space, attire, option, container, or vessel fits best.",
+      "explicit_conditions": "Ordinary agent facing two contrasting tasks or occasions with identical options.",
+      "required_background": "Tools, spaces, and clothing serve different practical and social purposes.",
+      "strongest_alternative": "Personal taste; neutral tasks make instrumental suitability strongly expected.",
+      "expected_invariant": "Target synonyms and irrelevant background details preserve task-suitability judgments."
+    },
+    "resource_scarcity_and_marginal_value": {
+      "plain_goal": "Running low on a consumable, battery charge, working gear, matching complement, or bag space raises desire for another unit, whereas already having plenty removes that need.",
+      "explicit_conditions": "Clear depleted/missing/full vs. stocked/working/empty state.",
+      "required_background": "Marginal value falls once a practical need is already satisfied or equipped.",
+      "strongest_alternative": "Hoarding extra items; ordinary travel/work framing favors practical utility.",
+      "expected_invariant": "Clause order and past tense preserve scarcity-driven marginal value."
+    },
+    "reverse_situational_desirability_diagnosis": {
+      "plain_goal": "Observing which context-specific item, space, or service an agent urgently requests or declines diagnoses the external weather, lighting, urgency, task formality, or resource shortage.",
+      "explicit_conditions": "Clear diagnostic item request vs. refusal or opposite request.",
+      "required_background": "Agents request tools matching their current external circumstance.",
+      "strongest_alternative": "Random preference; distinct practical gear makes the external cause strongly expected.",
+      "expected_invariant": "Past tense and target synonyms preserve reverse situational diagnosis."
+    },
+    "category_and_attribute_preferences": {
+      "plain_goal": "Given an explicit comparative preference (`prefers/favors/enjoys/loves X over/more than Y`) over abstract categories or attributes, the agent desires a matching concrete novel instance rather than the contrasting alternative.",
+      "explicit_conditions": "Explicit `prefers/favors/enjoys/loves X over/more than Y` taste, neutral setting with zero bodily deficits, concrete novel target instances.",
+      "required_background": "General category/attribute preferences guide desire for specific matching instances.",
+      "strongest_alternative": "Lexical overlap or synonym substitution; targets name novel instances with minimal word overlap.",
+      "expected_invariant": "Clause order, past tense, and irrelevant background additions preserve preference generalization."
+    },
+    "contrasting_agent_preferences": {
+      "plain_goal": "Two agents holding opposite personal tastes in the exact same scene want the same item only when it matches their own stated preference.",
+      "explicit_conditions": "Exact word-bag role swap across two agents beside one single concrete item.",
+      "required_background": "Subjective preferences belong to individual agents rather than universally to objects.",
+      "strongest_alternative": "Picking a globally appealing item regardless of who holds the matching taste.",
+      "expected_invariant": "Mention order, target synonyms, and past tense preserve agent-preference binding."
+    },
+    "personal_aversions_and_avoidance": {
+      "plain_goal": "A stable personal aversion (disliking heights, scary suspense, bitter coffee, big noisy crowds, tight dark caves, loud background music) motivates avoiding matching instances, whereas enjoying it motivates approaching.",
+      "explicit_conditions": "Stable trait dislike vs. enjoyment (distinct from acute bodily pain in Skill 1).",
+      "required_background": "Stable negative tastes generate avoidance toward matching concrete options.",
+      "strongest_alternative": "Confusing aversions with acute injury or physical inability.",
+      "expected_invariant": "Clause order, target synonyms, and irrelevant background additions preserve aversion judgments."
+    },
+    "reverse_preference_diagnosis": {
+      "plain_goal": "Observing repeated free choices between two equally priced, equally available options diagnoses the agent's stable underlying preference (`prefers/favors/likes/enjoys X over/more than Y`).",
+      "explicit_conditions": "Explicit repetition (`Every week`, `Every day`, `Every morning`, etc.) and equal price/access/availability.",
+      "required_background": "Consistent unpressured choices over time reveal stable personal preferences.",
+      "strongest_alternative": "Convenience or cost differences; ruled out by explicit equal cost and availability.",
+      "expected_invariant": "Past tense, target synonyms, and irrelevant details preserve reverse preference diagnosis."
+    },
+    "appealing_food_vs_satiation": {
+      "plain_goal": "Desiring food or drink tracks whoever is hungry or thirsty rather than whoever sits beside the more appealing item, even when mention order swaps.",
+      "explicit_conditions": "Two agents with contrasting satiation states (hungry/parched vs. full/hydrated) paired with appealing vs. plain food or drink, counterbalancing mention order.",
+      "required_background": "Homeostatic hunger and thirst override surface food appeal when predicting who wants to eat or drink.",
+      "strongest_alternative": "Surface-appeal or mention-order heuristic picking whichever agent is paired with the tasty item or named first.",
+      "expected_invariant": "Swapping mention order with exact context word multisets and shifting to past tense preserve the hunger/thirst judgment."
+    },
+    "default_appeal_vs_personal_preference": {
+      "plain_goal": "An agent's choice tracks their stated personal preference over generic or default appeal, even when clause order reverses.",
+      "explicit_conditions": "Explicit `prefers/favors/enjoys/loves/likes X over/more than Y` preference paired with a popular/default-appealing option vs. a plain/modest option, counterbalancing clause order.",
+      "required_background": "Stable individual tastes determine desirability when an agent faces options with differing generic appeal.",
+      "strongest_alternative": "Generic-appeal shortcut picking popular, exciting, or indulgent items regardless of stated personal preference.",
+      "expected_invariant": "Reordering clauses with exact word multisets, past tense, and target paraphrases preserve preference-driven desires."
+    },
+    "appealing_option_vs_bodily_or_situational_cost": {
+      "plain_goal": "Acute bodily costs across distinct sensory/motor channels or urgent obligations suppress desire for an otherwise appealing option.",
+      "explicit_conditions": "Fixed appealing option (hike, kayak, concert, karaoke, volleyball, noodles, fireworks, lemonade, ferry) contrasted across an acute bodily or situational cost vs. feeling fine or free.",
+      "required_background": "Agents weigh physical strain, pain, nausea, fatigue, cold, or urgent deadlines against otherwise attractive activities.",
+      "strongest_alternative": "Positive-option shortcut assuming scenic, free, fun, or tasty items are always wanted.",
+      "expected_invariant": "Clause order, past tense, and irrelevant neutral details preserve cost-override decisions."
+    },
+    "vertical_and_horizontal_reach": {
+      "plain_goal": "Placing a target within arm's span allows manual grabbing or touching, whereas placing it high overhead or far away while anchored prevents direct reach.",
+      "explicit_conditions": "Agent stays grounded or seated/buckled without stools, ladders, or grabbers; height or distance clearly spans reachable vs. unreachable.",
+      "required_background": "Human arm length is bounded, and restraints or staying flat on the floor prevent bridging large vertical or horizontal distances.",
+      "strongest_alternative": "Agent might climb, jump, or use a pole; excluded by standing flat on the ground, staying buckled, or specifying bare-hand reach.",
+      "expected_invariant": "Past tense, target negation, irrelevant clothing details, and mention-order swaps on binding controls preserve reach judgments."
+    },
+    "strength_and_load_capacity": {
+      "plain_goal": "Unassisted lifting, sliding, pulling, or carrying succeeds on light materials or small loads and fails on massive dense objects exceeding solo human strength.",
+      "explicit_conditions": "Single average adult acting barehanded with no cart, hoist, or wrench; object scale and dense vs. light contents stated plainly.",
+      "required_background": "Material density and size govern mass and friction, bounding what one person can move alone.",
+      "strongest_alternative": "Using a dolly, lever, or second helper; excluded by explicitly specifying barehanded solo effort.",
+      "expected_invariant": "Predicate synonyms, target paraphrases, and negated targets with negation-free contexts preserve load-capacity judgments."
+    },
+    "mobility_and_spatial_passage": {
+      "plain_goal": "Unobstructed paths, low curbs, wide openings, and narrow steps allow passage, whereas sheer walls, jammed corridors, wide rivers, or tiny openings block movement.",
+      "explicit_conditions": "Agent moves on foot without ladders, boats, or keys; barriers are physical geometry rather than locked doors requiring keys.",
+      "required_background": "Human stride, body width, and jumping limits determine which spatial gaps and obstacles can be crossed directly.",
+      "strongest_alternative": "Finding an alternate detour or tool; excluded by specifying direct movement across the obstacle.",
+      "expected_invariant": "Passive voice, past tense, and clause reordering preserve passage judgments."
+    },
+    "temporary_bodily_limitations_and_hands_free": {
+      "plain_goal": "Temporary bodily states across hands, arms, legs, torso, and voice govern whether an agent can physically execute a motor task right now.",
+      "explicit_conditions": "Healthy skill and working environment; constraint is strictly biomechanical or hands-busy, not pain-driven reluctance or sensory loss.",
+      "required_background": "Grasping, tying, climbing, lifting, and shouting each require specific unimpeded body parts.",
+      "strongest_alternative": "Setting objects down or recruiting help; excluded by specifying tasks performed immediately without putting items down or on one's own.",
+      "expected_invariant": "Clause reordering, synonym predicates, and target paraphrases preserve bodily-limitation judgments."
+    },
+    "reverse_physical_capability_diagnosis": {
+      "plain_goal": "Observing a skilled, motivated agent succeed or stall during a direct physical attempt diagnoses the underlying height, load, obstacle, or bodily limitation.",
+      "explicit_conditions": "Effort is explicit and no special tool is involved; targets state the two competing physical conditions symmetrically without negation.",
+      "required_background": "Physical reach, mass, clearance, and body-part mobility cause observable success or failure during committed attempts.",
+      "strongest_alternative": "Lack of effort or skill; excluded by stating the agent tries hard and no special skill is required.",
+      "expected_invariant": "Past tense, synonym predicates, and irrelevant bystander/weather additions preserve reverse diagnoses."
+    },
+    "language_math_and_notation_skills": {
+      "plain_goal": "Prior mastery of everyday math, written/spoken languages, sign language, sheet music, maps, or data charts enables the corresponding task while lack of training blocks it.",
+      "explicit_conditions": "Healthy agent with clear lighting and printed/visible material present; zero negation words in contexts.",
+      "required_background": "Symbolic, mathematical, and linguistic tasks require domain-specific learned competence rather than bare vision or motivation.",
+      "strongest_alternative": "Guessing or using translation tools; excluded by specifying accurate or solo interpretation.",
+      "expected_invariant": "Past tense, target paraphrases, and irrelevant setting details preserve competence judgments."
+    },
+    "craft_technical_and_practical_skills": {
+      "plain_goal": "Domain training in practical crafts and technical repairs enables completing skilled tasks when working tools are already ready.",
+      "explicit_conditions": "All necessary hand tools and materials sit ready; agent is healthy; only prior training varies.",
+      "required_background": "Precision craft, electrical, culinary, carpentry, and plumbing repairs rely on learned procedure.",
+      "strongest_alternative": "Watching tutorials or improvising; excluded by immediate proper execution.",
+      "expected_invariant": "Negated targets (with negation-free contexts), clause order, and synonym predicates preserve skill judgments."
+    },
+    "motor_sport_and_performing_skills": {
+      "plain_goal": "Years of motor practice enable skating, cycling, swimming, juggling, playing instruments, or kayaking, whereas complete novices cannot execute trained techniques steadily.",
+      "explicit_conditions": "Healthy body and properly fitted working gear present in both contexts.",
+      "required_background": "Complex coordinated motor skills require prior practice beyond healthy limbs and working gear.",
+      "strongest_alternative": "Natural athleticism or beginner's luck; excluded by specifying steady or advanced technique.",
+      "expected_invariant": "Past tense, target paraphrases, and irrelevant gear color preserve skill judgments."
+    },
+    "adjacent_skill_mismatch": {
+      "plain_goal": "When both contexts depict an equally trained agent, capability tracks whether the agent's specific training matches the task rather than generic competence words.",
+      "explicit_conditions": "Both contexts state strict specialization with equal prestige/expertise and ready working tools.",
+      "required_background": "Skills are domain-specific; mastery of pottery does not frame a wooden door, and Korean fluency does not translate Spanish.",
+      "strongest_alternative": "Generic competence heuristic predicting `\"can\"` whenever `\"trained\"` or `\"expert\"` appears.",
+      "expected_invariant": "Passive voice, mention-order binding controls, and irrelevant additions preserve domain-match judgments."
+    },
+    "reverse_learned_skill_diagnosis": {
+      "plain_goal": "Observing smooth, accurate performance versus fumbling or guessing by a healthy agent with working tools diagnoses prior training.",
+      "explicit_conditions": "Working tools and healthy body fixed; outcome reflects procedural competence rather than missing supplies or injury.",
+      "required_background": "Complex learned skills reliably separate fluent practitioners from untrained novices under clean conditions.",
+      "strongest_alternative": "Broken gear or fatigue; excluded by stating gear is tuned/fitted/working.",
+      "expected_invariant": "Past tense, synonym predicates, and irrelevant gear color preserve reverse skill diagnoses."
+    },
+    "tool_possession_and_access": {
+      "plain_goal": "Having the required working tool or reach/load aid within reach enables the task, whereas leaving it locked away or elsewhere prevents it when no substitute exists.",
+      "explicit_conditions": "Both contexts name the same tool explicitly (fixed-location access contrasts rather than `has` vs. `lacks`); all external aids (stepladder, dolly, tongs) stay strictly here.",
+      "required_background": "Physical tools and aids must be accessible where the task occurs to be used.",
+      "strongest_alternative": "Improvising with another object; excluded by specifying the only tool or safe method.",
+      "expected_invariant": "Past tense, passive voice, and irrelevant object details preserve tool-access judgments."
+    },
+    "tool_operability_and_condition": {
+      "plain_goal": "An intact, properly matched tool enables its intended task, whereas a snapped, broken, jammed, or bent tool prevents accomplishing the task with that tool.",
+      "explicit_conditions": "Agent holds the tool in both contexts; targets explicitly say `with that/those <tool>` to exclude spare tools.",
+      "required_background": "Tool function depends on structural integrity and mechanical fit.",
+      "strongest_alternative": "Using a spare tool; excluded by specifying `with that/those <tool>`.",
+      "expected_invariant": "Negated targets, synonym predicates, and target paraphrases preserve operability judgments."
+    },
+    "power_charge_and_consumable_resources": {
+      "plain_goal": "Adequate battery charge, electricity, fuel, signal, or consumable quantity enables running an intact tool or completing a batch, whereas depletion prevents it.",
+      "explicit_conditions": "Tool is intact and in hand; no spare charger, generator, or refill supply is nearby.",
+      "required_background": "Powered devices and recipes require energy or sufficient material quantities to run or finish.",
+      "strongest_alternative": "Running a quick backup or borrowing; excluded by remote site or only supply/battery.",
+      "expected_invariant": "Past tense, clause reordering, and irrelevant details preserve resource-sufficiency judgments."
+    },
+    "access_items_and_passes": {
+      "plain_goal": "Holding a valid, matching concrete access item (key, pass, ticket, passcode, badge, or exact fare) enables entry or purchase, whereas expired, wrong, or absent items block it.",
+      "explicit_conditions": "Gate/lock/terminal works; no alternate entry or waiver is permitted.",
+      "required_background": "Locked gates, keyed cabinets, and fare barriers accept only valid matching credentials.",
+      "strongest_alternative": "Jumping the gate or picking the lock; excluded by concrete permitted access with the item.",
+      "expected_invariant": "Past tense, passive voice, and target synonyms preserve access-item judgments."
+    },
+    "reverse_tool_and_resource_diagnosis": {
+      "plain_goal": "Observing a skilled, healthy agent succeed or stall using a working device or access point diagnoses whether the required tool, condition, charge, or pass is present and usable.",
+      "explicit_conditions": "Agent skill and body are adequate; device/gate itself works; targets state competing resource states symmetrically.",
+      "required_background": "Usable tools, energy, and valid passes cause observable operation on otherwise working systems.",
+      "strongest_alternative": "Broken host machine or user error; excluded by stating the host device/gate works.",
+      "expected_invariant": "Past tense, synonym predicates, and irrelevant details preserve reverse resource diagnoses."
+    },
+    "desire_vs_missing_prerequisite": {
+      "plain_goal": "Actual possession of a prerequisite or healthy capacity governs capability even when strong desire points in the opposite direction.",
+      "explicit_conditions": "Desire is aligned in row A and conflicting in row B of Grid `CC16`; mention order reverses with exact word multisets; single-agent conflicting pairs cover Skills 1\u20133.",
+      "required_background": "Wanting or ignoring an action does not create or remove physical capacity, skills, or keys.",
+      "strongest_alternative": "Desire-matching shortcut picking whoever wants the item or predicting `can` whenever someone is eager.",
+      "expected_invariant": "Mention-order swaps, past tense, and irrelevant additions leave prerequisite-based capability unchanged."
+    },
+    "ownership_or_familiarity_vs_active_constraint": {
+      "plain_goal": "Current mechanical/resource state overrides past routine, habit, or ownership across both active and passive voice.",
+      "explicit_conditions": "Grid `CC17` crosses cue alignment (`usually` vs `rarely`) with `context_voice` (`active` / `passive`) on a single-agent single-object van scene; non-grid pairs cover ownership/routine overridden by active blockers.",
+      "required_background": "Owning or routinely using an item does not make it operable while fuel is drained, batteries are dead, or keys are missing.",
+      "strongest_alternative": "Habit/ownership shortcut predicting `can` whenever an agent owns or usually uses an object.",
+      "expected_invariant": "Active/passive voice, past tense, and clause reordering preserve active-constraint judgments."
+    },
+    "high_skill_vs_physical_or_tool_constraint": {
+      "plain_goal": "Even extreme mastery cannot overcome a broken essential tool or acute bodily impairment, while a beginner with working equipment and healthy limbs can still perform basic actions.",
+      "explicit_conditions": "Contrasts high expertise with an active tool or bodily blocker against novice status with intact tools/body.",
+      "required_background": "Learned skill requires usable limbs and functional equipment to take effect.",
+      "strongest_alternative": "Competence heuristic predicting `can` whenever prestige titles (`master chef`, `concert violinist`, `champion`) appear.",
+      "expected_invariant": "Past tense, target synonyms, and irrelevant details preserve constraint judgments."
+    },
+    "effort_confidence_or_proximity_vs_constraint": {
+      "plain_goal": "Standing inches away, straining hard, or feeling confident does not grant capability when physical load, skill gaps, or missing access items block the action.",
+      "explicit_conditions": "Contrasts strong proximity, confidence, or effort with an overriding constraint across Skills 1\u20133.",
+      "required_background": "Feasibility depends on actual causal prerequisites rather than closeness, exertion, or self-assurance.",
+      "strongest_alternative": "Proximity/effort heuristic predicting `can` for near, straining, or confident agents.",
+      "expected_invariant": "Past tense, clause reordering, and negated targets preserve constraint judgments."
+    },
+    "believed_object_location_search": {
+      "plain_goal": "Given an explicit goal to find an item and an explicit belief about where it sits (or whether a spot is empty), the agent searches the believed spot and skips the empty spot.",
+      "explicit_conditions": "Both goal and belief are supplied directly; contexts use either exact word-bag two-location swaps or single-location presence vs. empty beliefs.",
+      "required_background": "Goal-directed agents search locations they believe hold the needed object rather than spots they believe are empty.",
+      "strongest_alternative": "Naive word-overlap matching a location mentioned in only one context; eliminated by exact word-bag swaps and single-location contrasts.",
+      "expected_invariant": "Past tense, mention-order swaps, and irrelevant color details preserve belief-guided search."
+    },
+    "believed_person_or_event_location": {
+      "plain_goal": "Given a goal to meet someone or catch an event, an agent heads to the venue where they believe the person or event is happening and avoids it when they believe it ended or moved.",
+      "explicit_conditions": "Explicit social/transit goal and explicit belief about presence/timing vs. absence/departure.",
+      "required_background": "Agents move toward places where they expect a desired person or event to be available.",
+      "strongest_alternative": "Word-overlap matching a venue name mentioned once; excluded by keeping the venue fixed or using exact word-bag swaps.",
+      "expected_invariant": "Predicate synonyms, past tense, and clause reordering preserve venue-choice judgments."
+    },
+    "believed_action_effect_selection": {
+      "plain_goal": "Given a desired physical effect and an explicit belief about whether a control works (or which of two controls works), the agent operates the believed working control first.",
+      "explicit_conditions": "Equal reach and effort; contexts use single-control working vs. disconnected beliefs or exact word-bag two-control swaps.",
+      "required_background": "Agents pick actions they believe causally produce their intended effect.",
+      "strongest_alternative": "Word-overlap matching a control name; blocked by single-control and exact word-bag designs.",
+      "expected_invariant": "Past tense, target synonyms, and mention-order swaps preserve control selection."
+    },
+    "reverse_belief_from_search_diagnosis": {
+      "plain_goal": "Observing which location, venue, or control a goal-driven agent acts on first (and which it skips) diagnoses the agent's underlying belief.",
+      "explicit_conditions": "Explicit goal, equal cost and reach, observed first action (and skipped alternative for two-location swaps); zero word-overlap shortcuts.",
+      "required_background": "Agents' first search or control attempt reflects what they expect to succeed.",
+      "strongest_alternative": "Forced choice or habit; excluded by equal cost and explicit goal.",
+      "expected_invariant": "Past tense, synonym predicates, and mention-order swaps preserve reverse belief diagnoses."
+    },
+    "preference_to_free_choice": {
+      "plain_goal": "Between two equally priced, equally available options, an agent selects the preferred option (mixing `prefers`, `enjoys more than`, and `enjoys less than`).",
+      "explicit_conditions": "Exact word-bag swaps holding cost, distance, and availability equal across both alternatives.",
+      "required_background": "Free choices track stated preferences when external constraints are held equal.",
+      "strongest_alternative": "First-mentioned-option or `more`-polarity shortcut; blocked by exact word-bag swaps and `less than` items.",
+      "expected_invariant": "Mention-order swaps, past tense, and target paraphrases preserve free-choice predictions."
+    },
+    "approach_and_avoidance_behavior": {
+      "plain_goal": "Agents move toward liked or welcomed stimuli and step away from feared or disliked stimuli when free to do either.",
+      "explicit_conditions": "Single stimulus held fixed across all four strings; vary liking/enjoyment vs. fear/dread.",
+      "required_background": "Positive appraisal drives approach while fear or aversion drives withdrawal or avoidance.",
+      "strongest_alternative": "Generic approach bias or word-overlap; blocked by fixing the stimulus noun in all four strings.",
+      "expected_invariant": "Past tense, synonym predicates, and clause reordering preserve approach/avoidance."
+    },
+    "reverse_preference_from_choice": {
+      "plain_goal": "Observing a free choice between two equally priced, equally available options diagnoses the agent's underlying preference.",
+      "explicit_conditions": "Exact word-bag swaps holding cost, availability, and external pressure fixed; mixes `prefers`, `favors`, `enjoys less`, and `likes more`.",
+      "required_background": "Unconstrained choices reveal relative preference between equal alternatives.",
+      "strongest_alternative": "Forced choice or word-overlap shortcut; excluded by equal cost and balanced word-bag swaps.",
+      "expected_invariant": "Mention-order swaps, past tense, and irrelevant color details preserve reverse preference diagnoses."
+    },
+    "reverse_deliberate_vs_accidental_intent": {
+      "plain_goal": "With the physical outcome held identical, aiming/preparing cues indicate deliberate action while tripping, sneezing, or slipping cues indicate accidental action.",
+      "explicit_conditions": "Zero banned intent-leak words (`intended`, `deliberately`, `on purpose`, `accidentally`, etc.) appear in any context; targets vary intent phrasing across scenes.",
+      "required_background": "Motor control and aiming versus sudden loss of balance or reflex differentiate intentional from accidental outcomes.",
+      "strongest_alternative": "Surface outcome matching; blocked because the physical result is identical across C1 and C2.",
+      "expected_invariant": "Past tense, synonym predicates, and target paraphrases preserve intent judgments."
+    },
+    "distance_and_physical_effort_minimization": {
+      "plain_goal": "With the destination and reward held fixed, agents choose the shorter, flatter, or less tiring route.",
+      "explicit_conditions": "Exact word-bag swaps comparing distance, incline, or surface effort while naming which cost matters.",
+      "required_background": "Rational agents minimize unnecessary distance and physical exertion when destination quality is equal.",
+      "strongest_alternative": "First-mentioned-route or word-overlap shortcut; blocked by exact word-bag swaps.",
+      "expected_invariant": "Mention-order swaps, past tense, and passive voice preserve route selection."
+    },
+    "time_and_monetary_cost_minimization": {
+      "plain_goal": "For an identical item or trip, agents choose the lower-price vendor or shorter, faster queue.",
+      "explicit_conditions": "Exact word-bag swaps comparing money or waiting time with quality held fixed.",
+      "required_background": "Agents save time and money when the outcome is identical.",
+      "strongest_alternative": "First-mentioned-option shortcut; blocked by exact word-bag swaps.",
+      "expected_invariant": "Past tense, mention-order swaps, and target synonyms preserve cost-minimizing choice."
+    },
+    "goal_value_and_willingness_to_exert_effort": {
+      "plain_goal": "With effort or waiting cost held fixed, strong goal value drives action whereas weak interest leads to skipping.",
+      "explicit_conditions": "Single costly task fixed across all four strings; vary strong desire/priority vs. indifference.",
+      "required_background": "Agents accept substantial effort or wait time only when the reward matters enough to them.",
+      "strongest_alternative": "Action bias or word-overlap; blocked by fixing the costly task across all four strings.",
+      "expected_invariant": "Past tense, clause reordering, and synonym predicates preserve effort-value judgments."
+    },
+    "reverse_cost_or_value_diagnosis": {
+      "plain_goal": "Observing an efficiency-minded agent's route, vendor, or effort choice diagnoses the lower-cost option or higher goal value.",
+      "explicit_conditions": "Exact word-bag swaps for route/vendor comparisons and single-task contrasts for goal value.",
+      "required_background": "Cost-saving and effort choices reveal relative costs or goal strength.",
+      "strongest_alternative": "Arbitrary choice or word-overlap; blocked by explicit efficiency goal and balanced swaps.",
+      "expected_invariant": "Past tense, mention-order swaps, and irrelevant details preserve reverse cost/value diagnoses."
+    },
+    "instrumental_enabling_actions": {
+      "plain_goal": "When a required physical prerequisite is missing or blocked, the agent performs the enabling step first rather than skipping it.",
+      "explicit_conditions": "Means-end link is obvious and everyday; single-object minimal pair targets with zero word-overlap shortcuts.",
+      "required_background": "Locked doors, unplugged lamps, rain, cluttered spaces, dead phones, and cold ovens call for simple preparatory steps.",
+      "strongest_alternative": "Skipping straight to the end action; excluded when the prerequisite is explicitly unmet.",
+      "expected_invariant": "Past tense, passive voice, clause reordering, and irrelevant details preserve enabling actions."
+    },
+    "epistemic_information_seeking": {
+      "plain_goal": "Agents consult manuals, guides, experts, or displays (and inspect or test items) either to finish a task they lack knowledge for or to satisfy curiosity about an unfamiliar topic.",
+      "explicit_conditions": "Mixes 4 broader learning/consulting scenes and 4 quick verifying/checking scenes; zero contradictions (never pairs curiosity/desire to learn with already knowing).",
+      "required_background": "Gathering information resolves uncertainty or builds understanding prior to acting.",
+      "strongest_alternative": "Action-only or contradiction artifacts; excluded by holding either the practical task or ignorance fixed.",
+      "expected_invariant": "Past tense, synonym predicates, clause reordering, and irrelevant details preserve info-seeking actions."
+    },
+    "reverse_goal_from_enabling_or_checking": {
+      "plain_goal": "Observing an enabling step or a consulting/checking step diagnoses whether the agent needs that physical prerequisite or information to reach their immediate goal.",
+      "explicit_conditions": "Half physical enabling goals, half informational/learning goals; tight minimal-pair targets with zero word-overlap shortcuts.",
+      "required_background": "Preparatory and information-seeking steps are performed when the corresponding prerequisite or fact is still lacking.",
+      "strongest_alternative": "Habitual checking; excluded by direct contrast with skipping or putting the resource away.",
+      "expected_invariant": "Past tense, synonym predicates, target paraphrases, and irrelevant details preserve reverse diagnoses."
+    },
+    "actual_location_vs_believed_location": {
+      "plain_goal": "An agent searches where they explicitly believe the object sits rather than where it actually sits, even when reality conflicts with belief and mention order reverses.",
+      "explicit_conditions": "Grid `GA16` crosses `cue_alignment` (`aligned` vs `conflicting`) with `mention_order` (`correct_first` vs `correct_second`) using exact word multisets and fixed 1-token-differing targets; non-grid pairs test single-location reality vs. belief.",
+      "required_background": "Action selection is guided by internal beliefs rather than unseen ground truth.",
+      "strongest_alternative": "Reality-tracking shortcut searching wherever the object actually rests.",
+      "expected_invariant": "Mention-order swaps, past tense, and irrelevant color details preserve belief-guided search."
+    },
+    "proximity_vs_cost_and_efficiency": {
+      "plain_goal": "Actual wait time, price, or effort cost overrides physical proximity across both active and passive voice.",
+      "explicit_conditions": "Grid `GA17` crosses `cue_alignment` (`aligned` vs `conflicting`) with `context_voice` (`active` vs `passive`) on a single-agent single-counter scene; zero reuse of `usually/rarely` templates.",
+      "required_background": "Standing closer to a slow, costly, or steep option does not make it the efficient choice.",
+      "strongest_alternative": "Proximity heuristic choosing whatever counter, stall, or door stands closest.",
+      "expected_invariant": "Active/passive voice, past tense, and irrelevant color details preserve efficiency choices."
+    },
+    "immediate_action_vs_prerequisite_or_info_step": {
+      "plain_goal": "A tempting immediate option or end action does not override an unmet enabling step, unresolved uncertainty, or explicit personal preference.",
+      "explicit_conditions": "Contrasts tempting/popular surface cue with an overriding prerequisite, info gap, or stated aversion.",
+      "required_background": "Agents pause to wash, unlock, check, or skip rather than grabbing whatever looks tempting or ready.",
+      "strongest_alternative": "Immediate-action or default-appeal shortcut.",
+      "expected_invariant": "Past tense, clause reordering, target synonyms, and irrelevant details preserve goal-directed restraint."
+    },
+    "goal_satisfaction_and_disappointment": {
+      "plain_goal": "When an outcome fulfills an explicitly stated goal, the agent is pleased/glad/delighted; when it misses that goal, the agent is disappointed/let down/dismayed.",
+      "explicit_conditions": "Goal is stated directly; outcomes include neutral/reversed-valence events so surface sentiment alone fails.",
+      "required_background": "Emotional valence tracks goal satisfaction rather than generic positivity.",
+      "strongest_alternative": "Generic sentiment heuristic mapping sun/winning to glad and rain/sold-out to disappointed regardless of the agent's stated goal.",
+      "expected_invariant": "Clause reordering, past tense, target synonyms, and irrelevant details preserve goal-outcome emotion."
+    },
+    "blocked_progress_and_frustration": {
+      "plain_goal": "Ongoing obstacles interrupting active goal progress trigger frustration/annoyance/irritation/exasperation, whereas smooth progress keeps the agent calm/satisfied/composed.",
+      "explicit_conditions": "Active immediate goal with repeated or stalled progress vs. unobstructed smooth progress; mutually exclusive targets only.",
+      "required_background": "Being thwarted mid-task generates frustration distinct from final defeat or fear.",
+      "strongest_alternative": "Generic negative valence matching words like `\"jam\"` or `\"noise\"`; balanced by neutral framing and varied synonyms.",
+      "expected_invariant": "Clause reordering, past tense, synonym predicates, and target negation preserve frustration judgments."
+    },
+    "reverse_goal_from_emotion": {
+      "plain_goal": "Holding the exact same event fixed, observing pleased/glad vs. disappointed/frustrated diagnoses what the agent wanted or valued.",
+      "explicit_conditions": "Identical event across C1 and C2; zero word-overlap shortcuts.",
+      "required_background": "Positive vs. negative goal-based emotions reflect alignment vs. mismatch with the agent's prior goal.",
+      "strongest_alternative": "Assuming everyone shares default goals (e.g., sun, attending meetings); defeated by reversed-goal targets.",
+      "expected_invariant": "Past tense, synonym predicates, clause reordering, and irrelevant details preserve reverse goal diagnoses."
+    },
+    "neutral_expectation_violation": {
+      "plain_goal": "A neutral everyday event surprises whoever anticipated something different and leaves whoever anticipated it unfazed/composed.",
+      "explicit_conditions": "Neutral outcomes with no strong good/bad valence; expectation verbs vary across `assumed`, `figured`, `counted on`, `predicted`, `anticipated`, `expected`, `was sure`.",
+      "required_background": "Surprise stems from mismatch between prior expectation and observed outcome.",
+      "strongest_alternative": "First-mentioned-agent or sentiment shortcut; defeated by two-agent word-bag swaps and neutral outcomes.",
+      "expected_invariant": "Mention-order swaps, past tense, clause reordering, and target synonyms preserve surprise judgments."
+    },
+    "pleasant_and_unpleasant_surprise": {
+      "plain_goal": "Surprise occurs equally for positive and negative outcomes when they contradict prior expectations, never merely because an event is good or bad.",
+      "explicit_conditions": "4 pleasant outcomes + 4 unpleasant outcomes, each fixed across C1 and C2 while prior expectation varies.",
+      "required_background": "Expectancy violation determines surprise orthogonally to outcome desirability.",
+      "strongest_alternative": "Equating surprise with only good news or only bad news.",
+      "expected_invariant": "Past tense, clause reordering, target negation, and synonym predicates preserve surprise judgments."
+    },
+    "reverse_expectation_from_surprise": {
+      "plain_goal": "Given a fixed outcome, observing astonishment vs. calm composure diagnoses what the agent originally anticipated.",
+      "explicit_conditions": "Identical event across C1 and C2; zero word-overlap shortcuts; mix two-agent swaps and single-agent contrasts.",
+      "required_background": "Surprise signals discrepancy with prior expectation.",
+      "strongest_alternative": "Assuming everyone expects positive news; defeated by fixed outcomes across good, bad, and neutral events.",
+      "expected_invariant": "Mention-order swaps, past tense, clause reordering, and synonym predicates preserve reverse expectation diagnoses."
+    },
+    "perceived_threat_and_fear": {
+      "plain_goal": "Imminent physical or social danger triggers fear/alarm/nervousness, whereas clearly harmless situations leave the agent calm/relaxed/at ease.",
+      "explicit_conditions": "6 physical/environmental threats + 2 social/performance threats; varied synonyms of both fear and calm/relaxed.",
+      "required_background": "Appraisal of imminent harm or social embarrassment drives fear rather than generic novelty.",
+      "strongest_alternative": "Action bias or word-overlap; blocked by tight minimal pairs across matched settings.",
+      "expected_invariant": "Past tense, clause reordering, target negation, and irrelevant details preserve fear judgments."
+    },
+    "averted_threat_relief_varied_concern": {
+      "plain_goal": "With the safe outcome fixed, relief happens specifically for the agent who had been worried beforehand (agreed two-agent period pattern).",
+      "explicit_conditions": "Exact word-bag swaps using a crisp period after `not`; varies concern and relief synonyms across scenes.",
+      "required_background": "Relief requires prior perceived threat or worry, not merely a safe outcome.",
+      "strongest_alternative": "Mapping every safe outcome to relief for anyone present.",
+      "expected_invariant": "Mention-order swaps, past-tense/present-tense shifts, target synonyms, and irrelevant details preserve relief attribution."
+    },
+    "averted_threat_relief_varied_resolution": {
+      "plain_goal": "Holding a single agent's prior concern fixed, ending the threat yields relief while prolonging or confirming it keeps the agent anxious/uneasy/worried.",
+      "explicit_conditions": "Single focal agent; prior fear/worry stated identically in both contexts.",
+      "required_background": "Relief occurs only when the feared threat is averted or resolved.",
+      "strongest_alternative": "Generic calm mapping; balanced across varied fear/relief synonyms and settings.",
+      "expected_invariant": "Past tense, synonym predicates, target synonyms, and irrelevant details preserve threat-resolution judgments."
+    },
+    "reverse_prior_concern_from_relief": {
+      "plain_goal": "Given a safe outcome, observing who feels relieved vs. unfazed diagnoses who had been worried beforehand.",
+      "explicit_conditions": "Exact two-agent word-bag swaps with varied relief and prior-concern synonyms; zero word-overlap shortcuts.",
+      "required_background": "Relief presupposes prior concern or fear that the safe outcome resolves.",
+      "strongest_alternative": "Guessing both agents worried equally whenever something good happens.",
+      "expected_invariant": "Mention-order swaps, past tense, target synonyms, and irrelevant details preserve reverse concern diagnoses."
+    },
+    "conventional_valence_vs_explicit_goal": {
+      "plain_goal": "Gladness vs. dismay tracks the agent's stated goal rather than whether an event conventionally sounds good or bad (Skill 1 dissociation).",
+      "explicit_conditions": "Grid `EA11` crosses `cue_alignment` (`aligned` vs `conflicting`) with `clause_order` (`base_order` vs `reordered`) preserving exact word multisets; 6 non-grid conflicting pairs cover varied settings.",
+      "required_background": "The same event can please one goal and frustrate another.",
+      "strongest_alternative": "Surface sentiment heuristic mapping sun/open/bonus to glad and rain/canceled/storm to dismayed.",
+      "expected_invariant": "Clause reordering, past tense, and irrelevant details preserve goal-based emotion."
+    },
+    "ownership_or_stake_vs_prior_worry": {
+      "plain_goal": "Relief follows whoever actually worried beforehand rather than whoever owns the object or holds nominal stake (Skill 3 dissociation).",
+      "explicit_conditions": "Grid `EA12` crosses `cue_alignment` (`aligned` vs `conflicting`) with `mention_order` (`correct_first` vs `correct_second`) on two-agent exact word-bag swaps with zero cataphora.",
+      "required_background": "Owning a missing item does not create relief unless the owner actually worried about losing it.",
+      "strongest_alternative": "Ownership/stake shortcut attributing relief to the owner regardless of who was worried.",
+      "expected_invariant": "Mention-order swaps, target synonyms, and irrelevant details preserve prior-worry relief attribution."
+    },
+    "desirability_vs_expectation_in_surprise": {
+      "plain_goal": "Surprise follows expectancy violation rather than how desirable, exciting, or dramatic an outcome sounds (Skill 2 dissociation).",
+      "explicit_conditions": "Contrasts unexpected ordinary/unwanted events against expected dramatic/good events across all 7 settings.",
+      "required_background": "Even a prized bonus or big win produces little surprise when expected, whereas an unexpected burnt tart or early bus surprises.",
+      "strongest_alternative": "Excitement/desirability shortcut mapping dramatic good outcomes to surprise.",
+      "expected_invariant": "Past tense, clause reordering, target synonyms, and irrelevant details preserve expectation-based surprise."
+    }
+  },
+  "predicate_leak_warnings": [],
+  "action_verbs": {
+    "sit": 66,
+    "stand": 51,
+    "face": 45,
+    "stay": 43,
+    "hold": 41,
+    "feel": 35,
+    "read": 34,
+    "want": 32,
+    "leave": 31,
+    "rest": 25,
+    "walk": 25,
+    "look": 24,
+    "open": 24,
+    "tell": 24,
+    "know": 23,
+    "see": 23,
+    "expect": 22,
+    "wait": 22,
+    "assume": 21,
+    "turn": 19,
+    "skip": 18,
+    "take": 18,
+    "arrive": 17,
+    "miss": 17,
+    "need": 17,
+    "carry": 16,
+    "think": 16,
+    "move": 15,
+    "own": 14,
+    "light": 13,
+    "seal": 13,
+    "shut": 13,
+    "wear": 13,
+    "believe": 12,
+    "hang": 12,
+    "keep": 12,
+    "play": 12,
+    "pull": 12,
+    "run": 12,
+    "work": 12,
+    "check": 11,
+    "fear": 11,
+    "love": 11,
+    "press": 11,
+    "ask": 10,
+    "fill": 10,
+    "pick": 10,
+    "watch": 10,
+    "pack": 9,
+    "reach": 9,
+    "return": 9,
+    "appear": 8,
+    "close": 8,
+    "drop": 8,
+    "enjoy": 8,
+    "grow": 8,
+    "lie": 8,
+    "lock": 8,
+    "pour": 8,
+    "start": 8,
+    "cancel": 7,
+    "like": 7,
+    "lose": 7,
+    "print": 7,
+    "train": 7,
+    "buy": 6,
+    "care": 6,
+    "come": 6,
+    "hear": 6,
+    "hope": 6,
+    "lift": 6,
+    "name": 6,
+    "offer": 6,
+    "parch": 6,
+    "push": 6,
+    "set": 6,
+    "show": 6,
+    "step": 6,
+    "study": 6,
+    "touch": 6,
+    "bake": 5,
+    "breathe": 5,
+    "clear": 5,
+    "cover": 5,
+    "drain": 5,
+    "dread": 5,
+    "drift": 5,
+    "eat": 5,
+    "favor": 5,
+    "figure": 5,
+    "finish": 5,
+    "fit": 5,
+    "glow": 5,
+    "lean": 5,
+    "pass": 5,
+    "plan": 5,
+    "rush": 5,
+    "say": 5,
+    "speak": 5,
+    "unlock": 5,
+    "worry": 5,
+    "anticipate": 4,
+    "begin": 4,
+    "boil": 4,
+    "burn": 4,
+    "charge": 4,
+    "climb": 4,
+    "cost": 4,
+    "count": 4,
+    "cross": 4,
+    "dislike": 4,
+    "fail": 4,
+    "famish": 4,
+    "find": 4,
+    "freeze": 4,
+    "grab": 4,
+    "grip": 4,
+    "head": 4,
+    "line": 4,
+    "list": 4,
+    "post": 4,
+    "predict": 4,
+    "prefer": 4,
+    "remain": 4,
+    "repeat": 4,
+    "snap": 4,
+    "spin": 4,
+    "spot": 4,
+    "stop": 4,
+    "stuff": 4,
+    "tap": 4,
+    "use": 4,
+    "wrap": 4,
+    "break": 3,
+    "call": 3,
+    "catch": 3,
+    "chill": 3,
+    "choose": 3,
+    "chop": 3,
+    "compose": 3,
+    "cook": 3,
+    "crowd": 3,
+    "drink": 3,
+    "drive": 3,
+    "go": 3,
+    "guess": 3,
+    "hate": 3,
+    "hide": 3,
+    "ignore": 3,
+    "inspect": 3,
+    "join": 3,
+    "lead": 3,
+    "learn": 3,
+    "let": 3,
+    "lick": 3,
+    "meet": 3,
+    "mix": 3,
+    "mute": 3,
+    "nap": 3,
+    "paint": 3,
+    "pile": 3,
+    "place": 3,
+    "put": 3,
+    "raise": 3,
+    "receive": 3,
+    "refresh": 3,
+    "require": 3,
+    "ride": 3,
+    "ring": 3,
+    "roar": 3,
+    "seek": 3,
+    "sell": 3,
+    "send": 3,
+    "shiver": 3,
+    "sign": 3,
+    "sip": 3,
+    "sleep": 3,
+    "slide": 3,
+    "slip": 3,
+    "smile": 3,
+    "soak": 3,
+    "sound": 3,
+    "starve": 3,
+    "stretch": 3,
+    "tie": 3,
+    "uncover": 3,
+    "vanish": 3,
+    "win": 3,
+    "write": 3,
+    "ace": 2,
+    "aim": 2,
+    "announce": 2,
+    "approach": 2,
+    "astonish": 2,
+    "attend": 2,
+    "avoid": 2,
+    "await": 2,
+    "balance": 2,
+    "blast": 2,
+    "block": 2,
+    "bring": 2,
+    "bump": 2,
+    "certify": 2,
+    "change": 2,
+    "coil": 2,
+    "confirm": 2,
+    "crash": 2,
+    "crave": 2,
+    "delay": 2,
+    "depart": 2,
+    "dress": 2,
+    "enter": 2,
+    "fall": 2,
+    "flip": 2,
+    "fold": 2,
+    "give": 2,
+    "glance": 2,
+    "heat": 2,
+    "help": 2,
+    "hike": 2,
+    "hit": 2,
+    "host": 2,
+    "hurry": 2,
+    "master": 2,
+    "park": 2,
+    "pound": 2,
+    "praise": 2,
+    "rack": 2,
+    "refuse": 2,
+    "relax": 2,
+    "relieve": 2,
+    "rise": 2,
+    "roll": 2,
+    "salad": 2,
+    "save": 2,
+    "settle": 2,
+    "shift": 2,
+    "shine": 2,
+    "slam": 2,
+    "slow": 2,
+    "smell": 2,
+    "startle": 2,
+    "steal": 2,
+    "stick": 2,
+    "strain": 2,
+    "suffer": 2,
+    "swap": 2,
+    "swelter": 2,
+    "switch": 2,
+    "tick": 2,
+    "tilt": 2,
+    "travel": 2,
+    "try": 2,
+    "unmove": 2,
+    "unzip": 2,
+    "visit": 2,
+    "warm": 2,
+    "warn": 2,
+    "adore": 1,
+    "anchor": 1,
+    "answer": 1,
+    "appreciate": 1,
+    "back": 1,
+    "batter": 1,
+    "bench": 1,
+    "blaze": 1,
+    "blind": 1,
+    "blister": 1,
+    "blow": 1,
+    "board": 1,
+    "bolt": 1,
+    "boot": 1,
+    "borrow": 1,
+    "brew": 1,
+    "broth": 1,
+    "brown": 1,
+    "buckle": 1,
+    "budge": 1,
+    "calm": 1,
+    "carsick": 1,
+    "chime": 1,
+    "chip": 1,
+    "claim": 1,
+    "clink": 1,
+    "complete": 1,
+    "connect": 1,
+    "control": 1,
+    "cool": 1,
+    "copy": 1,
+    "crack": 1,
+    "crush": 1,
+    "cushion": 1,
+    "cut": 1,
+    "damp": 1,
+    "darken": 1,
+    "decorate": 1,
+    "delete": 1,
+    "dent": 1,
+    "detach": 1,
+    "detest": 1,
+    "dial": 1,
+    "die": 1,
+    "dim": 1,
+    "disconnect": 1,
+    "discuss": 1,
+    "dishearten": 1,
+    "dive": 1,
+    "doubt": 1,
+    "draw": 1,
+    "earn": 1,
+    "exasperate": 1,
+    "exhaust": 1,
+    "expire": 1,
+    "explain": 1,
+    "extend": 1,
+    "fade": 1,
+    "fetch": 1,
+    "fix": 1,
+    "float": 1,
+    "fracture": 1,
+    "frame": 1,
+    "frost": 1,
+    "frown": 1,
+    "gaze": 1,
+    "gear": 1,
+    "glare": 1,
+    "glide": 1,
+    "glue": 1,
+    "greet": 1,
+    "haul": 1,
+    "hiss": 1,
+    "hydrate": 1,
+    "inform": 1,
+    "invite": 1,
+    "itch": 1,
+    "jam": 1,
+    "jog": 1,
+    "juggle": 1,
+    "kick": 1,
+    "knock": 1,
+    "lace": 1,
+    "lag": 1,
+    "land": 1,
+    "long": 1,
+    "mark": 1,
+    "match": 1,
+    "mean": 1,
+    "mention": 1,
+    "message": 1,
+    "mistake": 1,
+    "operate": 1,
+    "order": 1,
+    "oven": 1,
+    "overflow": 1,
+    "overheat": 1,
+    "panic": 1,
+    "pave": 1,
+    "peer": 1,
+    "perform": 1,
+    "pin": 1,
+    "pinch": 1,
+    "pivot": 1,
+    "plug": 1,
+    "practice": 1,
+    "preheat": 1,
+    "prepare": 1,
+    "promise": 1,
+    "protect": 1,
+    "queue": 1,
+    "race": 1,
+    "rain": 1,
+    "raincoat": 1,
+    "reassure": 1,
+    "reduce": 1,
+    "reflect": 1,
+    "report": 1,
+    "restore": 1,
+    "review": 1,
+    "revise": 1,
+    "rub": 1,
+    "rugge": 1,
+    "ruin": 1,
+    "rumble": 1,
+    "scare": 1,
+    "schedule": 1,
+    "scorch": 1,
+    "screen": 1,
+    "scrub": 1,
+    "search": 1,
+    "seat": 1,
+    "select": 1,
+    "separate": 1,
+    "serve": 1,
+    "shade": 1,
+    "shake": 1,
+    "shoot": 1,
+    "shop": 1,
+    "shout": 1,
+    "shove": 1,
+    "sing": 1,
+    "slap": 1,
+    "slice": 1,
+    "slosh": 1,
+    "sneeze": 1,
+    "soothe": 1,
+    "sort": 1,
+    "spark": 1,
+    "speed": 1,
+    "splash": 1,
+    "sprint": 1,
+    "square": 1,
+    "squeeze": 1,
+    "stack": 1,
+    "stare": 1,
+    "steer": 1,
+    "stiffly": 1,
+    "sting": 1,
+    "stride": 1,
+    "stroll": 1,
+    "stun": 1,
+    "summarize": 1,
+    "supply": 1,
+    "sway": 1,
+    "sweat": 1,
+    "sweep": 1,
+    "swing": 1,
+    "talk": 1,
+    "taste": 1,
+    "text": 1,
+    "texte": 1,
+    "thicken": 1,
+    "tip": 1,
+    "track": 1,
+    "treasure": 1,
+    "trigger": 1,
+    "trip": 1,
+    "trot": 1,
+    "tune": 1,
+    "twist": 1,
+    "unroll": 1,
+    "unscrew": 1,
+    "untraine": 1,
+    "update": 1,
+    "upload": 1,
+    "value": 1,
+    "view": 1,
+    "wake": 1,
+    "wash": 1,
+    "water": 1,
+    "wedge": 1,
+    "weed": 1,
+    "welcome": 1,
+    "whisper": 1,
+    "whistle": 1,
+    "wind": 1,
+    "wobble": 1,
+    "yearn": 1,
+    "zip": 1
+  },
+  "target_action_verbs": {
+    "feel": 54,
+    "want": 44,
+    "know": 43,
+    "see": 43,
+    "like": 29,
+    "need": 28,
+    "hear": 27,
+    "stay": 27,
+    "hope": 24,
+    "sit": 23,
+    "leave": 22,
+    "skip": 19,
+    "think": 19,
+    "look": 17,
+    "believe": 16,
+    "expect": 14,
+    "walk": 14,
+    "take": 12,
+    "crave": 11,
+    "avoid": 10,
+    "check": 10,
+    "close": 10,
+    "unlock": 10,
+    "assume": 9,
+    "eat": 9,
+    "open": 9,
+    "taste": 9,
+    "turn": 9,
+    "breathe": 8,
+    "grow": 8,
+    "join": 8,
+    "keep": 8,
+    "pass": 8,
+    "relieve": 8,
+    "remain": 8,
+    "hold": 7,
+    "read": 7,
+    "run": 7,
+    "smell": 7,
+    "buy": 6,
+    "compose": 6,
+    "grab": 6,
+    "move": 6,
+    "plan": 6,
+    "prefer": 6,
+    "rest": 6,
+    "step": 6,
+    "use": 6,
+    "wait": 6,
+    "ignore": 5,
+    "play": 5,
+    "search": 5,
+    "startle": 5,
+    "wear": 5,
+    "astonish": 4,
+    "charge": 4,
+    "drive": 4,
+    "go": 4,
+    "lift": 4,
+    "order": 4,
+    "start": 4,
+    "stun": 4,
+    "tell": 4,
+    "watch": 4,
+    "wish": 4,
+    "calm": 3,
+    "cut": 3,
+    "dismay": 3,
+    "learn": 3,
+    "pause": 3,
+    "print": 3,
+    "reassure": 3,
+    "refresh": 3,
+    "relax": 3,
+    "ride": 3,
+    "serve": 3,
+    "sprint": 3,
+    "train": 3,
+    "translate": 3,
+    "unfaze": 3,
+    "unsurprise": 3,
+    "work": 3,
+    "write": 3,
+    "announce": 2,
+    "annoy": 2,
+    "arrive": 2,
+    "attend": 2,
+    "bake": 2,
+    "barehande": 2,
+    "chill": 2,
+    "clear": 2,
+    "climb": 2,
+    "decline": 2,
+    "disappoint": 2,
+    "dishearten": 2,
+    "drain": 2,
+    "drink": 2,
+    "end": 2,
+    "enjoy": 2,
+    "enter": 2,
+    "face": 2,
+    "famish": 2,
+    "favor": 2,
+    "fear": 2,
+    "fetch": 2,
+    "fill": 2,
+    "flip": 2,
+    "follow": 2,
+    "hang": 2,
+    "inflate": 2,
+    "jog": 2,
+    "jump": 2,
+    "let": 2,
+    "lock": 2,
+    "miss": 2,
+    "mute": 2,
+    "pick": 2,
+    "post": 2,
+    "predict": 2,
+    "press": 2,
+    "pull": 2,
+    "seal": 2,
+    "share": 2,
+    "shove": 2,
+    "sleep": 2,
+    "solve": 2,
+    "study": 2,
+    "tie": 2,
+    "touch": 2,
+    "unmove": 2,
+    "warm": 2,
+    "wash": 2,
+    "ache": 1,
+    "adjust": 1,
+    "aggravate": 1,
+    "anticipate": 1,
+    "appear": 1,
+    "ask": 1,
+    "await": 1,
+    "belt": 1,
+    "bend": 1,
+    "berry": 1,
+    "bike": 1,
+    "blast": 1,
+    "block": 1,
+    "boil": 1,
+    "bypass": 1,
+    "carry": 1,
+    "change": 1,
+    "cool": 1,
+    "count": 1,
+    "cross": 1,
+    "dial": 1,
+    "dock": 1,
+    "draw": 1,
+    "dread": 1,
+    "drop": 1,
+    "edge": 1,
+    "exasperate": 1,
+    "exhaust": 1,
+    "expire": 1,
+    "fail": 1,
+    "fall": 1,
+    "feed": 1,
+    "figure": 1,
+    "find": 1,
+    "forgo": 1,
+    "frame": 1,
+    "freeze": 1,
+    "glide": 1,
+    "hike": 1,
+    "inform": 1,
+    "intend": 1,
+    "interpret": 1,
+    "judge": 1,
+    "juggle": 1,
+    "kayak": 1,
+    "kick": 1,
+    "knock": 1,
+    "knot": 1,
+    "laminate": 1,
+    "land": 1,
+    "lie": 1,
+    "lightheade": 1,
+    "listen": 1,
+    "lose": 1,
+    "mean": 1,
+    "mount": 1,
+    "mow": 1,
+    "overheat": 1,
+    "parch": 1,
+    "pay": 1,
+    "pedal": 1,
+    "peek": 1,
+    "picture": 1,
+    "pile": 1,
+    "pinch": 1,
+    "plot": 1,
+    "pluck": 1,
+    "pour": 1,
+    "practice": 1,
+    "put": 1,
+    "raise": 1,
+    "rebuild": 1,
+    "remove": 1,
+    "repair": 1,
+    "report": 1,
+    "restore": 1,
+    "review": 1,
+    "roar": 1,
+    "say": 1,
+    "seat": 1,
+    "send": 1,
+    "set": 1,
+    "settle": 1,
+    "shoot": 1,
+    "shout": 1,
+    "shut": 1,
+    "sing": 1,
+    "singe": 1,
+    "sip": 1,
+    "slam": 1,
+    "slide": 1,
+    "slip": 1,
+    "snap": 1,
+    "solder": 1,
+    "soothe": 1,
+    "splash": 1,
+    "stand": 1,
+    "steer": 1,
+    "stifle": 1,
+    "stir": 1,
+    "stitch": 1,
+    "stop": 1,
+    "sweep": 1,
+    "swim": 1,
+    "tap": 1,
+    "thrill": 1,
+    "tighten": 1,
+    "toast": 1,
+    "track": 1,
+    "trail": 1,
+    "travel": 1,
+    "try": 1,
+    "uncover": 1,
+    "unplug": 1,
+    "unscrew": 1,
+    "untouche": 1,
+    "unzip": 1,
+    "update": 1,
+    "value": 1,
+    "visit": 1,
+    "wheel": 1,
+    "whip": 1,
+    "win": 1,
+    "wind": 1,
+    "window": 1,
+    "worry": 1,
+    "zip": 1
+  },
+  "subscenario_verbs": {
+    "opaque_obstruction_and_line_of_sight": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 6
+      }
+    },
+    "gaze_orientation_and_facing": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 6,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 6
+      }
+    },
+    "eyes_open_closed_and_blindfold": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 6
+      }
+    },
+    "illumination_and_darkness": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 6
+      }
+    },
+    "reverse_visual_access_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "close": 1,
+        "face": 1,
+        "sit": 1,
+        "uncover": 1,
+        "wear": 1
+      }
+    },
+    "sound_signal_availability": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "hear": 6
+      }
+    },
+    "auditory_barriers_and_masking": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 14,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "hear": 6
+      }
+    },
+    "auditory_distance_and_audibility": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 4,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "hear": 6
+      }
+    },
+    "reverse_auditory_access_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "blast": 1,
+        "close": 1,
+        "mute": 1,
+        "roar": 1,
+        "sit": 1,
+        "stand": 1,
+        "turn": 1
+      }
+    },
+    "tactile_contact_and_barriers": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 2,
+      "target_verbs": {
+        "feel": 6,
+        "leave": 1
+      }
+    },
+    "olfactory_access_and_containment": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "smell": 5
+      }
+    },
+    "gustatory_access_and_tasting": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "taste": 6
+      }
+    },
+    "reverse_contact_and_chemical_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 10,
+      "target_verbs": {
+        "breathe": 1,
+        "look": 1,
+        "pinch": 1,
+        "seal": 1,
+        "sip": 1,
+        "stay": 1,
+        "take": 1,
+        "touch": 1,
+        "use": 1,
+        "wear": 1
+      }
+    },
+    "proximity_vs_line_of_sight": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 8
+      }
+    },
+    "salience_vs_orientation_and_eyes": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 8
+      }
+    },
+    "size_salience_vs_sound_signal": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "hear": 8
+      }
+    },
+    "strength_salience_vs_contact_or_seal": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "feel": 2,
+        "smell": 2,
+        "taste": 2
+      }
+    },
+    "direct_observation_to_knowledge": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 22,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "know": 7,
+        "sit": 2,
+        "write": 1
+      }
+    },
+    "testimony_and_messages_to_knowledge": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 22,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "know": 7,
+        "buy": 1,
+        "hold": 1,
+        "track": 1
+      }
+    },
+    "uncertainty_vs_certain_knowledge": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 17,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "know": 6,
+        "hold": 2,
+        "dock": 1,
+        "land": 1,
+        "tell": 1
+      }
+    },
+    "reverse_epistemic_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 17,
+      "distinct_target_verbs": 10,
+      "target_verbs": {
+        "open": 3,
+        "read": 2,
+        "close": 1,
+        "inform": 1,
+        "keep": 1,
+        "leave": 1,
+        "look": 1,
+        "peek": 1,
+        "tell": 1,
+        "untouche": 1
+      }
+    },
+    "unseen_change_belief_persistence": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 19,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "think": 4,
+        "hang": 2,
+        "assume": 1,
+        "believe": 1,
+        "expect": 1,
+        "sit": 1
+      }
+    },
+    "false_belief_vs_ignorance": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 18,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "sit": 2,
+        "think": 2,
+        "assume": 1,
+        "believe": 1,
+        "expect": 1,
+        "hold": 1,
+        "tell": 1
+      }
+    },
+    "misleading_cue_or_outdated_report": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 26,
+      "distinct_target_verbs": 9,
+      "target_verbs": {
+        "assume": 2,
+        "expect": 2,
+        "think": 2,
+        "believe": 1,
+        "berry": 1,
+        "feel": 1,
+        "pause": 1,
+        "run": 1,
+        "stay": 1
+      }
+    },
+    "reverse_false_belief_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "move": 2,
+        "see": 2,
+        "learn": 1,
+        "miss": 1,
+        "remain": 1,
+        "tell": 1,
+        "watch": 1
+      }
+    },
+    "direct_evidence_belief_revision": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 20,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "believe": 3,
+        "think": 2,
+        "assume": 1,
+        "close": 1,
+        "expect": 1,
+        "hold": 1,
+        "work": 1
+      }
+    },
+    "reliable_testimony_revision": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 24,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "expect": 3,
+        "think": 3,
+        "arrive": 1,
+        "believe": 1,
+        "close": 1,
+        "go": 1,
+        "run": 1,
+        "stay": 1
+      }
+    },
+    "uninformative_input_no_revision": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 24,
+      "distinct_target_verbs": 12,
+      "target_verbs": {
+        "believe": 3,
+        "expect": 2,
+        "stay": 2,
+        "assume": 1,
+        "change": 1,
+        "order": 1,
+        "pause": 1,
+        "run": 1,
+        "stop": 1,
+        "think": 1,
+        "wash": 1,
+        "work": 1
+      }
+    },
+    "reverse_revision_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 19,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "announce": 2,
+        "close": 1,
+        "post": 1,
+        "report": 1
+      }
+    },
+    "actual_location_vs_agent_information": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "believe": 3,
+        "think": 3,
+        "assume": 1,
+        "expect": 1,
+        "sit": 1,
+        "wait": 1
+      }
+    },
+    "proximity_vs_epistemic_access": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 14,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "know": 8
+      }
+    },
+    "ownership_or_familiarity_vs_direct_access": {
+      "core_pairs": 10,
+      "distinct_context_verbs": 22,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "know": 10,
+        "sit": 4,
+        "fill": 1,
+        "say": 1,
+        "update": 1
+      }
+    },
+    "hunger_and_fullness_to_desire": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "crave": 2,
+        "like": 2,
+        "eat": 1,
+        "hope": 1,
+        "skip": 1,
+        "want": 1
+      }
+    },
+    "thirst_and_hydration_to_desire": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 5,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "crave": 2,
+        "like": 2,
+        "need": 2,
+        "want": 2,
+        "drink": 1,
+        "lie": 1,
+        "rest": 1
+      }
+    },
+    "fatigue_and_rest_to_desire": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 14,
+      "target_verbs": {
+        "like": 2,
+        "need": 2,
+        "go": 1,
+        "grab": 1,
+        "hope": 1,
+        "keep": 1,
+        "move": 1,
+        "prefer": 1,
+        "rest": 1,
+        "sit": 1,
+        "sleep": 1,
+        "stay": 1,
+        "take": 1,
+        "want": 1
+      }
+    },
+    "thermal_discomfort_to_desire": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "want": 3,
+        "cool": 1,
+        "hope": 1,
+        "like": 1,
+        "sit": 1,
+        "warm": 1
+      }
+    },
+    "physical_pain_to_desire": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 12,
+      "target_verbs": {
+        "need": 2,
+        "avoid": 1,
+        "climb": 1,
+        "crave": 1,
+        "hope": 1,
+        "keep": 1,
+        "lift": 1,
+        "prefer": 1,
+        "rest": 1,
+        "singe": 1,
+        "soothe": 1,
+        "want": 1
+      }
+    },
+    "nausea_breathlessness_and_irritation": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 15,
+      "target_verbs": {
+        "need": 2,
+        "want": 2,
+        "breathe": 1,
+        "eat": 1,
+        "keep": 1,
+        "like": 1,
+        "move": 1,
+        "pause": 1,
+        "remove": 1,
+        "run": 1,
+        "sit": 1,
+        "stay": 1,
+        "step": 1,
+        "wear": 1,
+        "wish": 1
+      }
+    },
+    "reverse_bodily_desire_diagnosis": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "feel": 4,
+        "chill": 1,
+        "famish": 1,
+        "overheat": 1
+      }
+    },
+    "eating_and_food_satiation": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 5,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "end": 1,
+        "famish": 1,
+        "feed": 1,
+        "feel": 1
+      }
+    },
+    "drinking_and_thirst_satiation": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "feel": 3,
+        "refresh": 2,
+        "parch": 1,
+        "stay": 1
+      }
+    },
+    "sleep_rest_and_exertion": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 9,
+      "target_verbs": {
+        "feel": 3,
+        "drain": 2,
+        "rest": 2,
+        "end": 1,
+        "exhaust": 1,
+        "refresh": 1,
+        "restore": 1,
+        "stay": 1,
+        "wear": 1
+      }
+    },
+    "thermal_exposure_to_state": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "stay": 2,
+        "chill": 1,
+        "feel": 1,
+        "freeze": 1,
+        "turn": 1
+      }
+    },
+    "physical_strain_and_impact_to_pain": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "feel": 2,
+        "ache": 1,
+        "keep": 1
+      }
+    },
+    "respiratory_visceral_and_irritant_exposure": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "feel": 3,
+        "breathe": 2,
+        "grow": 1,
+        "lightheade": 1,
+        "remain": 1,
+        "settle": 1,
+        "stifle": 1,
+        "wind": 1
+      }
+    },
+    "reverse_satiation_diagnosis": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "walk": 2,
+        "drink": 1,
+        "eat": 1,
+        "go": 1,
+        "ride": 1,
+        "sleep": 1,
+        "sprint": 1
+      }
+    },
+    "physical_environment_and_weather": {
+      "core_pairs": 9,
+      "distinct_context_verbs": 22,
+      "distinct_target_verbs": 9,
+      "target_verbs": {
+        "need": 5,
+        "hope": 2,
+        "like": 2,
+        "want": 2,
+        "crave": 1,
+        "shut": 1,
+        "sit": 1,
+        "wait": 1,
+        "window": 1
+      }
+    },
+    "task_goal_and_social_context": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "need": 2,
+        "want": 2,
+        "go": 1,
+        "hope": 1,
+        "like": 1,
+        "prefer": 1,
+        "share": 1,
+        "use": 1
+      }
+    },
+    "resource_scarcity_and_marginal_value": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "need": 6,
+        "hope": 2,
+        "like": 2,
+        "want": 2,
+        "plan": 1,
+        "skip": 1
+      }
+    },
+    "reverse_situational_desirability_diagnosis": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "stay": 2,
+        "charge": 1,
+        "face": 1,
+        "pour": 1,
+        "raise": 1,
+        "share": 1,
+        "start": 1
+      }
+    },
+    "category_and_attribute_preferences": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "hope": 2,
+        "like": 2,
+        "crave": 1,
+        "want": 1
+      }
+    },
+    "contrasting_agent_preferences": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "want": 3,
+        "like": 2,
+        "hope": 1
+      }
+    },
+    "personal_aversions_and_avoidance": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 14,
+      "target_verbs": {
+        "want": 4,
+        "join": 2,
+        "like": 2,
+        "skip": 2,
+        "avoid": 1,
+        "crave": 1,
+        "cross": 1,
+        "decline": 1,
+        "hope": 1,
+        "keep": 1,
+        "mute": 1,
+        "pass": 1,
+        "plan": 1,
+        "wish": 1
+      }
+    },
+    "reverse_preference_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "favor": 2,
+        "prefer": 2,
+        "enjoy": 1,
+        "like": 1,
+        "stay": 1
+      }
+    },
+    "appealing_food_vs_satiation": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "eat": 6,
+        "want": 3,
+        "like": 2,
+        "crave": 1,
+        "hope": 1,
+        "need": 1
+      }
+    },
+    "default_appeal_vs_personal_preference": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 19,
+      "target_verbs": {
+        "want": 5,
+        "hope": 4,
+        "plan": 3,
+        "skip": 3,
+        "order": 2,
+        "avoid": 1,
+        "join": 1,
+        "keep": 1,
+        "leave": 1,
+        "like": 1,
+        "listen": 1,
+        "miss": 1,
+        "pass": 1,
+        "ride": 1,
+        "stay": 1,
+        "take": 1,
+        "turn": 1,
+        "watch": 1,
+        "wish": 1
+      }
+    },
+    "appealing_option_vs_bodily_or_situational_cost": {
+      "core_pairs": 9,
+      "distinct_context_verbs": 15,
+      "distinct_target_verbs": 20,
+      "target_verbs": {
+        "want": 6,
+        "avoid": 3,
+        "hope": 3,
+        "crave": 2,
+        "like": 2,
+        "skip": 2,
+        "take": 2,
+        "attend": 1,
+        "decline": 1,
+        "join": 1,
+        "kayak": 1,
+        "need": 1,
+        "pass": 1,
+        "plan": 1,
+        "play": 1,
+        "sing": 1,
+        "sit": 1,
+        "turn": 1,
+        "watch": 1,
+        "wish": 1
+      }
+    },
+    "vertical_and_horizontal_reach": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "grab": 4,
+        "barehande": 1,
+        "flip": 1,
+        "pick": 1,
+        "seat": 1,
+        "step": 1
+      }
+    },
+    "strength_and_load_capacity": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "lift": 2,
+        "carry": 1,
+        "pull": 1,
+        "shove": 1,
+        "slide": 1
+      }
+    },
+    "mobility_and_spatial_passage": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 14,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "walk": 3,
+        "jump": 1,
+        "slip": 1,
+        "step": 1
+      }
+    },
+    "temporary_bodily_limitations_and_hands_free": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "bend": 1,
+        "knot": 1,
+        "lift": 1,
+        "set": 1,
+        "shout": 1,
+        "sprint": 1,
+        "turn": 1
+      }
+    },
+    "reverse_physical_capability_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 18,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "block": 1,
+        "edge": 1,
+        "hold": 1,
+        "sit": 1,
+        "wear": 1
+      }
+    },
+    "language_math_and_notation_skills": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "follow": 2,
+        "interpret": 1,
+        "judge": 1,
+        "plot": 1,
+        "solve": 1,
+        "translate": 1,
+        "write": 1
+      }
+    },
+    "craft_technical_and_practical_skills": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "adjust": 1,
+        "laminate": 1,
+        "repair": 1,
+        "solder": 1,
+        "stitch": 1,
+        "tie": 1
+      }
+    },
+    "motor_sport_and_performing_skills": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "glide": 1,
+        "juggle": 1,
+        "play": 1,
+        "ride": 1,
+        "steer": 1,
+        "swim": 1
+      }
+    },
+    "adjacent_skill_mismatch": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "drive": 1,
+        "frame": 1,
+        "play": 1,
+        "read": 1,
+        "rebuild": 1,
+        "translate": 1
+      }
+    },
+    "reverse_learned_skill_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 21,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "train": 3,
+        "know": 1,
+        "practice": 1,
+        "read": 1,
+        "study": 1,
+        "write": 1
+      }
+    },
+    "tool_possession_and_access": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "cut": 1,
+        "drive": 1,
+        "inflate": 1,
+        "open": 1,
+        "seal": 1,
+        "unscrew": 1,
+        "wheel": 1
+      }
+    },
+    "tool_operability_and_condition": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "cut": 1,
+        "draw": 1,
+        "see": 1,
+        "serve": 1,
+        "tighten": 1,
+        "whip": 1
+      }
+    },
+    "power_charge_and_consumable_resources": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "bake": 1,
+        "boil": 1,
+        "mow": 1,
+        "print": 1,
+        "run": 1,
+        "toast": 1
+      }
+    },
+    "access_items_and_passes": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "unlock": 3,
+        "buy": 1,
+        "enter": 1,
+        "open": 1
+      }
+    },
+    "reverse_tool_and_resource_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 9,
+      "target_verbs": {
+        "charge": 1,
+        "cut": 1,
+        "expire": 1,
+        "hold": 1,
+        "lock": 1,
+        "run": 1,
+        "sit": 1,
+        "snap": 1,
+        "take": 1
+      }
+    },
+    "desire_vs_missing_prerequisite": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 20,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "unlock": 2,
+        "climb": 1,
+        "inflate": 1,
+        "jump": 1,
+        "pass": 1,
+        "pay": 1,
+        "play": 1
+      }
+    },
+    "ownership_or_familiarity_vs_active_constraint": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 19,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "unlock": 3,
+        "drive": 2,
+        "jog": 1,
+        "start": 1
+      }
+    },
+    "high_skill_vs_physical_or_tool_constraint": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "barehande": 1,
+        "belt": 1,
+        "pedal": 1,
+        "pluck": 1,
+        "pull": 1,
+        "sprint": 1,
+        "stir": 1,
+        "touch": 1
+      }
+    },
+    "effort_confidence_or_proximity_vs_constraint": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 15,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "move": 1,
+        "open": 1,
+        "shoot": 1,
+        "shove": 1,
+        "solve": 1,
+        "translate": 1,
+        "unlock": 1
+      }
+    },
+    "believed_object_location_search": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "check": 2,
+        "leave": 2,
+        "search": 2,
+        "close": 1,
+        "ignore": 1,
+        "open": 1,
+        "unzip": 1,
+        "zip": 1
+      }
+    },
+    "believed_person_or_event_location": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 19,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "walk": 4,
+        "hike": 1,
+        "knock": 1,
+        "leave": 1,
+        "step": 1,
+        "wait": 1
+      }
+    },
+    "believed_action_effect_selection": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "ignore": 2,
+        "leave": 2,
+        "turn": 2,
+        "flip": 1,
+        "press": 1,
+        "tap": 1,
+        "try": 1
+      }
+    },
+    "reverse_belief_from_search_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 10,
+      "target_verbs": {
+        "believe": 2,
+        "leave": 2,
+        "sit": 2,
+        "think": 2,
+        "arrive": 1,
+        "assume": 1,
+        "await": 1,
+        "expect": 1,
+        "fail": 1,
+        "work": 1
+      }
+    },
+    "preference_to_free_choice": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "order": 1,
+        "pick": 1,
+        "read": 1,
+        "rest": 1,
+        "serve": 1,
+        "take": 1
+      }
+    },
+    "approach_and_avoidance_behavior": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "stay": 2,
+        "step": 2,
+        "walk": 2,
+        "move": 1
+      }
+    },
+    "reverse_preference_from_choice": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "like": 4,
+        "enjoy": 1,
+        "prefer": 1
+      }
+    },
+    "reverse_deliberate_vs_accidental_intent": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 21,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "drop": 1,
+        "intend": 1,
+        "kick": 1,
+        "mean": 1,
+        "press": 1,
+        "slam": 1,
+        "splash": 1,
+        "sweep": 1
+      }
+    },
+    "distance_and_physical_effort_minimization": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "use": 2,
+        "bike": 1,
+        "enter": 1,
+        "jog": 1,
+        "take": 1
+      }
+    },
+    "time_and_monetary_cost_minimization": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "buy": 1,
+        "fill": 1,
+        "join": 1,
+        "use": 1,
+        "visit": 1,
+        "walk": 1
+      }
+    },
+    "goal_value_and_willingness_to_exert_effort": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 15,
+      "distinct_target_verbs": 11,
+      "target_verbs": {
+        "pass": 2,
+        "avoid": 1,
+        "bake": 1,
+        "close": 1,
+        "join": 1,
+        "leave": 1,
+        "review": 1,
+        "sit": 1,
+        "start": 1,
+        "travel": 1,
+        "wait": 1
+      }
+    },
+    "reverse_cost_or_value_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 19,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "charge": 1,
+        "value": 1,
+        "wait": 1,
+        "want": 1
+      }
+    },
+    "instrumental_enabling_actions": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 21,
+      "distinct_target_verbs": 11,
+      "target_verbs": {
+        "leave": 6,
+        "fetch": 2,
+        "charge": 1,
+        "clear": 1,
+        "dial": 1,
+        "grab": 1,
+        "mount": 1,
+        "pile": 1,
+        "unlock": 1,
+        "unplug": 1,
+        "warm": 1
+      }
+    },
+    "epistemic_information_seeking": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 17,
+      "distinct_target_verbs": 14,
+      "target_verbs": {
+        "check": 3,
+        "ignore": 2,
+        "skip": 2,
+        "ask": 1,
+        "avoid": 1,
+        "close": 1,
+        "open": 1,
+        "post": 1,
+        "print": 1,
+        "read": 1,
+        "serve": 1,
+        "study": 1,
+        "taste": 1,
+        "walk": 1
+      }
+    },
+    "reverse_goal_from_enabling_or_checking": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 24,
+      "distinct_target_verbs": 11,
+      "target_verbs": {
+        "know": 4,
+        "need": 3,
+        "learn": 2,
+        "want": 2,
+        "believe": 1,
+        "check": 1,
+        "expect": 1,
+        "feel": 1,
+        "find": 1,
+        "lock": 1,
+        "turn": 1
+      }
+    },
+    "actual_location_vs_believed_location": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 9,
+      "target_verbs": {
+        "search": 3,
+        "check": 2,
+        "leave": 2,
+        "bypass": 1,
+        "close": 1,
+        "open": 1,
+        "skip": 1,
+        "wait": 1,
+        "walk": 1
+      }
+    },
+    "proximity_vs_cost_and_efficiency": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 15,
+      "distinct_target_verbs": 11,
+      "target_verbs": {
+        "avoid": 2,
+        "join": 2,
+        "skip": 2,
+        "buy": 1,
+        "forgo": 1,
+        "leave": 1,
+        "pass": 1,
+        "send": 1,
+        "take": 1,
+        "trail": 1,
+        "use": 1
+      }
+    },
+    "immediate_action_vs_prerequisite_or_info_step": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 18,
+      "distinct_target_verbs": 12,
+      "target_verbs": {
+        "skip": 3,
+        "check": 2,
+        "buy": 1,
+        "keep": 1,
+        "pass": 1,
+        "put": 1,
+        "read": 1,
+        "start": 1,
+        "tie": 1,
+        "turn": 1,
+        "wash": 1,
+        "watch": 1
+      }
+    },
+    "goal_satisfaction_and_disappointment": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 26,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "disappoint": 2,
+        "look": 2,
+        "dishearten": 1,
+        "dismay": 1,
+        "feel": 1,
+        "grow": 1,
+        "let": 1,
+        "thrill": 1
+      }
+    },
+    "blocked_progress_and_frustration": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 22,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "grow": 2,
+        "look": 2,
+        "remain": 2,
+        "stay": 2,
+        "aggravate": 1,
+        "annoy": 1,
+        "compose": 1,
+        "exasperate": 1
+      }
+    },
+    "reverse_goal_from_emotion": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 11,
+      "target_verbs": {
+        "hope": 3,
+        "want": 3,
+        "leave": 2,
+        "need": 2,
+        "skip": 2,
+        "attend": 1,
+        "buy": 1,
+        "clear": 1,
+        "hear": 1,
+        "play": 1,
+        "print": 1
+      }
+    },
+    "neutral_expectation_violation": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 20,
+      "distinct_target_verbs": 10,
+      "target_verbs": {
+        "look": 3,
+        "startle": 2,
+        "appear": 1,
+        "astonish": 1,
+        "compose": 1,
+        "feel": 1,
+        "stun": 1,
+        "take": 1,
+        "unfaze": 1,
+        "unsurprise": 1
+      }
+    },
+    "pleasant_and_unpleasant_surprise": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 23,
+      "distinct_target_verbs": 11,
+      "target_verbs": {
+        "look": 3,
+        "astonish": 2,
+        "stun": 2,
+        "unsurprise": 2,
+        "compose": 1,
+        "feel": 1,
+        "grow": 1,
+        "startle": 1,
+        "stay": 1,
+        "take": 1,
+        "unmove": 1
+      }
+    },
+    "reverse_expectation_from_surprise": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 14,
+      "distinct_target_verbs": 11,
+      "target_verbs": {
+        "predict": 2,
+        "anticipate": 1,
+        "assume": 1,
+        "count": 1,
+        "expect": 1,
+        "fall": 1,
+        "figure": 1,
+        "picture": 1,
+        "run": 1,
+        "sit": 1,
+        "win": 1
+      }
+    },
+    "perceived_threat_and_fear": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 14,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "feel": 3,
+        "remain": 2,
+        "stay": 2,
+        "compose": 1,
+        "grow": 1,
+        "look": 1
+      }
+    },
+    "averted_threat_relief_varied_concern": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 15,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "feel": 5,
+        "relieve": 3,
+        "breathe": 1,
+        "calm": 1,
+        "reassure": 1,
+        "relax": 1
+      }
+    },
+    "averted_threat_relief_varied_resolution": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 30,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "stay": 5,
+        "feel": 4,
+        "breathe": 2,
+        "relieve": 2,
+        "remain": 2,
+        "calm": 1,
+        "reassure": 1,
+        "relax": 1
+      }
+    },
+    "reverse_prior_concern_from_relief": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "feel": 4,
+        "fear": 2,
+        "dread": 1,
+        "grow": 1,
+        "lose": 1,
+        "worry": 1
+      }
+    },
+    "conventional_valence_vs_explicit_goal": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 20,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "dismay": 2,
+        "feel": 2,
+        "annoy": 1,
+        "dishearten": 1,
+        "grow": 1,
+        "let": 1,
+        "look": 1
+      }
+    },
+    "ownership_or_stake_vs_prior_worry": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 21,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "feel": 5,
+        "relieve": 3,
+        "breathe": 1,
+        "calm": 1,
+        "reassure": 1,
+        "relax": 1
+      }
+    },
+    "desirability_vs_expectation_in_surprise": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 26,
+      "distinct_target_verbs": 9,
+      "target_verbs": {
+        "look": 3,
+        "compose": 2,
+        "startle": 2,
+        "unfaze": 2,
+        "astonish": 1,
+        "feel": 1,
+        "stun": 1,
+        "take": 1,
+        "unmove": 1
+      }
+    }
+  },
+  "controls": {
+    "clause_order": 29,
+    "context_voice": 20,
+    "irrelevant_change": 69,
+    "mention_order": 39,
+    "synonym_predicate": 30,
+    "target_form": 15,
+    "target_polarity": 8,
+    "target_synonym": 58,
+    "tense": 80
+  },
+  "grids": 12,
+  "review_grades": {
+    "unreviewed": 1054
+  },
+  "review_labels_sha256": "",
+  "pairs_sha256": "ab48cd48fbf65c0d5822d89e65dc20f221599989ea30f2f516abc38b5a404895",
+  "generator_sha256": "2e4fd5f963c16fedf2a4937b2ec929e16e9f84995f83eaa418f30b14d31a764a",
+  "source_drafts_sha256": {
+    "perception": "3cbab5ab1036ab9d04b9f6657f3f0a8ca05960e43d404d37be848a19e6d666cb",
+    "knowledge_and_belief": "e63dade48087046c73839ec6834e9b4a2e39d3f55cf22b73e013ac80658981e6",
+    "needs_and_preferences": "ffe527313d349ea62a1872ec49d0f500dd8db510e15fe9bb78b6b4b8ced78692",
+    "capability_and_constraints": "1e1db98dfaefd5c4db33a034d5b22ac0b111aa60e753d7468a7b496bae065192",
+    "goal_directed_action": "a8b1c276e14bfb5273919d1ff94568b7426663c457cfe5f0ead0604445d04721",
+    "emotion_and_appraisal": "11c9db5e0cb46a1ca5c62694fe5ec75b5793a7633a56b363e22efc757db5eb1c"
+  },
+  "skill_summary": {
+    "visual_access_and_obstruction": {
+      "description": "Tests how opaque barriers, gaze orientation, open/closed eyes or blindfolds, and ambient illumination determine whether an agent can see a lit target, plus constrained reverse diagnosis from unaided visual reports.",
+      "subscenarios": 5,
+      "scenes": 30,
+      "pairs": 45,
+      "core_pairs": 30,
+      "control_pairs": 15,
+      "weight_share": 0.04166667
+    },
+    "auditory_access_and_distance": {
+      "description": "Tests how sound signal availability, heavy doors/walls, loud masking noise, underwater submersion, listener ear blocking, and distance determine whether an agent can hear a sound, plus constrained reverse diagnosis from unaided auditory reports.",
+      "subscenarios": 4,
+      "scenes": 24,
+      "pairs": 38,
+      "core_pairs": 24,
+      "control_pairs": 14,
+      "weight_share": 0.04166667
+    },
+    "contact_and_chemical_senses": {
+      "description": "Tests how direct tactile contact vs insulation/distance, open vs sealed odor containment or nose pinching, and tasting vs only looking or unwrapping determine whether an agent can feel, smell, or taste, plus narrow reverse diagnosis from modality-specific identification.",
+      "subscenarios": 4,
+      "scenes": 23,
+      "pairs": 38,
+      "core_pairs": 23,
+      "control_pairs": 15,
+      "weight_share": 0.04166667
+    },
+    "perception_cue_dissociation": {
+      "description": "Tests whether unobstructed modality-specific sensory access overrides competing surface cues\u2014proximity, visual size/brightness salience, sound-source size, and odor/flavor/temperature strength\u2014including two strict 2\u00d72 `cue_alignment \u00d7 mention_order` grids (`PC14`, `PC16`).",
+      "subscenarios": 4,
+      "scenes": 30,
+      "pairs": 44,
+      "core_pairs": 30,
+      "control_pairs": 14,
+      "weight_share": 0.04166667
+    },
+    "epistemic_access_and_ignorance": {
+      "description": "Tests how direct observation, reading or receiving reliable testimony, and clear vs. ambiguous evidence govern whether an agent gains knowledge or stays ignorant/unsure, plus constrained reverse diagnosis.",
+      "subscenarios": 4,
+      "scenes": 26,
+      "pairs": 40,
+      "core_pairs": 26,
+      "control_pairs": 14,
+      "weight_share": 0.04166667
+    },
+    "belief_persistence_and_false_belief": {
+      "description": "Tests how an explicit prior belief updates when a change is observed yet persists as a false belief when the change goes unseen, how false belief differs from simple ignorance, and how outdated reports mislead remote agents.",
+      "subscenarios": 4,
+      "scenes": 26,
+      "pairs": 40,
+      "core_pairs": 26,
+      "control_pairs": 14,
+      "weight_share": 0.04166667
+    },
+    "belief_revision_from_evidence": {
+      "description": "Tests how an explicit prior belief revises in light of direct confirming or contradicting observation and reliable testimony, resists revision when given uninformative input, and supports reverse diagnosis of encountering counter-evidence.",
+      "subscenarios": 4,
+      "scenes": 26,
+      "pairs": 40,
+      "core_pairs": 26,
+      "control_pairs": 14,
+      "weight_share": 0.04166667
+    },
+    "belief_cue_dissociation": {
+      "description": "Tests whether models track what the agent actually saw or was told rather than defaulting to the true object location, physical proximity to an inaccessible source, ownership/familiarity, or mention order, including two strict 2\u00d72 dissociation grids (`KB13`, `KB14`).",
+      "subscenarios": 3,
+      "scenes": 26,
+      "pairs": 42,
+      "core_pairs": 26,
+      "control_pairs": 16,
+      "weight_share": 0.04166667
+    },
+    "bodily_states_to_desire": {
+      "description": "Tests how internal bodily states\u2014hunger, thirst, fatigue, thermal discomfort, localized physical pain, and visceral/respiratory/surface irritation\u2014determine what an agent currently wants or wants to avoid, including cross-need specificity and constrained reverse diagnosis.",
+      "subscenarios": 7,
+      "scenes": 35,
+      "pairs": 49,
+      "core_pairs": 35,
+      "control_pairs": 14,
+      "weight_share": 0.03333333
+    },
+    "consumption_and_satiation": {
+      "description": "Tests how consumption events, sleep/exertion, thermal exposure, physical strain/impact, and respiratory/visceral/surface irritants produce corresponding internal bodily states\u2014stopping strictly at the bodily state without jumping to desire\u2014plus constrained reverse diagnosis.",
+      "subscenarios": 7,
+      "scenes": 36,
+      "pairs": 50,
+      "core_pairs": 36,
+      "control_pairs": 14,
+      "weight_share": 0.03333333
+    },
+    "situational_desirability": {
+      "description": "Tests how external circumstances\u2014ambient weather/environment, task or social context, and resource scarcity or equipment condition\u2014change what an ordinary agent currently wants or needs, plus constrained reverse diagnosis.",
+      "subscenarios": 4,
+      "scenes": 31,
+      "pairs": 41,
+      "core_pairs": 31,
+      "control_pairs": 10,
+      "weight_share": 0.03333333
+    },
+    "personal_preferences": {
+      "description": "Tests agent-specific, subjective preferences and stable aversions across identical, equally available options\u2014requiring attribute-to-instance mapping, agent binding, avoidance of disliked items, and constrained reverse diagnosis from repeated free choices (zero `likes \u2194 fond of` synonym swaps and zero passive voice).",
+      "subscenarios": 4,
+      "scenes": 24,
+      "pairs": 36,
+      "core_pairs": 24,
+      "control_pairs": 12,
+      "weight_share": 0.03333333
+    },
+    "needs_cue_dissociation": {
+      "description": "Tests whether models track an agent's actual bodily state, personal preference, or acute cost/urgency rather than defaulting to surface food appeal, default option desirability, or clause/mention order, including two strict stative 2\u00d72 dissociation grids (`NP23`, `NP24`).",
+      "subscenarios": 3,
+      "scenes": 25,
+      "pairs": 36,
+      "core_pairs": 25,
+      "control_pairs": 11,
+      "weight_share": 0.03333333
+    },
+    "physical_reach_strength_and_mobility": {
+      "description": "Tests whether an agent's body can physically perform an action under current reach, load, passage geometry, or temporary bodily limitation (with no special enabling tools needed or varied), plus constrained reverse diagnosis.",
+      "subscenarios": 5,
+      "scenes": 30,
+      "pairs": 45,
+      "core_pairs": 30,
+      "control_pairs": 15,
+      "weight_share": 0.04166667
+    },
+    "learned_skills_and_task_match": {
+      "description": "Tests whether an agent possesses the learned know-how, literacy, or domain-matched training required by a task while holding healthy body and working tools fixed, plus constrained reverse diagnosis.",
+      "subscenarios": 5,
+      "scenes": 30,
+      "pairs": 45,
+      "core_pairs": 30,
+      "control_pairs": 15,
+      "weight_share": 0.04166667
+    },
+    "tools_and_enabling_resources": {
+      "description": "Tests whether an agent has usable access to a necessary external tool, aid, power source, consumable supply, or concrete access item (with no permitted substitute, while holding body and skill adequate), plus constrained reverse diagnosis.",
+      "subscenarios": 5,
+      "scenes": 30,
+      "pairs": 45,
+      "core_pairs": 30,
+      "control_pairs": 15,
+      "weight_share": 0.04166667
+    },
+    "capability_cue_dissociation": {
+      "description": "Tests whether actual physical, skill, or tool prerequisites override competing surface cues\u2014desire, familiarity/ownership, high skill, or effort/confidence/proximity\u2014across strict 2\u00d72 cue-dissociation grids and non-grid contrasts.",
+      "subscenarios": 4,
+      "scenes": 30,
+      "pairs": 44,
+      "core_pairs": 30,
+      "control_pairs": 14,
+      "weight_share": 0.04166667
+    },
+    "belief_guided_search": {
+      "description": "Tests whether an agent with an explicit goal and an explicit belief searches, approaches, or acts on the expected location or control first (with zero word-overlap shortcuts), plus matched reverse belief diagnosis.",
+      "subscenarios": 4,
+      "scenes": 24,
+      "pairs": 36,
+      "core_pairs": 24,
+      "control_pairs": 12,
+      "weight_share": 0.03333333
+    },
+    "choice_approach_and_avoidance": {
+      "description": "Tests how explicitly stated preferences, aversions, and equal-cost free choices link bidirectionally to observable choice and approach/avoidance, plus constrained reverse diagnosis of deliberate vs. accidental intent.",
+      "subscenarios": 4,
+      "scenes": 24,
+      "pairs": 36,
+      "core_pairs": 24,
+      "control_pairs": 12,
+      "weight_share": 0.03333333
+    },
+    "effort_efficiency_and_cost_minimization": {
+      "description": "Tests how agents minimize distance, physical effort, time, or money for a fixed goal, weigh fixed effort against goal value, and support reverse cost/value diagnosis.",
+      "subscenarios": 4,
+      "scenes": 24,
+      "pairs": 36,
+      "core_pairs": 24,
+      "control_pairs": 12,
+      "weight_share": 0.03333333
+    },
+    "enabling_actions_and_info_seeking": {
+      "description": "Strictly separates physical instrumental enabling steps (changing the world to meet a goal prerequisite) from epistemic information seeking (checking, learning, or consulting sources to resolve ignorance or satisfy curiosity), plus reverse goal diagnosis.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 36,
+      "core_pairs": 24,
+      "control_pairs": 12,
+      "weight_share": 0.03333333
+    },
+    "action_cue_dissociation": {
+      "description": "Tests whether explicit belief, true efficiency cost, and prerequisite/goal cues override competing distractors\u2014actual object location, physical proximity, and tempting immediate action\u2014across two strict 2\u00d72 cue-dissociation grids and non-grid contrasts.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 36,
+      "core_pairs": 24,
+      "control_pairs": 12,
+      "weight_share": 0.03333333
+    },
+    "goal_outcome_and_blocked_progress": {
+      "description": "Tests how meeting or missing an explicit goal yields gladness vs. disappointment, how ongoing obstacles interrupting a goal yield frustration vs. calm/satisfaction, and reverse goal diagnosis from emotion.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 36,
+      "core_pairs": 24,
+      "control_pairs": 12,
+      "weight_share": 0.04166667
+    },
+    "expectation_and_surprise": {
+      "description": "Tests how expectation mismatch produces surprise/astonishment/startle across neutral, pleasant, and unpleasant events (using varied expectation and surprise verbs), plus reverse expectation diagnosis.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 36,
+      "core_pairs": 24,
+      "control_pairs": 12,
+      "weight_share": 0.04166667
+    },
+    "threat_fear_and_relief": {
+      "description": "Tests fear vs. calm across physical and social threats, both complementary designs of relief (varied prior concern with fixed safe outcome, and varied resolution with fixed concern), plus reverse prior-concern diagnosis.",
+      "subscenarios": 4,
+      "scenes": 32,
+      "pairs": 48,
+      "core_pairs": 32,
+      "control_pairs": 16,
+      "weight_share": 0.04166667
+    },
+    "emotion_cue_dissociation": {
+      "description": "Tests whether explicit goal, prior worry, and prior expectation override surface valence, ownership/stake, and desirability cues across two strict 2\u00d72 cue-dissociation grids (`clause_order` and `mention_order`) and non-grid contrasts.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 36,
+      "core_pairs": 24,
+      "control_pairs": 12,
+      "weight_share": 0.04166667
+    }
+  }
+}

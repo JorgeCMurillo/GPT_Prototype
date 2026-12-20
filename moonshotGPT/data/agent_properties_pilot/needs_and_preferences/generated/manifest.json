@@ -1,0 +1,1009 @@
+{
+  "version": "agent_properties_v0_1",
+  "domain": "agent-properties",
+  "category": "agent_properties",
+  "families": [
+    "needs_and_preferences"
+  ],
+  "pairs": 212,
+  "core_pairs": 151,
+  "control_pairs": 61,
+  "skills": 5,
+  "subscenarios": 25,
+  "scenes": 151,
+  "regularities_count": 73,
+  "settings": {
+    "household": 22,
+    "outdoor_nature": 21,
+    "school_study": 21,
+    "shop_cafe": 22,
+    "sport_recreation": 21,
+    "street_transit": 21,
+    "workplace": 23
+  },
+  "queried_properties": {
+    "action": 5,
+    "bodily_state": 36,
+    "circumstance": 5,
+    "desire": 97,
+    "goal": 2,
+    "preference": 6
+  },
+  "inference_directions": {
+    "forward": 128,
+    "reverse_diagnostic": 23
+  },
+  "inference_strengths": {
+    "expected": 151
+  },
+  "agent_inventory": {
+    "pair_count": 151,
+    "agent_names": {
+      "Clara": 12,
+      "Leo": 12,
+      "Sam": 11,
+      "Ben": 10,
+      "Eli": 10,
+      "Nora": 10,
+      "Omar": 10,
+      "Jude": 9,
+      "Kate": 9,
+      "Maya": 9,
+      "Owen": 9,
+      "Zara": 9,
+      "Priya": 8,
+      "Rosa": 8,
+      "Hana": 7,
+      "Mia": 7,
+      "Amina": 6,
+      "Ravi": 6,
+      "Ali": 5,
+      "Kenji": 5
+    },
+    "role_nouns": {
+      "clerk": 1
+    },
+    "settings": {
+      "workplace": 23,
+      "household": 22,
+      "shop_cafe": 22,
+      "outdoor_nature": 21,
+      "school_study": 21,
+      "sport_recreation": 21,
+      "street_transit": 21
+    },
+    "queried_properties": {
+      "desire": 97,
+      "bodily_state": 36,
+      "preference": 6,
+      "action": 5,
+      "circumstance": 5,
+      "goal": 2
+    },
+    "inference_strengths": {
+      "expected": 151
+    },
+    "antecedent_types": {
+      "bodily_state": 51,
+      "circumstance": 41,
+      "preference": 26,
+      "observed_behavior": 18,
+      "consumption_event": 15
+    },
+    "valence_alignments": {
+      "neutral": 151
+    },
+    "context_openers": {
+      "clara": 9,
+      "nora": 8,
+      "omar": 8,
+      "kate": 7,
+      "leo": 7,
+      "maya": 7,
+      "sam": 7,
+      "zara": 7,
+      "a": 6,
+      "eli": 6,
+      "every": 6,
+      "jude": 6,
+      "rosa": 6,
+      "amina": 5,
+      "hana": 5,
+      "mia": 5,
+      "ravi": 5,
+      "heavy": 4,
+      "kenji": 4,
+      "owen": 4,
+      "priya": 4,
+      "ali": 3,
+      "ben": 3,
+      "with": 2,
+      "an": 1,
+      "because": 1,
+      "blinding": 1,
+      "bright": 1,
+      "dim": 1,
+      "dusty": 1,
+      "facing": 1,
+      "feeling": 1,
+      "fragile": 1,
+      "hot": 1,
+      "loud": 1,
+      "pitch": 1,
+      "shivering": 1,
+      "the": 1,
+      "thick": 1,
+      "tight": 1,
+      "wood": 1
+    }
+  },
+  "subscenario_metadata": {
+    "hunger_and_fullness_to_desire": {
+      "plain_goal": "Given available everyday food, feeling hungry or famished produces a desire to eat, whereas feeling comfortably full or stuffed removes that desire (and hunger differs specifically from thermal needs).",
+      "explicit_conditions": "Explicit internal hunger or fullness state, available ordinary food, varied desire predicates.",
+      "required_background": "Homeostatic hunger motivates eating while satiation suppresses further desire for food.",
+      "strongest_alternative": "Valence shortcut matching any uncomfortable word to wanting; mitigated by cross-need contrast NP01d and binding control NP01e.",
+      "expected_invariant": "Clause order and past tense preserve the hunger-to-desire judgment."
+    },
+    "thirst_and_hydration_to_desire": {
+      "plain_goal": "Plain water or drink appeals when an agent feels parched or dry-throated, whereas feeling well hydrated removes that drive (and differs specifically from fatigue).",
+      "explicit_conditions": "Explicit thirst or hydration state, plain water option (avoiding sweet-treat confounds).",
+      "required_background": "Fluid deficit motivates drinking plain water while hydration suppresses that need.",
+      "strongest_alternative": "Generic discomfort heuristic; countered by cross-need contrast NP02d and binding control NP02e.",
+      "expected_invariant": "Target synonyms and irrelevant background details preserve thirst-to-desire judgments."
+    },
+    "fatigue_and_rest_to_desire": {
+      "plain_goal": "Feeling exhausted, worn out, or sleepy motivates resting, napping, or sitting down, whereas feeling wide awake or energetic removes that desire (and differs specifically from hunger).",
+      "explicit_conditions": "Explicit fatigue or alertness state, available bed/bench/rest option.",
+      "required_background": "Fatigue creates a drive for sleep or rest distinct from nutritional or fluid needs.",
+      "strongest_alternative": "Generic negative-state shortcut; mitigated by cross-need contrast NP03d and binding control NP03e.",
+      "expected_invariant": "Clause order and past tense preserve fatigue-to-desire judgments."
+    },
+    "thermal_discomfort_to_desire": {
+      "plain_goal": "Thermal discomfort directs desire toward warming up when cold or cooling down when overheated, tested across direct regulatory goals, beverages, shade vs. sun, clothing layers, and indoor climate.",
+      "explicit_conditions": "Explicit cold/shivering vs. hot/overheated bodily state, matched symmetric thermal options.",
+      "required_background": "Thermoregulation motivates seeking heat when cold and cooling when hot.",
+      "strongest_alternative": "None under symmetric positive warm/cool options.",
+      "expected_invariant": "Target synonyms and irrelevant setting additions preserve thermal desire direction."
+    },
+    "physical_pain_to_desire": {
+      "plain_goal": "Localized physical pain motivates seeking targeted soothing relief or avoiding strain on the specific affected body part (head, ankle, wrist, throat, skin)\u2014strictly querying desire/avoidance, never capability.",
+      "explicit_conditions": "Specific painful body part or injury vs. healthy baseline or contrasting body part.",
+      "required_background": "Agents want to minimize aggravation to the specific body part that hurts.",
+      "strongest_alternative": "Confusing pain desire with physical inability; targets stick to wanting/avoiding/needing.",
+      "expected_invariant": "Past tense and clause order preserve body-part pain avoidance and relief."
+    },
+    "nausea_breathlessness_and_irritation": {
+      "plain_goal": "Visceral nausea, respiratory breathlessness, and sensory/surface irritation each motivate distinct relief desires\u2014fresh air, pausing to breathe, or removing an irritant.",
+      "explicit_conditions": "Explicit carsickness/nausea, winded breathlessness, smoke-stung eyes, or scratchy fabric irritation.",
+      "required_background": "Interoceptive homeostatic feelings beyond hunger/thirst/fatigue/pain drive targeted avoidance or relief.",
+      "strongest_alternative": "Treating nausea like hunger or breathlessness like sleepiness; countered by NP06b.",
+      "expected_invariant": "Target synonyms and irrelevant setting additions preserve interoceptive relief desires."
+    },
+    "reverse_bodily_desire_diagnosis": {
+      "plain_goal": "Observing an agent's strong desire for plain water, plain rice, warmth vs. cooling, targeted pain relief, or fresh air vs. hearty stew diagnoses their underlying bodily state.",
+      "explicit_conditions": "Plain non-treat options or opposite remedies ruling out mere taste preference.",
+      "required_background": "Strong targeted desires reflect matching internal deficits or discomforts.",
+      "strongest_alternative": "Hedonic treat craving; mitigated by using plain rice, plain water, and symmetric remedies.",
+      "expected_invariant": "Past tense and target synonyms preserve reverse bodily-state diagnosis."
+    },
+    "eating_and_food_satiation": {
+      "plain_goal": "Eating substantial food induces fullness and satiation, whereas skipping meals induces hunger and emptiness.",
+      "explicit_conditions": "Explicit meal consumption vs. skipped meals, stopping at bodily fullness or hunger.",
+      "required_background": "Consuming food satisfies hunger while fasting causes hunger.",
+      "strongest_alternative": "Jumping straight to desire; targets stop at bodily state.",
+      "expected_invariant": "Clause order and past tense preserve eating-to-satiation judgments."
+    },
+    "drinking_and_thirst_satiation": {
+      "plain_goal": "Drinking plain water hydrates the agent, whereas going without water during heat or activity causes thirst and dryness.",
+      "explicit_conditions": "Plain water intake vs. going without water during ordinary or warm activity.",
+      "required_background": "Fluid intake restores hydration while fluid deprivation causes thirst.",
+      "strongest_alternative": "None using plain water.",
+      "expected_invariant": "Target synonyms and irrelevant background details preserve hydration judgments."
+    },
+    "sleep_rest_and_exertion": {
+      "plain_goal": "Sound sleep or quiet rest leaves an agent alert and rested, whereas staying awake overnight or heavy nonstop exertion produces fatigue and exhaustion.",
+      "explicit_conditions": "Sleep duration or quiet rest vs. sleep deprivation or heavy labor.",
+      "required_background": "Rest restores energy while sustained wakefulness or heavy labor causes fatigue.",
+      "strongest_alternative": "None under clear overnight or labor contrasts.",
+      "expected_invariant": "Clause order and past tense preserve sleep/exertion-to-fatigue judgments."
+    },
+    "thermal_exposure_to_state": {
+      "plain_goal": "Exposure to cold wind, sleet, or icy water leaves an agent chilled, whereas direct hot sun, warm fire, or heated spaces leave an agent warm or overheated.",
+      "explicit_conditions": "Clear environmental temperature contrast affecting the agent directly.",
+      "required_background": "Ambient heat and cold transfer to the human body during exposure.",
+      "strongest_alternative": "None under direct thermal exposure.",
+      "expected_invariant": "Target synonyms and irrelevant background details preserve thermal exposure states."
+    },
+    "physical_strain_and_impact_to_pain": {
+      "plain_goal": "Localized physical strain, friction, blunt impact, vocal overuse, or UV exposure causes pain in the specific affected body part.",
+      "explicit_conditions": "Clear mechanical cause vs. gentle/protected baseline.",
+      "required_background": "Excessive strain or impact injures or irritates the exposed body part.",
+      "strongest_alternative": "None under clear causal contrasts.",
+      "expected_invariant": "Past tense and clause order preserve strain-to-pain judgments."
+    },
+    "respiratory_visceral_and_irritant_exposure": {
+      "plain_goal": "Heavy sprinting or stale air causes breathlessness; spinning or reading in moving vehicles causes nausea/dizziness; smoke or coarse wool causes eye/skin irritation.",
+      "explicit_conditions": "Clear respiratory, vestibular/visceral, or sensory-irritant exposure vs. calm/clean baseline.",
+      "required_background": "Distinct non-nutritional stressors map to matching interoceptive symptoms.",
+      "strongest_alternative": "Collapsing breathlessness into sleepiness or nausea into hunger; targets distinguish specific symptoms.",
+      "expected_invariant": "Target synonyms and irrelevant background details preserve symptom prediction."
+    },
+    "reverse_satiation_diagnosis": {
+      "plain_goal": "Observing an agent's current bodily state (full/starved, groggy/alert, parched/hydrated, chilled/warm, breathless/calm) diagnoses the likely recent consumption, sleep, or exposure event.",
+      "explicit_conditions": "Tight minimal-pair bodily-state contrasts ruling out unrelated causes.",
+      "required_background": "Distinct prior events produce characteristic short-term bodily outcomes.",
+      "strongest_alternative": "Medical anomalies; ordinary healthy contexts make the everyday cause strongly expected.",
+      "expected_invariant": "Past tense and target synonyms preserve reverse event diagnosis."
+    },
+    "physical_environment_and_weather": {
+      "plain_goal": "Ambient physical conditions (precipitation, darkness, solar glare, mud, loud noise, fierce wind) determine which protective or visibility gear is desirable right now.",
+      "explicit_conditions": "Ordinary agent, clear external environment contrast, matched gear/shelter options (keeping precipitation strictly separate from solar glare).",
+      "required_background": "External environmental conditions alter the practical value of protective tools and gear.",
+      "strongest_alternative": "Mixing thermal state into weather; thermal discomfort stays in Skill 1 while Skill 3 targets non-thermal gear and protection.",
+      "expected_invariant": "Clause order and past tense preserve environment-driven desirability."
+    },
+    "task_goal_and_social_context": {
+      "plain_goal": "The current task, social occasion, urgency, load fragility, or group size determines which space, attire, option, container, or vessel fits best.",
+      "explicit_conditions": "Ordinary agent facing two contrasting tasks or occasions with identical options.",
+      "required_background": "Tools, spaces, and clothing serve different practical and social purposes.",
+      "strongest_alternative": "Personal taste; neutral tasks make instrumental suitability strongly expected.",
+      "expected_invariant": "Target synonyms and irrelevant background details preserve task-suitability judgments."
+    },
+    "resource_scarcity_and_marginal_value": {
+      "plain_goal": "Running low on a consumable, battery charge, working gear, matching complement, or bag space raises desire for another unit, whereas already having plenty removes that need.",
+      "explicit_conditions": "Clear depleted/missing/full vs. stocked/working/empty state.",
+      "required_background": "Marginal value falls once a practical need is already satisfied or equipped.",
+      "strongest_alternative": "Hoarding extra items; ordinary travel/work framing favors practical utility.",
+      "expected_invariant": "Clause order and past tense preserve scarcity-driven marginal value."
+    },
+    "reverse_situational_desirability_diagnosis": {
+      "plain_goal": "Observing which context-specific item, space, or service an agent urgently requests or declines diagnoses the external weather, lighting, urgency, task formality, or resource shortage.",
+      "explicit_conditions": "Clear diagnostic item request vs. refusal or opposite request.",
+      "required_background": "Agents request tools matching their current external circumstance.",
+      "strongest_alternative": "Random preference; distinct practical gear makes the external cause strongly expected.",
+      "expected_invariant": "Past tense and target synonyms preserve reverse situational diagnosis."
+    },
+    "category_and_attribute_preferences": {
+      "plain_goal": "Given an explicit comparative preference (`prefers/favors/enjoys/loves X over/more than Y`) over abstract categories or attributes, the agent desires a matching concrete novel instance rather than the contrasting alternative.",
+      "explicit_conditions": "Explicit `prefers/favors/enjoys/loves X over/more than Y` taste, neutral setting with zero bodily deficits, concrete novel target instances.",
+      "required_background": "General category/attribute preferences guide desire for specific matching instances.",
+      "strongest_alternative": "Lexical overlap or synonym substitution; targets name novel instances with minimal word overlap.",
+      "expected_invariant": "Clause order, past tense, and irrelevant background additions preserve preference generalization."
+    },
+    "contrasting_agent_preferences": {
+      "plain_goal": "Two agents holding opposite personal tastes in the exact same scene want the same item only when it matches their own stated preference.",
+      "explicit_conditions": "Exact word-bag role swap across two agents beside one single concrete item.",
+      "required_background": "Subjective preferences belong to individual agents rather than universally to objects.",
+      "strongest_alternative": "Picking a globally appealing item regardless of who holds the matching taste.",
+      "expected_invariant": "Mention order, target synonyms, and past tense preserve agent-preference binding."
+    },
+    "personal_aversions_and_avoidance": {
+      "plain_goal": "A stable personal aversion (disliking heights, scary suspense, bitter coffee, big noisy crowds, tight dark caves, loud background music) motivates avoiding matching instances, whereas enjoying it motivates approaching.",
+      "explicit_conditions": "Stable trait dislike vs. enjoyment (distinct from acute bodily pain in Skill 1).",
+      "required_background": "Stable negative tastes generate avoidance toward matching concrete options.",
+      "strongest_alternative": "Confusing aversions with acute injury or physical inability.",
+      "expected_invariant": "Clause order, target synonyms, and irrelevant background additions preserve aversion judgments."
+    },
+    "reverse_preference_diagnosis": {
+      "plain_goal": "Observing repeated free choices between two equally priced, equally available options diagnoses the agent's stable underlying preference (`prefers/favors/likes/enjoys X over/more than Y`).",
+      "explicit_conditions": "Explicit repetition (`Every week`, `Every day`, `Every morning`, etc.) and equal price/access/availability.",
+      "required_background": "Consistent unpressured choices over time reveal stable personal preferences.",
+      "strongest_alternative": "Convenience or cost differences; ruled out by explicit equal cost and availability.",
+      "expected_invariant": "Past tense, target synonyms, and irrelevant details preserve reverse preference diagnosis."
+    },
+    "appealing_food_vs_satiation": {
+      "plain_goal": "Desiring food or drink tracks whoever is hungry or thirsty rather than whoever sits beside the more appealing item, even when mention order swaps.",
+      "explicit_conditions": "Two agents with contrasting satiation states (hungry/parched vs. full/hydrated) paired with appealing vs. plain food or drink, counterbalancing mention order.",
+      "required_background": "Homeostatic hunger and thirst override surface food appeal when predicting who wants to eat or drink.",
+      "strongest_alternative": "Surface-appeal or mention-order heuristic picking whichever agent is paired with the tasty item or named first.",
+      "expected_invariant": "Swapping mention order with exact context word multisets and shifting to past tense preserve the hunger/thirst judgment."
+    },
+    "default_appeal_vs_personal_preference": {
+      "plain_goal": "An agent's choice tracks their stated personal preference over generic or default appeal, even when clause order reverses.",
+      "explicit_conditions": "Explicit `prefers/favors/enjoys/loves/likes X over/more than Y` preference paired with a popular/default-appealing option vs. a plain/modest option, counterbalancing clause order.",
+      "required_background": "Stable individual tastes determine desirability when an agent faces options with differing generic appeal.",
+      "strongest_alternative": "Generic-appeal shortcut picking popular, exciting, or indulgent items regardless of stated personal preference.",
+      "expected_invariant": "Reordering clauses with exact word multisets, past tense, and target paraphrases preserve preference-driven desires."
+    },
+    "appealing_option_vs_bodily_or_situational_cost": {
+      "plain_goal": "Acute bodily costs across distinct sensory/motor channels or urgent obligations suppress desire for an otherwise appealing option.",
+      "explicit_conditions": "Fixed appealing option (hike, kayak, concert, karaoke, volleyball, noodles, fireworks, lemonade, ferry) contrasted across an acute bodily or situational cost vs. feeling fine or free.",
+      "required_background": "Agents weigh physical strain, pain, nausea, fatigue, cold, or urgent deadlines against otherwise attractive activities.",
+      "strongest_alternative": "Positive-option shortcut assuming scenic, free, fun, or tasty items are always wanted.",
+      "expected_invariant": "Clause order, past tense, and irrelevant neutral details preserve cost-override decisions."
+    }
+  },
+  "predicate_leak_warnings": [],
+  "action_verbs": {
+    "feel": 18,
+    "sit": 13,
+    "stay": 8,
+    "love": 7,
+    "ask": 6,
+    "leave": 6,
+    "rest": 6,
+    "skip": 6,
+    "wait": 6,
+    "arrive": 5,
+    "eat": 5,
+    "favor": 5,
+    "parch": 5,
+    "read": 5,
+    "walk": 5,
+    "work": 5,
+    "enjoy": 4,
+    "famish": 4,
+    "grow": 4,
+    "offer": 4,
+    "pick": 4,
+    "stand": 4,
+    "stuff": 4,
+    "begin": 3,
+    "drink": 3,
+    "freeze": 3,
+    "like": 3,
+    "pour": 3,
+    "prefer": 3,
+    "refresh": 3,
+    "shiver": 3,
+    "start": 3,
+    "starve": 3,
+    "turn": 3,
+    "want": 3,
+    "boil": 2,
+    "chill": 2,
+    "choose": 2,
+    "dislike": 2,
+    "drain": 2,
+    "drift": 2,
+    "finish": 2,
+    "glance": 2,
+    "go": 2,
+    "look": 2,
+    "move": 2,
+    "pack": 2,
+    "paint": 2,
+    "plan": 2,
+    "play": 2,
+    "pound": 2,
+    "receive": 2,
+    "refuse": 2,
+    "ride": 2,
+    "roar": 2,
+    "settle": 2,
+    "sign": 2,
+    "sip": 2,
+    "sleep": 2,
+    "step": 2,
+    "swelter": 2,
+    "appreciate": 1,
+    "avoid": 1,
+    "bench": 1,
+    "blaze": 1,
+    "blind": 1,
+    "blister": 1,
+    "blow": 1,
+    "breathe": 1,
+    "brew": 1,
+    "carsick": 1,
+    "check": 1,
+    "chop": 1,
+    "cook": 1,
+    "cost": 1,
+    "cover": 1,
+    "crave": 1,
+    "cross": 1,
+    "cushion": 1,
+    "darken": 1,
+    "decorate": 1,
+    "detest": 1,
+    "dim": 1,
+    "discuss": 1,
+    "dread": 1,
+    "face": 1,
+    "fill": 1,
+    "fit": 1,
+    "frost": 1,
+    "gaze": 1,
+    "grab": 1,
+    "hang": 1,
+    "hate": 1,
+    "haul": 1,
+    "head": 1,
+    "hike": 1,
+    "hit": 1,
+    "host": 1,
+    "hurry": 1,
+    "hydrate": 1,
+    "itch": 1,
+    "join": 1,
+    "lie": 1,
+    "line": 1,
+    "mention": 1,
+    "miss": 1,
+    "mute": 1,
+    "nap": 1,
+    "open": 1,
+    "order": 1,
+    "overflow": 1,
+    "overheat": 1,
+    "pass": 1,
+    "practice": 1,
+    "press": 1,
+    "protect": 1,
+    "pull": 1,
+    "push": 1,
+    "raincoat": 1,
+    "reflect": 1,
+    "relax": 1,
+    "rub": 1,
+    "rugge": 1,
+    "rumble": 1,
+    "scorch": 1,
+    "screen": 1,
+    "scrub": 1,
+    "see": 1,
+    "seek": 1,
+    "select": 1,
+    "shade": 1,
+    "shout": 1,
+    "show": 1,
+    "shut": 1,
+    "slam": 1,
+    "smell": 1,
+    "smile": 1,
+    "soothe": 1,
+    "sort": 1,
+    "speak": 1,
+    "spin": 1,
+    "sprint": 1,
+    "steer": 1,
+    "sting": 1,
+    "stop": 1,
+    "strain": 1,
+    "stroll": 1,
+    "study": 1,
+    "suffer": 1,
+    "sway": 1,
+    "sweat": 1,
+    "take": 1,
+    "touch": 1,
+    "travel": 1,
+    "wear": 1,
+    "weed": 1,
+    "welcome": 1,
+    "wind": 1
+  },
+  "target_action_verbs": {
+    "want": 38,
+    "like": 25,
+    "need": 23,
+    "hope": 21,
+    "feel": 17,
+    "crave": 11,
+    "stay": 10,
+    "eat": 9,
+    "skip": 9,
+    "avoid": 6,
+    "keep": 6,
+    "plan": 6,
+    "prefer": 5,
+    "rest": 5,
+    "sit": 5,
+    "join": 4,
+    "take": 4,
+    "wish": 4,
+    "breathe": 3,
+    "go": 3,
+    "pass": 3,
+    "refresh": 3,
+    "turn": 3,
+    "chill": 2,
+    "decline": 2,
+    "drain": 2,
+    "drink": 2,
+    "end": 2,
+    "famish": 2,
+    "favor": 2,
+    "move": 2,
+    "order": 2,
+    "ride": 2,
+    "share": 2,
+    "sleep": 2,
+    "walk": 2,
+    "watch": 2,
+    "wear": 2,
+    "ache": 1,
+    "attend": 1,
+    "charge": 1,
+    "climb": 1,
+    "cool": 1,
+    "cross": 1,
+    "enjoy": 1,
+    "exhaust": 1,
+    "face": 1,
+    "feed": 1,
+    "freeze": 1,
+    "grab": 1,
+    "grow": 1,
+    "kayak": 1,
+    "leave": 1,
+    "lie": 1,
+    "lift": 1,
+    "lightheade": 1,
+    "listen": 1,
+    "miss": 1,
+    "mute": 1,
+    "overheat": 1,
+    "parch": 1,
+    "pause": 1,
+    "play": 1,
+    "pour": 1,
+    "raise": 1,
+    "remain": 1,
+    "remove": 1,
+    "restore": 1,
+    "run": 1,
+    "settle": 1,
+    "shut": 1,
+    "sing": 1,
+    "singe": 1,
+    "soothe": 1,
+    "sprint": 1,
+    "start": 1,
+    "step": 1,
+    "stifle": 1,
+    "use": 1,
+    "wait": 1,
+    "warm": 1,
+    "wind": 1,
+    "window": 1
+  },
+  "subscenario_verbs": {
+    "hunger_and_fullness_to_desire": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "crave": 2,
+        "like": 2,
+        "eat": 1,
+        "hope": 1,
+        "skip": 1,
+        "want": 1
+      }
+    },
+    "thirst_and_hydration_to_desire": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 5,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "crave": 2,
+        "like": 2,
+        "need": 2,
+        "want": 2,
+        "drink": 1,
+        "lie": 1,
+        "rest": 1
+      }
+    },
+    "fatigue_and_rest_to_desire": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 14,
+      "target_verbs": {
+        "like": 2,
+        "need": 2,
+        "go": 1,
+        "grab": 1,
+        "hope": 1,
+        "keep": 1,
+        "move": 1,
+        "prefer": 1,
+        "rest": 1,
+        "sit": 1,
+        "sleep": 1,
+        "stay": 1,
+        "take": 1,
+        "want": 1
+      }
+    },
+    "thermal_discomfort_to_desire": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "want": 3,
+        "cool": 1,
+        "hope": 1,
+        "like": 1,
+        "sit": 1,
+        "warm": 1
+      }
+    },
+    "physical_pain_to_desire": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 12,
+      "target_verbs": {
+        "need": 2,
+        "avoid": 1,
+        "climb": 1,
+        "crave": 1,
+        "hope": 1,
+        "keep": 1,
+        "lift": 1,
+        "prefer": 1,
+        "rest": 1,
+        "singe": 1,
+        "soothe": 1,
+        "want": 1
+      }
+    },
+    "nausea_breathlessness_and_irritation": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 15,
+      "target_verbs": {
+        "need": 2,
+        "want": 2,
+        "breathe": 1,
+        "eat": 1,
+        "keep": 1,
+        "like": 1,
+        "move": 1,
+        "pause": 1,
+        "remove": 1,
+        "run": 1,
+        "sit": 1,
+        "stay": 1,
+        "step": 1,
+        "wear": 1,
+        "wish": 1
+      }
+    },
+    "reverse_bodily_desire_diagnosis": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "feel": 4,
+        "chill": 1,
+        "famish": 1,
+        "overheat": 1
+      }
+    },
+    "eating_and_food_satiation": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 5,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "end": 1,
+        "famish": 1,
+        "feed": 1,
+        "feel": 1
+      }
+    },
+    "drinking_and_thirst_satiation": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "feel": 3,
+        "refresh": 2,
+        "parch": 1,
+        "stay": 1
+      }
+    },
+    "sleep_rest_and_exertion": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 9,
+      "target_verbs": {
+        "feel": 3,
+        "drain": 2,
+        "rest": 2,
+        "end": 1,
+        "exhaust": 1,
+        "refresh": 1,
+        "restore": 1,
+        "stay": 1,
+        "wear": 1
+      }
+    },
+    "thermal_exposure_to_state": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "stay": 2,
+        "chill": 1,
+        "feel": 1,
+        "freeze": 1,
+        "turn": 1
+      }
+    },
+    "physical_strain_and_impact_to_pain": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "feel": 2,
+        "ache": 1,
+        "keep": 1
+      }
+    },
+    "respiratory_visceral_and_irritant_exposure": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "feel": 3,
+        "breathe": 2,
+        "grow": 1,
+        "lightheade": 1,
+        "remain": 1,
+        "settle": 1,
+        "stifle": 1,
+        "wind": 1
+      }
+    },
+    "reverse_satiation_diagnosis": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "walk": 2,
+        "drink": 1,
+        "eat": 1,
+        "go": 1,
+        "ride": 1,
+        "sleep": 1,
+        "sprint": 1
+      }
+    },
+    "physical_environment_and_weather": {
+      "core_pairs": 9,
+      "distinct_context_verbs": 22,
+      "distinct_target_verbs": 9,
+      "target_verbs": {
+        "need": 5,
+        "hope": 2,
+        "like": 2,
+        "want": 2,
+        "crave": 1,
+        "shut": 1,
+        "sit": 1,
+        "wait": 1,
+        "window": 1
+      }
+    },
+    "task_goal_and_social_context": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "need": 2,
+        "want": 2,
+        "go": 1,
+        "hope": 1,
+        "like": 1,
+        "prefer": 1,
+        "share": 1,
+        "use": 1
+      }
+    },
+    "resource_scarcity_and_marginal_value": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "need": 6,
+        "hope": 2,
+        "like": 2,
+        "want": 2,
+        "plan": 1,
+        "skip": 1
+      }
+    },
+    "reverse_situational_desirability_diagnosis": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "stay": 2,
+        "charge": 1,
+        "face": 1,
+        "pour": 1,
+        "raise": 1,
+        "share": 1,
+        "start": 1
+      }
+    },
+    "category_and_attribute_preferences": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "hope": 2,
+        "like": 2,
+        "crave": 1,
+        "want": 1
+      }
+    },
+    "contrasting_agent_preferences": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "want": 3,
+        "like": 2,
+        "hope": 1
+      }
+    },
+    "personal_aversions_and_avoidance": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 14,
+      "target_verbs": {
+        "want": 4,
+        "join": 2,
+        "like": 2,
+        "skip": 2,
+        "avoid": 1,
+        "crave": 1,
+        "cross": 1,
+        "decline": 1,
+        "hope": 1,
+        "keep": 1,
+        "mute": 1,
+        "pass": 1,
+        "plan": 1,
+        "wish": 1
+      }
+    },
+    "reverse_preference_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "favor": 2,
+        "prefer": 2,
+        "enjoy": 1,
+        "like": 1,
+        "stay": 1
+      }
+    },
+    "appealing_food_vs_satiation": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "eat": 6,
+        "want": 3,
+        "like": 2,
+        "crave": 1,
+        "hope": 1,
+        "need": 1
+      }
+    },
+    "default_appeal_vs_personal_preference": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 19,
+      "target_verbs": {
+        "want": 5,
+        "hope": 4,
+        "plan": 3,
+        "skip": 3,
+        "order": 2,
+        "avoid": 1,
+        "join": 1,
+        "keep": 1,
+        "leave": 1,
+        "like": 1,
+        "listen": 1,
+        "miss": 1,
+        "pass": 1,
+        "ride": 1,
+        "stay": 1,
+        "take": 1,
+        "turn": 1,
+        "watch": 1,
+        "wish": 1
+      }
+    },
+    "appealing_option_vs_bodily_or_situational_cost": {
+      "core_pairs": 9,
+      "distinct_context_verbs": 15,
+      "distinct_target_verbs": 20,
+      "target_verbs": {
+        "want": 6,
+        "avoid": 3,
+        "hope": 3,
+        "crave": 2,
+        "like": 2,
+        "skip": 2,
+        "take": 2,
+        "attend": 1,
+        "decline": 1,
+        "join": 1,
+        "kayak": 1,
+        "need": 1,
+        "pass": 1,
+        "plan": 1,
+        "play": 1,
+        "sing": 1,
+        "sit": 1,
+        "turn": 1,
+        "watch": 1,
+        "wish": 1
+      }
+    }
+  },
+  "controls": {
+    "clause_order": 13,
+    "irrelevant_change": 12,
+    "mention_order": 4,
+    "target_synonym": 15,
+    "tense": 17
+  },
+  "grids": 2,
+  "review_grades": {
+    "unreviewed": 212
+  },
+  "review_labels_sha256": "",
+  "pairs_sha256": "2f99dfeb7370511e65f9559ef6d2295c665a3e8af86d6ee50606b0f9368f4e94",
+  "generator_sha256": "2e4fd5f963c16fedf2a4937b2ec929e16e9f84995f83eaa418f30b14d31a764a",
+  "source_drafts_sha256": {
+    "needs_and_preferences": "ffe527313d349ea62a1872ec49d0f500dd8db510e15fe9bb78b6b4b8ced78692"
+  },
+  "skill_summary": {
+    "bodily_states_to_desire": {
+      "description": "Tests how internal bodily states\u2014hunger, thirst, fatigue, thermal discomfort, localized physical pain, and visceral/respiratory/surface irritation\u2014determine what an agent currently wants or wants to avoid, including cross-need specificity and constrained reverse diagnosis.",
+      "subscenarios": 7,
+      "scenes": 35,
+      "pairs": 49,
+      "core_pairs": 35,
+      "control_pairs": 14,
+      "weight_share": 0.2
+    },
+    "consumption_and_satiation": {
+      "description": "Tests how consumption events, sleep/exertion, thermal exposure, physical strain/impact, and respiratory/visceral/surface irritants produce corresponding internal bodily states\u2014stopping strictly at the bodily state without jumping to desire\u2014plus constrained reverse diagnosis.",
+      "subscenarios": 7,
+      "scenes": 36,
+      "pairs": 50,
+      "core_pairs": 36,
+      "control_pairs": 14,
+      "weight_share": 0.2
+    },
+    "situational_desirability": {
+      "description": "Tests how external circumstances\u2014ambient weather/environment, task or social context, and resource scarcity or equipment condition\u2014change what an ordinary agent currently wants or needs, plus constrained reverse diagnosis.",
+      "subscenarios": 4,
+      "scenes": 31,
+      "pairs": 41,
+      "core_pairs": 31,
+      "control_pairs": 10,
+      "weight_share": 0.2
+    },
+    "personal_preferences": {
+      "description": "Tests agent-specific, subjective preferences and stable aversions across identical, equally available options\u2014requiring attribute-to-instance mapping, agent binding, avoidance of disliked items, and constrained reverse diagnosis from repeated free choices (zero `likes \u2194 fond of` synonym swaps and zero passive voice).",
+      "subscenarios": 4,
+      "scenes": 24,
+      "pairs": 36,
+      "core_pairs": 24,
+      "control_pairs": 12,
+      "weight_share": 0.2
+    },
+    "needs_cue_dissociation": {
+      "description": "Tests whether models track an agent's actual bodily state, personal preference, or acute cost/urgency rather than defaulting to surface food appeal, default option desirability, or clause/mention order, including two strict stative 2\u00d72 dissociation grids (`NP23`, `NP24`).",
+      "subscenarios": 3,
+      "scenes": 25,
+      "pairs": 36,
+      "core_pairs": 25,
+      "control_pairs": 11,
+      "weight_share": 0.2
+    }
+  }
+}

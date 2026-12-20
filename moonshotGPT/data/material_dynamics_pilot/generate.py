@@ -12,8 +12,7 @@ REPO = Path(__file__).resolve().parents[2]
 if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
-from data.material_dynamics_pilot import controls
-from data.material_properties_pilot import substances
+from data.material_dynamics_pilot import controls, substances
 from data.physical_dynamics_pilot import review_labels
 from data.physical_heuristic_audit.action_verbs import action_verb_inventory, load_nlp
 from data.physical_relations_pilot import report as rel_report

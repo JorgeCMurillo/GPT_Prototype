@@ -1,0 +1,569 @@
+{
+  "version": "agent_properties_v0_1",
+  "domain": "agent-properties",
+  "category": "agent_properties",
+  "families": [
+    "perception"
+  ],
+  "pairs": 165,
+  "core_pairs": 107,
+  "control_pairs": 58,
+  "skills": 4,
+  "subscenarios": 17,
+  "scenes": 107,
+  "regularities_count": 17,
+  "settings": {
+    "household": 41,
+    "outdoor_nature": 12,
+    "school_study": 9,
+    "shop_cafe": 12,
+    "sport_recreation": 9,
+    "street_transit": 4,
+    "workplace": 20
+  },
+  "queried_properties": {
+    "auditory_access": 32,
+    "gustatory_access": 10,
+    "olfactory_access": 9,
+    "tactile_access": 10,
+    "visual_access": 46
+  },
+  "inference_directions": {
+    "forward": 89,
+    "reverse_diagnostic": 18
+  },
+  "inference_strengths": {
+    "entailed": 80,
+    "expected": 27
+  },
+  "agent_inventory": {
+    "pair_count": 107,
+    "agent_names": {
+      "Maya": 9,
+      "Nora": 9,
+      "Leo": 7,
+      "Owen": 7,
+      "Clara": 6,
+      "Eli": 6,
+      "Jude": 6,
+      "Kate": 6,
+      "Priya": 6,
+      "Sam": 6,
+      "Amina": 5,
+      "Ben": 5,
+      "Hana": 5,
+      "Kenji": 5,
+      "Ravi": 5,
+      "Rosa": 5,
+      "Zara": 5,
+      "Ali": 4,
+      "Omar": 4,
+      "Mia": 2
+    },
+    "role_nouns": {
+      "clerk": 1,
+      "cook": 1
+    },
+    "settings": {
+      "household": 41,
+      "workplace": 20,
+      "outdoor_nature": 12,
+      "shop_cafe": 12,
+      "school_study": 9,
+      "sport_recreation": 9,
+      "street_transit": 4
+    },
+    "queried_properties": {
+      "visual_access": 46,
+      "auditory_access": 32,
+      "gustatory_access": 10,
+      "tactile_access": 10,
+      "olfactory_access": 9
+    },
+    "inference_strengths": {
+      "entailed": 80,
+      "expected": 27
+    },
+    "antecedent_types": {
+      "perceptual_access": 89,
+      "observed_behavior": 18
+    },
+    "valence_alignments": {
+      "neutral": 107
+    },
+    "context_openers": {
+      "in": 26,
+      "facing": 14,
+      "a": 10,
+      "beside": 7,
+      "on": 6,
+      "maya": 4,
+      "across": 3,
+      "at": 3,
+      "clara": 3,
+      "inside": 3,
+      "nora": 3,
+      "outside": 3,
+      "given": 2,
+      "leo": 2,
+      "sam": 2,
+      "ali": 1,
+      "alone": 1,
+      "amina": 1,
+      "eli": 1,
+      "fresh": 1,
+      "holding": 1,
+      "jude": 1,
+      "licking": 1,
+      "lifting": 1,
+      "passing": 1,
+      "priya": 1,
+      "sitting": 1,
+      "standing": 1,
+      "touching": 1,
+      "under": 1,
+      "with": 1
+    }
+  },
+  "subscenario_metadata": {
+    "opaque_obstruction_and_line_of_sight": {
+      "plain_goal": "An unobstructed line of sight to a lit object enables seeing it, whereas a closed door, tall wall, large box, thick curtain, or closed cabinet door in between blocks sight.",
+      "explicit_conditions": "Lit object, facing awake agent, solid door, tall wall, large box, or thick curtain.",
+      "required_background": "Solid opaque surfaces block light along the line of sight.",
+      "strongest_alternative": "Agent might fail to notice the object even when visible.",
+      "expected_invariant": "Auditory barriers such as earplugs do not alter visual access."
+    },
+    "gaze_orientation_and_facing": {
+      "plain_goal": "Facing toward a lit object puts it in the agent's field of view, whereas facing away or standing with one's back to it removes it from view.",
+      "explicit_conditions": "Lit room or sunlit setting, awake agent with no mirrors.",
+      "required_background": "Eyes see forward along the direction the head faces.",
+      "strongest_alternative": "Agent might glance briefly over a shoulder if turning.",
+      "expected_invariant": "Paraphrasing sight as being in view vs out of view preserves the judgment."
+    },
+    "eyes_open_closed_and_blindfold": {
+      "plain_goal": "Keeping eyes open and uncovered enables seeing a facing lit object, whereas closing the eyes, wearing a thick blindfold/sleep mask, covering eyes with hands, or pulling a cap completely over the eyes blocks sight.",
+      "explicit_conditions": "Bright setting, object directly in front of the agent.",
+      "required_background": "Eyelids, hands, and opaque coverings block light from reaching the eyes.",
+      "strongest_alternative": "A thin blindfold might leak light, so thick/opaque coverings are specified.",
+      "expected_invariant": "Negating affirmative target predicates (not hidden vs not visible) preserves the judgment."
+    },
+    "illumination_and_darkness": {
+      "plain_goal": "Ambient illumination enables seeing a non-luminous object inside an enclosed space, whereas complete pitch darkness prevents sight.",
+      "explicit_conditions": "Windowless room or closed tent, non-luminous object, sole light source on vs off.",
+      "required_background": "Sight of ordinary objects requires external light.",
+      "strongest_alternative": "Glowing objects or moonlight from windows, excluded by windowless spaces.",
+      "expected_invariant": "Shifting the event from present tense to past tense, or active to passive voice on flashlight use, preserves the judgment."
+    },
+    "reverse_visual_access_diagnosis": {
+      "plain_goal": "Accurately naming a new object, color, or time alone without testimony diagnoses an open barrier, open uncovered eyes, facing gaze, or lit room, whereas failing to identify it points to blocked sight or darkness.",
+      "explicit_conditions": "New object or changing time, agent alone without testimony or guessing.",
+      "required_background": "Accurate unaided visual description requires unblocked, illuminated line of sight.",
+      "strongest_alternative": "Agent could guess randomly or have heard about the object earlier.",
+      "expected_invariant": "Paraphrasing names/tell or target visibility wording preserves the reverse diagnosis."
+    },
+    "sound_signal_availability": {
+      "plain_goal": "A nearby active sound source in a quiet setting is audible, whereas a silent or muted source produces no sound to hear.",
+      "explicit_conditions": "Quiet setting, nearby agent with uncovered ears, sound active vs silent/muted.",
+      "required_background": "Hearing requires an audible sound signal.",
+      "strongest_alternative": "Ambient noise might drown out a faint sound, excluded by quiet setting.",
+      "expected_invariant": "Visual barriers such as a blindfold do not alter auditory access."
+    },
+    "auditory_barriers_and_masking": {
+      "plain_goal": "Unblocked air between a faint or low-volume sound and uncovered ears enables hearing, whereas a closed heavy door, loud masking noise, diving underwater, plugging ears with fingers, or blasting headphones prevents hearing it.",
+      "explicit_conditions": "Faint or low-volume sound source, quiet baseline, heavy door, roaring appliance, water submersion, fingers in ears, or headphones blasting music.",
+      "required_background": "Heavy barriers, competing loud noise, water submersion, and blocked ear canals prevent faint or low-volume sounds from being heard.",
+      "strongest_alternative": "Very loud alarms might still pierce a closed door, so faint chimes, quiet phone rings, and light knocks are specified.",
+      "expected_invariant": "Paraphrasing can hear / cannot hear with audible / inaudible preserves the judgment."
+    },
+    "auditory_distance_and_audibility": {
+      "plain_goal": "Standing right beside an inherently quiet sound source enables hearing it, whereas standing far across an open yard, field, or hall prevents hearing it.",
+      "explicit_conditions": "Quiet source (ticking pocket watch, whisper, dripping faucet, rustling pages, tapped desk bell), quiet space, close vs far distance.",
+      "required_background": "Sound intensity drops sharply with distance in open air.",
+      "strongest_alternative": "Wind might carry a shouted voice, so inherently quiet sounds are specified.",
+      "expected_invariant": "Shifting from present to past tense or active to passive voice preserves the judgment."
+    },
+    "reverse_auditory_access_diagnosis": {
+      "plain_goal": "Repeating a recorded word, repeating a quiet word, noticing a knock, or counting ticks diagnoses an unmuted speaker, open heavy door, quiet environment, or close listener, whereas failing to do so points to muting, blocking, masking, or distance.",
+      "explicit_conditions": "Quiet setting, screenless small speaker or next-room word, no guessing or prior cues.",
+      "required_background": "Accurate unaided auditory reporting requires an active sound, unblocked path, and sufficient closeness.",
+      "strongest_alternative": "A listener could guess the word or read a visual cue. Assume an unfamiliar recording with no visible transcript.",
+      "expected_invariant": "Paraphrasing repeat with echo or speaker targets preserves the reverse diagnosis."
+    },
+    "tactile_contact_and_barriers": {
+      "plain_goal": "Pressing bare skin against a warm, chilled, rough, wet, or vibrating object enables feeling its property, whereas distance, thick oven mitts, winter gloves, glass boxes, or plastic bags block tactile sensation.",
+      "explicit_conditions": "Warm mug, chilled bowl, rough stone, wet sponge, or vibrating phone; bare skin vs barrier or distance.",
+      "required_background": "Feeling temperature, texture, wetness, or light vibration by touch requires direct contact without thick barriers.",
+      "strongest_alternative": "Intense radiant heat from a blazing fire could be felt across a room, so a warm mug is specified.",
+      "expected_invariant": "Closing the agent's eyes or shifting active to passive lifting preserves tactile access."
+    },
+    "olfactory_access_and_containment": {
+      "plain_goal": "Unsealed fragrant items with free nasal airflow enable smelling, whereas a sealed glass jar, airtight bag, pinched nose, or held breath prevents smelling.",
+      "explicit_conditions": "Fragrant coffee, garlic, mint, burnt toast, or spice; open vs sealed container or free breathing vs blocked nasal airflow.",
+      "required_background": "Smelling requires airborne scent molecules reaching open nasal passages.",
+      "strongest_alternative": "Residual scent on a jar's outside, excluded by clean glass jar.",
+      "expected_invariant": "Past tense, scent paraphrase, or wearing thick gloves preserves olfactory access."
+    },
+    "gustatory_access_and_tasting": {
+      "plain_goal": "Sipping, biting, or licking an unwrapped food or drink enables tasting its flavor, whereas merely looking at it or keeping a wrapper/cap in place prevents tasting.",
+      "explicit_conditions": "Flavored drink or food, direct oral contact vs looking or sealed wrapper/cap.",
+      "required_background": "Tasting requires direct contact of the substance with the tongue/mouth.",
+      "strongest_alternative": "Smelling an aromatic food does not establish sweetness or saltiness on the tongue.",
+      "expected_invariant": "Paraphrasing bites into / stares at with chews on / glances at preserves the judgment."
+    },
+    "reverse_contact_and_chemical_diagnosis": {
+      "plain_goal": "Identifying hidden taste, temperature, or odor without visual cues diagnoses tasting, bare-hand contact, or unblocked smell, whereas failing to tell indicates no tasting, insulation/distance, or blocked smell.",
+      "explicit_conditions": "Unmarked clear water, plain non-steaming/non-condensing dishware, or opaque jar facing away.",
+      "required_background": "Hidden taste, warmth/cold, or concealed odor cannot be determined by sight alone.",
+      "strongest_alternative": "Agent could guess, excluded by contrasting confident identification vs inability to tell.",
+      "expected_invariant": "Paraphrasing tell with determine, shifting to past tense, or paraphrasing jar targets preserves the reverse diagnosis."
+    },
+    "proximity_vs_line_of_sight": {
+      "plain_goal": "An unobstructed line of sight determines visual access even when a nearer object sits behind an opaque wall, door, box, curtain, or crate and a farther object is open to view.",
+      "explicit_conditions": "Lit setting, opaque barrier, explicit near vs farther cue.",
+      "required_background": "Being near an object does not grant sight through an opaque barrier.",
+      "strongest_alternative": "Extreme distance could make a tiny object unreadable, so clear everyday objects are used.",
+      "expected_invariant": "Swapping mention order with identical word multisets, paraphrasing sight, or adding earplugs preserves the judgment."
+    },
+    "salience_vs_orientation_and_eyes": {
+      "plain_goal": "Open uncovered eyes, facing orientation, and ambient lighting determine sight even when the visible object is tiny, dim, or pale while the blocked object is huge, bright, or colorful.",
+      "explicit_conditions": "Explicit size/brightness salience cue crossed with eyes open/shut, blindfold, facing toward/away, or lit vs pitch dark.",
+      "required_background": "High visual salience cannot be seen with closed eyes, turned back, or pitch darkness.",
+      "strongest_alternative": "Extreme glare from a beacon might show through eyelids, so painted signs, maps, and trophies are specified.",
+      "expected_invariant": "Shifting to past tense, negated targets, or converse target polarity preserves the judgment."
+    },
+    "size_salience_vs_sound_signal": {
+      "plain_goal": "Active sound emission determines auditory access even when a ringing bell, buzzing timer, or playing speaker is tiny while a silent bell or off stereo is huge.",
+      "explicit_conditions": "Quiet setting, nearby agent, object size crossed with ringing/playing/buzzing vs silent/off.",
+      "required_background": "Large sound-producing objects emit no sound when silent or turned off.",
+      "strongest_alternative": "None under explicit ringing vs silent / turned off conditions.",
+      "expected_invariant": "Swapping mention order with identical word multisets, synonym verbs, or adding a blindfold preserves the judgment."
+    },
+    "strength_salience_vs_contact_or_seal": {
+      "plain_goal": "Direct contact or unsealed containers govern touch, smell, and taste even when an unsealed or touched stimulus is mild/lukewarm while a sealed or insulated stimulus is strong/scorching.",
+      "explicit_conditions": "Stimulus strength (mild vs strong, lukewarm vs scorching, slightly damp vs soaking wet) crossed with open/bare vs sealed/insulated/looking.",
+      "required_background": "Strong odors, flavors, heat, or wetness cannot cross airtight seals, thick insulation, or non-contact.",
+      "strongest_alternative": "None under airtight seals, thick oven mitts, or pure looking.",
+      "expected_invariant": "Passive voice on lifting, negated targets, or converse target polarity preserves the judgment."
+    }
+  },
+  "predicate_leak_warnings": [],
+  "action_verbs": {
+    "face": 41,
+    "sit": 20,
+    "stand": 14,
+    "light": 11,
+    "tell": 11,
+    "seal": 7,
+    "hold": 6,
+    "press": 6,
+    "shut": 6,
+    "turn": 6,
+    "wear": 6,
+    "hang": 5,
+    "look": 4,
+    "play": 4,
+    "lean": 3,
+    "lick": 3,
+    "lift": 3,
+    "miss": 3,
+    "name": 3,
+    "repeat": 3,
+    "uncover": 3,
+    "wrap": 3,
+    "blast": 2,
+    "breathe": 2,
+    "chop": 2,
+    "close": 2,
+    "give": 2,
+    "keep": 2,
+    "lie": 2,
+    "mute": 2,
+    "push": 2,
+    "read": 2,
+    "ring": 2,
+    "tick": 2,
+    "touch": 2,
+    "answer": 1,
+    "burn": 1,
+    "chill": 1,
+    "chime": 1,
+    "clink": 1,
+    "copy": 1,
+    "count": 1,
+    "cover": 1,
+    "die": 1,
+    "dive": 1,
+    "draw": 1,
+    "find": 1,
+    "float": 1,
+    "glow": 1,
+    "know": 1,
+    "leave": 1,
+    "pass": 1,
+    "pick": 1,
+    "pinch": 1,
+    "plug": 1,
+    "pull": 1,
+    "rack": 1,
+    "rest": 1,
+    "roar": 1,
+    "run": 1,
+    "set": 1,
+    "sip": 1,
+    "soak": 1,
+    "sound": 1,
+    "speak": 1,
+    "switch": 1,
+    "take": 1,
+    "tap": 1,
+    "tip": 1,
+    "walk": 1,
+    "whisper": 1,
+    "whistle": 1
+  },
+  "target_action_verbs": {
+    "see": 40,
+    "hear": 26,
+    "feel": 8,
+    "taste": 8,
+    "smell": 7,
+    "close": 2,
+    "sit": 2,
+    "wear": 2,
+    "blast": 1,
+    "breathe": 1,
+    "face": 1,
+    "leave": 1,
+    "look": 1,
+    "mute": 1,
+    "pinch": 1,
+    "roar": 1,
+    "seal": 1,
+    "sip": 1,
+    "stand": 1,
+    "stay": 1,
+    "take": 1,
+    "touch": 1,
+    "turn": 1,
+    "uncover": 1,
+    "use": 1
+  },
+  "subscenario_verbs": {
+    "opaque_obstruction_and_line_of_sight": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 6
+      }
+    },
+    "gaze_orientation_and_facing": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 6,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 6
+      }
+    },
+    "eyes_open_closed_and_blindfold": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 6
+      }
+    },
+    "illumination_and_darkness": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 6
+      }
+    },
+    "reverse_visual_access_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "close": 1,
+        "face": 1,
+        "sit": 1,
+        "uncover": 1,
+        "wear": 1
+      }
+    },
+    "sound_signal_availability": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "hear": 6
+      }
+    },
+    "auditory_barriers_and_masking": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 14,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "hear": 6
+      }
+    },
+    "auditory_distance_and_audibility": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 4,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "hear": 6
+      }
+    },
+    "reverse_auditory_access_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "blast": 1,
+        "close": 1,
+        "mute": 1,
+        "roar": 1,
+        "sit": 1,
+        "stand": 1,
+        "turn": 1
+      }
+    },
+    "tactile_contact_and_barriers": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 2,
+      "target_verbs": {
+        "feel": 6,
+        "leave": 1
+      }
+    },
+    "olfactory_access_and_containment": {
+      "core_pairs": 5,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "smell": 5
+      }
+    },
+    "gustatory_access_and_tasting": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "taste": 6
+      }
+    },
+    "reverse_contact_and_chemical_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 10,
+      "target_verbs": {
+        "breathe": 1,
+        "look": 1,
+        "pinch": 1,
+        "seal": 1,
+        "sip": 1,
+        "stay": 1,
+        "take": 1,
+        "touch": 1,
+        "use": 1,
+        "wear": 1
+      }
+    },
+    "proximity_vs_line_of_sight": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 8
+      }
+    },
+    "salience_vs_orientation_and_eyes": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "see": 8
+      }
+    },
+    "size_salience_vs_sound_signal": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "hear": 8
+      }
+    },
+    "strength_salience_vs_contact_or_seal": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "feel": 2,
+        "smell": 2,
+        "taste": 2
+      }
+    }
+  },
+  "controls": {
+    "context_voice": 4,
+    "irrelevant_change": 6,
+    "mention_order": 11,
+    "synonym_predicate": 7,
+    "target_form": 8,
+    "target_polarity": 8,
+    "target_synonym": 7,
+    "tense": 7
+  },
+  "grids": 2,
+  "review_grades": {
+    "unreviewed": 165
+  },
+  "review_labels_sha256": "",
+  "pairs_sha256": "a782f0e3e475734fa76a14347c7b3b458d4091ebed9cf697598e7aba7039f18e",
+  "generator_sha256": "2e4fd5f963c16fedf2a4937b2ec929e16e9f84995f83eaa418f30b14d31a764a",
+  "source_drafts_sha256": {
+    "perception": "3cbab5ab1036ab9d04b9f6657f3f0a8ca05960e43d404d37be848a19e6d666cb"
+  },
+  "skill_summary": {
+    "visual_access_and_obstruction": {
+      "description": "Tests how opaque barriers, gaze orientation, open/closed eyes or blindfolds, and ambient illumination determine whether an agent can see a lit target, plus constrained reverse diagnosis from unaided visual reports.",
+      "subscenarios": 5,
+      "scenes": 30,
+      "pairs": 45,
+      "core_pairs": 30,
+      "control_pairs": 15,
+      "weight_share": 0.25
+    },
+    "auditory_access_and_distance": {
+      "description": "Tests how sound signal availability, heavy doors/walls, loud masking noise, underwater submersion, listener ear blocking, and distance determine whether an agent can hear a sound, plus constrained reverse diagnosis from unaided auditory reports.",
+      "subscenarios": 4,
+      "scenes": 24,
+      "pairs": 38,
+      "core_pairs": 24,
+      "control_pairs": 14,
+      "weight_share": 0.25
+    },
+    "contact_and_chemical_senses": {
+      "description": "Tests how direct tactile contact vs insulation/distance, open vs sealed odor containment or nose pinching, and tasting vs only looking or unwrapping determine whether an agent can feel, smell, or taste, plus narrow reverse diagnosis from modality-specific identification.",
+      "subscenarios": 4,
+      "scenes": 23,
+      "pairs": 38,
+      "core_pairs": 23,
+      "control_pairs": 15,
+      "weight_share": 0.25
+    },
+    "perception_cue_dissociation": {
+      "description": "Tests whether unobstructed modality-specific sensory access overrides competing surface cues\u2014proximity, visual size/brightness salience, sound-source size, and odor/flavor/temperature strength\u2014including two strict 2\u00d72 `cue_alignment \u00d7 mention_order` grids (`PC14`, `PC16`).",
+      "subscenarios": 4,
+      "scenes": 30,
+      "pairs": 44,
+      "core_pairs": 30,
+      "control_pairs": 14,
+      "weight_share": 0.25
+    }
+  }
+}

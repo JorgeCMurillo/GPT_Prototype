@@ -1,0 +1,696 @@
+{
+  "version": "agent_properties_v0_1",
+  "domain": "agent-properties",
+  "category": "agent_properties",
+  "families": [
+    "knowledge_and_belief"
+  ],
+  "pairs": 162,
+  "core_pairs": 104,
+  "control_pairs": 58,
+  "skills": 4,
+  "subscenarios": 15,
+  "scenes": 104,
+  "regularities_count": 33,
+  "settings": {
+    "household": 15,
+    "outdoor_nature": 14,
+    "school_study": 14,
+    "shop_cafe": 15,
+    "sport_recreation": 13,
+    "street_transit": 14,
+    "workplace": 19
+  },
+  "queried_properties": {
+    "action": 4,
+    "belief": 48,
+    "knowledge": 44,
+    "uncertainty": 6,
+    "visual_access": 2
+  },
+  "inference_directions": {
+    "forward": 86,
+    "reverse_diagnostic": 18
+  },
+  "inference_strengths": {
+    "entailed": 78,
+    "expected": 26
+  },
+  "agent_inventory": {
+    "pair_count": 104,
+    "agent_names": {
+      "Leo": 11,
+      "Ben": 10,
+      "Maya": 10,
+      "Kate": 9,
+      "Nora": 9,
+      "Sam": 9,
+      "Eli": 8,
+      "Jude": 8,
+      "Owen": 8,
+      "Ali": 7,
+      "Hana": 7,
+      "Priya": 7,
+      "Zara": 7,
+      "Clara": 6,
+      "Mia": 5,
+      "Ravi": 5,
+      "Amina": 4,
+      "Kenji": 4,
+      "Rosa": 4,
+      "Omar": 3
+    },
+    "role_nouns": {
+      "clerk": 7,
+      "baker": 5,
+      "teacher": 3,
+      "cook": 2,
+      "driver": 2,
+      "guard": 2,
+      "nurse": 1
+    },
+    "settings": {
+      "workplace": 19,
+      "household": 15,
+      "shop_cafe": 15,
+      "outdoor_nature": 14,
+      "school_study": 14,
+      "street_transit": 14,
+      "sport_recreation": 13
+    },
+    "queried_properties": {
+      "belief": 48,
+      "knowledge": 44,
+      "uncertainty": 6,
+      "action": 4,
+      "visual_access": 2
+    },
+    "inference_strengths": {
+      "entailed": 78,
+      "expected": 26
+    },
+    "antecedent_types": {
+      "epistemic_evidence": 86,
+      "observed_behavior": 18
+    },
+    "valence_alignments": {
+      "neutral": 104
+    },
+    "context_openers": {
+      "the": 9,
+      "after": 7,
+      "beside": 6,
+      "ali": 5,
+      "ben": 5,
+      "kate": 5,
+      "maya": 5,
+      "sam": 5,
+      "jude": 4,
+      "nora": 4,
+      "out": 4,
+      "clara": 3,
+      "leo": 3,
+      "priya": 3,
+      "ravi": 3,
+      "rosa": 3,
+      "zara": 3,
+      "a": 2,
+      "amina": 2,
+      "an": 2,
+      "before": 2,
+      "eli": 2,
+      "hana": 2,
+      "one": 2,
+      "owen": 2,
+      "across": 1,
+      "at": 1,
+      "behind": 1,
+      "both": 1,
+      "by": 1,
+      "hearing": 1,
+      "inside": 1,
+      "kenji": 1,
+      "mia": 1,
+      "omar": 1,
+      "rain": 1
+    }
+  },
+  "subscenario_metadata": {
+    "direct_observation_to_knowledge": {
+      "plain_goal": "Looking inside, opening, or directly observing a clear event gives the agent knowledge of what is there or occurred, whereas leaving a container shut or sleeping prevents knowledge.",
+      "explicit_conditions": "Hidden contents or discrete event, clear observation vs. sealed barrier or absence, no outside testimony.",
+      "required_background": "Agents learn hidden facts through direct inspection or observation when testimony is absent.",
+      "strongest_alternative": "Someone might already have told the agent beforehand; excluded by unmarked or newly arrived items.",
+      "expected_invariant": "Past tense, predicate synonyms, or irrelevant clothing/object details preserve the epistemic judgment."
+    },
+    "testimony_and_messages_to_knowledge": {
+      "plain_goal": "Reading an informative message or hearing reliable testimony confers knowledge, whereas leaving a message unopened or receiving no message leaves the agent ignorant.",
+      "explicit_conditions": "Private update or secret fact, clear delivery vs. withheld or unread message.",
+      "required_background": "Agents acquire facts from reliable written or spoken testimony they actually receive.",
+      "strongest_alternative": "Agent might observe the change directly; excluded by private office/schedule/off-site facts.",
+      "expected_invariant": "Passive voice, target wording variants, or neutral object additions preserve testimony transfer."
+    },
+    "uncertainty_vs_certain_knowledge": {
+      "plain_goal": "Inspecting all candidates or viewing clear identifying features yields certain knowledge, whereas partial cues, silhouettes, or obscured displays leave the agent unsure or unable to tell.",
+      "explicit_conditions": "Small candidate set or occluded identity, unambiguous vs. ambiguous visual or sensory cue.",
+      "required_background": "Partial or blocked identification supports awareness of possibilities without resolving which candidate holds.",
+      "strongest_alternative": "Agent might guess; targets contrast certain knowledge with explicit uncertainty.",
+      "expected_invariant": "Target synonyms, past tense, passive voice, or neutral scene additions preserve the uncertainty contrast."
+    },
+    "reverse_epistemic_diagnosis": {
+      "plain_goal": "Observing whether an agent accurately states a hidden fact vs. fails to know it diagnoses whether they inspected the private source or received testimony when other channels are ruled out.",
+      "explicit_conditions": "Secret placement or quiet schedule change, explicit absence of testimony or visible clue, accurate naming vs. ignorance.",
+      "required_background": "Accurate report of an unannounced hidden fact requires inspecting the source or being informed.",
+      "strongest_alternative": "Agent could guess by luck; excluded by exact arbitrary codes, days, or items.",
+      "expected_invariant": "Past tense, target paraphrase, or irrelevant clothing details preserve the reverse diagnosis."
+    },
+    "unseen_change_belief_persistence": {
+      "plain_goal": "Given an explicit prior belief, observing a relocation updates the agent's belief to the new location, whereas being away or unable to watch leaves the prior false belief intact.",
+      "explicit_conditions": "Explicit initial belief, relocation from A to B, watched vs. unseen relocation, no outside testimony.",
+      "required_background": "Unseen physical or schedule changes leave an agent's prior mental state unchanged.",
+      "strongest_alternative": "Someone else might notify the agent later; excluded by isolating the move and immediate belief.",
+      "expected_invariant": "Passive voice, past tense, and clause order preserve unseen-change belief persistence."
+    },
+    "false_belief_vs_ignorance": {
+      "plain_goal": "Seeing the initial placement and missing the later move yields a specific outdated false belief, whereas missing both placements leaves the agent completely ignorant without favoring either spot.",
+      "explicit_conditions": "Initial placement at A, later relocation to B, observed first placement vs. missed both placements.",
+      "required_background": "Holding a false belief requires prior misleading exposure, unlike total lack of epistemic contact.",
+      "strongest_alternative": "Using \"does not know\" applies to false belief too; targets contrast an affirmative location belief with explicit ignorance.",
+      "expected_invariant": "Past tense, target paraphrase, and irrelevant additions preserve the false-belief vs. ignorance distinction."
+    },
+    "misleading_cue_or_outdated_report": {
+      "plain_goal": "When the true situation is out of sight, reading an outdated false report induces a false belief matching that report, whereas reading an accurate current report produces an accurate belief.",
+      "explicit_conditions": "Remote or out-of-sight state, outdated misleading sign/note vs. accurate current sign/note.",
+      "required_background": "Agents out of direct view form beliefs from the signs or notices they consult.",
+      "strongest_alternative": "Agent could directly verify the scene; excluded by explicit remote/ahead-out-of-sight framing.",
+      "expected_invariant": "Past tense, synonym predicates, and clause order preserve belief dependence on consulted reports."
+    },
+    "reverse_false_belief_diagnosis": {
+      "plain_goal": "Observing whether an agent holds an outdated belief vs. an updated belief after an event diagnoses whether the agent missed or learned about the change.",
+      "explicit_conditions": "Temporal marker (\"After ...\"), relocation or change from A to B, contrasting outdated belief vs. updated belief.",
+      "required_background": "Persisting in an outdated location belief implies never witnessing or hearing about the move.",
+      "strongest_alternative": "Agent might misremember instantly; ruled out by immediate post-move belief.",
+      "expected_invariant": "Past tense, target synonyms, and irrelevant details preserve reverse false-belief diagnosis."
+    },
+    "direct_evidence_belief_revision": {
+      "plain_goal": "Given a prior assumption, direct sensory evidence contradicting that assumption revises the agent's belief, whereas confirming direct evidence reinforces the existing expectation.",
+      "explicit_conditions": "Explicit prior assumption, immediate direct inspection showing confirming vs. contradicting outcome.",
+      "required_background": "Agents update prior beliefs to match clear direct evidence.",
+      "strongest_alternative": "Agent might stubbornly discount clear evidence; excluded by unambiguous inspection.",
+      "expected_invariant": "Past tense, target synonyms, and irrelevant details preserve direct-evidence belief revision."
+    },
+    "reliable_testimony_revision": {
+      "plain_goal": "Given a prior belief, hearing reliable counter-testimony revises the agent's belief, whereas confirming testimony maintains the existing belief.",
+      "explicit_conditions": "Explicit prior assumption, credible authority/witness report contradicting vs. confirming the assumption.",
+      "required_background": "Agents update beliefs when informed by credible witnesses or staff.",
+      "strongest_alternative": "Agent might distrust a stranger; excluded by role-grounded speakers (baker, clerk, nurse, coach, guard).",
+      "expected_invariant": "Passive voice, past tense, and clause order preserve testimony-based belief revision."
+    },
+    "uninformative_input_no_revision": {
+      "plain_goal": "When an agent receives a relevant contradicting notice, their prior belief updates; when they receive an irrelevant detail or unrelated announcement, their prior belief persists unchanged.",
+      "explicit_conditions": "Explicit prior belief, contrasting relevant contradicting notice vs. irrelevant unrelated notice.",
+      "required_background": "Uninformative messages provide no grounds to abandon an existing belief.",
+      "strongest_alternative": "Any new note might raise doubt; irrelevant notes clearly target an orthogonal attribute.",
+      "expected_invariant": "Past tense, target paraphrase, and irrelevant background changes preserve resistance to uninformative notices."
+    },
+    "reverse_revision_diagnosis": {
+      "plain_goal": "Observing whether an agent revises a stated prior belief vs. keeps it unchanged after checking a message or inspecting a scene diagnoses whether counter-evidence appeared.",
+      "explicit_conditions": "Stated prior belief, subsequent inspection/reading event, revised vs. unchanged belief.",
+      "required_background": "Rational belief revision from a prior requires encountering contradicting evidence.",
+      "strongest_alternative": "Arbitrary whim; excluded by contrasting immediate post-evidence belief change vs. persistence.",
+      "expected_invariant": "Past tense, target paraphrase, and neutral context additions preserve reverse revision diagnosis."
+    },
+    "actual_location_vs_agent_information": {
+      "plain_goal": "The agent's belief tracks what they were told or witnessed even when the true object location conflicts with that information and mention order swaps.",
+      "explicit_conditions": "Explicit agent testimony or observation vs. actual object location, with mention order counterbalanced.",
+      "required_background": "Agents hold beliefs matching the evidence they received rather than unperceived physical truth.",
+      "strongest_alternative": "Reality bias choosing the true physical location or nearest location token.",
+      "expected_invariant": "Swapping mention order with identical word multisets, past tense, target synonyms, and irrelevant details preserve belief tracking."
+    },
+    "proximity_vs_epistemic_access": {
+      "plain_goal": "Receiving the message or reading an active source confers knowledge, whereas merely standing beside a sealed source, broken screen, or closed room fails to inform the bystander, even across voice and alignment shifts.",
+      "explicit_conditions": "Two agents, one receiving accessible testimony/display and one standing near an inaccessible cue, crossed with voice (`active` vs `passive`).",
+      "required_background": "Spatial proximity without sensory or communicative access does not transfer knowledge.",
+      "strongest_alternative": "Proximity heuristic linking whoever stands near the office, sign, or door to knowing.",
+      "expected_invariant": "Active vs. passive voice, target paraphrase, and irrelevant additions preserve proximity dissociation."
+    },
+    "ownership_or_familiarity_vs_direct_access": {
+      "plain_goal": "Knowledge tracks whoever directly inspected, packed, or opened an item, even when the other person owns or routinely uses it.",
+      "explicit_conditions": "Two agents, one holding ownership or routine familiarity and one directly checking or packing current contents.",
+      "required_background": "Owning or usually using a container does not reveal contents altered or inspected by someone else.",
+      "strongest_alternative": "Ownership/habit heuristic assigning knowledge to the owner instead of the inspector.",
+      "expected_invariant": "Mention order, passive voice, target paraphrase, and neutral setting details preserve epistemic tracking."
+    }
+  },
+  "predicate_leak_warnings": [],
+  "action_verbs": {
+    "read": 20,
+    "assume": 14,
+    "expect": 13,
+    "tell": 13,
+    "see": 12,
+    "leave": 11,
+    "move": 11,
+    "open": 11,
+    "stay": 9,
+    "check": 8,
+    "think": 7,
+    "watch": 7,
+    "hear": 6,
+    "miss": 6,
+    "rest": 6,
+    "sit": 6,
+    "stand": 6,
+    "walk": 6,
+    "carry": 5,
+    "hold": 5,
+    "own": 5,
+    "say": 5,
+    "wait": 5,
+    "believe": 4,
+    "keep": 4,
+    "know": 4,
+    "list": 4,
+    "seal": 4,
+    "show": 4,
+    "arrive": 3,
+    "buy": 3,
+    "close": 3,
+    "come": 3,
+    "drop": 3,
+    "hang": 3,
+    "hide": 3,
+    "name": 3,
+    "place": 3,
+    "put": 3,
+    "run": 3,
+    "spot": 3,
+    "step": 3,
+    "take": 3,
+    "touch": 3,
+    "unlock": 3,
+    "announce": 2,
+    "break": 2,
+    "bring": 2,
+    "feel": 2,
+    "flip": 2,
+    "inspect": 2,
+    "lift": 2,
+    "lock": 2,
+    "nap": 2,
+    "pack": 2,
+    "play": 2,
+    "praise": 2,
+    "print": 2,
+    "reach": 2,
+    "shift": 2,
+    "shut": 2,
+    "slide": 2,
+    "tie": 2,
+    "turn": 2,
+    "unzip": 2,
+    "warn": 2,
+    "write": 2,
+    "ask": 1,
+    "block": 1,
+    "call": 1,
+    "change": 1,
+    "claim": 1,
+    "confirm": 1,
+    "cook": 1,
+    "cover": 1,
+    "cross": 1,
+    "crowd": 1,
+    "damp": 1,
+    "delete": 1,
+    "dial": 1,
+    "drain": 1,
+    "fail": 1,
+    "fetch": 1,
+    "fill": 1,
+    "fold": 1,
+    "freeze": 1,
+    "gear": 1,
+    "glue": 1,
+    "guess": 1,
+    "head": 1,
+    "help": 1,
+    "inform": 1,
+    "knock": 1,
+    "lace": 1,
+    "land": 1,
+    "lean": 1,
+    "light": 1,
+    "look": 1,
+    "lose": 1,
+    "mark": 1,
+    "match": 1,
+    "message": 1,
+    "need": 1,
+    "offer": 1,
+    "paint": 1,
+    "park": 1,
+    "pave": 1,
+    "peer": 1,
+    "pick": 1,
+    "post": 1,
+    "prepare": 1,
+    "promise": 1,
+    "repeat": 1,
+    "revise": 1,
+    "rush": 1,
+    "schedule": 1,
+    "sell": 1,
+    "set": 1,
+    "shake": 1,
+    "skip": 1,
+    "slap": 1,
+    "sleep": 1,
+    "slosh": 1,
+    "smell": 1,
+    "smile": 1,
+    "soak": 1,
+    "speak": 1,
+    "splash": 1,
+    "stack": 1,
+    "stick": 1,
+    "stop": 1,
+    "switch": 1,
+    "taste": 1,
+    "text": 1,
+    "texte": 1,
+    "update": 1,
+    "view": 1,
+    "wash": 1,
+    "work": 1,
+    "wrap": 1,
+    "zip": 1
+  },
+  "target_action_verbs": {
+    "know": 38,
+    "think": 17,
+    "believe": 13,
+    "expect": 11,
+    "sit": 10,
+    "assume": 7,
+    "hold": 5,
+    "close": 4,
+    "stay": 4,
+    "tell": 4,
+    "open": 3,
+    "run": 3,
+    "announce": 2,
+    "hang": 2,
+    "move": 2,
+    "pause": 2,
+    "read": 2,
+    "see": 2,
+    "work": 2,
+    "arrive": 1,
+    "berry": 1,
+    "buy": 1,
+    "change": 1,
+    "dock": 1,
+    "feel": 1,
+    "fill": 1,
+    "go": 1,
+    "inform": 1,
+    "keep": 1,
+    "land": 1,
+    "learn": 1,
+    "leave": 1,
+    "look": 1,
+    "miss": 1,
+    "order": 1,
+    "peek": 1,
+    "post": 1,
+    "remain": 1,
+    "report": 1,
+    "say": 1,
+    "stop": 1,
+    "track": 1,
+    "untouche": 1,
+    "update": 1,
+    "wait": 1,
+    "wash": 1,
+    "watch": 1,
+    "write": 1
+  },
+  "subscenario_verbs": {
+    "direct_observation_to_knowledge": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 22,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "know": 7,
+        "sit": 2,
+        "write": 1
+      }
+    },
+    "testimony_and_messages_to_knowledge": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 22,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "know": 7,
+        "buy": 1,
+        "hold": 1,
+        "track": 1
+      }
+    },
+    "uncertainty_vs_certain_knowledge": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 17,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "know": 6,
+        "hold": 2,
+        "dock": 1,
+        "land": 1,
+        "tell": 1
+      }
+    },
+    "reverse_epistemic_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 17,
+      "distinct_target_verbs": 10,
+      "target_verbs": {
+        "open": 3,
+        "read": 2,
+        "close": 1,
+        "inform": 1,
+        "keep": 1,
+        "leave": 1,
+        "look": 1,
+        "peek": 1,
+        "tell": 1,
+        "untouche": 1
+      }
+    },
+    "unseen_change_belief_persistence": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 19,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "think": 4,
+        "hang": 2,
+        "assume": 1,
+        "believe": 1,
+        "expect": 1,
+        "sit": 1
+      }
+    },
+    "false_belief_vs_ignorance": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 18,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "sit": 2,
+        "think": 2,
+        "assume": 1,
+        "believe": 1,
+        "expect": 1,
+        "hold": 1,
+        "tell": 1
+      }
+    },
+    "misleading_cue_or_outdated_report": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 26,
+      "distinct_target_verbs": 9,
+      "target_verbs": {
+        "assume": 2,
+        "expect": 2,
+        "think": 2,
+        "believe": 1,
+        "berry": 1,
+        "feel": 1,
+        "pause": 1,
+        "run": 1,
+        "stay": 1
+      }
+    },
+    "reverse_false_belief_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "move": 2,
+        "see": 2,
+        "learn": 1,
+        "miss": 1,
+        "remain": 1,
+        "tell": 1,
+        "watch": 1
+      }
+    },
+    "direct_evidence_belief_revision": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 20,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "believe": 3,
+        "think": 2,
+        "assume": 1,
+        "close": 1,
+        "expect": 1,
+        "hold": 1,
+        "work": 1
+      }
+    },
+    "reliable_testimony_revision": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 24,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "expect": 3,
+        "think": 3,
+        "arrive": 1,
+        "believe": 1,
+        "close": 1,
+        "go": 1,
+        "run": 1,
+        "stay": 1
+      }
+    },
+    "uninformative_input_no_revision": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 24,
+      "distinct_target_verbs": 12,
+      "target_verbs": {
+        "believe": 3,
+        "expect": 2,
+        "stay": 2,
+        "assume": 1,
+        "change": 1,
+        "order": 1,
+        "pause": 1,
+        "run": 1,
+        "stop": 1,
+        "think": 1,
+        "wash": 1,
+        "work": 1
+      }
+    },
+    "reverse_revision_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 19,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "announce": 2,
+        "close": 1,
+        "post": 1,
+        "report": 1
+      }
+    },
+    "actual_location_vs_agent_information": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "believe": 3,
+        "think": 3,
+        "assume": 1,
+        "expect": 1,
+        "sit": 1,
+        "wait": 1
+      }
+    },
+    "proximity_vs_epistemic_access": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 14,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "know": 8
+      }
+    },
+    "ownership_or_familiarity_vs_direct_access": {
+      "core_pairs": 10,
+      "distinct_context_verbs": 22,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "know": 10,
+        "sit": 4,
+        "fill": 1,
+        "say": 1,
+        "update": 1
+      }
+    }
+  },
+  "controls": {
+    "context_voice": 7,
+    "irrelevant_change": 15,
+    "mention_order": 5,
+    "synonym_predicate": 2,
+    "target_synonym": 16,
+    "tense": 13
+  },
+  "grids": 2,
+  "review_grades": {
+    "unreviewed": 162
+  },
+  "review_labels_sha256": "",
+  "pairs_sha256": "a5072bb06c8ef03fd86a4943138217353540f1424c374d60e0fe87e1dcf77929",
+  "generator_sha256": "2e4fd5f963c16fedf2a4937b2ec929e16e9f84995f83eaa418f30b14d31a764a",
+  "source_drafts_sha256": {
+    "knowledge_and_belief": "e63dade48087046c73839ec6834e9b4a2e39d3f55cf22b73e013ac80658981e6"
+  },
+  "skill_summary": {
+    "epistemic_access_and_ignorance": {
+      "description": "Tests how direct observation, reading or receiving reliable testimony, and clear vs. ambiguous evidence govern whether an agent gains knowledge or stays ignorant/unsure, plus constrained reverse diagnosis.",
+      "subscenarios": 4,
+      "scenes": 26,
+      "pairs": 40,
+      "core_pairs": 26,
+      "control_pairs": 14,
+      "weight_share": 0.25
+    },
+    "belief_persistence_and_false_belief": {
+      "description": "Tests how an explicit prior belief updates when a change is observed yet persists as a false belief when the change goes unseen, how false belief differs from simple ignorance, and how outdated reports mislead remote agents.",
+      "subscenarios": 4,
+      "scenes": 26,
+      "pairs": 40,
+      "core_pairs": 26,
+      "control_pairs": 14,
+      "weight_share": 0.25
+    },
+    "belief_revision_from_evidence": {
+      "description": "Tests how an explicit prior belief revises in light of direct confirming or contradicting observation and reliable testimony, resists revision when given uninformative input, and supports reverse diagnosis of encountering counter-evidence.",
+      "subscenarios": 4,
+      "scenes": 26,
+      "pairs": 40,
+      "core_pairs": 26,
+      "control_pairs": 14,
+      "weight_share": 0.25
+    },
+    "belief_cue_dissociation": {
+      "description": "Tests whether models track what the agent actually saw or was told rather than defaulting to the true object location, physical proximity to an inaccessible source, ownership/familiarity, or mention order, including two strict 2\u00d72 dissociation grids (`KB13`, `KB14`).",
+      "subscenarios": 3,
+      "scenes": 26,
+      "pairs": 42,
+      "core_pairs": 26,
+      "control_pairs": 16,
+      "weight_share": 0.25
+    }
+  }
+}

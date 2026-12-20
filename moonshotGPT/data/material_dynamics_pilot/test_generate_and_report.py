@@ -11,8 +11,7 @@ REPO = Path(__file__).resolve().parents[2]
 if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
-from data.material_dynamics_pilot import controls, generate, report
-from data.material_properties_pilot import substances
+from data.material_dynamics_pilot import controls, generate, report, substances
 from data.physical_dynamics_pilot import review_labels
 
 
@@ -95,17 +94,38 @@ SAMPLE_DRAFT = """# Flow, pouring, and clogging sample draft — v0.1 (8 pairs: 
 
 def test_substance_catalog_invariants_and_detection():
     substances.validate_catalog()
-    assert len(substances.SUBSTANCE_SUBCATEGORIES) == 14
-    assert len(substances.ALL_SUBSTANCES) == 111
+    assert len(substances.SUBSTANCE_SUBCATEGORIES) == 23
+    assert len(substances.ALL_SUBSTANCES) == 177
     for subcat, items in substances.SUBSTANCE_SUBCATEGORIES.items():
         assert len(items) >= substances.MIN_PER_SUBCATEGORY, subcat
     assert "black coffee" in substances.ALL_SUBSTANCES
     assert "corn syrup" in substances.ALL_SUBSTANCES
+    assert "brown sugar" in substances.ALL_SUBSTANCES
+    assert "olive oil" in substances.ALL_SUBSTANCES
+    assert "chocolate" in substances.ALL_SUBSTANCES
+    assert "candle wax" in substances.ALL_SUBSTANCES
+    assert "white glue" in substances.ALL_SUBSTANCES
+    assert "play dough" in substances.ALL_SUBSTANCES
+    assert "mud" in substances.ALL_SUBSTANCES
+    assert "caulk" in substances.ALL_SUBSTANCES
+    assert "stainless steel" in substances.ALL_SUBSTANCES
+    assert "cast iron" in substances.ALL_SUBSTANCES
+    assert "epoxy" in substances.ALL_SUBSTANCES
+    assert "porcelain" in substances.ALL_SUBSTANCES
+    assert "gasoline" in substances.ALL_SUBSTANCES
+    assert "lamp oil" in substances.ALL_SUBSTANCES
+    assert "acetone" in substances.ALL_SUBSTANCES
+    assert "mineral spirits" in substances.ALL_SUBSTANCES
 
     found = substances.detect_substances(
-        "She pours black coffee and corn syrup past dry sand and a paper towel."
+        "She pours gasoline, lamp oil, acetone, and mineral spirits past stainless steel, cast iron, pine wood, porcelain, fiberglass, epoxy, black coffee, muddy water, olive oil, brown sugar, mineral oil, paint thinner, chocolate, candle wax, white glue, play dough, mud, caulk, and a paper towel."
     )
-    assert found == ["black coffee", "corn syrup", "dry sand", "paper towel"]
+    assert found == [
+        "gasoline", "lamp oil", "acetone", "mineral spirits",
+        "stainless steel", "cast iron", "pine wood", "porcelain", "fiberglass", "epoxy",
+        "black coffee", "muddy water", "olive oil", "brown sugar", "mineral oil", "paint thinner",
+        "chocolate", "candle wax", "white glue", "play dough", "mud", "caulk", "paper towel"
+    ]
 
 
 def test_parse_validate_weights_and_grids():

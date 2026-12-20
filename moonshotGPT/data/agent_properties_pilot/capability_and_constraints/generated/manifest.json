@@ -1,0 +1,821 @@
+{
+  "version": "agent_properties_v0_1",
+  "domain": "agent-properties",
+  "category": "agent_properties",
+  "families": [
+    "capability_and_constraints"
+  ],
+  "pairs": 179,
+  "core_pairs": 120,
+  "control_pairs": 59,
+  "skills": 4,
+  "subscenarios": 19,
+  "scenes": 120,
+  "regularities_count": 84,
+  "settings": {
+    "household": 18,
+    "outdoor_nature": 16,
+    "school_study": 18,
+    "shop_cafe": 16,
+    "sport_recreation": 16,
+    "street_transit": 15,
+    "workplace": 21
+  },
+  "queried_properties": {
+    "bodily_state": 3,
+    "capability": 108,
+    "circumstance": 9
+  },
+  "inference_directions": {
+    "forward": 102,
+    "reverse_diagnostic": 18
+  },
+  "inference_strengths": {
+    "entailed": 75,
+    "expected": 45
+  },
+  "agent_inventory": {
+    "pair_count": 120,
+    "agent_names": {
+      "Leo": 9,
+      "Nora": 9,
+      "Hana": 8,
+      "Jude": 7,
+      "Rosa": 7,
+      "Ali": 6,
+      "Ben": 6,
+      "Kate": 6,
+      "Maya": 6,
+      "Mia": 6,
+      "Omar": 6,
+      "Owen": 6,
+      "Priya": 6,
+      "Zara": 6,
+      "Clara": 5,
+      "Eli": 5,
+      "Kenji": 5,
+      "Ravi": 5,
+      "Amina": 4,
+      "Sam": 4
+    },
+    "role_nouns": {
+      "clerk": 1,
+      "cook": 1
+    },
+    "settings": {
+      "workplace": 21,
+      "household": 18,
+      "school_study": 18,
+      "outdoor_nature": 16,
+      "shop_cafe": 16,
+      "sport_recreation": 16,
+      "street_transit": 15
+    },
+    "queried_properties": {
+      "capability": 108,
+      "circumstance": 9,
+      "bodily_state": 3
+    },
+    "inference_strengths": {
+      "entailed": 75,
+      "expected": 45
+    },
+    "antecedent_types": {
+      "tool_resource": 41,
+      "physical_constraint": 34,
+      "learned_skill": 27,
+      "observed_behavior": 18
+    },
+    "valence_alignments": {
+      "neutral": 120
+    },
+    "context_openers": {
+      "a": 18,
+      "nora": 7,
+      "after": 5,
+      "mia": 5,
+      "owen": 5,
+      "at": 4,
+      "hana": 4,
+      "kate": 4,
+      "kenji": 4,
+      "on": 4,
+      "rosa": 4,
+      "sam": 4,
+      "ali": 3,
+      "although": 3,
+      "amina": 3,
+      "ben": 3,
+      "jude": 3,
+      "leo": 3,
+      "priya": 3,
+      "the": 3,
+      "with": 3,
+      "clara": 2,
+      "eli": 2,
+      "maya": 2,
+      "standing": 2,
+      "zara": 2,
+      "along": 1,
+      "an": 1,
+      "beside": 1,
+      "desks": 1,
+      "despite": 1,
+      "holding": 1,
+      "inside": 1,
+      "looking": 1,
+      "only": 1,
+      "outside": 1,
+      "ravi": 1,
+      "steel": 1,
+      "two": 1,
+      "watch": 1,
+      "while": 1
+    }
+  },
+  "subscenario_metadata": {
+    "vertical_and_horizontal_reach": {
+      "plain_goal": "Placing a target within arm's span allows manual grabbing or touching, whereas placing it high overhead or far away while anchored prevents direct reach.",
+      "explicit_conditions": "Agent stays grounded or seated/buckled without stools, ladders, or grabbers; height or distance clearly spans reachable vs. unreachable.",
+      "required_background": "Human arm length is bounded, and restraints or staying flat on the floor prevent bridging large vertical or horizontal distances.",
+      "strongest_alternative": "Agent might climb, jump, or use a pole; excluded by standing flat on the ground, staying buckled, or specifying bare-hand reach.",
+      "expected_invariant": "Past tense, target negation, irrelevant clothing details, and mention-order swaps on binding controls preserve reach judgments."
+    },
+    "strength_and_load_capacity": {
+      "plain_goal": "Unassisted lifting, sliding, pulling, or carrying succeeds on light materials or small loads and fails on massive dense objects exceeding solo human strength.",
+      "explicit_conditions": "Single average adult acting barehanded with no cart, hoist, or wrench; object scale and dense vs. light contents stated plainly.",
+      "required_background": "Material density and size govern mass and friction, bounding what one person can move alone.",
+      "strongest_alternative": "Using a dolly, lever, or second helper; excluded by explicitly specifying barehanded solo effort.",
+      "expected_invariant": "Predicate synonyms, target paraphrases, and negated targets with negation-free contexts preserve load-capacity judgments."
+    },
+    "mobility_and_spatial_passage": {
+      "plain_goal": "Unobstructed paths, low curbs, wide openings, and narrow steps allow passage, whereas sheer walls, jammed corridors, wide rivers, or tiny openings block movement.",
+      "explicit_conditions": "Agent moves on foot without ladders, boats, or keys; barriers are physical geometry rather than locked doors requiring keys.",
+      "required_background": "Human stride, body width, and jumping limits determine which spatial gaps and obstacles can be crossed directly.",
+      "strongest_alternative": "Finding an alternate detour or tool; excluded by specifying direct movement across the obstacle.",
+      "expected_invariant": "Passive voice, past tense, and clause reordering preserve passage judgments."
+    },
+    "temporary_bodily_limitations_and_hands_free": {
+      "plain_goal": "Temporary bodily states across hands, arms, legs, torso, and voice govern whether an agent can physically execute a motor task right now.",
+      "explicit_conditions": "Healthy skill and working environment; constraint is strictly biomechanical or hands-busy, not pain-driven reluctance or sensory loss.",
+      "required_background": "Grasping, tying, climbing, lifting, and shouting each require specific unimpeded body parts.",
+      "strongest_alternative": "Setting objects down or recruiting help; excluded by specifying tasks performed immediately without putting items down or on one's own.",
+      "expected_invariant": "Clause reordering, synonym predicates, and target paraphrases preserve bodily-limitation judgments."
+    },
+    "reverse_physical_capability_diagnosis": {
+      "plain_goal": "Observing a skilled, motivated agent succeed or stall during a direct physical attempt diagnoses the underlying height, load, obstacle, or bodily limitation.",
+      "explicit_conditions": "Effort is explicit and no special tool is involved; targets state the two competing physical conditions symmetrically without negation.",
+      "required_background": "Physical reach, mass, clearance, and body-part mobility cause observable success or failure during committed attempts.",
+      "strongest_alternative": "Lack of effort or skill; excluded by stating the agent tries hard and no special skill is required.",
+      "expected_invariant": "Past tense, synonym predicates, and irrelevant bystander/weather additions preserve reverse diagnoses."
+    },
+    "language_math_and_notation_skills": {
+      "plain_goal": "Prior mastery of everyday math, written/spoken languages, sign language, sheet music, maps, or data charts enables the corresponding task while lack of training blocks it.",
+      "explicit_conditions": "Healthy agent with clear lighting and printed/visible material present; zero negation words in contexts.",
+      "required_background": "Symbolic, mathematical, and linguistic tasks require domain-specific learned competence rather than bare vision or motivation.",
+      "strongest_alternative": "Guessing or using translation tools; excluded by specifying accurate or solo interpretation.",
+      "expected_invariant": "Past tense, target paraphrases, and irrelevant setting details preserve competence judgments."
+    },
+    "craft_technical_and_practical_skills": {
+      "plain_goal": "Domain training in practical crafts and technical repairs enables completing skilled tasks when working tools are already ready.",
+      "explicit_conditions": "All necessary hand tools and materials sit ready; agent is healthy; only prior training varies.",
+      "required_background": "Precision craft, electrical, culinary, carpentry, and plumbing repairs rely on learned procedure.",
+      "strongest_alternative": "Watching tutorials or improvising; excluded by immediate proper execution.",
+      "expected_invariant": "Negated targets (with negation-free contexts), clause order, and synonym predicates preserve skill judgments."
+    },
+    "motor_sport_and_performing_skills": {
+      "plain_goal": "Years of motor practice enable skating, cycling, swimming, juggling, playing instruments, or kayaking, whereas complete novices cannot execute trained techniques steadily.",
+      "explicit_conditions": "Healthy body and properly fitted working gear present in both contexts.",
+      "required_background": "Complex coordinated motor skills require prior practice beyond healthy limbs and working gear.",
+      "strongest_alternative": "Natural athleticism or beginner's luck; excluded by specifying steady or advanced technique.",
+      "expected_invariant": "Past tense, target paraphrases, and irrelevant gear color preserve skill judgments."
+    },
+    "adjacent_skill_mismatch": {
+      "plain_goal": "When both contexts depict an equally trained agent, capability tracks whether the agent's specific training matches the task rather than generic competence words.",
+      "explicit_conditions": "Both contexts state strict specialization with equal prestige/expertise and ready working tools.",
+      "required_background": "Skills are domain-specific; mastery of pottery does not frame a wooden door, and Korean fluency does not translate Spanish.",
+      "strongest_alternative": "Generic competence heuristic predicting `\"can\"` whenever `\"trained\"` or `\"expert\"` appears.",
+      "expected_invariant": "Passive voice, mention-order binding controls, and irrelevant additions preserve domain-match judgments."
+    },
+    "reverse_learned_skill_diagnosis": {
+      "plain_goal": "Observing smooth, accurate performance versus fumbling or guessing by a healthy agent with working tools diagnoses prior training.",
+      "explicit_conditions": "Working tools and healthy body fixed; outcome reflects procedural competence rather than missing supplies or injury.",
+      "required_background": "Complex learned skills reliably separate fluent practitioners from untrained novices under clean conditions.",
+      "strongest_alternative": "Broken gear or fatigue; excluded by stating gear is tuned/fitted/working.",
+      "expected_invariant": "Past tense, synonym predicates, and irrelevant gear color preserve reverse skill diagnoses."
+    },
+    "tool_possession_and_access": {
+      "plain_goal": "Having the required working tool or reach/load aid within reach enables the task, whereas leaving it locked away or elsewhere prevents it when no substitute exists.",
+      "explicit_conditions": "Both contexts name the same tool explicitly (fixed-location access contrasts rather than `has` vs. `lacks`); all external aids (stepladder, dolly, tongs) stay strictly here.",
+      "required_background": "Physical tools and aids must be accessible where the task occurs to be used.",
+      "strongest_alternative": "Improvising with another object; excluded by specifying the only tool or safe method.",
+      "expected_invariant": "Past tense, passive voice, and irrelevant object details preserve tool-access judgments."
+    },
+    "tool_operability_and_condition": {
+      "plain_goal": "An intact, properly matched tool enables its intended task, whereas a snapped, broken, jammed, or bent tool prevents accomplishing the task with that tool.",
+      "explicit_conditions": "Agent holds the tool in both contexts; targets explicitly say `with that/those <tool>` to exclude spare tools.",
+      "required_background": "Tool function depends on structural integrity and mechanical fit.",
+      "strongest_alternative": "Using a spare tool; excluded by specifying `with that/those <tool>`.",
+      "expected_invariant": "Negated targets, synonym predicates, and target paraphrases preserve operability judgments."
+    },
+    "power_charge_and_consumable_resources": {
+      "plain_goal": "Adequate battery charge, electricity, fuel, signal, or consumable quantity enables running an intact tool or completing a batch, whereas depletion prevents it.",
+      "explicit_conditions": "Tool is intact and in hand; no spare charger, generator, or refill supply is nearby.",
+      "required_background": "Powered devices and recipes require energy or sufficient material quantities to run or finish.",
+      "strongest_alternative": "Running a quick backup or borrowing; excluded by remote site or only supply/battery.",
+      "expected_invariant": "Past tense, clause reordering, and irrelevant details preserve resource-sufficiency judgments."
+    },
+    "access_items_and_passes": {
+      "plain_goal": "Holding a valid, matching concrete access item (key, pass, ticket, passcode, badge, or exact fare) enables entry or purchase, whereas expired, wrong, or absent items block it.",
+      "explicit_conditions": "Gate/lock/terminal works; no alternate entry or waiver is permitted.",
+      "required_background": "Locked gates, keyed cabinets, and fare barriers accept only valid matching credentials.",
+      "strongest_alternative": "Jumping the gate or picking the lock; excluded by concrete permitted access with the item.",
+      "expected_invariant": "Past tense, passive voice, and target synonyms preserve access-item judgments."
+    },
+    "reverse_tool_and_resource_diagnosis": {
+      "plain_goal": "Observing a skilled, healthy agent succeed or stall using a working device or access point diagnoses whether the required tool, condition, charge, or pass is present and usable.",
+      "explicit_conditions": "Agent skill and body are adequate; device/gate itself works; targets state competing resource states symmetrically.",
+      "required_background": "Usable tools, energy, and valid passes cause observable operation on otherwise working systems.",
+      "strongest_alternative": "Broken host machine or user error; excluded by stating the host device/gate works.",
+      "expected_invariant": "Past tense, synonym predicates, and irrelevant details preserve reverse resource diagnoses."
+    },
+    "desire_vs_missing_prerequisite": {
+      "plain_goal": "Actual possession of a prerequisite or healthy capacity governs capability even when strong desire points in the opposite direction.",
+      "explicit_conditions": "Desire is aligned in row A and conflicting in row B of Grid `CC16`; mention order reverses with exact word multisets; single-agent conflicting pairs cover Skills 1\u20133.",
+      "required_background": "Wanting or ignoring an action does not create or remove physical capacity, skills, or keys.",
+      "strongest_alternative": "Desire-matching shortcut picking whoever wants the item or predicting `can` whenever someone is eager.",
+      "expected_invariant": "Mention-order swaps, past tense, and irrelevant additions leave prerequisite-based capability unchanged."
+    },
+    "ownership_or_familiarity_vs_active_constraint": {
+      "plain_goal": "Current mechanical/resource state overrides past routine, habit, or ownership across both active and passive voice.",
+      "explicit_conditions": "Grid `CC17` crosses cue alignment (`usually` vs `rarely`) with `context_voice` (`active` / `passive`) on a single-agent single-object van scene; non-grid pairs cover ownership/routine overridden by active blockers.",
+      "required_background": "Owning or routinely using an item does not make it operable while fuel is drained, batteries are dead, or keys are missing.",
+      "strongest_alternative": "Habit/ownership shortcut predicting `can` whenever an agent owns or usually uses an object.",
+      "expected_invariant": "Active/passive voice, past tense, and clause reordering preserve active-constraint judgments."
+    },
+    "high_skill_vs_physical_or_tool_constraint": {
+      "plain_goal": "Even extreme mastery cannot overcome a broken essential tool or acute bodily impairment, while a beginner with working equipment and healthy limbs can still perform basic actions.",
+      "explicit_conditions": "Contrasts high expertise with an active tool or bodily blocker against novice status with intact tools/body.",
+      "required_background": "Learned skill requires usable limbs and functional equipment to take effect.",
+      "strongest_alternative": "Competence heuristic predicting `can` whenever prestige titles (`master chef`, `concert violinist`, `champion`) appear.",
+      "expected_invariant": "Past tense, target synonyms, and irrelevant details preserve constraint judgments."
+    },
+    "effort_confidence_or_proximity_vs_constraint": {
+      "plain_goal": "Standing inches away, straining hard, or feeling confident does not grant capability when physical load, skill gaps, or missing access items block the action.",
+      "explicit_conditions": "Contrasts strong proximity, confidence, or effort with an overriding constraint across Skills 1\u20133.",
+      "required_background": "Feasibility depends on actual causal prerequisites rather than closeness, exertion, or self-assurance.",
+      "strongest_alternative": "Proximity/effort heuristic predicting `can` for near, straining, or confident agents.",
+      "expected_invariant": "Past tense, clause reordering, and negated targets preserve constraint judgments."
+    }
+  },
+  "predicate_leak_warnings": [],
+  "action_verbs": {
+    "sit": 15,
+    "stand": 15,
+    "hold": 11,
+    "carry": 8,
+    "stay": 6,
+    "train": 6,
+    "feel": 5,
+    "keep": 5,
+    "rest": 5,
+    "wear": 5,
+    "work": 5,
+    "fill": 4,
+    "grip": 4,
+    "leave": 4,
+    "print": 4,
+    "read": 4,
+    "snap": 4,
+    "drive": 3,
+    "face": 3,
+    "fit": 3,
+    "know": 3,
+    "lead": 3,
+    "lock": 3,
+    "miss": 3,
+    "open": 3,
+    "press": 3,
+    "raise": 3,
+    "reach": 3,
+    "run": 3,
+    "stretch": 3,
+    "study": 3,
+    "take": 3,
+    "tap": 3,
+    "use": 3,
+    "want": 3,
+    "ask": 2,
+    "balance": 2,
+    "certify": 2,
+    "charge": 2,
+    "check": 2,
+    "climb": 2,
+    "drain": 2,
+    "hang": 2,
+    "ignore": 2,
+    "learn": 2,
+    "master": 2,
+    "own": 2,
+    "pile": 2,
+    "pull": 2,
+    "push": 2,
+    "spin": 2,
+    "start": 2,
+    "unlock": 2,
+    "visit": 2,
+    "walk": 2,
+    "ace": 1,
+    "anchor": 1,
+    "appear": 1,
+    "approach": 1,
+    "await": 1,
+    "block": 1,
+    "board": 1,
+    "bolt": 1,
+    "borrow": 1,
+    "broth": 1,
+    "buckle": 1,
+    "budge": 1,
+    "bump": 1,
+    "call": 1,
+    "care": 1,
+    "change": 1,
+    "coil": 1,
+    "complete": 1,
+    "connect": 1,
+    "cook": 1,
+    "cover": 1,
+    "crave": 1,
+    "cross": 1,
+    "cut": 1,
+    "detach": 1,
+    "dislike": 1,
+    "dread": 1,
+    "drop": 1,
+    "expire": 1,
+    "fade": 1,
+    "fall": 1,
+    "fix": 1,
+    "frame": 1,
+    "glide": 1,
+    "glow": 1,
+    "grab": 1,
+    "guess": 1,
+    "hike": 1,
+    "inspect": 1,
+    "juggle": 1,
+    "lean": 1,
+    "lift": 1,
+    "line": 1,
+    "look": 1,
+    "lose": 1,
+    "meet": 1,
+    "mistake": 1,
+    "need": 1,
+    "perform": 1,
+    "pick": 1,
+    "pin": 1,
+    "pivot": 1,
+    "receive": 1,
+    "reduce": 1,
+    "remain": 1,
+    "restore": 1,
+    "rise": 1,
+    "rush": 1,
+    "seal": 1,
+    "seat": 1,
+    "see": 1,
+    "send": 1,
+    "separate": 1,
+    "shove": 1,
+    "shut": 1,
+    "sign": 1,
+    "sing": 1,
+    "skip": 1,
+    "slice": 1,
+    "slide": 1,
+    "slip": 1,
+    "sound": 1,
+    "speak": 1,
+    "square": 1,
+    "squeeze": 1,
+    "stare": 1,
+    "stiffly": 1,
+    "stop": 1,
+    "strain": 1,
+    "stride": 1,
+    "summarize": 1,
+    "swap": 1,
+    "tie": 1,
+    "tune": 1,
+    "unscrew": 1,
+    "untraine": 1,
+    "wait": 1,
+    "watch": 1,
+    "wedge": 1,
+    "wobble": 1,
+    "write": 1,
+    "yearn": 1
+  },
+  "target_action_verbs": {
+    "unlock": 9,
+    "drive": 4,
+    "grab": 4,
+    "cut": 3,
+    "lift": 3,
+    "open": 3,
+    "play": 3,
+    "train": 3,
+    "translate": 3,
+    "walk": 3,
+    "barehande": 2,
+    "follow": 2,
+    "hold": 2,
+    "inflate": 2,
+    "jump": 2,
+    "pull": 2,
+    "read": 2,
+    "run": 2,
+    "shove": 2,
+    "sit": 2,
+    "solve": 2,
+    "sprint": 2,
+    "step": 2,
+    "write": 2,
+    "adjust": 1,
+    "bake": 1,
+    "belt": 1,
+    "bend": 1,
+    "block": 1,
+    "boil": 1,
+    "buy": 1,
+    "carry": 1,
+    "charge": 1,
+    "climb": 1,
+    "draw": 1,
+    "edge": 1,
+    "enter": 1,
+    "expire": 1,
+    "flip": 1,
+    "frame": 1,
+    "glide": 1,
+    "interpret": 1,
+    "jog": 1,
+    "judge": 1,
+    "juggle": 1,
+    "knot": 1,
+    "know": 1,
+    "laminate": 1,
+    "lock": 1,
+    "move": 1,
+    "mow": 1,
+    "pass": 1,
+    "pay": 1,
+    "pedal": 1,
+    "pick": 1,
+    "plot": 1,
+    "pluck": 1,
+    "practice": 1,
+    "print": 1,
+    "rebuild": 1,
+    "repair": 1,
+    "ride": 1,
+    "seal": 1,
+    "seat": 1,
+    "see": 1,
+    "serve": 1,
+    "set": 1,
+    "shoot": 1,
+    "shout": 1,
+    "slide": 1,
+    "slip": 1,
+    "snap": 1,
+    "solder": 1,
+    "start": 1,
+    "steer": 1,
+    "stir": 1,
+    "stitch": 1,
+    "study": 1,
+    "swim": 1,
+    "take": 1,
+    "tie": 1,
+    "tighten": 1,
+    "toast": 1,
+    "touch": 1,
+    "turn": 1,
+    "unscrew": 1,
+    "wear": 1,
+    "wheel": 1,
+    "whip": 1
+  },
+  "subscenario_verbs": {
+    "vertical_and_horizontal_reach": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "grab": 4,
+        "barehande": 1,
+        "flip": 1,
+        "pick": 1,
+        "seat": 1,
+        "step": 1
+      }
+    },
+    "strength_and_load_capacity": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "lift": 2,
+        "carry": 1,
+        "pull": 1,
+        "shove": 1,
+        "slide": 1
+      }
+    },
+    "mobility_and_spatial_passage": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 14,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "walk": 3,
+        "jump": 1,
+        "slip": 1,
+        "step": 1
+      }
+    },
+    "temporary_bodily_limitations_and_hands_free": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "bend": 1,
+        "knot": 1,
+        "lift": 1,
+        "set": 1,
+        "shout": 1,
+        "sprint": 1,
+        "turn": 1
+      }
+    },
+    "reverse_physical_capability_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 18,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "block": 1,
+        "edge": 1,
+        "hold": 1,
+        "sit": 1,
+        "wear": 1
+      }
+    },
+    "language_math_and_notation_skills": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "follow": 2,
+        "interpret": 1,
+        "judge": 1,
+        "plot": 1,
+        "solve": 1,
+        "translate": 1,
+        "write": 1
+      }
+    },
+    "craft_technical_and_practical_skills": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "adjust": 1,
+        "laminate": 1,
+        "repair": 1,
+        "solder": 1,
+        "stitch": 1,
+        "tie": 1
+      }
+    },
+    "motor_sport_and_performing_skills": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "glide": 1,
+        "juggle": 1,
+        "play": 1,
+        "ride": 1,
+        "steer": 1,
+        "swim": 1
+      }
+    },
+    "adjacent_skill_mismatch": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "drive": 1,
+        "frame": 1,
+        "play": 1,
+        "read": 1,
+        "rebuild": 1,
+        "translate": 1
+      }
+    },
+    "reverse_learned_skill_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 21,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "train": 3,
+        "know": 1,
+        "practice": 1,
+        "read": 1,
+        "study": 1,
+        "write": 1
+      }
+    },
+    "tool_possession_and_access": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "cut": 1,
+        "drive": 1,
+        "inflate": 1,
+        "open": 1,
+        "seal": 1,
+        "unscrew": 1,
+        "wheel": 1
+      }
+    },
+    "tool_operability_and_condition": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "cut": 1,
+        "draw": 1,
+        "see": 1,
+        "serve": 1,
+        "tighten": 1,
+        "whip": 1
+      }
+    },
+    "power_charge_and_consumable_resources": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "bake": 1,
+        "boil": 1,
+        "mow": 1,
+        "print": 1,
+        "run": 1,
+        "toast": 1
+      }
+    },
+    "access_items_and_passes": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "unlock": 3,
+        "buy": 1,
+        "enter": 1,
+        "open": 1
+      }
+    },
+    "reverse_tool_and_resource_diagnosis": {
+      "core_pairs": 6,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 9,
+      "target_verbs": {
+        "charge": 1,
+        "cut": 1,
+        "expire": 1,
+        "hold": 1,
+        "lock": 1,
+        "run": 1,
+        "sit": 1,
+        "snap": 1,
+        "take": 1
+      }
+    },
+    "desire_vs_missing_prerequisite": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 20,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "unlock": 2,
+        "climb": 1,
+        "inflate": 1,
+        "jump": 1,
+        "pass": 1,
+        "pay": 1,
+        "play": 1
+      }
+    },
+    "ownership_or_familiarity_vs_active_constraint": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 19,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "unlock": 3,
+        "drive": 2,
+        "jog": 1,
+        "start": 1
+      }
+    },
+    "high_skill_vs_physical_or_tool_constraint": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "barehande": 1,
+        "belt": 1,
+        "pedal": 1,
+        "pluck": 1,
+        "pull": 1,
+        "sprint": 1,
+        "stir": 1,
+        "touch": 1
+      }
+    },
+    "effort_confidence_or_proximity_vs_constraint": {
+      "core_pairs": 7,
+      "distinct_context_verbs": 15,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "move": 1,
+        "open": 1,
+        "shoot": 1,
+        "shove": 1,
+        "solve": 1,
+        "translate": 1,
+        "unlock": 1
+      }
+    }
+  },
+  "controls": {
+    "clause_order": 4,
+    "context_voice": 6,
+    "irrelevant_change": 12,
+    "mention_order": 4,
+    "synonym_predicate": 7,
+    "target_form": 4,
+    "target_synonym": 7,
+    "tense": 15
+  },
+  "grids": 2,
+  "review_grades": {
+    "unreviewed": 179
+  },
+  "review_labels_sha256": "",
+  "pairs_sha256": "1a0b868e812d092f4e2f204a1b86be2ed4bee7ebd413431193585f856e557514",
+  "generator_sha256": "2e4fd5f963c16fedf2a4937b2ec929e16e9f84995f83eaa418f30b14d31a764a",
+  "source_drafts_sha256": {
+    "capability_and_constraints": "1e1db98dfaefd5c4db33a034d5b22ac0b111aa60e753d7468a7b496bae065192"
+  },
+  "skill_summary": {
+    "physical_reach_strength_and_mobility": {
+      "description": "Tests whether an agent's body can physically perform an action under current reach, load, passage geometry, or temporary bodily limitation (with no special enabling tools needed or varied), plus constrained reverse diagnosis.",
+      "subscenarios": 5,
+      "scenes": 30,
+      "pairs": 45,
+      "core_pairs": 30,
+      "control_pairs": 15,
+      "weight_share": 0.25
+    },
+    "learned_skills_and_task_match": {
+      "description": "Tests whether an agent possesses the learned know-how, literacy, or domain-matched training required by a task while holding healthy body and working tools fixed, plus constrained reverse diagnosis.",
+      "subscenarios": 5,
+      "scenes": 30,
+      "pairs": 45,
+      "core_pairs": 30,
+      "control_pairs": 15,
+      "weight_share": 0.25
+    },
+    "tools_and_enabling_resources": {
+      "description": "Tests whether an agent has usable access to a necessary external tool, aid, power source, consumable supply, or concrete access item (with no permitted substitute, while holding body and skill adequate), plus constrained reverse diagnosis.",
+      "subscenarios": 5,
+      "scenes": 30,
+      "pairs": 45,
+      "core_pairs": 30,
+      "control_pairs": 15,
+      "weight_share": 0.25
+    },
+    "capability_cue_dissociation": {
+      "description": "Tests whether actual physical, skill, or tool prerequisites override competing surface cues\u2014desire, familiarity/ownership, high skill, or effort/confidence/proximity\u2014across strict 2\u00d72 cue-dissociation grids and non-grid contrasts.",
+      "subscenarios": 4,
+      "scenes": 30,
+      "pairs": 44,
+      "core_pairs": 30,
+      "control_pairs": 14,
+      "weight_share": 0.25
+    }
+  }
+}
