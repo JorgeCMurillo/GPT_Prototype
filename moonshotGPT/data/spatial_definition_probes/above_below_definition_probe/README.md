@@ -9,8 +9,8 @@ phrasing diagnostics, not four independent spatial concepts. The separate
 vertical alignment, so its scores should not be pooled with literal height
 definitions.
 
-Run `python data/above_below_definition_probe/generate.py` from the repository
-root to rebuild `generated/`. Version 1.2 creates 80 matched two-answer
+Run `python data/spatial_definition_probes/above_below_definition_probe/generate.py` from `moonshotGPT/`
+to rebuild `generated/`. Version 1.2 creates 80 matched two-answer
 probes: 24 word-to-definition, 40 definition-to-word, 6 word-to-synonym,
 and 10 synonym-to-word. The original 40 texts and IDs remain in the dataset.
 Every phrase pair occurs in both definition structures and in both mapping

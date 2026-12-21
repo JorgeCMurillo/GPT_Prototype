@@ -59,10 +59,10 @@ A remains the subject in relative-position items. Reciprocal entity reversal,
 rotated maps, and the five physical event families are outside this inventory.
 No heuristic explanations of errors are assigned.
 
-Run from the repository root:
+Run the generator from `moonshotGPT/`.
 
 ```bash
-python data/cardinal_definition_probe/generate.py
+python data/spatial_definition_probes/cardinal_definition_probe/generate.py
 ```
 
 Edit `components.json` to change wording. Generated files include `probes.csv`,

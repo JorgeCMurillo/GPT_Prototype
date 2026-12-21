@@ -15,7 +15,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from evaluation.ewok import per_token_unconditional_log_likelihood, resolve_bos_token_id
-from data.close_far_definition_probe.evaluate import write_csv
+from data.spatial_definition_probes.close_far_definition_probe.evaluate import write_csv
 from data.close_far_situation_probe.analyze_token_contributions import DATASETS
 
 

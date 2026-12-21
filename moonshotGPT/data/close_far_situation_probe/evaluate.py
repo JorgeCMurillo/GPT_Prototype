@@ -18,7 +18,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parents[1]))
 from evaluation.ewok import per_token_conditional_log_likelihood
-from data.close_far_definition_probe.evaluate import summarize, write_csv
+from data.spatial_definition_probes.close_far_definition_probe.evaluate import summarize, write_csv
 from data.spatial_bias_report.generate import generate_one as generate_bias_table
 
 

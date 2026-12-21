@@ -47,7 +47,7 @@ def main():
     parser.add_argument('--out-dir',type=Path,required=True)
     parser.add_argument('--batch-size',type=int,default=12)
     args=parser.parse_args()
-    sources={'definitions':ROOT.parent/'cardinal_definition_probe',
+    sources={'definitions':ROOT.parent/'spatial_definition_probes'/'cardinal_definition_probe',
              'observer_turn':ROOT/'observer_turn'}
     assert torch.cuda.is_available()
     out=args.out_dir;out.mkdir(parents=True,exist_ok=False)

@@ -7,7 +7,7 @@ The [design catalog](../README.md) groups the suites by topic and links directly
 - Start with the suite README for its scope, release version and review status. Files ending in `_draft.md` describe individual families where available.
 - Open the review sheets in `generated/` to compare contexts and answers. For machine-readable pairs, look for `pairs.jsonl` or `probes.jsonl`.
 - Use the suite's answer keys, grouping rules and scoring weights. Keep variants of the same scene together when splitting examples.
-- For spatial tasks, see the [probe index](../README.md#spatial-probes), [balanced score](spatial_benchmark/) and [answer preference checks](spatial_bias_report/).
+- For spatial tasks, see the [probe index](../README.md#spatial-probes), [definition probes](spatial_definition_probes/), [balanced score](spatial_benchmark/) and [answer preference checks](spatial_bias_report/).
 
 ## Setup and checks
 

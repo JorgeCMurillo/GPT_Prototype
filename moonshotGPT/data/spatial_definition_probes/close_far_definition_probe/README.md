@@ -15,10 +15,10 @@ This probe measures whether a language model associates close/far with descripti
 - `generated/direction_matches.csv`: 18 groups joining each reverse-direction probe to its three forward-direction counterparts.
 - `generated/manifest.json`: counts and generation validation status.
 
-Regenerate from any working directory with:
+Run the generator from `moonshotGPT/`.
 
 ```sh
-python /home/jorge/tokenPred/moonshotGPT/data/close_far_definition_probe/generate.py
+python data/spatial_definition_probes/close_far_definition_probe/generate.py
 ```
 
 The generator rewrites only its generated outputs. To expand the design, update the component tables and the explicit expected-count checks in the generator together.

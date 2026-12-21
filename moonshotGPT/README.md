@@ -19,13 +19,15 @@ Choose a **design** to read what it tests, or open **examples** to read the pair
 
 ## Spatial probes
 
+The [definition probes](data/spatial_definition_probes/) test how models match spatial terms to their meanings.
+
 | Relation | Designs |
 | --- | --- |
-| Above and below | [Definitions](data/above_below_definition_probe/) · [Height and movement](data/above_below_situation_probe/) · [Counterexamples](data/above_below_situation_probe/counterexamples/) · [26 example pairs](data/above_below_situation_probe/counterexamples/generated/review.md) |
+| Above and below | [Definitions](data/spatial_definition_probes/above_below_definition_probe/) · [Height and movement](data/above_below_situation_probe/) · [Counterexamples](data/above_below_situation_probe/counterexamples/) · [26 example pairs](data/above_below_situation_probe/counterexamples/generated/review.md) |
 | Left and right | [Fixed frame](data/left_right_situation_probe/) |
 | Front and behind | [Compact scenes](data/front_behind_situation_probe/) |
-| North, south, east and west | [Definitions](data/cardinal_definition_probe/) · [Situations](data/cardinal_situation_probe/) · [Minimal relations](data/cardinal_situation_probe/minimal_relations/) · [Observer turns](data/cardinal_situation_probe/observer_turn/) |
-| Close and far | [Definitions](data/close_far_definition_probe/) · [Situations](data/close_far_situation_probe/) · [Matched evidence](data/close_far_evidence_probe/) |
+| North, south, east and west | [Definitions](data/spatial_definition_probes/cardinal_definition_probe/) · [Situations](data/cardinal_situation_probe/) · [Minimal relations](data/cardinal_situation_probe/minimal_relations/) · [Observer turns](data/cardinal_situation_probe/observer_turn/) |
+| Close and far | [Definitions](data/spatial_definition_probes/close_far_definition_probe/) · [Situations](data/close_far_situation_probe/) · [Matched evidence](data/close_far_evidence_probe/) |
 | Closer and farther | [Movement](data/closer_farther_probe/) · [Nonnumeric evidence](data/closer_farther_probe/non_numeric/) · [Event variants](data/closer_farther_probe/event_extension/) · [Both objects move](data/closer_farther_probe/both_move_minimal/) |
 
 See the [six-category scoring design](data/spatial_benchmark/) for how the selected spatial probes are weighted.

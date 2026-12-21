@@ -25,7 +25,7 @@ Mean target-token log likelihood remains the default. Report original reverse, e
 ## Files
 
 - `naming_contexts.json`: controlled templates and IDs.
-- `generate.py`: deterministic extension generator, run with `python data/close_far_definition_probe/v1_1/generate.py` from the repository root.
+- `generate.py`: deterministic extension generator, run with `python data/spatial_definition_probes/close_far_definition_probe/v1_1/generate.py` from `moonshotGPT/`.
 - `generated/probes.csv` / `.jsonl`: 90 records; the first 72 match version 1 exactly.
 - `generated/naming_probes.csv` / `.jsonl`: the 18 added probes only.
 - `generated/naming_contexts.csv`: context lookup table.

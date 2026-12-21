@@ -16,7 +16,7 @@ import transformers
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT.parents[1]))
+sys.path.insert(0, str(ROOT.parents[2]))
 from evaluation.ewok import (per_token_conditional_log_likelihood,
                              per_token_unconditional_log_likelihood,
                              resolve_bos_token_id)
