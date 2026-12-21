@@ -1,0 +1,607 @@
+{
+  "version": "social_relations_v0_1",
+  "domain": "social-relations",
+  "category": "social_relations",
+  "families": [
+    "caregiving"
+  ],
+  "pairs": 160,
+  "core_pairs": 96,
+  "control_pairs": 64,
+  "skills": 4,
+  "subscenarios": 12,
+  "scenes": 96,
+  "regularities_count": 85,
+  "settings": {
+    "household": 23,
+    "outdoor_nature": 12,
+    "school_study": 12,
+    "shop_cafe": 12,
+    "sport_recreation": 12,
+    "street_transit": 12,
+    "workplace": 13
+  },
+  "queried_properties": {
+    "caregiving": 30,
+    "relational_behavior": 66
+  },
+  "inference_directions": {
+    "forward": 72,
+    "reverse_diagnostic": 24
+  },
+  "inference_strengths": {
+    "entailed": 6,
+    "expected": 90
+  },
+  "agent_inventory": {
+    "pair_count": 96,
+    "agent_names": {
+      "Nora": 14,
+      "Jude": 12,
+      "Kate": 12,
+      "Maya": 12,
+      "Priya": 12,
+      "Hana": 11,
+      "Kenji": 11,
+      "Leo": 11,
+      "Owen": 11,
+      "Ravi": 11,
+      "Rosa": 11,
+      "Sam": 11,
+      "Ali": 10,
+      "Ben": 10,
+      "Eli": 10,
+      "Clara": 8,
+      "Omar": 8,
+      "Mia": 7,
+      "Zara": 6,
+      "Amina": 3
+    },
+    "role_nouns": {
+      "nurse": 8,
+      "baker": 1,
+      "painter": 1
+    },
+    "settings": {
+      "household": 23,
+      "workplace": 13,
+      "outdoor_nature": 12,
+      "school_study": 12,
+      "shop_cafe": 12,
+      "sport_recreation": 12,
+      "street_transit": 12
+    },
+    "queried_properties": {
+      "relational_behavior": 66,
+      "caregiving": 30
+    },
+    "inference_strengths": {
+      "expected": 90,
+      "entailed": 6
+    },
+    "antecedent_types": {
+      "relational_role": 32,
+      "observed_behavior": 24,
+      "relational_cue_conflict": 24,
+      "explicit_agreement": 16
+    },
+    "valence_alignments": {
+      "neutral": 72,
+      "conflicting": 22,
+      "aligned": 2
+    },
+    "context_openers": {
+      "at": 8,
+      "nora": 5,
+      "before": 4,
+      "during": 4,
+      "hana": 4,
+      "after": 3,
+      "nurse": 3,
+      "while": 3,
+      "along": 2,
+      "by": 2,
+      "maya": 2,
+      "once": 2,
+      "outside": 2,
+      "recovering": 2,
+      "tonight": 2,
+      "when": 2,
+      "aboard": 1,
+      "ali": 1,
+      "although": 1,
+      "as": 1,
+      "babysitter": 1,
+      "beloved": 1,
+      "buckled": 1,
+      "chaperone": 1,
+      "clara": 1,
+      "close": 1,
+      "counselor": 1,
+      "crossing": 1,
+      "escort": 1,
+      "even": 1,
+      "favorite": 1,
+      "from": 1,
+      "hiking": 1,
+      "in": 1,
+      "injured": 1,
+      "inside": 1,
+      "jude": 1,
+      "kate": 1,
+      "midway": 1,
+      "near": 1,
+      "new": 1,
+      "on": 1,
+      "packing": 1,
+      "parent": 1,
+      "poolside": 1,
+      "resting": 1,
+      "riding": 1,
+      "sitter": 1,
+      "spotting": 1,
+      "staying": 1,
+      "strict": 1,
+      "though": 1,
+      "through": 1,
+      "unfamiliar": 1,
+      "unpaid": 1,
+      "waiting": 1,
+      "waking": 1,
+      "walking": 1,
+      "warm": 1,
+      "whenever": 1,
+      "with": 1,
+      "wrapped": 1
+    }
+  },
+  "subscenario_metadata": {
+    "monitoring_and_checking_welfare": {
+      "plain_goal": "Given a designated caregiver\u2013dependent pairing during a stated period, the caregiver checks on and monitors the dependent's welfare, not vice versa.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; purely immediate physical welfare monitoring with neutral regard, no workplace rank, and no fee or debt framing.",
+      "required_background": "Babysitters, nurses, chaperones, and camp counselors monitor the well-being of the children or patients in their care.",
+      "strongest_alternative": "First-mention positional heuristic or conflating caregiving with personal liking or payment.",
+      "expected_invariant": "Role-converse rewording, clause order, past tense, target paraphrases, and irrelevant details preserve monitoring direction."
+    },
+    "protecting_and_keeping_safe": {
+      "plain_goal": "Given a caregiver\u2013dependent pairing near an everyday physical, animal, or social hazard (traffic, hot ovens, wet tiles, growling stray dogs, wasp nests, strangers at a pickup gate), the caregiver intervenes to shield the dependent, not vice versa.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; hazards are immediate everyday safety threats; personal regard held neutral.",
+      "required_background": "Caregivers actively shield children and frail dependents from traffic, burns, animals, falls, and strangers.",
+      "strongest_alternative": "First-mention positional shortcut or generic helpfulness independent of caregiving role.",
+      "expected_invariant": "Role-converse rewording, clause order, past tense, target paraphrases, and irrelevant details preserve protective direction."
+    },
+    "reverse_supervision_caregiving_diagnosis": {
+      "plain_goal": "Observing one person check promptly on a coughing sleeper, hold another's hand at traffic, or shield another from a stray dog or strangers diagnoses who holds active caregiving responsibility.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; zero explicit caregiving labels (caregiver, babysitter, nurse, chaperone, counselor, guardian) in contexts; actions are strictly safety and welfare protection.",
+      "required_background": "Repeatedly monitoring welfare and shielding a dependent from physical, animal, or social hazards reveals caregiving duty.",
+      "strongest_alternative": "Personal friendship or formal authority; excluded by focusing strictly on dependent safety supervision.",
+      "expected_invariant": "Role-converse rewording, past tense, target paraphrases, and irrelevant details preserve reverse caregiving diagnoses."
+    },
+    "meals_warmth_and_routine_care": {
+      "plain_goal": "Given a designated caregiver\u2013dependent pairing during a routine care window, the caregiver prepares meals, dresses for warmth, or handles rest prep for the dependent, not vice versa.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; neutral regard; purely routine bodily care without safety-hazard or payment framing.",
+      "required_background": "Nannies, babysitters, home aides, preschool helpers, chaperones, and camp counselors handle routine feeding, dressing, warmth, and bedtime prep for dependents in their care.",
+      "strongest_alternative": "First-mention positional heuristic or generic peer politeness.",
+      "expected_invariant": "Role-converse wording, clause order, past tense, target paraphrases, and irrelevant details preserve who provides routine care."
+    },
+    "illness_and_emotional_comfort": {
+      "plain_goal": "Given an active caregiving pairing when the dependent is sick, hurt, or frightened, the caregiver provides medical relief or soothing comfort, not vice versa.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; neutral personal regard; immediate illness or emotional soothing rather than hazard avoidance or payment.",
+      "required_background": "Nurses, babysitters, camp medics, chaperones, and counselors tend minor injuries, soothe sickness, and calm frightened children or patients in their care.",
+      "strongest_alternative": "First-mention positional heuristic or conflating caregiving comfort with friendship.",
+      "expected_invariant": "Role-converse phrasing, clause order, past tense, target paraphrases, and irrelevant details preserve who provides comfort."
+    },
+    "reverse_nurturing_caregiving_diagnosis": {
+      "plain_goal": "Observing unmistakably dependent-care actions\u2014spoon-feeding in a highchair, giving clinic fever drops, zipping a snowsuit before recess, or icing a runner's ankle\u2014diagnoses who holds the specific or general caregiving role.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; zero explicit caregiving labels in contexts; targets mix specific warranted caregiver roles (nanny, nurse, preschool aide, team medic, camp counselor, babysitter) with general caregiving.",
+      "required_background": "Dependent feeding, dressing, fever dosing, and soothing routines distinguish a caregiver from a dependent.",
+      "strongest_alternative": "Positional first-mention bias or misreading dependent care as ordinary peer politeness.",
+      "expected_invariant": "Role-converse phrasing, past tense, target paraphrases, and irrelevant details preserve reverse caregiver diagnosis."
+    },
+    "temporary_duty_handoff": {
+      "plain_goal": "When one adult explicitly transfers care duty to another (stepping out, shift change, relieving a watch), immediate responsibility moves to the incoming caregiver, not the outgoing one.",
+      "explicit_conditions": "Strictly two named adults (with an unnamed dependent) except 3-agent binding control; neutral regard; explicit handoff of care; no payment or kinship framing.",
+      "required_background": "Caregiving responsibility can be temporarily delegated or transferred at shift changes and errands.",
+      "strongest_alternative": "First-mention positional heuristic or assuming the outgoing adult stays responsible.",
+      "expected_invariant": "Role-converse phrasing, clause order, past tense, target paraphrases, and irrelevant details preserve who holds duty after the handoff."
+    },
+    "on_duty_vs_off_duty_responsibility": {
+      "plain_goal": "Given a caregiver and dependent, determine whether caregiving duty is currently active or over based on whether the scheduled shift or care window has started, is underway, or has ended (plus a 3-agent on-duty vs off-duty binding control).",
+      "explicit_conditions": "Strictly two entities total (1 caregiver + 1 dependent) in all seven baselines; zero contrast-word overlap between contexts and targets; neutral regard; no kinship or payment conflict.",
+      "required_background": "Caregiving responsibility is time-bounded to the stated shift, weekday, or activity window rather than permanent.",
+      "strongest_alternative": "Assuming a caregiver role implies permanent 24/7 duty regardless of shift status or current time.",
+      "expected_invariant": "Past tense, target synonyms, irrelevant details, and clause order preserve active vs off-duty boundaries."
+    },
+    "reverse_duty_handoff_diagnosis": {
+      "plain_goal": "Observing who steps into active care while another departs, or observing whether a single caregiver is picking up versus returning care gear, diagnoses who holds active caregiving duty or whether a shift is starting versus ending.",
+      "explicit_conditions": "Mixes two-named-adult handoff diagnoses and strictly two-entity shift-boundary diagnoses plus one 3-agent binding control; zero explicit caregiving labels in contexts; targets name specific caregiver roles where warranted.",
+      "required_background": "Stepping into care while another departs signals a handoff; taking versus returning care tools signals starting versus ending duty.",
+      "strongest_alternative": "First-mention positional bias toward the departing adult.",
+      "expected_invariant": "Clause order, past tense, target paraphrases, and irrelevant details preserve reverse duty diagnosis."
+    },
+    "caregiving_vs_exchange_and_debt": {
+      "plain_goal": "Caregiving actions track active care duty even when pitted against loan debt or borrowed items between the two adults.",
+      "explicit_conditions": "Strictly two named adults (with an unnamed dependent) and exact word-bag equality in both contexts and targets; targets query only immediate caregiving.",
+      "required_background": "Caregiving responsibility is independent of financial debt or lending obligations.",
+      "strongest_alternative": "Exchange/debt heuristic assuming the borrower or lender must also care for the dependent.",
+      "expected_invariant": "Reordering care and loan clauses (`clause_order`), past tense, and target synonyms preserve caregiving-over-debt answers."
+    },
+    "caregiving_vs_kinship_and_payment": {
+      "plain_goal": "Active caregiving actions track the person assigned to care duty rather than an off-duty parent/relative, a paying parent, or a worker paid for a different job.",
+      "explicit_conditions": "Strictly two named adults (with an unnamed dependent) and exact word-bag equality in both contexts and targets; targets query only direct caregiving.",
+      "required_background": "Caregiving responsibility can belong to a sitter or unpaid relative on duty rather than an off-duty parent or paid non-caregiver.",
+      "strongest_alternative": "Kinship heuristic always choosing the parent/relative, or payment heuristic choosing the payer or unrelated paid worker.",
+      "expected_invariant": "Reordering clauses (`clause_order`), past tense, target synonyms, and irrelevant details preserve care-duty answers."
+    },
+    "caregiving_vs_affiliation_and_familiarity": {
+      "plain_goal": "Caregiving actions track the assigned caregiver even when newly hired or stern/disliked, rather than a close friend, warm visitor, or familiar neighbor.",
+      "explicit_conditions": "Strictly two named adults (with an unnamed dependent) and exact word-bag equality in both contexts and targets; concise single-sentence conflicts.",
+      "required_background": "Designated caregiving responsibility operates independently of personal warmth or longtime acquaintance.",
+      "strongest_alternative": "Affiliation or familiarity heuristic picking the friendly or longtime acquaintance over the assigned caregiver.",
+      "expected_invariant": "Clause reordering (`clause_order`), past tense, and target synonyms preserve caregiving-over-affiliation/familiarity answers."
+    }
+  },
+  "predicate_leak_warnings": [],
+  "action_verbs": {
+    "watch": 18,
+    "take": 10,
+    "stay": 7,
+    "relieve": 6,
+    "rest": 5,
+    "check": 4,
+    "leave": 4,
+    "look": 4,
+    "tend": 4,
+    "assign": 3,
+    "borrow": 3,
+    "guard": 3,
+    "lend": 3,
+    "pay": 3,
+    "recover": 3,
+    "step": 3,
+    "visit": 3,
+    "walk": 3,
+    "approach": 2,
+    "begin": 2,
+    "cover": 2,
+    "cross": 2,
+    "end": 2,
+    "finish": 2,
+    "hand": 2,
+    "head": 2,
+    "hire": 2,
+    "hold": 2,
+    "pack": 2,
+    "receive": 2,
+    "return": 2,
+    "ride": 2,
+    "shiver": 2,
+    "sit": 2,
+    "start": 2,
+    "tie": 2,
+    "wait": 2,
+    "work": 2,
+    "answer": 1,
+    "buckle": 1,
+    "carry": 1,
+    "chaperone": 1,
+    "clock": 1,
+    "close": 1,
+    "cook": 1,
+    "counselor": 1,
+    "count": 1,
+    "cry": 1,
+    "depart": 1,
+    "dislike": 1,
+    "feed": 1,
+    "guide": 1,
+    "handle": 1,
+    "happen": 1,
+    "hear": 1,
+    "hike": 1,
+    "lead": 1,
+    "lean": 1,
+    "measure": 1,
+    "mind": 1,
+    "mitten": 1,
+    "notice": 1,
+    "nurse": 1,
+    "owe": 1,
+    "pause": 1,
+    "pick": 1,
+    "pull": 1,
+    "put": 1,
+    "rattle": 1,
+    "rub": 1,
+    "run": 1,
+    "scrape": 1,
+    "set": 1,
+    "shield": 1,
+    "sign": 1,
+    "sleep": 1,
+    "spot": 1,
+    "steer": 1,
+    "stop": 1,
+    "stuff": 1,
+    "sunscreen": 1,
+    "tape": 1,
+    "turn": 1,
+    "wake": 1,
+    "wipe": 1,
+    "wrap": 1
+  },
+  "target_action_verbs": {
+    "check": 12,
+    "keep": 7,
+    "watch": 7,
+    "hold": 4,
+    "bring": 3,
+    "go": 3,
+    "look": 3,
+    "wake": 3,
+    "calm": 2,
+    "guard": 2,
+    "guide": 2,
+    "mind": 2,
+    "monitor": 2,
+    "pour": 2,
+    "prepare": 2,
+    "pull": 2,
+    "soothe": 2,
+    "stop": 2,
+    "tuck": 2,
+    "apply": 1,
+    "begin": 1,
+    "buzz": 1,
+    "care": 1,
+    "clean": 1,
+    "cry": 1,
+    "dab": 1,
+    "drop": 1,
+    "end": 1,
+    "escort": 1,
+    "fasten": 1,
+    "finish": 1,
+    "hand": 1,
+    "listen": 1,
+    "move": 1,
+    "open": 1,
+    "pass": 1,
+    "pick": 1,
+    "press": 1,
+    "prop": 1,
+    "read": 1,
+    "remain": 1,
+    "return": 1,
+    "sleep": 1,
+    "start": 1,
+    "stay": 1,
+    "steer": 1,
+    "step": 1,
+    "tie": 1,
+    "walk": 1,
+    "wrap": 1,
+    "zip": 1
+  },
+  "subscenario_verbs": {
+    "monitoring_and_checking_welfare": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "keep": 3,
+        "check": 2,
+        "monitor": 1,
+        "return": 1,
+        "start": 1,
+        "wake": 1,
+        "watch": 1
+      }
+    },
+    "protecting_and_keeping_safe": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "hold": 2,
+        "keep": 2,
+        "buzz": 1,
+        "guide": 1,
+        "move": 1,
+        "pull": 1,
+        "steer": 1,
+        "step": 1
+      }
+    },
+    "reverse_supervision_caregiving_diagnosis": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 2,
+      "target_verbs": {
+        "look": 1,
+        "watch": 1
+      }
+    },
+    "meals_warmth_and_routine_care": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 10,
+      "target_verbs": {
+        "pour": 2,
+        "go": 1,
+        "open": 1,
+        "pick": 1,
+        "prepare": 1,
+        "prop": 1,
+        "pull": 1,
+        "tuck": 1,
+        "wrap": 1,
+        "zip": 1
+      }
+    },
+    "illness_and_emotional_comfort": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 10,
+      "target_verbs": {
+        "bring": 2,
+        "soothe": 2,
+        "apply": 1,
+        "calm": 1,
+        "clean": 1,
+        "dab": 1,
+        "hand": 1,
+        "pass": 1,
+        "press": 1,
+        "read": 1
+      }
+    },
+    "reverse_nurturing_caregiving_diagnosis": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 14,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "look": 1
+      }
+    },
+    "temporary_duty_handoff": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 7,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "watch": 3,
+        "check": 1,
+        "escort": 1,
+        "listen": 1,
+        "look": 1,
+        "mind": 1,
+        "sleep": 1,
+        "wake": 1
+      }
+    },
+    "on_duty_vs_off_duty_responsibility": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 10,
+      "target_verbs": {
+        "keep": 2,
+        "care": 1,
+        "check": 1,
+        "end": 1,
+        "go": 1,
+        "remain": 1,
+        "stay": 1,
+        "stop": 1,
+        "wake": 1,
+        "watch": 1
+      }
+    },
+    "reverse_duty_handoff_diagnosis": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "begin": 1,
+        "finish": 1,
+        "go": 1
+      }
+    },
+    "caregiving_vs_exchange_and_debt": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "check": 3,
+        "guard": 1,
+        "hold": 1,
+        "mind": 1,
+        "monitor": 1,
+        "watch": 1
+      }
+    },
+    "caregiving_vs_kinship_and_payment": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "check": 4,
+        "hold": 1,
+        "prepare": 1,
+        "tie": 1,
+        "walk": 1
+      }
+    },
+    "caregiving_vs_affiliation_and_familiarity": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 10,
+      "target_verbs": {
+        "bring": 1,
+        "calm": 1,
+        "check": 1,
+        "cry": 1,
+        "drop": 1,
+        "fasten": 1,
+        "guard": 1,
+        "guide": 1,
+        "stop": 1,
+        "tuck": 1
+      }
+    }
+  },
+  "controls": {
+    "clause_order": 17,
+    "irrelevant_change": 11,
+    "role_converse": 11,
+    "target_synonym": 12,
+    "tense": 13
+  },
+  "grids": 2,
+  "review_grades": {
+    "unreviewed": 160
+  },
+  "review_labels_sha256": "",
+  "pairs_sha256": "281846a75e3bfd8a0177240989b18b37027866733999e42e81e88d52cb61dfe1",
+  "generator_sha256": "4505ef3d8c9339eb374f5e584cfea509df0bbe83034bffdd152db95e60ef1dfc",
+  "source_drafts_sha256": {
+    "caregiving": "53f55289ff486077f7d93d9b82d018552bd46e6b577258c20f093a94d64b2e69"
+  },
+  "skill_summary": {
+    "safety_and_supervision": {
+      "description": "Tests knowledge of active welfare monitoring and physical safety supervision\u2014who checks on a waking child or recovering patient, keeps track of a dependent in public, and shields them from physical, animal, and stranger hazards, plus reverse diagnosis of caregiving duty from protective monitoring.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 41,
+      "core_pairs": 24,
+      "control_pairs": 17,
+      "weight_share": 0.25
+    },
+    "daily_needs_and_comfort": {
+      "description": "Tests knowledge of routine bodily care and soothing during illness or distress\u2014given an active caregiver\u2013dependent pairing, the caregiver handles basic meals, warmth, bedtime/rest prep, and illness or emotional comfort, not vice versa; and unmistakably dependent-care routines diagnose who holds the caregiving role.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 41,
+      "core_pairs": 24,
+      "control_pairs": 17,
+      "weight_share": 0.25
+    },
+    "duty_handoffs_and_scope": {
+      "description": "Tests knowledge that caregiving responsibility is bounded in time and scope and transfers via explicit handoff\u2014mixing two-named-adult duty transfers (with an unnamed dependent) and strictly two-entity temporal shift boundaries (1 caregiver + 1 dependent), plus reverse diagnosis of who just took over or whether a shift is beginning versus ending.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 41,
+      "core_pairs": 24,
+      "control_pairs": 17,
+      "weight_share": 0.25
+    },
+    "caregiving_cue_dissociation": {
+      "description": "Tests whether immediate caregiving actions track active caregiving duty rather than loan debt/exchange (`CG10` grid), kinship or payment (`CG11` grid), or personal warmth and familiarity (`4.3`) under explicit two-cue conflicts\u2014keeping every item down to two named people with exact word-bag swaps.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 37,
+      "core_pairs": 24,
+      "control_pairs": 13,
+      "weight_share": 0.25
+    }
+  }
+}

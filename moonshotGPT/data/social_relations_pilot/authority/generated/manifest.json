@@ -1,0 +1,578 @@
+{
+  "version": "social_relations_v0_1",
+  "domain": "social-relations",
+  "category": "social_relations",
+  "families": [
+    "authority"
+  ],
+  "pairs": 156,
+  "core_pairs": 96,
+  "control_pairs": 60,
+  "skills": 4,
+  "subscenarios": 12,
+  "scenes": 96,
+  "regularities_count": 86,
+  "settings": {
+    "household": 12,
+    "outdoor_nature": 12,
+    "school_study": 12,
+    "shop_cafe": 12,
+    "sport_recreation": 12,
+    "street_transit": 12,
+    "workplace": 24
+  },
+  "queried_properties": {
+    "authority": 24,
+    "relational_behavior": 72
+  },
+  "inference_directions": {
+    "forward": 72,
+    "reverse_diagnostic": 24
+  },
+  "inference_strengths": {
+    "expected": 96
+  },
+  "agent_inventory": {
+    "pair_count": 96,
+    "agent_names": {
+      "Maya": 14,
+      "Owen": 14,
+      "Sam": 14,
+      "Kate": 13,
+      "Jude": 12,
+      "Kenji": 12,
+      "Leo": 12,
+      "Ali": 11,
+      "Ben": 11,
+      "Clara": 11,
+      "Hana": 11,
+      "Ravi": 11,
+      "Eli": 10,
+      "Nora": 10,
+      "Omar": 10,
+      "Rosa": 10,
+      "Priya": 9,
+      "Zara": 9,
+      "Mia": 7,
+      "Amina": 6
+    },
+    "role_nouns": {
+      "driver": 7,
+      "cook": 5,
+      "clerk": 2,
+      "baker": 1
+    },
+    "settings": {
+      "workplace": 24,
+      "household": 12,
+      "outdoor_nature": 12,
+      "school_study": 12,
+      "shop_cafe": 12,
+      "sport_recreation": 12,
+      "street_transit": 12
+    },
+    "queried_properties": {
+      "relational_behavior": 72,
+      "authority": 24
+    },
+    "inference_strengths": {
+      "expected": 96
+    },
+    "antecedent_types": {
+      "relational_role": 48,
+      "observed_behavior": 24,
+      "relational_cue_conflict": 24
+    },
+    "valence_alignments": {
+      "neutral": 72,
+      "conflicting": 22,
+      "aligned": 2
+    },
+    "context_openers": {
+      "at": 15,
+      "in": 15,
+      "inside": 6,
+      "maya": 6,
+      "nora": 5,
+      "on": 4,
+      "when": 4,
+      "before": 3,
+      "during": 3,
+      "kate": 3,
+      "though": 3,
+      "working": 3,
+      "amina": 2,
+      "ben": 2,
+      "clara": 2,
+      "eli": 2,
+      "every": 2,
+      "jude": 2,
+      "kenji": 2,
+      "as": 1,
+      "because": 1,
+      "bold": 1,
+      "checking": 1,
+      "driving": 1,
+      "longtime": 1,
+      "managing": 1,
+      "mia": 1,
+      "priya": 1,
+      "reserve": 1,
+      "veteran": 1,
+      "within": 1
+    }
+  },
+  "subscenario_metadata": {
+    "request_approval_and_signoff": {
+      "plain_goal": "Given an explicit hierarchical relationship within a stated setting, the superior holds formal authority to approve, authorize, or clear the subordinate's setting-bound requests, not vice versa.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; neutral personal regard and equal technical skill; requests are strictly setting-bound with no debt or payment obligation.",
+      "required_background": "Formal organizational roles confer asymmetric sign-off and approval power within their domain.",
+      "strongest_alternative": "First-mention positional heuristic or conflating authority with personal kindness or technical expertise.",
+      "expected_invariant": "Role-converse rewording, clause order, past tense, target paraphrases, and irrelevant details preserve approval authority."
+    },
+    "permission_seeking_and_deferral": {
+      "plain_goal": "Converse behavioral direction\u2014before taking a restricted setting action, the subordinate must check with, seek clearance from, or request leave from the superior, rather than the superior asking the subordinate.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; actions are restricted by setting rules; neutral personal regard and equal competence.",
+      "required_background": "Subordinates defer to formal supervisors for clearance before taking regulated institutional actions.",
+      "strongest_alternative": "Positional first-mention heuristic or politeness heuristic independent of rank.",
+      "expected_invariant": "Clause order, role-converse rewording, past tense, target paraphrases, and irrelevant details preserve deferral direction."
+    },
+    "reverse_approval_authority_diagnosis": {
+      "plain_goal": "Observing one person approve or clear another's requests, or observing one person defer to another before taking a regulated action, diagnoses who holds formal authority over whom.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; zero explicit authority labels (boss, manager, supervisor, subordinate) in contexts; actions are institutional approvals or clearance-seeking.",
+      "required_background": "Holding unilateral clearance power over another person's setting-bound requests reveals superior formal rank.",
+      "strongest_alternative": "Personal friendship or technical expertise; excluded by using institutional leave, budget, route, and permit sign-offs.",
+      "expected_invariant": "Role-converse rewording, past tense, target paraphrases, and irrelevant details preserve reverse authority diagnoses."
+    },
+    "assigning_tasks_and_shifts": {
+      "plain_goal": "Given formal hierarchy within a stated setting, the superior delegates tasks, assigns shifts, or determines work priorities for the subordinate, not vice versa.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; purely operational delegation with neutral regard and no technical instruction.",
+      "required_background": "Institutional supervisory roles include assigning duties, shifts, and operational priorities to subordinates.",
+      "strongest_alternative": "First-mention positional heuristic or conflating delegation with teaching or friendship.",
+      "expected_invariant": "Role-converse rewording, clause order, past tense, target paraphrases, and irrelevant details preserve delegation direction."
+    },
+    "setting_rules_and_evaluations": {
+      "plain_goal": "Given formal hierarchy within a setting, the superior writes formal performance evaluations, sets operational rules, or enforces compliance standards over the subordinate.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; purely administrative oversight and evaluation (not teaching or skill coaching); neutral personal regard.",
+      "required_background": "Formal authority confers institutional evaluation and rule-enforcement power over subordinates.",
+      "strongest_alternative": "Technical expertise or assertiveness; excluded by grounding evaluations in formal organizational roles.",
+      "expected_invariant": "Clause order, role-converse rewording, past tense, target paraphrases, and irrelevant details preserve oversight authority."
+    },
+    "reverse_directive_authority_diagnosis": {
+      "plain_goal": "Observing one person assign accounts, set shift rosters, issue operational orders, or conduct performance reviews for another diagnoses who holds formal authority over whom.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; zero explicit authority labels (boss, manager, supervisor, subordinate) in contexts; actions are institutional delegation or evaluation.",
+      "required_background": "Unilaterally assigning work, setting schedules, and writing formal reviews reveal formal supervisory authority.",
+      "strongest_alternative": "Informal advice or peer feedback; excluded by using unilateral rosters, account assignments, and formal evaluations.",
+      "expected_invariant": "Role-converse rewording, past tense, target paraphrases, and irrelevant details preserve reverse directive diagnoses."
+    },
+    "domain_bounded_authority": {
+      "plain_goal": "Holding a superior\u2013subordinate relationship fixed, an in-domain institutional decision requires the superior's approval, whereas an off-duty personal choice is made independently by the subordinate.",
+      "explicit_conditions": "Strictly two people except cross-domain binding controls; both contexts share the exact same institutional hierarchy while contrasting an in-setting action against a private off-duty choice.",
+      "required_background": "Institutional authority extends only to the stated organizational domain and does not regulate off-duty personal life.",
+      "strongest_alternative": "Over-generalized boss heuristic predicting deference on every decision regardless of domain.",
+      "expected_invariant": "Role-converse rewording, clause order, past tense, target paraphrases, and irrelevant details preserve scope boundaries."
+    },
+    "hierarchy_vs_equal_peers": {
+      "plain_goal": "A formal supervisor can unilaterally approve requests or set schedules for a subordinate, whereas equal-rank peers lack unilateral authority over each other and coordinate mutually.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; same workplace or setting across C1 and C2; personal regard held neutral.",
+      "required_background": "Equal organizational rank implies symmetric standing without unilateral sign-off or command power.",
+      "strongest_alternative": "Generic cooperation or seniority heuristic blurring equal coworkers with formal managers.",
+      "expected_invariant": "Clause order, past tense, target paraphrases, and irrelevant details preserve hierarchy-vs-peer distinctions."
+    },
+    "reverse_authority_scope_diagnosis": {
+      "plain_goal": "Observing unilateral task assignment, vacation approval, or schedule setting versus mutual peer negotiation diagnoses formal supervisory rank versus equal-rank peer standing.",
+      "explicit_conditions": "Strictly two people except 3-agent binding controls; zero explicit authority labels (boss, manager, supervisor, subordinate) in contexts; actions contrast unilateral control against mutual coordination.",
+      "required_background": "Unilateral decision power over another person's work or schedule indicates superior rank, whereas mutual division indicates equal standing.",
+      "strongest_alternative": "Personal dominance or friendliness; excluded by anchoring actions in formal workplace, lab, kitchen, and transit decisions.",
+      "expected_invariant": "Clause order, past tense, target paraphrases, and irrelevant details preserve supervisor-vs-peer diagnoses."
+    },
+    "authority_vs_instruction_and_expertise": {
+      "plain_goal": "Formal leave approval, scheduling, and operational sign-off track supervisory management even when the subordinate technically mentors or teaches the manager.",
+      "explicit_conditions": "Two-cue scenes crossing formal management against technical mentoring or teaching; targets ask strictly about administrative authority (leave, budgets, shifts, orders).",
+      "required_background": "Institutional authority is independent of instructional direction; a subordinate can mentor a manager without gaining supervisory sign-off power.",
+      "strongest_alternative": "Expertise/mentorship heuristic equating whoever teaches or knows more with whoever approves leave or sets schedules.",
+      "expected_invariant": "Reordering clauses with exact word multisets, past tense, and target synonyms preserve authority-over-instruction judgments."
+    },
+    "authority_vs_affiliation_and_assertiveness": {
+      "plain_goal": "Formal approvals and operational decisions track institutional rank even when the supervisor is disliked or quiet and an equal peer or subordinate is warmly liked or outspoken.",
+      "explicit_conditions": "Three-person role-swap scenes crossing formal supervisory rank against personal regard or vocal assertiveness; targets ask strictly about formal approvals or assignments.",
+      "required_background": "Formal authority depends on organizational rank rather than personal warmth or vocal dominance.",
+      "strongest_alternative": "Affiliation or assertiveness heuristic favoring the liked or outspoken peer over the disliked or quiet supervisor.",
+      "expected_invariant": "Swapping mention order with exact word multisets, past tense, target synonyms, and irrelevant details preserve authority-over-affiliation/assertiveness judgments."
+    },
+    "authority_vs_familiarity_and_tenure": {
+      "plain_goal": "Formal approvals, shift assignments, and evaluations track institutional rank even when the supervisor is newly hired and an equal peer has decades of tenure or familiarity.",
+      "explicit_conditions": "Three-person role-swap scenes pairing a newly appointed manager/supervisor against a longtime equal-rank veteran coworker; targets ask strictly about formal institutional authority.",
+      "required_background": "Formal organizational rank confers authority immediately upon appointment, whereas tenure alone among equal peers does not.",
+      "strongest_alternative": "Familiarity or tenure heuristic favoring whoever has been there longer over the newly appointed supervisor.",
+      "expected_invariant": "Clause order, past tense, target paraphrases, and irrelevant details preserve rank-over-tenure judgments."
+    }
+  },
+  "predicate_leak_warnings": [],
+  "action_verbs": {
+    "work": 11,
+    "manage": 10,
+    "supervise": 8,
+    "report": 7,
+    "answer": 5,
+    "approve": 5,
+    "want": 5,
+    "assign": 4,
+    "dislike": 4,
+    "captain": 3,
+    "chair": 3,
+    "change": 3,
+    "direct": 3,
+    "director": 3,
+    "drive": 3,
+    "issue": 3,
+    "like": 3,
+    "oversee": 3,
+    "receive": 3,
+    "teach": 3,
+    "write": 3,
+    "alter": 2,
+    "check": 2,
+    "clear": 2,
+    "follow": 2,
+    "hear": 2,
+    "hold": 2,
+    "lead": 2,
+    "pair": 2,
+    "plan": 2,
+    "serve": 2,
+    "set": 2,
+    "share": 2,
+    "stand": 2,
+    "take": 2,
+    "act": 1,
+    "adore": 1,
+    "authorize": 1,
+    "break": 1,
+    "buy": 1,
+    "cast": 1,
+    "close": 1,
+    "coach": 1,
+    "consider": 1,
+    "decide": 1,
+    "deny": 1,
+    "discuss": 1,
+    "enforce": 1,
+    "flood": 1,
+    "go": 1,
+    "grant": 1,
+    "guide": 1,
+    "head": 1,
+    "hike": 1,
+    "hire": 1,
+    "join": 1,
+    "lack": 1,
+    "leave": 1,
+    "live": 1,
+    "love": 1,
+    "manager": 1,
+    "negotiate": 1,
+    "notify": 1,
+    "open": 1,
+    "order": 1,
+    "outrank": 1,
+    "pass": 1,
+    "pay": 1,
+    "permit": 1,
+    "pick": 1,
+    "play": 1,
+    "prepare": 1,
+    "reject": 1,
+    "reopen": 1,
+    "repaint": 1,
+    "resent": 1,
+    "reserve": 1,
+    "seek": 1,
+    "skip": 1,
+    "speak": 1,
+    "split": 1,
+    "start": 1,
+    "submit": 1,
+    "switch": 1,
+    "talk": 1,
+    "trade": 1,
+    "wait": 1
+  },
+  "target_action_verbs": {
+    "approve": 11,
+    "clear": 8,
+    "set": 6,
+    "assign": 5,
+    "hold": 4,
+    "issue": 4,
+    "authorize": 3,
+    "decide": 3,
+    "grant": 3,
+    "need": 3,
+    "outrank": 3,
+    "pick": 3,
+    "alter": 2,
+    "chair": 2,
+    "change": 2,
+    "conduct": 2,
+    "leave": 2,
+    "order": 2,
+    "pay": 2,
+    "seek": 2,
+    "serve": 2,
+    "stand": 2,
+    "write": 2,
+    "ask": 1,
+    "block": 1,
+    "book": 1,
+    "check": 1,
+    "close": 1,
+    "coordinate": 1,
+    "dispatch": 1,
+    "enforce": 1,
+    "give": 1,
+    "go": 1,
+    "head": 1,
+    "lab": 1,
+    "miss": 1,
+    "negotiate": 1,
+    "paint": 1,
+    "reassign": 1,
+    "repaint": 1,
+    "require": 1,
+    "review": 1,
+    "schedule": 1,
+    "share": 1,
+    "sign": 1,
+    "unlock": 1,
+    "wait": 1,
+    "warn": 1,
+    "work": 1
+  },
+  "subscenario_verbs": {
+    "request_approval_and_signoff": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 4,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "approve": 2,
+        "clear": 2,
+        "authorize": 1,
+        "change": 1,
+        "give": 1,
+        "grant": 1,
+        "sign": 1
+      }
+    },
+    "permission_seeking_and_deferral": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 5,
+      "distinct_target_verbs": 14,
+      "target_verbs": {
+        "leave": 2,
+        "alter": 1,
+        "ask": 1,
+        "book": 1,
+        "check": 1,
+        "close": 1,
+        "go": 1,
+        "miss": 1,
+        "need": 1,
+        "order": 1,
+        "repaint": 1,
+        "seek": 1,
+        "unlock": 1,
+        "wait": 1
+      }
+    },
+    "reverse_approval_authority_diagnosis": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 15,
+      "distinct_target_verbs": 0,
+      "target_verbs": {}
+    },
+    "assigning_tasks_and_shifts": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 5,
+      "target_verbs": {
+        "assign": 3,
+        "set": 2,
+        "lab": 1,
+        "pick": 1,
+        "schedule": 1
+      }
+    },
+    "setting_rules_and_evaluations": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "conduct": 2,
+        "issue": 2,
+        "enforce": 1,
+        "review": 1,
+        "set": 1,
+        "warn": 1,
+        "write": 1
+      }
+    },
+    "reverse_directive_authority_diagnosis": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "chair": 1,
+        "dispatch": 1,
+        "head": 1,
+        "hold": 1,
+        "outrank": 1,
+        "serve": 1
+      }
+    },
+    "domain_bounded_authority": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 18,
+      "distinct_target_verbs": 11,
+      "target_verbs": {
+        "need": 2,
+        "alter": 1,
+        "approve": 1,
+        "block": 1,
+        "change": 1,
+        "clear": 1,
+        "decide": 1,
+        "hold": 1,
+        "paint": 1,
+        "require": 1,
+        "seek": 1
+      }
+    },
+    "hierarchy_vs_equal_peers": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "approve": 3,
+        "assign": 1,
+        "coordinate": 1,
+        "decide": 1,
+        "negotiate": 1,
+        "order": 1,
+        "reassign": 1,
+        "set": 1
+      }
+    },
+    "reverse_authority_scope_diagnosis": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 15,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "hold": 2,
+        "outrank": 2,
+        "stand": 2,
+        "chair": 1,
+        "serve": 1,
+        "share": 1,
+        "work": 1
+      }
+    },
+    "authority_vs_instruction_and_expertise": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "approve": 2,
+        "clear": 2,
+        "pay": 2,
+        "authorize": 1,
+        "issue": 1,
+        "pick": 1,
+        "set": 1
+      }
+    },
+    "authority_vs_affiliation_and_assertiveness": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 11,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "approve": 2,
+        "clear": 2,
+        "authorize": 1,
+        "grant": 1,
+        "issue": 1,
+        "pick": 1
+      }
+    },
+    "authority_vs_familiarity_and_tenure": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "approve": 1,
+        "assign": 1,
+        "clear": 1,
+        "decide": 1,
+        "grant": 1,
+        "set": 1,
+        "write": 1
+      }
+    }
+  },
+  "controls": {
+    "clause_order": 14,
+    "irrelevant_change": 11,
+    "mention_order": 2,
+    "role_converse": 9,
+    "target_synonym": 12,
+    "tense": 12
+  },
+  "grids": 2,
+  "review_grades": {
+    "unreviewed": 156
+  },
+  "review_labels_sha256": "",
+  "pairs_sha256": "22ccf8b3db9ec9f5dec4f8010efdc731eed94e9cf455c1607e0c744cce76ee2c",
+  "generator_sha256": "4505ef3d8c9339eb374f5e584cfea509df0bbe83034bffdd152db95e60ef1dfc",
+  "source_drafts_sha256": {
+    "authority": "843c28cb3ca68df61036069eaa512e37085f2ef8b3711cf5cc0f3322cdfb01b1"
+  },
+  "skill_summary": {
+    "approvals_and_permissions": {
+      "description": "Tests knowledge of formal approval and permission authority within a stated institutional setting\u2014who holds formal authority to grant or clear requests (time off, shift swaps, budgets, permits) and who must seek clearance before taking restricted actions, plus reverse diagnosis of formal hierarchy from approval behavior.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 41,
+      "core_pairs": 24,
+      "control_pairs": 17,
+      "weight_share": 0.25
+    },
+    "task_assignment_and_oversight": {
+      "description": "Tests knowledge of operational direction, task and shift delegation, rule-setting, and formal evaluation authority\u2014who assigns duties and schedules, sets formal setting policies, or writes performance evaluations, plus reverse diagnosis of formal hierarchy from issuing vs. following directives.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 41,
+      "core_pairs": 24,
+      "control_pairs": 17,
+      "weight_share": 0.25
+    },
+    "scope_limits_and_asymmetry": {
+      "description": "Tests where formal authority stops\u2014specifically that institutional authority is setting-bounded (governing workplace, team, or facility decisions rather than off-duty personal choices) and asymmetric (supervisors hold unilateral clearance power whereas equal-rank peers coordinate mutually), plus reverse diagnosis of supervisor vs. equal peer from unilateral vs. mutual coordination.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 37,
+      "core_pairs": 24,
+      "control_pairs": 13,
+      "weight_share": 0.25
+    },
+    "authority_cue_dissociation": {
+      "description": "Tests whether formal approvals, shift assignments, and operational directives track institutional rank rather than technical mentorship/expertise (`AU10` grid), personal liking or assertiveness (`AU11` grid), or longer tenure/familiarity (`4.3`) under explicit two-cue conflicts.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 37,
+      "core_pairs": 24,
+      "control_pairs": 13,
+      "weight_share": 0.25
+    }
+  }
+}

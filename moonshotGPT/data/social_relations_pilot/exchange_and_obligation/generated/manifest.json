@@ -1,0 +1,569 @@
+{
+  "version": "social_relations_v0_1",
+  "domain": "social-relations",
+  "category": "social_relations",
+  "families": [
+    "exchange_and_obligation"
+  ],
+  "pairs": 160,
+  "core_pairs": 96,
+  "control_pairs": 64,
+  "skills": 4,
+  "subscenarios": 12,
+  "scenes": 96,
+  "regularities_count": 74,
+  "settings": {
+    "household": 19,
+    "outdoor_nature": 12,
+    "school_study": 13,
+    "shop_cafe": 15,
+    "sport_recreation": 11,
+    "street_transit": 12,
+    "workplace": 14
+  },
+  "queried_properties": {
+    "exchange_obligation": 96
+  },
+  "inference_directions": {
+    "forward": 72,
+    "reverse_diagnostic": 24
+  },
+  "inference_strengths": {
+    "entailed": 64,
+    "expected": 32
+  },
+  "agent_inventory": {
+    "pair_count": 96,
+    "agent_names": {
+      "Nora": 14,
+      "Eli": 12,
+      "Hana": 12,
+      "Priya": 12,
+      "Kate": 11,
+      "Kenji": 11,
+      "Mia": 11,
+      "Owen": 11,
+      "Ravi": 11,
+      "Zara": 11,
+      "Ali": 10,
+      "Jude": 10,
+      "Rosa": 10,
+      "Ben": 9,
+      "Clara": 6,
+      "Maya": 6,
+      "Omar": 5,
+      "Sam": 4,
+      "Leo": 2,
+      "Amina": 1
+    },
+    "role_nouns": {
+      "clerk": 1,
+      "driver": 1
+    },
+    "settings": {
+      "household": 19,
+      "shop_cafe": 15,
+      "workplace": 14,
+      "school_study": 13,
+      "outdoor_nature": 12,
+      "street_transit": 12,
+      "sport_recreation": 11
+    },
+    "queried_properties": {
+      "exchange_obligation": 96
+    },
+    "inference_strengths": {
+      "entailed": 64,
+      "expected": 32
+    },
+    "antecedent_types": {
+      "explicit_agreement": 39,
+      "observed_behavior": 32,
+      "relational_cue_conflict": 24,
+      "relational_role": 1
+    },
+    "valence_alignments": {
+      "neutral": 72,
+      "conflicting": 22,
+      "aligned": 2
+    },
+    "context_openers": {
+      "nora": 6,
+      "ravi": 5,
+      "zara": 5,
+      "eli": 4,
+      "hana": 4,
+      "jude": 4,
+      "kate": 4,
+      "kenji": 4,
+      "maya": 4,
+      "owen": 4,
+      "priya": 4,
+      "ali": 3,
+      "at": 3,
+      "ben": 3,
+      "rosa": 3,
+      "after": 2,
+      "before": 2,
+      "clara": 2,
+      "mia": 2,
+      "the": 2,
+      "board": 1,
+      "by": 1,
+      "cabin": 1,
+      "captain": 1,
+      "chef": 1,
+      "cousin": 1,
+      "docking": 1,
+      "during": 1,
+      "each": 1,
+      "following": 1,
+      "for": 1,
+      "handing": 1,
+      "inside": 1,
+      "leaving": 1,
+      "omar": 1,
+      "on": 1,
+      "plumber": 1,
+      "ranger": 1,
+      "returning": 1,
+      "sam": 1,
+      "short": 1,
+      "signing": 1,
+      "stepping": 1,
+      "tenant": 1,
+      "though": 1,
+      "while": 1
+    }
+  },
+  "subscenario_metadata": {
+    "money_loans_and_repayment": {
+      "plain_goal": "Given an explicit temporary cash loan (between two people or between a person and a bank), the borrower owes repayment to the lender, not vice versa.",
+      "explicit_conditions": "Strictly one or two named people (zero three-name items); ambiguous or varied everyday amounts with zero digits; neutral regard; no service fee or gift framing.",
+      "required_background": "Borrowing cash or taking a bank loan creates a repayment obligation toward the lender until repaid.",
+      "strongest_alternative": "First-mention positional bias or failing to reverse obligation direction between `lent to` and `borrowed from`.",
+      "expected_invariant": "Role-converse phrasing, clause order, past tense, target paraphrases, and irrelevant details preserve repayment direction."
+    },
+    "borrowed_items_and_return": {
+      "plain_goal": "Given an explicit temporary loan of an object (between two people or from a public library), the borrower must return the object to its owner, not vice versa.",
+      "explicit_conditions": "Strictly one or two named people (zero three-name items); neutral regard; temporary borrowing without sale, rental fee, or gift transfer.",
+      "required_background": "Borrowing a personal item or library book does not transfer ownership and requires returning it afterward.",
+      "strongest_alternative": "Positional first-mention bias or reversing return direction across `lent` and `borrowed`.",
+      "expected_invariant": "Role-converse phrasing, clause order, past tense, target paraphrases, and irrelevant details preserve return direction."
+    },
+    "reverse_loan_role_diagnosis": {
+      "plain_goal": "Observing IOU settlement, cash repayment, monthly bank installments, or returning a used personal item diagnoses diverse asymmetric loan roles (creditor, owner, lender, debtor, borrower, bank borrower vs depositor, racket owner, owed repayment).",
+      "explicit_conditions": "Strictly one or two named people (zero three-name items); zero explicit loan-role labels (`lender`, `borrower`, `creditor`, `debtor`) in contexts.",
+      "required_background": "Settling an unpaid IOU or handing back someone else's personal item distinguishes the lender/owner from the borrower/debtor.",
+      "strongest_alternative": "First-mention positional heuristic or confusing payer with creditor.",
+      "expected_invariant": "Role-converse phrasing, past tense, target paraphrases, and irrelevant details preserve reverse loan-role diagnoses."
+    },
+    "agreed_fees_and_payment_due": {
+      "plain_goal": "Given an agreed service fee or purchase and completed delivery while unpaid, the client or buyer owes payment to the provider or seller, not vice versa.",
+      "explicit_conditions": "Strictly one or two named people (zero three-name items); varied syntactic structures; neutral regard; explicit commercial agreement; zero digits.",
+      "required_background": "Delivering an agreed service or sale creates an enforceable payment obligation from buyer to provider.",
+      "strongest_alternative": "First-mention positional bias or reversing payer and provider direction.",
+      "expected_invariant": "Role-converse phrasing, clause order, past tense, target paraphrases, and irrelevant details preserve payment direction."
+    },
+    "rent_deposits_and_settled_debts": {
+      "plain_goal": "Track recurring rental obligations, refundable deposits upon clean return, and whether a commercial bill or tab remains unpaid versus settled in full.",
+      "explicit_conditions": "Strictly one or two named people (zero three-name items); zero contrast-word overlap between contexts and targets on unpaid-vs-settled contrasts; zero negation words.",
+      "required_background": "Leases create recurring rent; clean returns trigger deposit refunds; full payment clears an open commercial balance.",
+      "strongest_alternative": "Assuming a commercial transaction leaves debt open even after full payment, or reversing landlord/tenant roles.",
+      "expected_invariant": "Role-converse phrasing, clause order, past tense, target paraphrases, and irrelevant details preserve open vs settled obligations."
+    },
+    "reverse_commercial_obligation_diagnosis": {
+      "plain_goal": "Observing commercial payments, receipts, invoices, and deposit refunds diagnoses diverse commercial roles (landlord, bike mechanic, bakery customer, hired contractor, textbook seller, kayak renter, paid trail guide, and paid-up vs overdue utility customer).",
+      "explicit_conditions": "Strictly one or two named people (zero three-name items); zero explicit relational labels in contexts; varied clause and punctuation structures.",
+      "required_background": "Paying rent, collecting repair invoices, taking wrapped shop orders, and receiving refunded rental deposits diagnose specific commercial roles.",
+      "strongest_alternative": "First-mention positional heuristic or swapping buyer and seller.",
+      "expected_invariant": "Role-converse phrasing, past tense, target paraphrases, and irrelevant details preserve commercial role diagnoses."
+    },
+    "peer_favors_and_reciprocity": {
+      "plain_goal": "When one person performs a substantial unpaid favor for another, the recipient informally owes a return favor, not vice versa.",
+      "explicit_conditions": "Strictly two named people (zero three-name items); neutral regard; substantial voluntary help with zero fee or loan framing.",
+      "required_background": "Everyday peer favors create a social expectation of reciprocity without creating a formal financial debt.",
+      "strongest_alternative": "First-mention positional bias or reversing helper and beneficiary.",
+      "expected_invariant": "Role-converse phrasing, clause order, past tense, target paraphrases, and irrelevant details preserve reciprocity direction."
+    },
+    "gifts_vs_loans_and_formal_debt": {
+      "plain_goal": "Contrast free gifts and unpaid favors against temporary loans and paid service agreements across diverse everyday objects\u2014a gift grants permanent ownership with zero return owed, and a free favor creates zero cash debt.",
+      "explicit_conditions": "Strictly one or two named people (zero three-name items); eight distinct everyday items/services; zero contrast-word overlap between contexts and targets; zero negation words.",
+      "required_background": "Free gifts transfer ownership permanently; unpaid favors establish social goodwill rather than enforceable financial debt.",
+      "strongest_alternative": "Treating every object handoff or helpful act as creating a return obligation or monetary bill.",
+      "expected_invariant": "Past tense, target paraphrases, clause order, and irrelevant details preserve gift/favor vs loan/fee boundaries."
+    },
+    "reverse_reciprocity_vs_debt_diagnosis": {
+      "plain_goal": "Observing informal thank-you reciprocity, birthday wrapping versus return tags, or declining money versus sending an invoice diagnoses diverse informal and formal exchange roles (unpaid moving helper, gift giver vs item lender, favor recipient, volunteer coworker, note sharer, painting as a favor vs for a fee, generous camper, complimentary guest vs paying customer).",
+      "explicit_conditions": "Strictly one or two named people (zero three-name items); zero explicit loan-role labels (`lender`, `borrower`, `creditor`, `debtor`) in contexts; varied syntax and punctuation.",
+      "required_background": "Thank-you gestures can suggest a favor. Birthday cards suggest gifts, while return dates suggest loans. An invoice indicates a charge for work.",
+      "strongest_alternative": "First-mention positional bias or confusing informal gratitude with commercial payment.",
+      "expected_invariant": "Role-converse phrasing, past tense, target paraphrases, and irrelevant details preserve reverse role diagnoses."
+    },
+    "exchange_vs_caregiving": {
+      "plain_goal": "Repayment, item hand-back, and fee settlement track explicit loans or contracts even when crossed with active caregiving duty.",
+      "explicit_conditions": "Strictly two named people and exact word-bag equality in both contexts and targets; concise 11\u201312 word contexts; balanced main verbs across clauses.",
+      "required_background": "Financial loans, borrowed tools, and repair agreements operate independently of caregiving shifts.",
+      "strongest_alternative": "Caregiving heuristic assuming the on-duty or resting adult must also repay or return the item.",
+      "expected_invariant": "Reordering care and exchange clauses (`clause_order`), past tense, and target synonyms preserve exchange-over-caregiving answers."
+    },
+    "exchange_vs_affiliation_and_generosity": {
+      "plain_goal": "Explicit loans and commercial contracts still require repayment or item hand-back even when crossed with free gifts, personal dislike, or admiration.",
+      "explicit_conditions": "Strictly two named people and exact word-bag equality in both contexts and targets; concise 10\u201311 word contexts; diverse objects.",
+      "required_background": "Free gifts and personal feelings do not erase explicit loans or agreed fees.",
+      "strongest_alternative": "Generosity or affiliation heuristic letting a gift or personal regard override explicit exchange terms.",
+      "expected_invariant": "Reordering gift/regard and exchange clauses (`clause_order`), past tense, target synonyms, and irrelevant details preserve exchange answers."
+    },
+    "exchange_vs_authority_and_kinship": {
+      "plain_goal": "Loan repayment, item hand-back, and agreed fees track the exchange agreement even when the borrower or buyer outranks the lender or holds senior family/host status.",
+      "explicit_conditions": "Strictly two named people and exact word-bag equality in both contexts and targets; concise 9\u201311 word conflicts across all seven settings.",
+      "required_background": "Formal authority and senior kinship do not cancel personal loans or commercial bills.",
+      "strongest_alternative": "Hierarchy heuristic assuming the subordinate or younger relative always owes the boss or senior relative.",
+      "expected_invariant": "Reordering authority/kinship and exchange clauses (`clause_order`), past tense, and target synonyms preserve exchange answers."
+    }
+  },
+  "predicate_leak_warnings": [],
+  "action_verbs": {
+    "lend": 18,
+    "hand": 8,
+    "loan": 8,
+    "take": 8,
+    "pay": 7,
+    "borrow": 6,
+    "agree": 5,
+    "gift": 5,
+    "hire": 5,
+    "buy": 4,
+    "collect": 4,
+    "front": 4,
+    "give": 4,
+    "leave": 4,
+    "fix": 3,
+    "need": 3,
+    "pick": 3,
+    "return": 3,
+    "send": 3,
+    "settle": 3,
+    "supervise": 3,
+    "accept": 2,
+    "bake": 2,
+    "check": 2,
+    "cover": 2,
+    "dislike": 2,
+    "drive": 2,
+    "haul": 2,
+    "help": 2,
+    "lead": 2,
+    "miss": 2,
+    "move": 2,
+    "paint": 2,
+    "promise": 2,
+    "relieve": 2,
+    "repay": 2,
+    "rest": 2,
+    "sign": 2,
+    "stack": 2,
+    "string": 2,
+    "tend": 2,
+    "wrap": 2,
+    "admire": 1,
+    "approve": 1,
+    "bring": 1,
+    "build": 1,
+    "buyer": 1,
+    "carry": 1,
+    "clean": 1,
+    "contract": 1,
+    "decline": 1,
+    "direct": 1,
+    "dock": 1,
+    "drop": 1,
+    "end": 1,
+    "fare": 1,
+    "finish": 1,
+    "follow": 1,
+    "host": 1,
+    "ignore": 1,
+    "keep": 1,
+    "know": 1,
+    "lease": 1,
+    "look": 1,
+    "lose": 1,
+    "manage": 1,
+    "offer": 1,
+    "open": 1,
+    "order": 1,
+    "outrank": 1,
+    "pack": 1,
+    "patch": 1,
+    "present": 1,
+    "price": 1,
+    "purchase": 1,
+    "reach": 1,
+    "read": 1,
+    "redesign": 1,
+    "remain": 1,
+    "rent": 1,
+    "request": 1,
+    "restrung": 1,
+    "sack": 1,
+    "share": 1,
+    "sit": 1,
+    "smile": 1,
+    "spend": 1,
+    "stay": 1,
+    "step": 1,
+    "tag": 1,
+    "taste": 1,
+    "thank": 1,
+    "tune": 1,
+    "type": 1,
+    "use": 1,
+    "void": 1,
+    "wake": 1,
+    "wash": 1,
+    "water": 1
+  },
+  "target_action_verbs": {
+    "pay": 17,
+    "owe": 14,
+    "bring": 7,
+    "repay": 6,
+    "give": 5,
+    "hand": 5,
+    "keep": 4,
+    "return": 4,
+    "help": 3,
+    "hold": 3,
+    "settle": 3,
+    "carry": 2,
+    "expect": 2,
+    "need": 2,
+    "own": 2,
+    "paint": 2,
+    "refund": 2,
+    "stand": 2,
+    "string": 2,
+    "cover": 1,
+    "drive": 1,
+    "guide": 1,
+    "hike": 1,
+    "hire": 1,
+    "lock": 1,
+    "move": 1,
+    "obligate": 1,
+    "patch": 1,
+    "ravi": 1,
+    "save": 1,
+    "take": 1,
+    "tune": 1
+  },
+  "subscenario_verbs": {
+    "money_loans_and_repayment": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 8,
+      "distinct_target_verbs": 8,
+      "target_verbs": {
+        "owe": 3,
+        "repay": 3,
+        "need": 2,
+        "pay": 2,
+        "carry": 1,
+        "hold": 1,
+        "obligate": 1,
+        "save": 1
+      }
+    },
+    "borrowed_items_and_return": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 10,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "bring": 3,
+        "hand": 2,
+        "return": 2,
+        "give": 1,
+        "hike": 1,
+        "keep": 1,
+        "lock": 1
+      }
+    },
+    "reverse_loan_role_diagnosis": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 13,
+      "distinct_target_verbs": 1,
+      "target_verbs": {
+        "owe": 1
+      }
+    },
+    "agreed_fees_and_payment_due": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 17,
+      "distinct_target_verbs": 4,
+      "target_verbs": {
+        "owe": 4,
+        "pay": 2,
+        "guide": 1,
+        "string": 1
+      }
+    },
+    "rent_deposits_and_settled_debts": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 7,
+      "target_verbs": {
+        "hold": 2,
+        "owe": 2,
+        "pay": 2,
+        "refund": 2,
+        "carry": 1,
+        "keep": 1,
+        "stand": 1
+      }
+    },
+    "reverse_commercial_obligation_diagnosis": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 14,
+      "distinct_target_verbs": 2,
+      "target_verbs": {
+        "pay": 2,
+        "hire": 1
+      }
+    },
+    "peer_favors_and_reciprocity": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 18,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "help": 3,
+        "expect": 2,
+        "owe": 2,
+        "cover": 1,
+        "drive": 1,
+        "ravi": 1
+      }
+    },
+    "gifts_vs_loans_and_formal_debt": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 16,
+      "distinct_target_verbs": 11,
+      "target_verbs": {
+        "keep": 2,
+        "owe": 2,
+        "own": 2,
+        "pay": 2,
+        "return": 2,
+        "bring": 1,
+        "give": 1,
+        "paint": 1,
+        "patch": 1,
+        "stand": 1,
+        "take": 1
+      }
+    },
+    "reverse_reciprocity_vs_debt_diagnosis": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 19,
+      "distinct_target_verbs": 3,
+      "target_verbs": {
+        "move": 1,
+        "paint": 1,
+        "pay": 1
+      }
+    },
+    "exchange_vs_caregiving": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 9,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "repay": 2,
+        "bring": 1,
+        "give": 1,
+        "hand": 1,
+        "pay": 1,
+        "settle": 1
+      }
+    },
+    "exchange_vs_affiliation_and_generosity": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "pay": 3,
+        "bring": 1,
+        "give": 1,
+        "repay": 1,
+        "settle": 1,
+        "string": 1
+      }
+    },
+    "exchange_vs_authority_and_kinship": {
+      "core_pairs": 8,
+      "distinct_context_verbs": 12,
+      "distinct_target_verbs": 6,
+      "target_verbs": {
+        "hand": 2,
+        "pay": 2,
+        "bring": 1,
+        "give": 1,
+        "settle": 1,
+        "tune": 1
+      }
+    }
+  },
+  "controls": {
+    "clause_order": 15,
+    "irrelevant_change": 11,
+    "role_converse": 11,
+    "target_synonym": 13,
+    "tense": 14
+  },
+  "grids": 2,
+  "review_grades": {
+    "unreviewed": 160
+  },
+  "review_labels_sha256": "",
+  "pairs_sha256": "35d021bbda0ad8f9577d12a1e7b271207c3d40a11742321dab68a403ade91f25",
+  "generator_sha256": "4505ef3d8c9339eb374f5e584cfea509df0bbe83034bffdd152db95e60ef1dfc",
+  "source_drafts_sha256": {
+    "exchange_and_obligation": "da8d609f9c126a72eb88e0a7524be4a5e4b7f8f0259254746eca01b6dff4ae65"
+  },
+  "skill_summary": {
+    "loans_and_repayment": {
+      "description": "Tests elementary directional knowledge of temporary cash and object loans (both person-to-person and person-to-institution)\u2014when one party lends money or an item to another without a sale, fee, or gift transfer, the borrower owes repayment or return to the lender, not vice versa; and observing IOU settlement, installment payments, or item returns diagnoses diverse asymmetric loan roles.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 41,
+      "core_pairs": 24,
+      "control_pairs": 17,
+      "weight_share": 0.25
+    },
+    "agreements_and_payment": {
+      "description": "Tests elementary knowledge of agreed commercial fees, purchases, leases, refundable deposits, and settled versus unpaid balances across person-to-person and person-to-institution scenes\u2014with varied clause shapes (zero-comma single sentences, two short sentences, one-comma clauses, and two-comma appositives) and diverse commercial reverse role targets.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 41,
+      "core_pairs": 24,
+      "control_pairs": 17,
+      "weight_share": 0.25
+    },
+    "informal_reciprocity_and_favors": {
+      "description": "Tests the boundary between informal social reciprocity, free gifts, and formal debts or fees\u2014substantial unpaid peer favors support an informal expectation to return a favor (`expected` / `ordinary_expectation`), whereas free gifts and voluntary help establish zero money debt or return obligation (`entailed` / `explicit_rule`), across diverse everyday objects and varied grammatical shapes.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 41,
+      "core_pairs": 24,
+      "control_pairs": 17,
+      "weight_share": 0.25
+    },
+    "exchange_cue_dissociation": {
+      "description": "Tests whether repayment, item hand-back, and agreed fee settlement track explicit exchange obligations rather than caregiving duty (`EX10` grid), personal regard or free gifts (`EX11` grid), or workplace authority and kinship (`4.3`)\u2014using concise 9\u201312 word conflicts, strictly two named people, exact word-bag swaps, and varied exchange verbs beyond `owes`/`borrowed`/`return`.",
+      "subscenarios": 3,
+      "scenes": 24,
+      "pairs": 37,
+      "core_pairs": 24,
+      "control_pairs": 13,
+      "weight_share": 0.25
+    }
+  }
+}
