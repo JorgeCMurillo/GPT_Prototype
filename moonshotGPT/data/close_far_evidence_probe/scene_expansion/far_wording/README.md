@@ -52,7 +52,7 @@ The parent evaluator supports far-variant grouping and this dataset's main/contr
 ## Files and regeneration
 
 - `components.json`: three variant types with templates by source context structure.
-- `generated/probes.csv` / `.jsonl`: all 3,456 pairs.
+- `generated/probes.jsonl` (CSV with `--export-csv`): all 3,456 pairs.
 - `generated/matches.csv`: 2,592 baseline-to-variant comparisons.
 - `generated/lexical_matches.csv`: 864 one-word far/distant comparisons.
 - `generated/review_examples.csv`: 24 Maya/ball/feet pairs, covering four far descriptions × three context structures × two target orders.

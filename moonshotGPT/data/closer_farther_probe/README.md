@@ -92,7 +92,7 @@ From the repository root, using the installed environment:
 The default tokenizer is the local Qwen3 19.5k checkpoint. Pass `--tokenizer /path/to/local/checkpoint` to use another tokenizer; token counts and their ordering are then revalidated.
 
 - `components.json`: seed, limits, units, entities, nine context templates, evidence labels, targets.
-- `generated/probes.csv` / `.jsonl`: 7,776 labeled contexts.
+- `generated/probes.jsonl` (CSV with `--export-csv`): 7,776 labeled contexts.
 - `generated/numeric_cases.csv`: 12 reproducible distance/movement cases.
 - `generated/matched_examples.csv`: 3,888 explicit-to-situation matches.
 - `generated/unit_matches.csv`: 5,184 unit comparisons.

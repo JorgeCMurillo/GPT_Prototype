@@ -32,18 +32,17 @@ of an explicit front/behind facing value—are also tagged.
 
 ## Generation and review
 
-Run these commands from the `moonshotGPT` directory. The published JSONL and CSV
-are losslessly compressed; the generator and manifest are preserved unchanged.
+Run these commands from the `moonshotGPT` directory. The published JSONL snapshot
+uses gzip compression.
 The manifest's output hash refers to the **decompressed JSONL** bytes.
 
 ```bash
 gzip -dk data/spatial_neutral_context_probe/generated/neutral_probes.jsonl.gz
-gzip -dk data/spatial_neutral_context_probe/generated/neutral_probes.csv.gz
 python -m pytest tests/test_spatial_neutral_context_probe.py -q
 ```
 
 Tests read the compressed snapshot directly; extraction is only needed by tools
-that expect plain JSONL or CSV. The full dataset includes C0, both original
+that expect plain JSONL. The full dataset includes C0, both original
 contexts and targets, source hashes, and witness metadata.
 
 To regenerate from the original inputs:
@@ -57,11 +56,11 @@ its recorded path under `moonshotGPT`, with the recorded SHA-256. In particular,
 the closer/farther inputs under `runs/research/bos_aligned_proto/` are local run
 artifacts and are not included in this checkout. The published snapshot and its
 validation tests do not require those run files. Regeneration produces plain
-JSONL and CSV; it does not replace the published compressed snapshot.
+JSONL. Add `--export-csv` for a CSV copy. The compressed snapshot stays unchanged.
 
 Generated artifacts:
 
-- `neutral_probes.jsonl.gz` and `.csv.gz`: full matched triplets and metadata.
+- `neutral_probes.jsonl.gz`: full matched triplets and metadata.
 - `review_examples.md`: one example per source/family/evidence/rule cell.
 - `manifest.json`: counts, source hashes, output hash, and validation status.
 

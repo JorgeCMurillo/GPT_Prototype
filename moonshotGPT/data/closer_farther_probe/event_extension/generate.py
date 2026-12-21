@@ -25,6 +25,7 @@ def load_csv(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tokenizer", default=DEFAULT_TOKENIZER)
+    parser.add_argument("--export-csv", action="store_true", help="Also write probes.csv.")
     args = parser.parse_args()
     config_path = ROOT / "components.json"
     config = json.loads(config_path.read_text())
@@ -274,7 +275,8 @@ def main():
         assert row["context_entity_order"] == expected, row["probe_id"]
     out = ROOT / "generated"
     out.mkdir(exist_ok=True)
-    write_csv(out / "probes.csv", rows)
+    if args.export_csv:
+        write_csv(out / "probes.csv", rows)
     (out / "probes.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
     write_csv(out / "matches.csv", matches)
     write_csv(out / "direct_examples.csv", [r for r in rows if r["condition_id"] == "direct_label"])

@@ -19,6 +19,7 @@ from data.closer_farther_probe.generate import DEFAULT_TOKENIZER, write_csv
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tokenizer", default=DEFAULT_TOKENIZER)
+    parser.add_argument("--export-csv", action="store_true", help="Also write probes.csv.")
     args = parser.parse_args()
 
     config_path = ROOT / "components.json"
@@ -135,7 +136,8 @@ def main():
     assert len(matches) == 3584
     out = ROOT / "generated"
     out.mkdir(exist_ok=True)
-    write_csv(out / "probes.csv", rows)
+    if args.export_csv:
+        write_csv(out / "probes.csv", rows)
     (out / "probes.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
     write_csv(out / "matches.csv", matches)
     for key in ["settings", "names", "objects", "evidence_conditions", "target_orders"]:

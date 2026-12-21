@@ -28,6 +28,22 @@ moonshotGPT/**/*.safetensors
 moonshotGPT/**/*.bin
 moonshotGPT/**/*.log
 
+# Optional spatial benchmark exports (--export-csv)
+moonshotGPT/data/above_below_situation_probe/generated/probes.csv
+moonshotGPT/data/cardinal_situation_probe/generated/probes.csv
+moonshotGPT/data/close_far_evidence_probe/matched_scenes/generated/probes.csv
+moonshotGPT/data/close_far_evidence_probe/scene_expansion/far_wording/generated/probes.csv
+moonshotGPT/data/close_far_evidence_probe/scene_expansion/wording_pairs/generated/probes.csv
+moonshotGPT/data/closer_farther_probe/both_move_minimal/generated/contexts.csv
+moonshotGPT/data/closer_farther_probe/both_move_minimal/generated/pairs.csv
+moonshotGPT/data/closer_farther_probe/event_extension/generated/probes.csv
+moonshotGPT/data/closer_farther_probe/generated/probes.csv
+moonshotGPT/data/closer_farther_probe/non_numeric/generated/numeric_aligned_pairs.csv
+moonshotGPT/data/closer_farther_probe/non_numeric/generated/numeric_aligned_probes.csv
+moonshotGPT/data/left_right_situation_probe/generated/probes.csv
+moonshotGPT/data/spatial_neutral_context_probe/generated/neutral_probes.csv
+moonshotGPT/data/spatial_neutral_context_probe/generated/neutral_probes.csv.gz
+
 # publish-safe committed artifacts
 !moonshotGPT/blimp_fast/
 !moonshotGPT/blimp_fast/**

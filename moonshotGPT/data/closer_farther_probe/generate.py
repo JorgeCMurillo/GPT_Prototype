@@ -28,6 +28,7 @@ def write_csv(path, rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--tokenizer', default=DEFAULT_TOKENIZER, help='Local tokenizer for token counts; defaults to the Qwen3 19.5k checkpoint.')
+    parser.add_argument("--export-csv", action="store_true", help="Also write probes.csv.")
     args = parser.parse_args()
     tokenizer = AutoTokenizer.from_pretrained(args.tokenizer, local_files_only=True)
     path = ROOT / 'components.json'
@@ -173,7 +174,8 @@ def main():
     out = ROOT / 'generated'
     out.mkdir(exist_ok=True)
     (out / 'probes.jsonl').write_text(''.join(json.dumps(r) + '\n' for r in rows))
-    write_csv(out / 'probes.csv', rows)
+    if args.export_csv:
+        write_csv(out / 'probes.csv', rows)
     write_csv(out / 'matched_examples.csv', matches)
     write_csv(out / 'unit_matches.csv', unit_matches)
     write_csv(out / 'length_matches.csv', length_matches)

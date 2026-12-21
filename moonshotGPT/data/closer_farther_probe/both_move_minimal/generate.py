@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate minimal within-family closer/farther/unchanged co-movement pairs."""
 
+import argparse
 import csv
 import hashlib
 import json
@@ -69,6 +70,9 @@ def numeric_state(case, outcome, slow):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--export-csv", action="store_true", help="Also write contexts.csv and pairs.csv.")
+    args = parser.parse_args()
     config_path = ROOT / "components.json"
     config = json.loads(config_path.read_text(encoding="utf-8"))
     parent_path = (ROOT / config["parent_components"]).resolve()
@@ -170,10 +174,11 @@ def main():
 
     out = ROOT / "generated"
     out.mkdir(exist_ok=True)
-    write_csv(out / "contexts.csv", contexts)
+    if args.export_csv:
+        write_csv(out / "contexts.csv", contexts)
+        write_csv(out / "pairs.csv", pairs)
     (out / "contexts.jsonl").write_text(
         "".join(json.dumps(row) + "\n" for row in contexts), encoding="utf-8")
-    write_csv(out / "pairs.csv", pairs)
     (out / "pairs.jsonl").write_text(
         "".join(json.dumps(row) + "\n" for row in pairs), encoding="utf-8")
     review_contexts = [row for row in contexts if row["name_id"] == "name_0"

@@ -67,7 +67,7 @@ CUDA_VISIBLE_DEVICES=1 conda run -n babylm python \
   --model CHECKPOINT --out-dir RESULTS
 ```
 
-The generator writes `probes.csv`, `probes.jsonl`, a case catalog, review
+The generator writes `probes.jsonl` (CSV with `--export-csv`), a case catalog, review
 examples, and `variant_matches.csv`. The evaluator writes item-level and
 family-level scores, a family-balanced applied mean, the shared answer-bias
 table, and matched-variant consistency. The overall applied score averages

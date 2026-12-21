@@ -197,11 +197,14 @@ def write_csv(path,rows):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out-dir',type=Path,default=ROOT/'generated')
-    args=parser.parse_args()
+    parser.add_argument("--export-csv", action="store_true", help="Also write probes.csv.")
+    args = parser.parse_args()
     source=ROOT/'components.json';config=json.loads(source.read_text())
     rows,links=build(config)
     out=args.out_dir;out.mkdir(parents=True,exist_ok=True)
-    write_csv(out/'probes.csv',rows);write_csv(out/'variant_matches.csv',links)
+    if args.export_csv:
+        write_csv(out/'probes.csv',rows)
+    write_csv(out/'variant_matches.csv',links)
     (out/'probes.jsonl').write_text(''.join(json.dumps(r)+'\n' for r in rows))
     (out/'case_catalog.json').write_text(json.dumps(config['cases'],indent=2)+'\n')
     report=['# Cardinal event and simple-control examples','',

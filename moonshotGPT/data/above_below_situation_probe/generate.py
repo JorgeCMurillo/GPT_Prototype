@@ -262,6 +262,7 @@ def make_matches(rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out-dir", type=Path, default=ROOT / "generated")
+    parser.add_argument("--export-csv", action="store_true", help="Also write probes.csv.")
     args = parser.parse_args()
     config_path = ROOT / "components.json"
     config = json.loads(config_path.read_text(encoding="utf-8"))
@@ -287,7 +288,8 @@ def main():
     matches = make_matches(rows)
     out = args.out_dir
     out.mkdir(parents=True, exist_ok=True)
-    write_csv(out / "probes.csv", rows)
+    if args.export_csv:
+        write_csv(out / "probes.csv", rows)
     (out / "probes.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
     write_csv(out / "variant_matches.csv", matches)
     catalog = [{"case_id": case["id"], "event_family": case["event_family"],

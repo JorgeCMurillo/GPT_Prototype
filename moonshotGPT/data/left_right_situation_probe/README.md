@@ -78,7 +78,7 @@ python data/left_right_situation_probe/generate.py
 `components.json` is the editable case and factor inventory. Generation
 validates final relations, event-family constraints, unchanged motion direction
 across no-crossing pairs, unique IDs, expected family counts, and matched-link
-invariants. Output under `generated/` includes CSV/JSONL probes, a case catalog,
+invariants. Output under `generated/` includes JSONL probes (CSV with `--export-csv`), a case catalog,
 matched links, a manifest, and readable `review_examples.md` plus CSV examples.
 
 Run the evaluator with a local Hugging Face causal-LM checkpoint:

@@ -24,7 +24,7 @@ The 6,288 comparison links hold targets fixed and cover baseline versus close-on
 - [components.json](components.json): editable families and structure templates.
 - [generated/paired_overview.csv](generated/paired_overview.csv): four concise Maya/ball examples.
 - [generated/review_examples.csv](generated/review_examples.csv): examples across structures, target orders, and modes.
-- `generated/probes.csv` / `.jsonl`: all examples and diagnostic labels.
+- `generated/probes.jsonl` (CSV with `--export-csv`): all examples and diagnostic labels.
 - `generated/matches.csv`: links for controlled comparisons.
 - `generated/manifest.json`: counts, validation, input hashes, and tokenizer information.
 

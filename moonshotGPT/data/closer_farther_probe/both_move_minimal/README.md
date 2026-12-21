@@ -41,4 +41,6 @@ Regenerate from the repository root:
 python data/closer_farther_probe/both_move_minimal/generate.py
 ```
 
+Add `--export-csv` to also write `contexts.csv` and `pairs.csv`.
+
 The generated manifest marks this additive batch as unevaluated.

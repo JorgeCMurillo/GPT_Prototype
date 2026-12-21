@@ -20,7 +20,7 @@ The physical close context requires an inference from an object at the person's 
 
 The 3,584 match links compare evidence within a scene, the two distance-phrase entity orders, the two target orders under identical contexts, and each setting against the gym while holding entities, evidence, targets, and target order fixed. The two distance forms contain exactly the same words apart from order and capitalization. Setting, template, name, and object variations are repeated measurements rather than independent scenes.
 
-Files in `generated/` include all probes as CSV and JSONL, the comparison links, component tables, a scene overview, review examples for the gym and courtyard, and a manifest containing counts, hashes, tokenizer information, and validation status. Mean target-token log likelihood is the default score.
+Files in `generated/` include all probes as JSONL (CSV with `--export-csv`), the comparison links, component tables, a scene overview, review examples for the gym and courtyard, and a manifest containing counts, hashes, tokenizer information, and validation status. Mean target-token log likelihood is the default score.
 
 The probe was evaluated on **Qwen3 359M at 19.5k steps**. Generation status remains recorded in the input manifest; evaluation artifacts and an input snapshot are saved at `runs/research/bos_aligned_proto/close_far_evidence_probe/qwen3_359m_step19500_matched_scenes_v1_1/` from the repository root.
 

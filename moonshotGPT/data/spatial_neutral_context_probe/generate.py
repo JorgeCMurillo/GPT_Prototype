@@ -638,6 +638,7 @@ def render_review(rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out-dir", type=Path, default=HERE / "generated")
+    parser.add_argument("--export-csv", action="store_true", help="Also write neutral_probes.csv.")
     args = parser.parse_args()
     rows = load_regular() + load_closer_farther()
     rows.sort(key=lambda r: (r["benchmark_block"], r["category"], r["source_dataset"], r["source_pair_id"]))
@@ -646,7 +647,8 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     jsonl = out / "neutral_probes.jsonl"
     jsonl.write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows))
-    write_csv_rows(out / "neutral_probes.csv", rows)
+    if args.export_csv:
+        write_csv_rows(out / "neutral_probes.csv", rows)
     (out / "review_examples.md").write_text(render_review(rows))
     rules = Counter(r["neutralization_rule_id"] for r in rows)
     manifest = {

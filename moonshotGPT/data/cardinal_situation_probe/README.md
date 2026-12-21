@@ -151,7 +151,7 @@ python -m pytest -q tests/test_cardinal_situation_probe.py
 `components.json` contains the nine endpoint pairs, location pool, conventions,
 and entity-clause templates. `generated/` contains:
 
-- `probes.csv` and `probes.jsonl`: all texts and observable metadata.
+- `probes.jsonl` (CSV with `--export-csv`): all texts and observable metadata.
 - `case_catalog.json`: underlying initial/final states.
 - `review_examples.md`: all 1,344 readable pairs.
 - `variant_matches.csv`: length, evidence-format, axis, both entity orders,

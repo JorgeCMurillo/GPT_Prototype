@@ -20,6 +20,7 @@ from data.closer_farther_probe.generate import DEFAULT_TOKENIZER, write_csv
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--tokenizer', default=DEFAULT_TOKENIZER)
+    parser.add_argument("--export-csv", action="store_true", help="Also write the numeric_aligned CSV files.")
     args = parser.parse_args()
     config_path = ROOT/'components.json'
     config = json.loads(config_path.read_text())
@@ -208,9 +209,11 @@ def main():
     out.mkdir(exist_ok=True)
     for file,contents in [('probes',rows),('pairs',pairs),('length_matches',length_matches),('numeric_matches',links),
                           ('minimal_control_matches',controls),
-                          ('numeric_aligned_probes',numeric),('numeric_aligned_pairs',numeric_pairs),
                           ('templates',config['templates']+config['minimal_templates']),('names',parent['names']),('objects',objects)]:
         write_csv(out/(file+'.csv'),contents)
+    if args.export_csv:
+        write_csv(out / "numeric_aligned_probes.csv", numeric)
+        write_csv(out / "numeric_aligned_pairs.csv", numeric_pairs)
     for file,contents in [('probes',rows),('pairs',pairs),('numeric_aligned_probes',numeric),('numeric_aligned_pairs',numeric_pairs)]:
         (out/(file+'.jsonl')).write_text(''.join(json.dumps(r)+'\n' for r in contents))
     write_csv(out/'review_examples.csv',[r for r in rows if r['name_id']=='name_0' and r['object_id']=='obj_cone'])

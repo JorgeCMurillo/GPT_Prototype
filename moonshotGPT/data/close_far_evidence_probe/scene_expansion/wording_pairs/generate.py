@@ -18,7 +18,8 @@ from data.closer_farther_probe.generate import DEFAULT_TOKENIZER,write_csv
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--tokenizer',default=DEFAULT_TOKENIZER)
-    args=parser.parse_args()
+    parser.add_argument("--export-csv", action="store_true", help="Also write probes.csv.")
+    args = parser.parse_args()
     cfg_path=ROOT/'components.json';cfg=json.loads(cfg_path.read_text())
     source_path=ROOT/cfg['source_probes']
     source=[json.loads(s) for s in source_path.read_text().splitlines()]
@@ -90,7 +91,9 @@ def main():
         assert sum(r['mode']=='symmetric_pair' and r['wording_family_id']==family['id'] for r in rows)==240
     assert len({(r['Context1'],r['Context2'],r['Target1'],r['Target2']) for r in paired.values()})==960
     out=ROOT/'generated';out.mkdir(exist_ok=True)
-    write_csv(out/'probes.csv',rows);write_csv(out/'matches.csv',matches)
+    if args.export_csv:
+        write_csv(out/'probes.csv',rows)
+    write_csv(out/'matches.csv',matches)
     (out/'probes.jsonl').write_text(''.join(json.dumps(r)+'\n' for r in rows))
     write_csv(out/'families.csv',cfg['families'])
     write_csv(out/'review_examples.csv',[r for r in rows if r['name_id']=='name_0' and r['object_id']=='obj_ball' and (r['source_scene_id']=='between_feet' or r['mode']=='symmetric_pair')])

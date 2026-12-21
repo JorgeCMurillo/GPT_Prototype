@@ -192,12 +192,14 @@ def write_csv(path, rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out-dir", type=Path, default=ROOT / "generated")
+    parser.add_argument("--export-csv", action="store_true", help="Also write probes.csv.")
     args = parser.parse_args()
     source = ROOT / "components.json"
     config = json.loads(source.read_text())
     rows, matches = build(config)
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    write_csv(args.out_dir / "probes.csv", rows)
+    if args.export_csv:
+        write_csv(args.out_dir / "probes.csv", rows)
     (args.out_dir / "probes.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
     write_csv(args.out_dir / "variant_matches.csv", matches)
     review = [r for r in rows if r["object_pair_id"] == "ball_cone" and r["length_band"] == "compact" and r["context_entity_order"] == r["target_entity_order"] == "target_first"]

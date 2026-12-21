@@ -65,8 +65,8 @@ Use binary full-target **mean token log likelihood** as the primary score. For e
 
 - `probes.csv` / `.jsonl`: 280 nonnumeric contexts.
 - `pairs.csv` / `.jsonl`: 140 nonnumeric pairs.
-- `numeric_aligned_probes.csv` / `.jsonl`: 4,320 matched numeric contexts.
-- `numeric_aligned_pairs.csv` / `.jsonl`: 2,160 matched numeric pairs.
+- `numeric_aligned_probes.jsonl`: 4,320 matched numeric contexts.
+- `numeric_aligned_pairs.jsonl`: 2,160 matched numeric pairs. Add `--export-csv` to also export both numeric tables as CSV.
 - `numeric_matches.csv`: 4,320 exact distance-slot substitution links. `original_numeric_probe_id` refers to a previous example before adding the shared clause, or is blank for a new object.
 - `length_matches.csv`: 80 nonnumeric wording comparisons against the standard reference.
 - `minimal_control_matches.csv`: 280 comparisons involving short forms.
