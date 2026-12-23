@@ -1,6 +1,6 @@
 # Social interactions (combined release)
 
-Compiled release `social_interactions_v0_1` containing **475 pairs** across **4 families**, **14 skills**, **38 sub-scenarios**, and **304 scenes**.
+Compiled release `social_interactions_v0_1` containing **481 pairs** across **4 families**, **14 skills**, **38 sub-scenarios**, and **304 scenes**.
 
 Context1 supports Target1; Context2 supports Target2.
 
@@ -10,22 +10,22 @@ Equal family weight -> equal skills within family -> equal sub-scenarios within 
 
 | Family | Skill | Sub-scenarios | Scenes | Pairs (core + ctrl) | Share of score |
 | --- | --- | ---: | ---: | ---: | ---: |
-| `helping_and_hindering` | `progress_toward_a_goal` | 2 | 16 | 25 (16 + 9) | 6.25% |
+| `helping_and_hindering` | `progress_toward_a_goal` | 2 | 16 | 26 (16 + 10) | 6.25% |
 | `helping_and_hindering` | `effort_and_cost` | 3 | 24 | 37 (24 + 13) | 6.25% |
-| `helping_and_hindering` | `enabling_and_blocking` | 3 | 24 | 37 (24 + 13) | 6.25% |
+| `helping_and_hindering` | `enabling_and_blocking` | 3 | 24 | 38 (24 + 14) | 6.25% |
 | `helping_and_hindering` | `helping_cue_dissociation` | 2 | 16 | 26 (16 + 10) | 6.25% |
 | `requests_and_responses` | `accepting_and_declining` | 3 | 24 | 37 (24 + 13) | 8.33% |
-| `requests_and_responses` | `following_a_request` | 3 | 24 | 37 (24 + 13) | 8.33% |
-| `requests_and_responses` | `request_cue_dissociation` | 2 | 16 | 26 (16 + 10) | 8.33% |
-| `agreement_and_disagreement` | `comparing_positions` | 3 | 24 | 37 (24 + 13) | 8.33% |
-| `agreement_and_disagreement` | `disagreement_vs_non_conflict` | 3 | 24 | 37 (24 + 13) | 8.33% |
+| `requests_and_responses` | `following_a_request` | 3 | 24 | 38 (24 + 14) | 8.33% |
+| `requests_and_responses` | `request_cue_dissociation` | 2 | 16 | 27 (16 + 11) | 8.33% |
+| `agreement_and_disagreement` | `comparing_positions` | 3 | 24 | 38 (24 + 14) | 8.33% |
+| `agreement_and_disagreement` | `disagreement_vs_non_conflict` | 3 | 24 | 38 (24 + 14) | 8.33% |
 | `agreement_and_disagreement` | `agreement_cue_dissociation` | 2 | 16 | 26 (16 + 10) | 8.33% |
 | `threats_and_incentives` | `threatening_and_warning` | 3 | 24 | 37 (24 + 13) | 6.25% |
 | `threats_and_incentives` | `rewards_and_penalties` | 2 | 16 | 25 (16 + 9) | 6.25% |
 | `threats_and_incentives` | `coercive_and_conditional_pressure` | 4 | 32 | 49 (32 + 17) | 6.25% |
 | `threats_and_incentives` | `threat_cue_dissociation` | 3 | 24 | 39 (24 + 15) | 6.25% |
 
-## Family: `helping_and_hindering` (80 scenes, 125 pairs)
+## Family: `helping_and_hindering` (80 scenes, 127 pairs)
 
 ### HH01a (skill=`progress_toward_a_goal` | sub=`goal_progress_forward` | `nora_ben_room_lighting` | design=`goal_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:7/6 | tier=`simple_baseline` | setting=`household` | regularity_id=`hh_goal_progress_lighting` | queried_property=`goal_progress` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_effect` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`HH02a`)
 
@@ -182,6 +182,18 @@ Review: 18w / 18w; 10w / 10w. Matched irrelevant-change control adding a blue pe
 **Target2:** Mia's change does not help Omar out.
 
 Review: 16w / 16w; 7w / 7w. Matched negated-target control of HH01e with zero negation in contexts.
+
+### HH01n (skill=`progress_toward_a_goal` | sub=`goal_progress_forward` | `rosa_omar_paint_shade` | design=`effect_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:8/8 | control=`role_swap` | role_swap=`swapped` | setting=`household` | regularity_id=`hh_goal_progress_paint_shade` | queried_property=`goal_progress` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_effect` | agent_count=`2` | valence_alignment=`neutral` | matched=`HH01h` | parent=`HH01h`)
+
+**Context1:** With Omar aiming for lighter gray paint, Rosa mixes in white tint and brightens the shade.
+
+**Context2:** With Omar aiming for lighter gray paint, Rosa mixes in black tint and deepens the shade.
+
+**Target1:** Rosa moves the paint closer to Omar's aim.
+
+**Target2:** Rosa moves the paint farther from Omar's aim.
+
+Review: 16w / 16w; 8w / 8w. Matched role-swap control of HH01h swapping Rosa and Omar.
 
 ### HH02a (skill=`progress_toward_a_goal` | sub=`goal_progress_reverse` | `nora_ben_room_lighting_rev` | design=`outcome_flip__concept_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:14/13, T:4/4 | tier=`reverse_diagnostic` | setting=`household` | regularity_id=`hh_goal_progress_lighting` | queried_property=`effect_direction` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_outcome` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`HH01a`)
 
@@ -927,6 +939,18 @@ Review: 19w / 19w; 7w / 8w. Matched irrelevant-change control adding a color det
 
 Review: 17w / 18w; 7w / 7w. Matched negated-target control of HH06e with zero negation in contexts.
 
+### HH06n (skill=`enabling_and_blocking` | sub=`sole_resource_access` | `rosa_kenji_attic_ladder` | design=`action_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:8/7 | control=`role_swap` | role_swap=`swapped` | setting=`household` | regularity_id=`hh_enable_resource_ladder` | queried_property=`task_enablement` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_action` | agent_count=`2` | valence_alignment=`neutral` | matched=`HH06h` | parent=`HH06h`)
+
+**Context1:** Rosa hauls away the house's only ladder while Kenji tries to reach the attic hatch.
+
+**Context2:** Rosa sets up the house's only ladder while Kenji tries to reach the attic hatch.
+
+**Target1:** Rosa cuts off Kenji's access to the attic.
+
+**Target2:** Rosa gives Kenji access to the attic.
+
+Review: 15w / 15w; 8w / 7w. Matched role-swap control of HH06h swapping Kenji and Rosa.
+
 ### HH07a (skill=`enabling_and_blocking` | sub=`sole_route_or_opportunity` | `kate_sam_trail_gate` | design=`action_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:8/8 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`hh_enable_route_gate` | queried_property=`task_enablement` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_action` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`HH08d`)
 
 **Context1:** Only one gate leads onto the trail Kate plans to hike. Sam unlatches the gate.
@@ -1527,7 +1551,7 @@ Review: 14w / 14w; 5w / 4w. Matched target-synonym control of HH10f.
 
 Review: 14w / 14w; 5w / 6w. Matched clause-order control of HH10g preserving exact word bags.
 
-## Family: `requests_and_responses` (64 scenes, 100 pairs)
+## Family: `requests_and_responses` (64 scenes, 102 pairs)
 
 ### RR01a (skill=`accepting_and_declining` | sub=`accept_vs_decline_perform` | `maya_leo_email_invoice` | design=`reply_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:5/5 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`rr_reply_perform_invoice` | queried_property=`request_commitment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_reply` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`RR03a`)
 
@@ -2129,6 +2153,18 @@ Review: 17w / 17w; 6w / 5w. Matched irrelevant-change control adding a window de
 
 Review: 16w / 17w; 6w / 6w. Matched negated-target control of RR04e with zero negation in contexts.
 
+### RR04n (skill=`following_a_request` | sub=`requested_action_vs_opposite` | `hana_ravi_chill_cider` | design=`request_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:4/4 | control=`role_swap` | role_swap=`swapped` | setting=`shop_cafe` | regularity_id=`rr_follow_opposite_cider` | queried_property=`request_fulfillment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_action` | agent_count=`2` | valence_alignment=`neutral` | matched=`RR04g` | parent=`RR04g`)
+
+**Context1:** Because Ravi orders cold cider, Hana pours the cider over ice cubes.
+
+**Context2:** Because Ravi orders warm cider, Hana pours the cider over ice cubes.
+
+**Target1:** Hana matches Ravi's order.
+
+**Target2:** Hana misses Ravi's order.
+
+Review: 12w / 12w; 4w / 4w. Matched role-swap control of RR04g swapping Hana and Ravi.
+
 ### RR05a (skill=`following_a_request` | sub=`binding_detail_match` | `maya_leo_draft_format` | design=`request_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:4/6 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`rr_follow_detail_format` | queried_property=`request_fulfillment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_action` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`RR06d`)
 
 **Context1:** Maya leaves a note requesting a paper copy. Leo prints out the draft for Maya.
@@ -2573,6 +2609,18 @@ Review: 17w / 18w; 5w / 5w. Matched target-synonym control of RR07f.
 
 Review: 15w / 16w; 5w / 4w. Matched irrelevant-change control adding a marker.
 
+### RR07n (skill=`request_cue_dissociation` | sub=`fulfillment_vs_verbal_reply` | `clara_jude_parcel_reply_conflict` | design=`action_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:6/6 | control=`role_swap` | role_swap=`swapped` | cue_alignment=`conflicting` | setting=`street_transit` | regularity_id=`rr_parcel_vs_reply` | queried_property=`request_fulfillment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`interaction_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | matched=`RR07i` | parent=`RR07i`)
+
+**Context1:** Jude left a note to deliver the parcel at dawn. Clara agreed yet delivered it after dusk.
+
+**Context2:** Jude left a note to deliver the parcel at dawn. Clara refused yet delivered it at sunrise.
+
+**Target1:** Clara missed the timing Jude noted.
+
+**Target2:** Clara met the timing Jude noted.
+
+Review: 17w / 17w; 6w / 6w. Matched role-swap control of RR07i swapping Clara and Jude.
+
 ### RR08a (skill=`request_cue_dissociation` | sub=`current_request_vs_usual_habit` | `maya_owen_format_habit_grid_aligned` | design=`request_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:4/4 | tier=`dissociation` | cue_alignment=`aligned` | setting=`workplace` | regularity_id=`rr_request_vs_habit_format` | queried_property=`request_fulfillment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`interaction_cue_conflict` | agent_count=`2` | valence_alignment=`aligned` | grid=`RR08` | row_factor=`aligned` | column_factor=`base_order` | matched=`RR08b`)
 
 **Context1:** Maya messaged Owen for an online file. Maya usually prefers online files. Owen emailed the PDF.
@@ -2729,7 +2777,7 @@ Review: 18w / 18w; 5w / 5w. Matched target-synonym control of RR08f.
 
 Review: 16w / 16w; 5w / 5w. Matched irrelevant-change control adding a gym bag.
 
-## Family: `agreement_and_disagreement` (64 scenes, 100 pairs)
+## Family: `agreement_and_disagreement` (64 scenes, 102 pairs)
 
 ### AD01a (skill=`comparing_positions` | sub=`proposal_positions` | `maya_leo_evening_shift` | design=`stance_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:7/7 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`ad_prop_evening_shift` | queried_property=`position_alignment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`expressed_position` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`AD03a`)
 
@@ -2886,6 +2934,18 @@ Review: 15w / 15w; 6w / 6w. Matched irrelevant-change control adding a paper map
 **Target2:** Zara and Ali do not align on the redesign.
 
 Review: 15w / 15w; 9w / 9w. Matched negated-target control of AD01e with zero negation in contexts.
+
+### AD01n (skill=`comparing_positions` | sub=`proposal_positions` | `amina_rosa_practice_turf` | design=`stance_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:6/6 | control=`role_swap` | role_swap=`swapped` | setting=`sport_recreation` | regularity_id=`ad_prop_practice_turf` | queried_property=`position_alignment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`expressed_position` | agent_count=`2` | valence_alignment=`neutral` | matched=`AD01g` | parent=`AD01g`)
+
+**Context1:** Rosa supports moving soccer drills to synthetic turf, and Amina endorses switching to artificial turf.
+
+**Context2:** Rosa supports moving soccer drills to synthetic turf, and Amina endorses staying on natural grass.
+
+**Target1:** Rosa and Amina are in accord.
+
+**Target2:** Rosa and Amina are at odds.
+
+Review: 15w / 15w; 6w / 6w. Matched role-swap control of AD01g swapping Amina and Rosa.
 
 ### AD02a (skill=`comparing_positions` | sub=`factual_accounts` | `kate_sam_shuttle_time` | design=`account_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/15, T:6/6 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ad_fact_shuttle_time` | queried_property=`account_alignment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`expressed_position` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`AD03b`)
 
@@ -3330,6 +3390,18 @@ Review: 16w / 16w; 5w / 5w. Matched irrelevant-change control adding a binder.
 **Target2:** Mia does not leave Omar's remark unchallenged.
 
 Review: 14w / 14w; 7w / 7w. Matched negated-target control of AD04e with zero negation in contexts.
+
+### AD04n (skill=`disagreement_vs_non_conflict` | sub=`compatible_vs_conflicting` | `hana_ravi_office_ink` | design=`remark_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/17, T:6/6 | control=`role_swap` | role_swap=`swapped` | setting=`workplace` | regularity_id=`ad_nonconf_compat_ink` | queried_property=`claim_compatibility` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`expressed_position` | agent_count=`2` | valence_alignment=`neutral` | matched=`AD04h` | parent=`AD04h`)
+
+**Context1:** Ravi observes that the printer is nearly out of ink. Hana insists the ink cartridge is completely full.
+
+**Context2:** Ravi observes that the printer is nearly out of ink. Hana insists the stapler is completely empty.
+
+**Target1:** Ravi and Hana contradict each other.
+
+**Target2:** Ravi and Hana make compatible points.
+
+Review: 18w / 17w; 6w / 6w. Matched role-swap control of AD04h swapping Hana and Ravi.
 
 ### AD05a (skill=`disagreement_vs_non_conflict` | sub=`undecided_vs_opposing` | `kate_sam_pier_stop` | design=`reply_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:6/4 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ad_nonconf_undec_train` | queried_property=`stance_engagement` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`expressed_position` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`AD06d`)
 

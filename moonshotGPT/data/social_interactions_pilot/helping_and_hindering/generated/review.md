@@ -1,6 +1,6 @@
 # Social interactions: helping_and_hindering
 
-Compiled release `social_interactions_v0_1` containing **125 pairs** across **1 family**, **4 skills**, **10 sub-scenarios**, and **80 scenes**.
+Compiled release `social_interactions_v0_1` containing **127 pairs** across **1 family**, **4 skills**, **10 sub-scenarios**, and **80 scenes**.
 
 Context1 supports Target1; Context2 supports Target2.
 
@@ -10,12 +10,12 @@ Equal family weight -> equal skills within family -> equal sub-scenarios within 
 
 | Family | Skill | Sub-scenarios | Scenes | Pairs (core + ctrl) | Share of score |
 | --- | --- | ---: | ---: | ---: | ---: |
-| `helping_and_hindering` | `progress_toward_a_goal` | 2 | 16 | 25 (16 + 9) | 25.00% |
+| `helping_and_hindering` | `progress_toward_a_goal` | 2 | 16 | 26 (16 + 10) | 25.00% |
 | `helping_and_hindering` | `effort_and_cost` | 3 | 24 | 37 (24 + 13) | 25.00% |
-| `helping_and_hindering` | `enabling_and_blocking` | 3 | 24 | 37 (24 + 13) | 25.00% |
+| `helping_and_hindering` | `enabling_and_blocking` | 3 | 24 | 38 (24 + 14) | 25.00% |
 | `helping_and_hindering` | `helping_cue_dissociation` | 2 | 16 | 26 (16 + 10) | 25.00% |
 
-## Family: `helping_and_hindering` (80 scenes, 125 pairs)
+## Family: `helping_and_hindering` (80 scenes, 127 pairs)
 
 ### HH01a (skill=`progress_toward_a_goal` | sub=`goal_progress_forward` | `nora_ben_room_lighting` | design=`goal_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:7/6 | tier=`simple_baseline` | setting=`household` | regularity_id=`hh_goal_progress_lighting` | queried_property=`goal_progress` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_effect` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`HH02a`)
 
@@ -172,6 +172,18 @@ Review: 18w / 18w; 10w / 10w. Matched irrelevant-change control adding a blue pe
 **Target2:** Mia's change does not help Omar out.
 
 Review: 16w / 16w; 7w / 7w. Matched negated-target control of HH01e with zero negation in contexts.
+
+### HH01n (skill=`progress_toward_a_goal` | sub=`goal_progress_forward` | `rosa_omar_paint_shade` | design=`effect_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:8/8 | control=`role_swap` | role_swap=`swapped` | setting=`household` | regularity_id=`hh_goal_progress_paint_shade` | queried_property=`goal_progress` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_effect` | agent_count=`2` | valence_alignment=`neutral` | matched=`HH01h` | parent=`HH01h`)
+
+**Context1:** With Omar aiming for lighter gray paint, Rosa mixes in white tint and brightens the shade.
+
+**Context2:** With Omar aiming for lighter gray paint, Rosa mixes in black tint and deepens the shade.
+
+**Target1:** Rosa moves the paint closer to Omar's aim.
+
+**Target2:** Rosa moves the paint farther from Omar's aim.
+
+Review: 16w / 16w; 8w / 8w. Matched role-swap control of HH01h swapping Rosa and Omar.
 
 ### HH02a (skill=`progress_toward_a_goal` | sub=`goal_progress_reverse` | `nora_ben_room_lighting_rev` | design=`outcome_flip__concept_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:14/13, T:4/4 | tier=`reverse_diagnostic` | setting=`household` | regularity_id=`hh_goal_progress_lighting` | queried_property=`effect_direction` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_outcome` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`HH01a`)
 
@@ -916,6 +928,18 @@ Review: 19w / 19w; 7w / 8w. Matched irrelevant-change control adding a color det
 **Target2:** Jude does not let Clara start driving.
 
 Review: 17w / 18w; 7w / 7w. Matched negated-target control of HH06e with zero negation in contexts.
+
+### HH06n (skill=`enabling_and_blocking` | sub=`sole_resource_access` | `rosa_kenji_attic_ladder` | design=`action_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:8/7 | control=`role_swap` | role_swap=`swapped` | setting=`household` | regularity_id=`hh_enable_resource_ladder` | queried_property=`task_enablement` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_action` | agent_count=`2` | valence_alignment=`neutral` | matched=`HH06h` | parent=`HH06h`)
+
+**Context1:** Rosa hauls away the house's only ladder while Kenji tries to reach the attic hatch.
+
+**Context2:** Rosa sets up the house's only ladder while Kenji tries to reach the attic hatch.
+
+**Target1:** Rosa cuts off Kenji's access to the attic.
+
+**Target2:** Rosa gives Kenji access to the attic.
+
+Review: 15w / 15w; 8w / 7w. Matched role-swap control of HH06h swapping Kenji and Rosa.
 
 ### HH07a (skill=`enabling_and_blocking` | sub=`sole_route_or_opportunity` | `kate_sam_trail_gate` | design=`action_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:8/8 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`hh_enable_route_gate` | queried_property=`task_enablement` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_action` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`HH08d`)
 

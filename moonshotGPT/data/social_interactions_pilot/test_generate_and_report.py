@@ -1,6 +1,7 @@
 """Unit tests for the social_interactions_pilot catalog, compiler, validator, controls, and scorer."""
 import json
 import math
+import re
 from pathlib import Path
 import sys
 
@@ -164,7 +165,7 @@ def test_compiled_release_integrity():
         manifest = json.loads((generate.ROOT / fam / "generated" / "manifest.json").read_text(encoding="utf-8"))
         assert manifest["predicate_leak_warnings"] == []
     rows_all, weights_all, _ = report.load_dataset("all")
-    assert len(rows_all) == 475
+    assert len(rows_all) == 481
     assert len(controls.grids(rows_all)) == 9
     assert math.isclose(sum(weights_all.values()), 1.0, rel_tol=1e-9)
 
@@ -180,8 +181,24 @@ def test_compiled_release_integrity():
     ]
     both = report.score_both_axes(perfect, rows_all, weights_all)
     for _, (summary, items) in both.items():
-        assert len(items) == 475
+        assert len(items) == len(rows_all)
         assert math.isclose(summary["both_directions_correct_rate"], 1.0)
         assert math.isclose(summary["substantive_skills_only"]["both_directions_correct_rate"], 1.0)
         assert summary["direction_comparison"]["matched_regularity_count"] == 80
         assert all(g["all_passed"] for g in summary["control_checks"]["grids"].values())
+
+
+def test_role_swaps_exchange_only_participant_names():
+    rows, _, _ = report.load_dataset("all")
+    core = {r["pair_id"]: r for r in rows if not r.get("control")}
+    for family in catalog.PLANNED_FAMILIES:
+        swaps = [r for r in rows if r["family"] == family and r.get("control") == "role_swap"]
+        assert len(swaps) == 2
+        assert len({r["parent_pair_id"] for r in swaps}) == 2
+        for row in swaps:
+            parent = core[row["parent_pair_id"]]
+            first, second = parent["agents_detected"]
+            exchange = {first: second, second: first}
+            for field in ("Context1", "Context2", "Target1", "Target2"):
+                expected = re.sub(r"\b\w+\b", lambda m: exchange.get(m[0], m[0]), parent[field])
+                assert row[field] == expected, (row["pair_id"], field)

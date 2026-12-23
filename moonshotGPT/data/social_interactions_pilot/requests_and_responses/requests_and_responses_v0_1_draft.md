@@ -1,4 +1,4 @@
-# Requests and responses family draft — v0.1 (100 pairs: 64 core + 36 matched controls; 2 grids)
+# Requests and responses family draft — v0.1 (102 pairs: 64 core + 38 matched controls; 2 grids)
 
 Design draft for `requests_and_responses`, Family 2 of 4 families in `social_interactions_pilot`.
 
@@ -10,9 +10,9 @@ Design draft for `requests_and_responses`, Family 2 of 4 families in `social_int
 | Skill (`skill_id`) | Sub-scenarios (`subscenario_id`) | Status | IDs | Drafted pairs |
 | --- | --- | --- | --- | ---: |
 | Skill 1: `accepting_and_declining` | `accept_vs_decline_perform`, `accept_vs_decline_refrain`, `accept_vs_decline_reverse` | Drafted | `RR01a–RR03l`, `RR01m` | 37 (24 core + 13 ctrl) |
-| Skill 2: `following_a_request` | `requested_action_vs_opposite`, `binding_detail_match`, `following_request_reverse` | Drafted | `RR04a–RR06l`, `RR04m` | 37 (24 core + 13 ctrl) |
-| Skill 3: `request_cue_dissociation` | `fulfillment_vs_verbal_reply`, `current_request_vs_usual_habit` | Drafted | `RR07a–RR08m` | 26 (16 core + 10 ctrl; 2 grids) |
-| **Total** | **8 sub-scenarios drafted** | **Drafted** | **`RR01a–RR08m`** | **100 (64 core + 36 ctrl; 2 grids)** |
+| Skill 2: `following_a_request` | `requested_action_vs_opposite`, `binding_detail_match`, `following_request_reverse` | Drafted | `RR04a–RR06l`, `RR04m–RR04n` | 38 (24 core + 14 ctrl) |
+| Skill 3: `request_cue_dissociation` | `fulfillment_vs_verbal_reply`, `current_request_vs_usual_habit` | Drafted | `RR07a–RR08m`, `RR07n` | 27 (16 core + 11 ctrl; 2 grids) |
+| **Total** | **8 sub-scenarios drafted** | **Drafted** | **`RR01a–RR08m`** | **102 (64 core + 38 ctrl; 2 grids)** |
 
 ---
 
@@ -306,11 +306,11 @@ Design draft for `requests_and_responses`, Family 2 of 4 families in `social_int
 
 ---
 
-## Skill 2: `following_a_request` (`RR04a–RR06l`, `RR04m`, 3 sub-scenarios, 37 pairs)
+## Skill 2: `following_a_request` (`RR04a–RR06l`, `RR04m–RR04n`, 3 sub-scenarios, 38 pairs)
 
 *Plain definition: Given B's explicit request and A's subsequent observed conduct—without assuming A's intention, formal duty, or whether the act helped B—judge whether A's action matches the requested act versus its opposite (Subscenario 2.1) or respects one binding detail of the same broad act (Subscenario 2.2), or recover the missing action or detail from the request and outcome (Subscenario 2.3).*
 
-### Sub-scenario 2.1: `requested_action_vs_opposite` (13 pairs: 8 core + 5 ctrl)
+### Sub-scenario 2.1: `requested_action_vs_opposite` (14 pairs: 8 core + 6 ctrl)
 *Plain goal: Given an explicit peer request and an observed physical or digital act, determine whether A carried out the requested action or performed its opposite.*
 *Explicit conditions: Strictly two named people; clear requested action and observed outcome; varied request frames and target verbs; no claim of deliberate disobedience or whether the act helped B.*
 *Required background: Performing the requested direction/action carries out the request, whereas performing its direct opposite violates it.*
@@ -407,6 +407,13 @@ Design draft for `requests_and_responses`, Family 2 of 4 families in `social_int
 - **T1:** Mia does not ignore Omar's call.
 - **T2:** Mia does not follow Omar's call.
 - **Notes:** 16w / 17w; 6w / 6w. Matched negated-target control of RR04e with zero negation in contexts.
+
+### RR04n (`requested_action_vs_opposite` | `hana_ravi_chill_cider` | `request_flip__concept_swap` | `forward` | `control=role_swap` | `role_swap=swapped` | `matched=RR04g`)
+- **C1:** Because Ravi orders cold cider, Hana pours the cider over ice cubes.
+- **C2:** Because Ravi orders warm cider, Hana pours the cider over ice cubes.
+- **T1:** Hana matches Ravi's order.
+- **T2:** Hana misses Ravi's order.
+- **Notes:** 12w / 12w; 4w / 4w. Matched role-swap control of RR04g swapping Hana and Ravi.
 
 ---
 
@@ -596,11 +603,11 @@ Design draft for `requests_and_responses`, Family 2 of 4 families in `social_int
 
 ---
 
-## Skill 3: `request_cue_dissociation` (`RR07a–RR08m`, 2 sub-scenarios, 26 pairs; 2 grids)
+## Skill 3: `request_cue_dissociation` (`RR07a–RR08m`, `RR07n`, 2 sub-scenarios, 27 pairs; 2 grids)
 
 *Plain definition: Tests whether judgments of actual request fulfillment override tempting competing cues—A's earlier verbal promise or refusal (Subscenario 3.1, Grid `RR07`) and B's usual habit or routine preference (Subscenario 3.2, Grid `RR08`)—across clause-order flips, strictly with two named people.*
 
-### Sub-scenario 3.1: `fulfillment_vs_verbal_reply` (13 pairs: 8 core + 5 ctrl; Grid `RR07`)
+### Sub-scenario 3.1: `fulfillment_vs_verbal_reply` (14 pairs: 8 core + 6 ctrl; Grid `RR07`)
 *Plain goal: Actual later conduct overrides A's earlier verbal promise or refusal—agreeing then failing does not fulfill the request, while declining then carrying it out anyway does fulfill it.*
 *Explicit conditions: Strictly two named people; both earlier verbal reply and later observed conduct explicit; Grid `RR07` crosses `cue_alignment` (aligned/conflicting) by `clause_order` (reply_first vs. action_first) with fixed targets and exact word multisets while preserving temporal sequence.*
 *Required background: Verbal acceptance never guarantees later performance, and verbal refusal never prevents later fulfillment.*
@@ -697,6 +704,13 @@ Design draft for `requests_and_responses`, Family 2 of 4 families in `social_int
 - **T1:** Ben broke with Nora's plea.
 - **T2:** Ben honored Nora's plea.
 - **Notes:** 15w / 16w; 5w / 4w. Matched irrelevant-change control adding a marker.
+
+### RR07n (`fulfillment_vs_verbal_reply` | `clara_jude_parcel_reply_conflict` | `action_flip__concept_swap` | `forward` | `control=role_swap` | `role_swap=swapped` | `cue_alignment=conflicting` | `matched=RR07i`)
+- **C1:** Jude left a note to deliver the parcel at dawn. Clara agreed yet delivered it after dusk.
+- **C2:** Jude left a note to deliver the parcel at dawn. Clara refused yet delivered it at sunrise.
+- **T1:** Clara missed the timing Jude noted.
+- **T2:** Clara met the timing Jude noted.
+- **Notes:** 17w / 17w; 6w / 6w. Matched role-swap control of RR07i swapping Clara and Jude.
 
 ---
 

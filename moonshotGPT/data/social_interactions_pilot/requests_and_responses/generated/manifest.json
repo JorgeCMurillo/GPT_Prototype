@@ -5,9 +5,9 @@
   "families": [
     "requests_and_responses"
   ],
-  "pairs": 100,
+  "pairs": 102,
   "core_pairs": 64,
-  "control_pairs": 36,
+  "control_pairs": 38,
   "skills": 3,
   "subscenarios": 8,
   "scenes": 64,
@@ -513,19 +513,20 @@
   "controls": {
     "clause_order": 10,
     "irrelevant_change": 8,
+    "role_swap": 2,
     "target_form": 2,
     "target_synonym": 8,
     "tense": 8
   },
   "grids": 2,
   "review_grades": {
-    "unreviewed": 100
+    "unreviewed": 102
   },
   "review_labels_sha256": "",
-  "pairs_sha256": "71d063dba48bd182925ca7975c0f6e8598cbf5f134be48ad47fc1b330d3c8ca1",
+  "pairs_sha256": "c89bdcdd36fbec2169017d867ed5cf064c6dd5be837ddcba6fd58b5dfd811f82",
   "generator_sha256": "b0eac884b8a625d2e70e02f2123f82316581dba5e3691613138b93e0798084c1",
   "source_drafts_sha256": {
-    "requests_and_responses": "40648f97514de0ab3013d89d208a0eaf577134dabe073d63277d590b338af33a"
+    "requests_and_responses": "22b5f23e5ba433a1b526b95e624f9d63c0f6a89efbd060709dccf80345f32e71"
   },
   "skill_summary": {
     "accepting_and_declining": {
@@ -541,18 +542,18 @@
       "description": "Given B's explicit request and A's subsequent observed conduct\u2014without assuming A's intention, formal duty, or whether the act helped B\u2014judge whether A's action matches the requested act versus its opposite (Subscenario 2.1) or respects one binding detail of the same broad act (Subscenario 2.2), or recover the missing action or detail from the request and outcome (Subscenario 2.3).",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 38,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 14,
       "weight_share": 0.33333333
     },
     "request_cue_dissociation": {
       "description": "Tests whether judgments of actual request fulfillment override tempting competing cues\u2014A's earlier verbal promise or refusal (Subscenario 3.1, Grid `RR07`) and B's usual habit or routine preference (Subscenario 3.2, Grid `RR08`)\u2014across clause-order flips, strictly with two named people.",
       "subscenarios": 2,
       "scenes": 16,
-      "pairs": 26,
+      "pairs": 27,
       "core_pairs": 16,
-      "control_pairs": 10,
+      "control_pairs": 11,
       "weight_share": 0.33333333
     }
   }

@@ -5,9 +5,9 @@
   "families": [
     "helping_and_hindering"
   ],
-  "pairs": 125,
+  "pairs": 127,
   "core_pairs": 80,
-  "control_pairs": 45,
+  "control_pairs": 47,
   "skills": 4,
   "subscenarios": 10,
   "scenes": 80,
@@ -655,28 +655,29 @@
   "controls": {
     "clause_order": 13,
     "irrelevant_change": 9,
+    "role_swap": 2,
     "target_form": 3,
     "target_synonym": 10,
     "tense": 10
   },
   "grids": 2,
   "review_grades": {
-    "unreviewed": 125
+    "unreviewed": 127
   },
   "review_labels_sha256": "",
-  "pairs_sha256": "f9b82e65328c22ca654dc1f8acab994ef00507d7b6eadaafc4155e257c8446c1",
+  "pairs_sha256": "e40837f2daa6112098e94a98bcdbce2e4ce51218c8b932bcba53483fc8c43f4e",
   "generator_sha256": "b0eac884b8a625d2e70e02f2123f82316581dba5e3691613138b93e0798084c1",
   "source_drafts_sha256": {
-    "helping_and_hindering": "0ed1ec1f2dec0370d82a14205285f865099f4da5624c6aead046803c36b48c74"
+    "helping_and_hindering": "e5f777042e3b54100db537015104f7a9fdbdcbcebf0c3b428ae103d699b983f5"
   },
   "skill_summary": {
     "progress_toward_a_goal": {
       "description": "Given B's stated directional goal and A's observed directional effect (holding feasibility, B's effort, A's intention, requests, and social roles out of the scene), judge whether A's change aligns with or opposes what B wants (Subscenario 1.1), or recover the direction of A's change from B's goal and that outcome (Subscenario 1.2).",
       "subscenarios": 2,
       "scenes": 16,
-      "pairs": 25,
+      "pairs": 26,
       "core_pairs": 16,
-      "control_pairs": 9,
+      "control_pairs": 10,
       "weight_share": 0.25
     },
     "effort_and_cost": {
@@ -692,9 +693,9 @@
       "description": "Given a sole prerequisite with no substitute (holding A's intention, requests, and formal authority out of the scene), judge whether A's active intervention makes it possible for B to proceed or stops B from proceeding at all via the only usable resource (Subscenario 3.1) or only permitted route/opportunity (Subscenario 3.2), or recover whether A supplied/opened or withheld/closed that prerequisite (Subscenario 3.3).",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 38,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 14,
       "weight_share": 0.25
     },
     "helping_cue_dissociation": {

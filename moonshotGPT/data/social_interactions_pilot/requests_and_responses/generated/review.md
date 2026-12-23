@@ -1,6 +1,6 @@
 # Social interactions: requests_and_responses
 
-Compiled release `social_interactions_v0_1` containing **100 pairs** across **1 family**, **3 skills**, **8 sub-scenarios**, and **64 scenes**.
+Compiled release `social_interactions_v0_1` containing **102 pairs** across **1 family**, **3 skills**, **8 sub-scenarios**, and **64 scenes**.
 
 Context1 supports Target1; Context2 supports Target2.
 
@@ -11,10 +11,10 @@ Equal family weight -> equal skills within family -> equal sub-scenarios within 
 | Family | Skill | Sub-scenarios | Scenes | Pairs (core + ctrl) | Share of score |
 | --- | --- | ---: | ---: | ---: | ---: |
 | `requests_and_responses` | `accepting_and_declining` | 3 | 24 | 37 (24 + 13) | 33.33% |
-| `requests_and_responses` | `following_a_request` | 3 | 24 | 37 (24 + 13) | 33.33% |
-| `requests_and_responses` | `request_cue_dissociation` | 2 | 16 | 26 (16 + 10) | 33.33% |
+| `requests_and_responses` | `following_a_request` | 3 | 24 | 38 (24 + 14) | 33.33% |
+| `requests_and_responses` | `request_cue_dissociation` | 2 | 16 | 27 (16 + 11) | 33.33% |
 
-## Family: `requests_and_responses` (64 scenes, 100 pairs)
+## Family: `requests_and_responses` (64 scenes, 102 pairs)
 
 ### RR01a (skill=`accepting_and_declining` | sub=`accept_vs_decline_perform` | `maya_leo_email_invoice` | design=`reply_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:5/5 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`rr_reply_perform_invoice` | queried_property=`request_commitment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_reply` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`RR03a`)
 
@@ -616,6 +616,18 @@ Review: 17w / 17w; 6w / 5w. Matched irrelevant-change control adding a window de
 
 Review: 16w / 17w; 6w / 6w. Matched negated-target control of RR04e with zero negation in contexts.
 
+### RR04n (skill=`following_a_request` | sub=`requested_action_vs_opposite` | `hana_ravi_chill_cider` | design=`request_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:4/4 | control=`role_swap` | role_swap=`swapped` | setting=`shop_cafe` | regularity_id=`rr_follow_opposite_cider` | queried_property=`request_fulfillment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_action` | agent_count=`2` | valence_alignment=`neutral` | matched=`RR04g` | parent=`RR04g`)
+
+**Context1:** Because Ravi orders cold cider, Hana pours the cider over ice cubes.
+
+**Context2:** Because Ravi orders warm cider, Hana pours the cider over ice cubes.
+
+**Target1:** Hana matches Ravi's order.
+
+**Target2:** Hana misses Ravi's order.
+
+Review: 12w / 12w; 4w / 4w. Matched role-swap control of RR04g swapping Hana and Ravi.
+
 ### RR05a (skill=`following_a_request` | sub=`binding_detail_match` | `maya_leo_draft_format` | design=`request_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:4/6 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`rr_follow_detail_format` | queried_property=`request_fulfillment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`observed_action` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`RR06d`)
 
 **Context1:** Maya leaves a note requesting a paper copy. Leo prints out the draft for Maya.
@@ -1059,6 +1071,18 @@ Review: 17w / 18w; 5w / 5w. Matched target-synonym control of RR07f.
 **Target2:** Ben honored Nora's plea.
 
 Review: 15w / 16w; 5w / 4w. Matched irrelevant-change control adding a marker.
+
+### RR07n (skill=`request_cue_dissociation` | sub=`fulfillment_vs_verbal_reply` | `clara_jude_parcel_reply_conflict` | design=`action_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:6/6 | control=`role_swap` | role_swap=`swapped` | cue_alignment=`conflicting` | setting=`street_transit` | regularity_id=`rr_parcel_vs_reply` | queried_property=`request_fulfillment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`interaction_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | matched=`RR07i` | parent=`RR07i`)
+
+**Context1:** Jude left a note to deliver the parcel at dawn. Clara agreed yet delivered it after dusk.
+
+**Context2:** Jude left a note to deliver the parcel at dawn. Clara refused yet delivered it at sunrise.
+
+**Target1:** Clara missed the timing Jude noted.
+
+**Target2:** Clara met the timing Jude noted.
+
+Review: 17w / 17w; 6w / 6w. Matched role-swap control of RR07i swapping Clara and Jude.
 
 ### RR08a (skill=`request_cue_dissociation` | sub=`current_request_vs_usual_habit` | `maya_owen_format_habit_grid_aligned` | design=`request_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:4/4 | tier=`dissociation` | cue_alignment=`aligned` | setting=`workplace` | regularity_id=`rr_request_vs_habit_format` | queried_property=`request_fulfillment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`interaction_cue_conflict` | agent_count=`2` | valence_alignment=`aligned` | grid=`RR08` | row_factor=`aligned` | column_factor=`base_order` | matched=`RR08b`)
 

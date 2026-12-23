@@ -1,4 +1,4 @@
-# Helping and hindering family draft — v0.1 (125 pairs: 80 core + 45 matched controls; 2 grids)
+# Helping and hindering family draft — v0.1 (127 pairs: 80 core + 47 matched controls; 2 grids)
 
 Design draft for `helping_and_hindering`, Family 1 of 4 families in `social_interactions_pilot`.
 
@@ -9,19 +9,19 @@ Design draft for `helping_and_hindering`, Family 1 of 4 families in `social_inte
 
 | Skill (`skill_id`) | Sub-scenarios (`subscenario_id`) | Status | IDs | Drafted pairs |
 | --- | --- | --- | --- | ---: |
-| Skill 1: `progress_toward_a_goal` | `goal_progress_forward`, `goal_progress_reverse` | Drafted | `HH01a–HH02l`, `HH01m` | 25 (16 core + 9 ctrl) |
+| Skill 1: `progress_toward_a_goal` | `goal_progress_forward`, `goal_progress_reverse` | Drafted | `HH01a–HH02l`, `HH01m–HH01n` | 26 (16 core + 10 ctrl) |
 | Skill 2: `effort_and_cost` | `effort_cost_forward`, `time_cost_forward`, `effort_and_time_cost_reverse` | Drafted | `HH03a–HH05l`, `HH03m` | 37 (24 core + 13 ctrl) |
-| Skill 3: `enabling_and_blocking` | `sole_resource_access`, `sole_route_or_opportunity`, `enabling_and_blocking_reverse` | Drafted | `HH06a–HH08l`, `HH06m` | 37 (24 core + 13 ctrl) |
+| Skill 3: `enabling_and_blocking` | `sole_resource_access`, `sole_route_or_opportunity`, `enabling_and_blocking_reverse` | Drafted | `HH06a–HH08l`, `HH06m–HH06n` | 38 (24 core + 14 ctrl) |
 | Skill 4: `helping_cue_dissociation` | `actual_effect_vs_intention`, `actual_effect_vs_manner` | Drafted | `HH09a–HH10m` | 26 (16 core + 10 ctrl; 2 grids) |
-| **Total** | **10 sub-scenarios drafted** | **Drafted** | **`HH01a–HH10m`** | **125 (80 core + 45 ctrl; 2 grids)** |
+| **Total** | **10 sub-scenarios drafted** | **Drafted** | **`HH01a–HH10m`** | **127 (80 core + 47 ctrl; 2 grids)** |
 
 ---
 
-## Skill 1: `progress_toward_a_goal` (`HH01a–HH02l`, `HH01m`, 2 sub-scenarios, 25 pairs)
+## Skill 1: `progress_toward_a_goal` (`HH01a–HH02l`, `HH01m–HH01n`, 2 sub-scenarios, 26 pairs)
 
 *Plain definition: Given B's stated directional goal and A's observed directional effect (holding feasibility, B's effort, A's intention, requests, and social roles out of the scene), judge whether A's change aligns with or opposes what B wants (Subscenario 1.1), or recover the direction of A's change from B's goal and that outcome (Subscenario 1.2).*
 
-### Sub-scenario 1.1: `goal_progress_forward` (13 pairs: 8 core + 5 ctrl)
+### Sub-scenario 1.1: `goal_progress_forward` (14 pairs: 8 core + 6 ctrl)
 *Plain goal: When A's causal effect shifts a state in the direction B wants, A's act works in B's favor; shifting it in the opposite direction sets B back, balancing goal-flip (4 core) and effect-flip (4 core) contrasts.*
 *Explicit conditions: Two named people; B's directional comparative goal and A's explicit directional effect stated with non-cognate vocabulary; feasibility, B's effort, intention, requests, and social roles excluded.*
 *Required background: Moving a property in the direction someone wants advances progress toward that result, while moving it the opposite way impedes progress.*
@@ -118,6 +118,13 @@ Design draft for `helping_and_hindering`, Family 1 of 4 families in `social_inte
 - **T1:** Mia's change does not set Omar back.
 - **T2:** Mia's change does not help Omar out.
 - **Notes:** 16w / 16w; 7w / 7w. Matched negated-target control of HH01e with zero negation in contexts.
+
+### HH01n (`goal_progress_forward` | `rosa_omar_paint_shade` | `effect_flip__concept_swap` | `forward` | `control=role_swap` | `role_swap=swapped` | `matched=HH01h`)
+- **C1:** With Omar aiming for lighter gray paint, Rosa mixes in white tint and brightens the shade.
+- **C2:** With Omar aiming for lighter gray paint, Rosa mixes in black tint and deepens the shade.
+- **T1:** Rosa moves the paint closer to Omar's aim.
+- **T2:** Rosa moves the paint farther from Omar's aim.
+- **Notes:** 16w / 16w; 8w / 8w. Matched role-swap control of HH01h swapping Rosa and Omar.
 
 ---
 
@@ -504,11 +511,11 @@ Design draft for `helping_and_hindering`, Family 1 of 4 families in `social_inte
 
 ---
 
-## Skill 3: `enabling_and_blocking` (`HH06a–HH08l`, `HH06m`, 3 sub-scenarios, 37 pairs)
+## Skill 3: `enabling_and_blocking` (`HH06a–HH08l`, `HH06m–HH06n`, 3 sub-scenarios, 38 pairs)
 
 *Plain definition: Given a sole prerequisite with no substitute (holding A's intention, requests, and formal authority out of the scene), judge whether A's active intervention makes it possible for B to proceed or stops B from proceeding at all via the only usable resource (Subscenario 3.1) or only permitted route/opportunity (Subscenario 3.2), or recover whether A supplied/opened or withheld/closed that prerequisite (Subscenario 3.3).*
 
-### Sub-scenario 3.1: `sole_resource_access` (13 pairs: 8 core + 5 ctrl)
+### Sub-scenario 3.1: `sole_resource_access` (14 pairs: 8 core + 6 ctrl)
 *Plain goal: When B requires the only usable tool, key, or material with no substitute, supplying it enables B's task while actively removing or locking it away prevents B from proceeding.*
 *Explicit conditions: Two named people; sole resource explicitly stated (`only`); active supply vs. active removal/locking in C1/C2; targets anchored on A's contribution toward B (not merely B's isolated ability).*
 *Required background: Removing the sole required tool prevents a task from proceeding, whereas handing it over enables the task.*
@@ -605,6 +612,13 @@ Design draft for `helping_and_hindering`, Family 1 of 4 families in `social_inte
 - **T1:** Jude does not keep Clara from driving.
 - **T2:** Jude does not let Clara start driving.
 - **Notes:** 17w / 18w; 7w / 7w. Matched negated-target control of HH06e with zero negation in contexts.
+
+### HH06n (`sole_resource_access` | `rosa_kenji_attic_ladder` | `action_flip__concept_swap` | `forward` | `control=role_swap` | `role_swap=swapped` | `matched=HH06h`)
+- **C1:** Rosa hauls away the house's only ladder while Kenji tries to reach the attic hatch.
+- **C2:** Rosa sets up the house's only ladder while Kenji tries to reach the attic hatch.
+- **T1:** Rosa cuts off Kenji's access to the attic.
+- **T2:** Rosa gives Kenji access to the attic.
+- **Notes:** 15w / 15w; 8w / 7w. Matched role-swap control of HH06h swapping Kenji and Rosa.
 
 ---
 

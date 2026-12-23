@@ -1,4 +1,4 @@
-# Agreement and disagreement family draft — v0.1 (100 pairs: 64 core + 36 matched controls; 2 grids)
+# Agreement and disagreement family draft — v0.1 (102 pairs: 64 core + 38 matched controls; 2 grids)
 
 Design draft for `agreement_and_disagreement`, Family 3 of 4 families in `social_interactions_pilot`.
 
@@ -9,18 +9,18 @@ Design draft for `agreement_and_disagreement`, Family 3 of 4 families in `social
 
 | Skill (`skill_id`) | Sub-scenarios (`subscenario_id`) | Status | IDs | Drafted pairs |
 | --- | --- | --- | --- | ---: |
-| Skill 1: `comparing_positions` | `proposal_positions`, `factual_accounts`, `comparing_positions_reverse` | Drafted | `AD01a–AD03l`, `AD01m` | 37 (24 core + 13 ctrl) |
-| Skill 2: `disagreement_vs_non_conflict` | `compatible_vs_conflicting`, `undecided_vs_opposing`, `non_conflict_reverse` | Drafted | `AD04a–AD06l`, `AD04m` | 37 (24 core + 13 ctrl) |
+| Skill 1: `comparing_positions` | `proposal_positions`, `factual_accounts`, `comparing_positions_reverse` | Drafted | `AD01a–AD03l`, `AD01m–AD01n` | 38 (24 core + 14 ctrl) |
+| Skill 2: `disagreement_vs_non_conflict` | `compatible_vs_conflicting`, `undecided_vs_opposing`, `non_conflict_reverse` | Drafted | `AD04a–AD06l`, `AD04m–AD04n` | 38 (24 core + 14 ctrl) |
 | Skill 3: `agreement_cue_dissociation` | `issue_selection`, `position_vs_task_or_tone` | Drafted | `AD07a–AD08m` | 26 (16 core + 10 ctrl; 2 grids) |
-| **Total** | **8 sub-scenarios drafted** | **Drafted** | **`AD01a–AD08m`** | **100 (64 core + 36 ctrl; 2 grids)** |
+| **Total** | **8 sub-scenarios drafted** | **Drafted** | **`AD01a–AD08m`** | **102 (64 core + 38 ctrl; 2 grids)** |
 
 ---
 
-## Skill 1: `comparing_positions` (`AD01a–AD03l`, `AD01m`, 3 sub-scenarios, 37 pairs)
+## Skill 1: `comparing_positions` (`AD01a–AD03l`, `AD01m–AD01n`, 3 sub-scenarios, 38 pairs)
 
 *Plain definition: Given two speakers' explicit stances on a binary proposal (Subscenario 1.1) or mutually exclusive accounts of a single factual event (Subscenario 1.2)—without inferring truth, belief, or sincerity—judge whether their positions match or oppose, or recover B's expressed position from A's stance and whether they agreed or disagreed (Subscenario 1.3).*
 
-### Sub-scenario 1.1: `proposal_positions` (13 pairs: 8 core + 5 ctrl)
+### Sub-scenario 1.1: `proposal_positions` (14 pairs: 8 core + 6 ctrl)
 *Plain goal: Given two expressed stances on a binary decision or plan using non-cognate paraphrases, determine whether the speakers endorse the same side or opposing sides.*
 *Explicit conditions: Strictly two named people; binary exclusive proposal; non-cognate paraphrases break verbatim word-copying; zero truth, sincerity, or hostility assumptions.*
 *Required background: Endorsing the same option constitutes agreement on the proposal, whereas endorsing mutually exclusive options constitutes disagreement.*
@@ -117,6 +117,13 @@ Design draft for `agreement_and_disagreement`, Family 3 of 4 families in `social
 - **T1:** Zara and Ali do not clash on the redesign.
 - **T2:** Zara and Ali do not align on the redesign.
 - **Notes:** 15w / 15w; 9w / 9w. Matched negated-target control of AD01e with zero negation in contexts.
+
+### AD01n (`proposal_positions` | `amina_rosa_practice_turf` | `stance_flip__concept_swap` | `forward` | `control=role_swap` | `role_swap=swapped` | `matched=AD01g`)
+- **C1:** Rosa supports moving soccer drills to synthetic turf, and Amina endorses switching to artificial turf.
+- **C2:** Rosa supports moving soccer drills to synthetic turf, and Amina endorses staying on natural grass.
+- **T1:** Rosa and Amina are in accord.
+- **T2:** Rosa and Amina are at odds.
+- **Notes:** 15w / 15w; 6w / 6w. Matched role-swap control of AD01g swapping Amina and Rosa.
 
 ---
 
@@ -306,11 +313,11 @@ Design draft for `agreement_and_disagreement`, Family 3 of 4 families in `social
 
 ---
 
-## Skill 2: `disagreement_vs_non_conflict` (`AD04a–AD06l`, `AD04m`, 3 sub-scenarios, 37 pairs)
+## Skill 2: `disagreement_vs_non_conflict` (`AD04a–AD06l`, `AD04m–AD04n`, 3 sub-scenarios, 38 pairs)
 
 *Plain definition: Distinguish genuine opposition or contradiction from two non-conflicting responses—a different but compatible statement or proposal (Subscenario 2.1) and an undecided or neutral withholding of judgment (Subscenario 2.2)—or recover B's reply from A's statement and whether B contradicted A or stayed compatible/undecided (Subscenario 2.3).*
 
-### Sub-scenario 2.1: `compatible_vs_conflicting` (13 pairs: 8 core + 5 ctrl)
+### Sub-scenario 2.1: `compatible_vs_conflicting` (14 pairs: 8 core + 6 ctrl)
 *Plain goal: Distinguish two different statements or proposals that can both hold together (compatible) from statements or proposals that directly rule each other out (contradictory/conflicting).*
 *Explicit conditions: Strictly two named people; neither C1 nor C2 repeats A's statement; compatible pairs present complementary distinct facts/tasks rather than paraphrases; never label compatible distinct remarks as "agreeing".*
 *Required background: Adding a separate compatible remark or task does not contradict the first speaker, whereas asserting an incompatible state or opposing plan directly conflicts.*
@@ -407,6 +414,13 @@ Design draft for `agreement_and_disagreement`, Family 3 of 4 families in `social
 - **T1:** Mia does not contradict Omar's trail remark.
 - **T2:** Mia does not leave Omar's remark unchallenged.
 - **Notes:** 14w / 14w; 7w / 7w. Matched negated-target control of AD04e with zero negation in contexts.
+
+### AD04n (`compatible_vs_conflicting` | `hana_ravi_office_ink` | `remark_flip__concept_swap` | `forward` | `control=role_swap` | `role_swap=swapped` | `matched=AD04h`)
+- **C1:** Ravi observes that the printer is nearly out of ink. Hana insists the ink cartridge is completely full.
+- **C2:** Ravi observes that the printer is nearly out of ink. Hana insists the stapler is completely empty.
+- **T1:** Ravi and Hana contradict each other.
+- **T2:** Ravi and Hana make compatible points.
+- **Notes:** 18w / 17w; 6w / 6w. Matched role-swap control of AD04h swapping Hana and Ravi.
 
 ---
 

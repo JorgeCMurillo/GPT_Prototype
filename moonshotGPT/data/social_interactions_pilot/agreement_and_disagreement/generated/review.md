@@ -1,6 +1,6 @@
 # Social interactions: agreement_and_disagreement
 
-Compiled release `social_interactions_v0_1` containing **100 pairs** across **1 family**, **3 skills**, **8 sub-scenarios**, and **64 scenes**.
+Compiled release `social_interactions_v0_1` containing **102 pairs** across **1 family**, **3 skills**, **8 sub-scenarios**, and **64 scenes**.
 
 Context1 supports Target1; Context2 supports Target2.
 
@@ -10,11 +10,11 @@ Equal family weight -> equal skills within family -> equal sub-scenarios within 
 
 | Family | Skill | Sub-scenarios | Scenes | Pairs (core + ctrl) | Share of score |
 | --- | --- | ---: | ---: | ---: | ---: |
-| `agreement_and_disagreement` | `comparing_positions` | 3 | 24 | 37 (24 + 13) | 33.33% |
-| `agreement_and_disagreement` | `disagreement_vs_non_conflict` | 3 | 24 | 37 (24 + 13) | 33.33% |
+| `agreement_and_disagreement` | `comparing_positions` | 3 | 24 | 38 (24 + 14) | 33.33% |
+| `agreement_and_disagreement` | `disagreement_vs_non_conflict` | 3 | 24 | 38 (24 + 14) | 33.33% |
 | `agreement_and_disagreement` | `agreement_cue_dissociation` | 2 | 16 | 26 (16 + 10) | 33.33% |
 
-## Family: `agreement_and_disagreement` (64 scenes, 100 pairs)
+## Family: `agreement_and_disagreement` (64 scenes, 102 pairs)
 
 ### AD01a (skill=`comparing_positions` | sub=`proposal_positions` | `maya_leo_evening_shift` | design=`stance_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:7/7 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`ad_prop_evening_shift` | queried_property=`position_alignment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`expressed_position` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`AD03a`)
 
@@ -171,6 +171,18 @@ Review: 15w / 15w; 6w / 6w. Matched irrelevant-change control adding a paper map
 **Target2:** Zara and Ali do not align on the redesign.
 
 Review: 15w / 15w; 9w / 9w. Matched negated-target control of AD01e with zero negation in contexts.
+
+### AD01n (skill=`comparing_positions` | sub=`proposal_positions` | `amina_rosa_practice_turf` | design=`stance_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:6/6 | control=`role_swap` | role_swap=`swapped` | setting=`sport_recreation` | regularity_id=`ad_prop_practice_turf` | queried_property=`position_alignment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`expressed_position` | agent_count=`2` | valence_alignment=`neutral` | matched=`AD01g` | parent=`AD01g`)
+
+**Context1:** Rosa supports moving soccer drills to synthetic turf, and Amina endorses switching to artificial turf.
+
+**Context2:** Rosa supports moving soccer drills to synthetic turf, and Amina endorses staying on natural grass.
+
+**Target1:** Rosa and Amina are in accord.
+
+**Target2:** Rosa and Amina are at odds.
+
+Review: 15w / 15w; 6w / 6w. Matched role-swap control of AD01g swapping Amina and Rosa.
 
 ### AD02a (skill=`comparing_positions` | sub=`factual_accounts` | `kate_sam_shuttle_time` | design=`account_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/15, T:6/6 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ad_fact_shuttle_time` | queried_property=`account_alignment` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`expressed_position` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`AD03b`)
 
@@ -615,6 +627,18 @@ Review: 16w / 16w; 5w / 5w. Matched irrelevant-change control adding a binder.
 **Target2:** Mia does not leave Omar's remark unchallenged.
 
 Review: 14w / 14w; 7w / 7w. Matched negated-target control of AD04e with zero negation in contexts.
+
+### AD04n (skill=`disagreement_vs_non_conflict` | sub=`compatible_vs_conflicting` | `hana_ravi_office_ink` | design=`remark_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/17, T:6/6 | control=`role_swap` | role_swap=`swapped` | setting=`workplace` | regularity_id=`ad_nonconf_compat_ink` | queried_property=`claim_compatibility` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`expressed_position` | agent_count=`2` | valence_alignment=`neutral` | matched=`AD04h` | parent=`AD04h`)
+
+**Context1:** Ravi observes that the printer is nearly out of ink. Hana insists the ink cartridge is completely full.
+
+**Context2:** Ravi observes that the printer is nearly out of ink. Hana insists the stapler is completely empty.
+
+**Target1:** Ravi and Hana contradict each other.
+
+**Target2:** Ravi and Hana make compatible points.
+
+Review: 18w / 17w; 6w / 6w. Matched role-swap control of AD04h swapping Hana and Ravi.
 
 ### AD05a (skill=`disagreement_vs_non_conflict` | sub=`undecided_vs_opposing` | `kate_sam_pier_stop` | design=`reply_flip__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:6/4 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ad_nonconf_undec_train` | queried_property=`stance_engagement` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`expressed_position` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`AD06d`)
 
