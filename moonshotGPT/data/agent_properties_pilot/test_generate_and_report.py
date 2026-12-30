@@ -448,7 +448,7 @@ def test_active_compiled_releases_match_drafts_and_manifests():
     for category in ("all", *fams):
         out_dir = report.release_dir(category)
         manifest = json.loads((out_dir / "manifest.json").read_text(encoding="utf-8"))
-        rows, weights, pair_bytes = report.load_dataset(category)
+        rows, weights, pair_bytes = report.load_base_dataset(category)
         assert manifest["pairs"] == len(rows)
         assert manifest["pairs_sha256"] == hashlib.sha256(pair_bytes).hexdigest()
         assert manifest["generator_sha256"] == gen_sha

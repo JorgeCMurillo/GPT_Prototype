@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from data.spatial_benchmark.report import ROOT, collapse, load_manifest, normalize, probability, summarize
+from data.spatial_relations.report import ROOT, collapse, load_manifest, normalize, probability, summarize
 
 
 def row(category="a", family="f", case="one", evidence="numeric", score=0.5, group=None, cell=()):
@@ -99,7 +99,7 @@ def test_checkpoint_mismatch_rejected(tmp_path):
 
 
 def test_saved_results_reproduce_existing_category_macros():
-    manifest = json.loads((ROOT / "data/spatial_benchmark/qwen3_step19500.json").read_text())
+    manifest = json.loads((ROOT / "data/spatial_relations/qwen3_step19500.json").read_text())
     if not all((ROOT / s["path"]).exists() for s in manifest["sources"]):
         pytest.skip("Local scored artifacts not available")
     rows, _, _ = load_manifest(manifest, ROOT)

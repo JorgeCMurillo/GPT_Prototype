@@ -617,125 +617,125 @@ Review: 16w / 18w; 8w / 8w. Camp lantern moved watched vs fetching wood; parent 
 
 Review: 20w / 19w; 8w / 8w. Matched irrelevant-change control adding a cool breeze.
 
-### KB06a (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `bakery_tray_counter_to_rack` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:8/8 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB06a (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `bakery_tray_counter_to_rack` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:8/8 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Clara watched the baker put the tray on the counter, then missed him moving it to the rack.
+**Context1:** Clara watches the baker put the tray on the counter. Later, she misses him moving it to the rack.
 
-**Context2:** Clara missed the baker putting the tray on the counter, and missed him moving it to the rack.
+**Context2:** Clara misses the baker putting the tray on the counter. Later, she misses him moving it to the rack.
 
 **Target1:** Clara thinks the tray is on the counter.
 
 **Target2:** Clara has no idea where the tray is.
 
-Review: 18w / 18w; 8w / 8w. Saw initial counter placement vs missed both placements; parent for KB06d.
+Review: 19w / 19w; 8w / 8w. Saw initial counter placement vs missed both placements; parent for KB06d.
 
-### KB06b (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `art_class_gym_to_studio` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:8/8 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`kb_fb_vs_ignorance_sign` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB06b (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `art_class_gym_to_studio` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:8/8 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`kb_fb_vs_ignorance_sign` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Zara read the old poster listing art in the gym, then missed the change to the studio.
+**Context1:** Zara read the old poster listing art in the gym. Afterward, she missed the change to the studio.
 
-**Context2:** Zara skipped the old poster listing art in the gym, and missed the change to the studio.
+**Context2:** Zara skipped the old poster listing art in the gym. Afterward, she missed the change to the studio.
 
 **Target1:** Zara assumes art class is in the gym.
 
 **Target2:** Zara is unsure where art class is held.
 
-Review: 17w / 17w; 8w / 8w. Read old poster vs skipped both; parent for KB06f.
+Review: 18w / 18w; 8w / 8w. Read old poster vs skipped both; parent for KB06f.
 
 ### KB06c (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `office_folder_bin_to_safe` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:8/8 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Ben saw the clerk drop the ledger in the bin, then left before it moved to the safe.
+**Context1:** Ben saw the ledger put in the bin. When someone shifted it to the safe, Ben was away.
 
-**Context2:** Ben arrived after the clerk dropped the ledger in the bin and then moved it to the safe.
+**Context2:** Ben missed the ledger going in the bin. When someone shifted it to the safe, Ben was away.
 
 **Target1:** Ben believes the ledger is in the bin.
 
 **Target2:** Ben has no clue where the ledger is.
 
-Review: 18w / 18w; 8w / 8w. Saw initial bin drop vs arrived after both moves; parent for KB06h.
+Review: 18w / 18w; 8w / 8w. Saw initial bin drop vs missed both moves with symmetric When framing; parent for KB06h.
 
-### KB06d (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `bakery_tray_counter_to_rack` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:8/8 | control=`tense` | tense=`past` | setting=`shop_cafe` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB06a` | parent=`KB06a`)
+### KB06d (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `bakery_tray_counter_to_rack` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:8/8 | control=`tense` | tense=`past` | setting=`shop_cafe` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB06a` | parent=`KB06a`)
 
-**Context1:** Clara watched the baker put the tray on the counter, then missed him move it to the rack.
+**Context1:** Clara watched the baker put the tray on the counter. Later, she missed him moving it to the rack.
 
-**Context2:** Clara missed the baker put the tray on the counter, and missed him move it to the rack.
+**Context2:** Clara missed the baker putting the tray on the counter. Later, she missed him moving it to the rack.
 
 **Target1:** Clara thought the tray was on the counter.
 
 **Target2:** Clara had no idea where the tray was.
 
-Review: 18w / 18w; 8w / 8w. Matched past-tense control of KB06a.
+Review: 19w / 19w; 8w / 8w. Matched past-tense control of KB06a.
 
-### KB06e (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `attic_trunk_porch_to_shed` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:7/7 | tier=`simple_baseline` | setting=`household` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB06e (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `attic_trunk_porch_to_shed` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/18, T:9/8 | tier=`simple_baseline` | setting=`household` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Priya helped place the toolbox on the porch, then missed her brother shifting it to the shed.
+**Context1:** Priya helped put the toolbox on the porch. She missed her brother moving it to the shed.
 
-**Context2:** Priya was asleep when someone placed the toolbox on the porch and shifted it to the shed.
+**Context2:** Priya missed someone putting the toolbox on the porch. She missed her brother moving it to the shed.
 
-**Target1:** Priya expects the toolbox on the porch.
+**Target1:** Priya expects the toolbox to be on the porch.
 
-**Target2:** Priya cannot tell where the toolbox sits.
+**Target2:** Priya has no idea where the toolbox is.
 
-Review: 17w / 17w; 7w / 7w. Helped place on porch vs asleep during both moves.
+Review: 17w / 18w; 9w / 8w. Helped place on porch vs missed both moves.
 
-### KB06f (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `art_class_gym_to_studio` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:9/8 | control=`target_synonym` | target_synonym=`paraphrase` | setting=`school_study` | regularity_id=`kb_fb_vs_ignorance_sign` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB06b` | parent=`KB06b`)
+### KB06f (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `art_class_gym_to_studio` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:9/8 | control=`target_synonym` | target_synonym=`paraphrase` | setting=`school_study` | regularity_id=`kb_fb_vs_ignorance_sign` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB06b` | parent=`KB06b`)
 
-**Context1:** Zara read the old poster listing art in the gym, then missed the change to the studio.
+**Context1:** Zara read the old poster listing art in the gym. Afterward, she missed the change to the studio.
 
-**Context2:** Zara skipped the old poster listing art in the gym, and missed the change to the studio.
+**Context2:** Zara skipped the old poster listing art in the gym. Afterward, she missed the change to the studio.
 
 **Target1:** Zara expects art class to meet in the gym.
 
 **Target2:** Zara is uncertain where art class meets now.
 
-Review: 17w / 17w; 9w / 8w. Matched target-synonym control replacing assumes / is unsure.
+Review: 18w / 18w; 9w / 8w. Matched target-synonym control replacing assumes / is unsure.
 
 ### KB06g (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `pier_boat_dock_to_cove` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:9/8 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`kb_fb_vs_ignorance_sign` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Maya heard the ferry tied at pier one, then missed the announcement moving it to bay three.
+**Context1:** Maya saw the ferry dock at pier one. While indoors, she missed its move to bay three.
 
-**Context2:** Maya stayed off the radio when the ferry tied at pier one and moved to bay three.
+**Context2:** Maya missed the ferry docking at pier one. While indoors, she missed its move to bay three.
 
 **Target1:** Maya is sure the ferry sits at pier one.
 
 **Target2:** Maya has no idea where the ferry sits.
 
-Review: 17w / 17w; 9w / 8w. Heard first dock vs off radio for both moves.
+Review: 17w / 17w; 9w / 8w. Saw first dock vs missed both moves.
 
-### KB06h (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `office_folder_bin_to_safe` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:8/8 | control=`irrelevant_change` | irrelevant_change=`coffee_cup` | setting=`workplace` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB06c` | parent=`KB06c`)
+### KB06h (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `office_folder_bin_to_safe` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:20/20, T:8/8 | control=`irrelevant_change` | irrelevant_change=`coffee_cup` | setting=`workplace` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB06c` | parent=`KB06c`)
 
-**Context1:** Holding tea, Ben saw the clerk put the ledger in the bin, then missed its move to the safe.
+**Context1:** Holding coffee, Ben saw the ledger put in the bin. When someone shifted it to the safe, Ben was away.
 
-**Context2:** Holding tea, Ben arrived after the clerk put the ledger in the bin and moved it to the safe.
+**Context2:** Holding coffee, Ben missed the ledger going in the bin. When someone shifted it to the safe, Ben was away.
 
 **Target1:** Ben believes the ledger is in the bin.
 
 **Target2:** Ben has no clue where the ledger is.
 
-Review: 19w / 19w; 8w / 8w. Matched irrelevant-change control adding a cup of tea.
+Review: 20w / 20w; 8w / 8w. Matched irrelevant-change control adding coffee.
 
-### KB06i (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `court_rackets_bag_to_bench` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:8/8 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB06i (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `court_rackets_bag_to_bench` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:20/20, T:8/8 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Ali heard his friend leave the balls in the locker, then missed him taking them to the court.
+**Context1:** Ali saw his friend leave the balls in the locker. When someone carried them to the court, Ali was outside.
 
-**Context2:** Ali arrived late after his friend left the balls in the locker and took them to the court.
+**Context2:** Ali missed his friend leaving the balls in the locker. When someone carried them to the court, Ali was outside.
 
 **Target1:** Ali thinks the balls are in the locker.
 
 **Target2:** Ali has no clue where the balls are.
 
-Review: 18w / 18w; 8w / 8w. Heard locker placement vs arrived after court move; parent for KB06j.
+Review: 20w / 20w; 8w / 8w. Saw locker placement vs missed both moves; parent for KB06j.
 
-### KB06j (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `court_rackets_bag_to_bench` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:8/8 | control=`target_synonym` | target_synonym=`paraphrase` | setting=`sport_recreation` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB06i` | parent=`KB06i`)
+### KB06j (skill=`belief_persistence_and_false_belief` | sub=`false_belief_vs_ignorance` | `court_rackets_bag_to_bench` | design=`history_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:20/20, T:8/8 | control=`target_synonym` | target_synonym=`paraphrase` | setting=`sport_recreation` | regularity_id=`kb_fb_vs_ignorance` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB06i` | parent=`KB06i`)
 
-**Context1:** Ali heard his friend leave the balls in the locker, then missed him taking them to the court.
+**Context1:** Ali saw his friend leave the balls in the locker. When someone carried them to the court, Ali was outside.
 
-**Context2:** Ali arrived late after his friend left the balls in the locker and took them to the court.
+**Context2:** Ali missed his friend leaving the balls in the locker. When someone carried them to the court, Ali was outside.
 
 **Target1:** Ali assumes the balls sit in the locker.
 
 **Target2:** Ali is unsure where the balls sit now.
 
-Review: 18w / 18w; 8w / 8w. Matched target-synonym control of KB06i.
+Review: 20w / 20w; 8w / 8w. Matched target-synonym control of KB06i.
 
 ### KB07a (skill=`belief_persistence_and_false_belief` | sub=`misleading_cue_or_outdated_report` | `trailhead_bridge_sign` | design=`report_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:6/6 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`kb_misleading_sign` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
@@ -977,113 +977,113 @@ Review: 16w / 16w; 6w / 6w. Reverse diagnosis of bay update at station; parent f
 
 Review: 16w / 16w; 5w / 5w. Matched target-synonym control replacing was/was not told.
 
-### KB09a (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `office_printer_jam_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:6/6 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB09a (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `office_printer_jam_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:6/6 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Sam assumes the office printer is jammed. Then he opens the tray and sees clean pages printing smoothly.
+**Context1:** Sam assumes the office printer is jammed. When he checks it, clean pages slide out smoothly.
 
-**Context2:** Sam assumes the office printer is jammed. Then he opens the tray and sees crumpled paper stuck inside.
+**Context2:** Sam assumes the office printer is jammed. When he checks it, crumpled paper sits stuck inside.
 
 **Target1:** Sam believes the printer works fine.
 
 **Target2:** Sam believes the printer is jammed.
 
-Review: 18w / 18w; 6w / 6w. Confirming vs disconfirming office printer inspection; parent for KB09c.
+Review: 16w / 16w; 6w / 6w. Confirming vs disconfirming office printer inspection with When framing; parent for KB09c.
 
-### KB09b (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `camp_tent_weather_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:6/6 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB09b (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `camp_tent_weather_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:6/6 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Maya expects rain at camp. Then she unzips the tent and sees golden light on dry grass.
+**Context1:** Maya expects rain at camp. After unzipping the tent, she sees golden light on dry grass.
 
-**Context2:** Maya expects rain at camp. Then she unzips the tent and sees heavy drops on soaked grass.
+**Context2:** Maya expects rain at camp. After unzipping the tent, she sees heavy drops on soaked grass.
 
 **Target1:** Maya believes the weather is sunny.
 
 **Target2:** Maya believes the weather is rainy.
 
-Review: 17w / 17w; 6w / 6w. Unzipping camp tent to golden sun vs heavy drops; parent for KB09e.
+Review: 16w / 16w; 6w / 6w. Unzipping camp tent with After framing; parent for KB09e.
 
-### KB09c (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `office_printer_jam_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:6/6 | control=`tense` | tense=`past` | setting=`workplace` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB09a` | parent=`KB09a`)
+### KB09c (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `office_printer_jam_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:6/6 | control=`tense` | tense=`past` | setting=`workplace` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB09a` | parent=`KB09a`)
 
-**Context1:** Sam assumed the office printer was jammed. Then he opened the tray and saw clean pages printing smoothly.
+**Context1:** Sam assumed the office printer was jammed. When he checked it, clean pages slid out smoothly.
 
-**Context2:** Sam assumed the office printer was jammed. Then he opened the tray and saw crumpled paper stuck inside.
+**Context2:** Sam assumed the office printer was jammed. When he checked it, crumpled paper sat stuck inside.
 
 **Target1:** Sam believed the printer worked fine.
 
 **Target2:** Sam believed the printer was jammed.
 
-Review: 18w / 18w; 6w / 6w. Matched past-tense control of KB09a.
+Review: 16w / 16w; 6w / 6w. Matched past-tense control of KB09a.
 
-### KB09d (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `kitchen_fridge_milk_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:7/7 | tier=`simple_baseline` | setting=`household` | regularity_id=`kb_revise_container` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`KB12b`)
+### KB09d (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `kitchen_fridge_milk_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/19, T:7/7 | tier=`simple_baseline` | setting=`household` | regularity_id=`kb_revise_container` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`KB12b`)
 
-**Context1:** Priya assumes the milk jug is full. Then she lifts it from the fridge and feels it nearly weightless.
+**Context1:** Priya assumes the milk jug is full. Once she lifts it from the fridge, it feels nearly weightless.
 
-**Context2:** Priya assumes the milk jug is full. Then she lifts it from the fridge and feels it sloshing heavy.
+**Context2:** Priya assumes the milk jug is full. Once she lifts it from the fridge, it feels heavy and full.
 
 **Target1:** Priya thinks the jug is nearly empty.
 
-**Target2:** Priya thinks the jug still holds milk.
+**Target2:** Priya thinks the jug is still full.
 
-Review: 19w / 19w; 7w / 7w. Lifting milk jug feeling empty vs heavy; forward match for KB12b.
+Review: 18w / 19w; 7w / 7w. Lifting milk jug with Once framing; forward match for KB12b.
 
-### KB09e (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `camp_tent_weather_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:6/6 | control=`irrelevant_change` | irrelevant_change=`wool_scarf` | setting=`outdoor_nature` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB09b` | parent=`KB09b`)
+### KB09e (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `camp_tent_weather_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:20/20, T:6/6 | control=`irrelevant_change` | irrelevant_change=`wool_scarf` | setting=`outdoor_nature` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB09b` | parent=`KB09b`)
 
-**Context1:** Wearing boots, Maya expects rain at camp. Then she unzips the tent and sees golden light on dry grass.
+**Context1:** Maya expects rain at camp. Wearing a wool scarf, she unzips the tent and sees golden light on dry grass.
 
-**Context2:** Wearing boots, Maya expects rain at camp. Then she unzips the tent and sees heavy drops on soaked grass.
+**Context2:** Maya expects rain at camp. Wearing a wool scarf, she unzips the tent and sees heavy drops on soaked grass.
 
 **Target1:** Maya believes the weather is sunny.
 
 **Target2:** Maya believes the weather is rainy.
 
-Review: 19w / 19w; 6w / 6w. Matched irrelevant-change control adding boots.
+Review: 20w / 20w; 6w / 6w. Matched irrelevant-change control adding a wool scarf.
 
 ### KB09f (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `cafe_pie_window_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:6/6 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Hana thinks the bakery closed early. Then she walks past the window and sees warm light and seated guests.
+**Context1:** Walking past the bakery window, Hana sees warm light and seated guests. Earlier, she thought the bakery closed early.
 
-**Context2:** Hana thinks the bakery closed early. Then she walks past the window and sees dark rooms and stacked chairs.
+**Context2:** Walking past the bakery window, Hana sees dark rooms and stacked chairs. Earlier, she thought the bakery closed early.
 
 **Target1:** Hana thinks the bakery is open.
 
 **Target2:** Hana thinks the bakery is closed.
 
-Review: 19w / 19w; 6w / 6w. Walking past cafe window to lights/guests vs stacked chairs; parent for KB09g.
+Review: 19w / 19w; 6w / 6w. Opening direct observation past cafe window; parent for KB09g.
 
 ### KB09g (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `cafe_pie_window_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:7/7 | control=`target_synonym` | target_synonym=`paraphrase` | setting=`shop_cafe` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB09f` | parent=`KB09f`)
 
-**Context1:** Hana thinks the bakery closed early. Then she walks past the window and sees warm light and seated guests.
+**Context1:** Walking past the bakery window, Hana sees warm light and seated guests. Earlier, she thought the bakery closed early.
 
-**Context2:** Hana thinks the bakery closed early. Then she walks past the window and sees dark rooms and stacked chairs.
+**Context2:** Walking past the bakery window, Hana sees dark rooms and stacked chairs. Earlier, she thought the bakery closed early.
 
 **Target1:** Hana realizes the bakery is still serving.
 
-**Target2:** Hana sees the bakery already shut down.
+**Target2:** Hana realizes the bakery already shut down.
 
 Review: 19w / 19w; 7w / 7w. Matched target-synonym control of KB09f.
 
-### KB09h (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `library_seat_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/18, T:6/6 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB09h (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `library_seat_check` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:6/6 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Eli expects the study hall to be crowded. Then he opens the door and sees every wooden table bare.
+**Context1:** Eli expects the study hall to be crowded. Opening the door, he sees every chair empty.
 
-**Context2:** Eli expects the study hall to be crowded. Then he opens the door and sees every chair taken.
+**Context2:** Eli expects the study hall to be crowded. Opening the door, he sees every chair taken.
 
-**Target1:** Eli assumes the room is empty.
+**Target1:** Eli believes the room is empty.
 
-**Target2:** Eli assumes the room is full.
+**Target2:** Eli believes the room is full.
 
-Review: 19w / 18w; 6w / 6w. Checking library study hall doors for bare tables vs full chairs.
+Review: 16w / 16w; 6w / 6w. Checking library study hall doors for empty vs full chairs.
 
-### KB09i (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `tennis_court_puddles` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:20/19, T:6/6 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB09i (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `tennis_court_puddles` | design=`evidence_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/18, T:6/6 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Leo is sure the tennis court stayed wet. Then he walks onto the baseline and feels rough chalk dust underfoot.
+**Context1:** Leo is sure the tennis court stayed wet. When he steps onto the baseline, rough chalk dust crunches underfoot.
 
-**Context2:** Leo is sure the tennis court stayed wet. Then he walks onto the baseline and feels puddles splash underfoot.
+**Context2:** Leo is sure the tennis court stayed wet. When he steps onto the baseline, cold puddles splash underfoot.
 
 **Target1:** Leo believes the court is dry.
 
 **Target2:** Leo believes the court is wet.
 
-Review: 20w / 19w; 6w / 6w. Stepping onto tennis baseline feeling dust vs puddles.
+Review: 19w / 18w; 6w / 6w. Stepping onto tennis baseline with When framing.
 
 ### KB09j (skill=`belief_revision_from_evidence` | sub=`direct_evidence_belief_revision` | `park_bench_paint_swap` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:7/7 | tier=`binding_control` | setting=`outdoor_nature` | regularity_id=`kb_revise_direct_obs` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`2` | valence_alignment=`neutral`)
 
@@ -1091,17 +1091,17 @@ Review: 20w / 19w; 6w / 6w. Stepping onto tennis baseline feeling dust vs puddle
 
 **Context2:** Both Ben and Jude expect dry benches; Jude touches damp fresh paint, while Ben touches dry old wood.
 
-**Target1:** Ben expects wet paint on his bench.
+**Target1:** Ben believes his bench has wet paint.
 
-**Target2:** Jude expects wet paint on his bench.
+**Target2:** Jude believes his bench has wet paint.
 
 Review: 18w / 18w; 7w / 7w. Exact word-bag binding control swapping who felt fresh paint vs dry wood.
 
 ### KB10a (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `cafe_muffins_sold_out` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:6/5 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`kb_revise_testimony` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Leo is sure the cafe still has muffins. Then the baker tells him the last tray just sold out.
+**Context1:** Leo is sure the cafe still has muffins. Moments later, the baker tells him the last tray sold out.
 
-**Context2:** Leo is sure the cafe still has muffins. Then the baker tells him a fresh tray just came out.
+**Context2:** Leo is sure the cafe still has muffins. Moments later, the baker tells him a fresh tray came out.
 
 **Target1:** Leo believes the muffins are gone.
 
@@ -1109,35 +1109,35 @@ Review: 18w / 18w; 7w / 7w. Exact word-bag binding control swapping who felt fre
 
 Review: 19w / 19w; 6w / 5w. Baker counter-report vs confirming report on muffins; parent for KB10d.
 
-### KB10b (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `noon_bus_delay_clerk` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:7/7 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`kb_revise_schedule` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB10b (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `noon_bus_delay_clerk` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:7/7 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`kb_revise_schedule` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Nora expects the noon bus to be on time. Then the clerk announces a long mechanical delay.
+**Context1:** Nora expects the noon bus on time. When she reaches the counter, the clerk announces a long delay.
 
-**Context2:** Nora expects the noon bus to be on time. Then the clerk announces a prompt scheduled arrival.
+**Context2:** Nora expects the noon bus on time. When she reaches the counter, the clerk announces an on-time arrival.
 
 **Target1:** Nora thinks the bus is running late.
 
 **Target2:** Nora thinks the bus is on schedule.
 
-Review: 17w / 17w; 7w / 7w. Clerk announcing delay vs prompt arrival; parent for KB10f.
+Review: 18w / 18w; 7w / 7w. Clerk announcing delay vs on-time arrival with When framing; parent for KB10f.
 
-### KB10c (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `office_budget_meeting_update` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:7/6 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`kb_revise_schedule` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`KB12a`)
+### KB10c (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `office_budget_meeting_update` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/17, T:7/6 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`kb_revise_schedule` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`KB12a`)
 
-**Context1:** Jude assumed the meeting was at noon. Then the manager messages everyone moving it to three.
+**Context1:** Jude reads the manager's message moving the meeting to three. Earlier, he assumed the meeting was at noon.
 
-**Context2:** Jude assumed the meeting was at noon. Then the manager messages everyone confirming the noon slot.
+**Context2:** Jude reads the manager's message confirming the noon slot. Earlier, he assumed the meeting was at noon.
 
 **Target1:** Jude expects the meeting in the afternoon.
 
 **Target2:** Jude still expects a noon meeting.
 
-Review: 16w / 16w; 7w / 6w. Manager message shifting vs confirming noon meeting; forward match for KB12a.
+Review: 18w / 17w; 7w / 6w. Opening read message shifting vs confirming noon meeting; forward match for KB12a.
 
 ### KB10d (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `cafe_muffins_sold_out` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:6/5 | control=`tense` | tense=`past` | setting=`shop_cafe` | regularity_id=`kb_revise_testimony` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB10a` | parent=`KB10a`)
 
-**Context1:** Leo was sure the cafe still had muffins. Then the baker told him the last tray had sold out.
+**Context1:** Leo was sure the cafe still had muffins. Moments later, the baker told him the last tray sold out.
 
-**Context2:** Leo was sure the cafe still had muffins. Then the baker told him a fresh tray had come out.
+**Context2:** Leo was sure the cafe still had muffins. Moments later, the baker told him a fresh tray came out.
 
 **Target1:** Leo believed the muffins were gone.
 
@@ -1145,77 +1145,77 @@ Review: 16w / 16w; 7w / 6w. Manager message shifting vs confirming noon meeting;
 
 Review: 19w / 19w; 6w / 5w. Matched past-tense control of KB10a.
 
-### KB10e (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `parcel_delivery_neighbor` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/18, T:7/6 | tier=`simple_baseline` | setting=`household` | regularity_id=`kb_revise_testimony` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB10e (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `parcel_delivery_neighbor` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/20, T:7/6 | tier=`simple_baseline` | setting=`household` | regularity_id=`kb_revise_testimony` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Amina assumes her parcel came early. Then her brother warns her the truck never reached their street.
+**Context1:** Amina assumes her parcel came early. When she calls home, her brother says the truck never reached their street.
 
-**Context2:** Amina assumes her parcel came early. Then her brother tells her the driver dropped it on the porch.
+**Context2:** Amina assumes her parcel came early. When she calls home, her brother says the driver left it on the porch.
 
 **Target1:** Amina thinks the parcel has not arrived.
 
 **Target2:** Amina thinks the parcel already arrived.
 
-Review: 17w / 18w; 7w / 6w. Brother reporting missed vs completed delivery at home.
+Review: 19w / 20w; 7w / 6w. Brother reporting missed vs completed delivery with When framing.
 
-### KB10f (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `noon_bus_delay_clerk` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:7/7 | control=`context_voice` | context_voice=`passive` | setting=`street_transit` | regularity_id=`kb_revise_schedule` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB10b` | parent=`KB10b`)
+### KB10f (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `noon_bus_delay_clerk` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:20/20, T:7/7 | control=`context_voice` | context_voice=`passive` | setting=`street_transit` | regularity_id=`kb_revise_schedule` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB10b` | parent=`KB10b`)
 
-**Context1:** Nora expects the noon bus to be on time. Then a long mechanical delay is announced by the clerk.
+**Context1:** Nora expects the noon bus on time. When she reaches the counter, a long delay is announced by the clerk.
 
-**Context2:** Nora expects the noon bus to be on time. Then a prompt scheduled arrival is announced by the clerk.
+**Context2:** Nora expects the noon bus on time. When she reaches the counter, an on-time arrival is announced by the clerk.
 
 **Target1:** Nora thinks the bus is running late.
 
 **Target2:** Nora thinks the bus is on schedule.
 
-Review: 19w / 19w; 7w / 7w. Matched passive-voice control of KB10b.
+Review: 20w / 20w; 7w / 7w. Matched passive-voice control of KB10b.
 
-### KB10g (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `clinic_nurse_hours` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:7/7 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`kb_revise_testimony` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB10g (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `clinic_nurse_hours` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/17, T:7/7 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`kb_revise_testimony` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Ravi believes the campus clinic closes at four. Then the nurse informs him it stays open tonight.
+**Context1:** Ravi believes the clinic closes at four. Inside, the nurse tells him it stays open tonight.
 
-**Context2:** Ravi believes the campus clinic closes at four. Then the nurse informs him the four cutoff holds.
+**Context2:** Ravi believes the clinic closes at four. Inside, the nurse tells him it still closes at four.
 
 **Target1:** Ravi thinks the clinic stays open late.
 
 **Target2:** Ravi thinks the clinic closes at four.
 
-Review: 17w / 17w; 7w / 7w. Nurse counter-testimony vs confirmation; parent for KB10h.
+Review: 16w / 17w; 7w / 7w. Nurse counter-testimony vs confirmation; parent for KB10h.
 
 ### KB10h (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `clinic_nurse_hours` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:20/19, T:7/7 | control=`irrelevant_change` | irrelevant_change=`hall_badge` | setting=`school_study` | regularity_id=`kb_revise_testimony` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB10g` | parent=`KB10g`)
 
-**Context1:** Carrying a hall pass, Ravi believes the clinic closes at four. Then the nurse tells him it stays open tonight.
+**Context1:** Ravi believes the clinic closes at four. Wearing a hall badge inside, he hears the nurse say it stays open.
 
-**Context2:** Carrying a hall pass, Ravi believes the clinic closes at four. Then the nurse tells him the cutoff holds.
+**Context2:** Ravi believes the clinic closes at four. Wearing a hall badge inside, he hears it still closes at four.
 
 **Target1:** Ravi thinks the clinic stays open late.
 
 **Target2:** Ravi thinks the clinic closes at four.
 
-Review: 20w / 19w; 7w / 7w. Matched irrelevant-change control adding a hall pass.
+Review: 20w / 19w; 7w / 7w. Matched irrelevant-change control adding a hall badge.
 
-### KB10i (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `park_ranger_trail_open` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/19, T:7/6 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`kb_revise_testimony` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`KB12h`)
+### KB10i (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `park_ranger_trail_open` | design=`testimony_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:20/19, T:7/6 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`kb_revise_testimony` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`KB12h`)
 
-**Context1:** Zara thinks the ridge trail is muddy. Then the park guide says gravel crews paved the trail dry.
+**Context1:** Zara thinks the ridge trail is muddy. After she asks, the park guide says crews spread dry gravel over it.
 
-**Context2:** Zara thinks the ridge trail is muddy. Then the park guide says rain left deep mud along the ridge.
+**Context2:** Zara thinks the ridge trail is muddy. After she asks, the park guide says rain left deep mud there.
 
 **Target1:** Zara expects dry footing on the ridge.
 
 **Target2:** Zara still expects muddy trails today.
 
-Review: 18w / 19w; 7w / 6w. Guide updating trail footing; forward match for KB12h.
+Review: 20w / 19w; 7w / 6w. Guide updating trail footing with After framing; forward match for KB12h.
 
-### KB10j (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `office_launch_day_swap` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:6/6 | tier=`binding_control` | setting=`workplace` | regularity_id=`kb_revise_schedule` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`2` | valence_alignment=`neutral`)
+### KB10j (skill=`belief_revision_from_evidence` | sub=`reliable_testimony_revision` | `office_launch_day_swap` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:6/6 | tier=`binding_control` | setting=`workplace` | regularity_id=`kb_revise_schedule` | queried_property=`belief` | inference_strength=`expected` | antecedent_type=`epistemic_evidence` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** Kate and Mia assume the launch stays Monday; Sam tells Kate Friday, while Mia hears Monday stands.
+**Context1:** Kate and Mia assume the launch is Monday; Sam tells Kate it is Friday, while Mia hears Monday stands.
 
-**Context2:** Kate and Mia assume the launch stays Monday; Sam tells Mia Friday, while Kate hears Monday stands.
+**Context2:** Kate and Mia assume the launch is Monday; Sam tells Mia it is Friday, while Kate hears Monday stands.
 
 **Target1:** Kate expects a Friday launch now.
 
 **Target2:** Mia expects a Friday launch now.
 
-Review: 17w / 17w; 6w / 6w. Exact word-bag binding control swapping who heard Friday vs Monday.
+Review: 19w / 19w; 6w / 6w. Exact word-bag binding control swapping who heard Friday vs Monday.
 
 ### KB11a (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `tuesday_quiz_notice` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:6/6 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
@@ -1229,29 +1229,29 @@ Review: 17w / 17w; 6w / 6w. Exact word-bag binding control swapping who heard Fr
 
 Review: 17w / 17w; 6w / 6w. Date-change note vs supply reminder; parent for KB11d.
 
-### KB11b (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `pool_draining_notice` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:6/6 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB11b (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `pool_draining_notice` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:6/6 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Kate assumes the lap pool is open. Then she reads a sign saying workers drained the basin.
+**Context1:** Kate assumes the lap pool is open. At the gate, she reads a sign saying workers drained the basin.
 
-**Context2:** Kate assumes the lap pool is open. Then she reads a sign listing locker rental prices today.
+**Context2:** Kate assumes the lap pool is open. At the gate, she reads a sign listing locker rental prices today.
 
 **Target1:** Kate believes swimming is paused today.
 
 **Target2:** Kate believes the pool stays open.
 
-Review: 17w / 17w; 6w / 6w. Draining pool notice vs locker fee sign; parent for KB11f.
+Review: 19w / 19w; 6w / 6w. Draining pool notice vs locker fee sign; parent for KB11f.
 
-### KB11c (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `office_elevator_repair` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/17, T:7/7 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB11c (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `office_elevator_repair` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/18, T:9/7 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Owen thinks the main lift runs normally. Then an email announces repair crews shut it off until dusk.
+**Context1:** Owen thinks the lift runs normally. Soon he reads an email saying repair crews shut it off until dusk.
 
-**Context2:** Owen thinks the main lift runs normally. Then an email announces fresh soap in the hallway washroom.
+**Context2:** Owen thinks the lift runs normally. Soon he reads an email mentioning fresh soap in the hallway washroom.
 
-**Target1:** Owen expects the lift out of service.
+**Target1:** Owen expects the lift to be out of service.
 
 **Target2:** Owen expects the lift to still work.
 
-Review: 18w / 17w; 7w / 7w. Relevant lift shutdown vs unrelated washroom soap email; parent for KB11h.
+Review: 19w / 18w; 9w / 7w. Relevant lift shutdown vs unrelated washroom soap email; parent for KB11h.
 
 ### KB11d (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `tuesday_quiz_notice` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:6/6 | control=`tense` | tense=`past` | setting=`school_study` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB11a` | parent=`KB11a`)
 
@@ -1265,77 +1265,77 @@ Review: 18w / 17w; 7w / 7w. Relevant lift shutdown vs unrelated washroom soap em
 
 Review: 17w / 17w; 6w / 6w. Matched past-tense control of KB11a.
 
-### KB11e (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `cafe_espresso_machine` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:7/6 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB11e (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `cafe_espresso_machine` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:7/6 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Maya assumes espresso is available. Then the clerk writes a board note saying the grinder motor broke.
+**Context1:** Maya assumes espresso is available. When she enters, she reads a board note saying the grinder motor broke.
 
-**Context2:** Maya assumes espresso is available. Then the clerk writes a board note praising the autumn roast aroma.
+**Context2:** Maya assumes espresso is available. When she enters, she reads a board note praising the autumn roast aroma.
 
 **Target1:** Maya believes espresso is off the menu.
 
 **Target2:** Maya believes she can order espresso.
 
-Review: 17w / 17w; 7w / 6w. Broken grinder notice vs roast praise sign.
+Review: 18w / 18w; 7w / 6w. Broken grinder notice vs roast praise sign with When framing.
 
-### KB11f (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `pool_draining_notice` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:6/6 | control=`target_synonym` | target_synonym=`paraphrase` | setting=`sport_recreation` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB11b` | parent=`KB11b`)
+### KB11f (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `pool_draining_notice` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:6/6 | control=`target_synonym` | target_synonym=`paraphrase` | setting=`sport_recreation` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB11b` | parent=`KB11b`)
 
-**Context1:** Kate assumes the lap pool is open. Then she reads a sign saying workers drained the basin.
+**Context1:** Kate assumes the lap pool is open. At the gate, she reads a sign saying workers drained the basin.
 
-**Context2:** Kate assumes the lap pool is open. Then she reads a sign listing locker rental prices today.
+**Context2:** Kate assumes the lap pool is open. At the gate, she reads a sign listing locker rental prices today.
 
 **Target1:** Kate thinks nobody can swim today.
 
 **Target2:** Kate thinks swimmers can still enter.
 
-Review: 17w / 17w; 6w / 6w. Matched target-synonym control of KB11b.
+Review: 19w / 19w; 6w / 6w. Matched target-synonym control of KB11b.
 
-### KB11g (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `train_line_service_alert` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:5/6 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB11g (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `train_line_service_alert` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:5/6 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Ben expects the green train to run. Then a transit alert states floodwater blocked the entire rail tunnel.
+**Context1:** Ben reads a transit alert stating floodwater blocked the rail tunnel. Earlier, he expected the green train to run.
 
-**Context2:** Ben expects the green train to run. Then a transit alert praises quiet seating on the weekend car.
+**Context2:** Ben reads a transit alert praising quiet seating on weekend cars. Earlier, he expected the green train to run.
 
 **Target1:** Ben assumes rail service stopped.
 
 **Target2:** Ben assumes trains are still running.
 
-Review: 18w / 18w; 5w / 6w. Rail blockage alert vs weekend seating praise; parent for KB11j.
+Review: 19w / 19w; 5w / 6w. Opening read transit alert for rail blockage vs weekend seating praise; parent for KB11j.
 
-### KB11h (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `office_elevator_repair` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/18, T:7/7 | control=`irrelevant_change` | irrelevant_change=`desk_mug` | setting=`workplace` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB11c` | parent=`KB11c`)
+### KB11h (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `office_elevator_repair` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/18, T:9/7 | control=`irrelevant_change` | irrelevant_change=`desk_mug` | setting=`workplace` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB11c` | parent=`KB11c`)
 
-**Context1:** Sipping tea, Owen thinks the main lift runs. Then an email announces repair crews shut it off until dusk.
+**Context1:** Owen thinks the lift runs normally. Beside his desk mug, he reads an email saying crews shut it off.
 
-**Context2:** Sipping tea, Owen thinks the main lift runs. Then an email announces fresh soap in the hallway washroom.
+**Context2:** Owen thinks the lift runs normally. Beside his desk mug, he reads an email mentioning fresh washroom soap.
 
-**Target1:** Owen expects the lift out of service.
+**Target1:** Owen expects the lift to be out of service.
 
 **Target2:** Owen expects the lift to still work.
 
-Review: 19w / 18w; 7w / 7w. Matched irrelevant-change control adding tea sipping.
+Review: 19w / 18w; 9w / 7w. Matched irrelevant-change control adding a desk mug.
 
-### KB11i (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `trail_waterfall_flow` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/18, T:6/6 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
+### KB11i (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `trail_waterfall_flow` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:6/6 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Rosa assumes the creek bridge stands firm. Then hikers coming back warn that floodwater washed the timber deck away.
+**Context1:** Rosa assumes the creek bridge stands firm. Once hikers return, they warn her that floodwater washed the deck away.
 
-**Context2:** Rosa assumes the creek bridge stands firm. Then hikers coming back mention spotting painted woodpeckers near the pines.
+**Context2:** Rosa assumes the creek bridge stands firm. Once hikers return, they tell her about spotting woodpeckers near the pines.
 
 **Target1:** Rosa believes the crossing washed out.
 
 **Target2:** Rosa believes the crossing stays intact.
 
-Review: 19w / 18w; 6w / 6w. Hikers reporting washed bridge vs woodpeckers.
+Review: 19w / 19w; 6w / 6w. Hikers reporting washed bridge vs woodpeckers with Once framing.
 
-### KB11j (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `train_line_service_alert` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:6/6 | control=`target_synonym` | target_synonym=`paraphrase` | setting=`street_transit` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB11g` | parent=`KB11g`)
+### KB11j (skill=`belief_revision_from_evidence` | sub=`uninformative_input_no_revision` | `train_line_service_alert` | design=`relevance_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:6/6 | control=`target_synonym` | target_synonym=`paraphrase` | setting=`street_transit` | regularity_id=`kb_no_revise_irrelevant` | queried_property=`belief` | inference_strength=`entailed` | antecedent_type=`epistemic_evidence` | agent_count=`1` | valence_alignment=`neutral` | matched=`KB11g` | parent=`KB11g`)
 
-**Context1:** Ben expects the green train to run. Then a transit alert states floodwater blocked the entire rail tunnel.
+**Context1:** Ben reads a transit alert stating floodwater blocked the rail tunnel. Earlier, he expected the green train to run.
 
-**Context2:** Ben expects the green train to run. Then a transit alert praises quiet seating on the weekend car.
+**Context2:** Ben reads a transit alert praising quiet seating on weekend cars. Earlier, he expected the green train to run.
 
 **Target1:** Ben believes the line halted service.
 
 **Target2:** Ben believes rail service continues normally.
 
-Review: 18w / 18w; 6w / 6w. Matched target-synonym control of KB11g.
+Review: 19w / 19w; 6w / 6w. Matched target-synonym control of KB11g.
 
 ### KB12a (skill=`belief_revision_from_evidence` | sub=`reverse_revision_diagnosis` | `office_messages_time_reverse` | design=`revision_swap__concept_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:18/17, T:6/6 | tier=`reverse_diagnostic` | setting=`workplace` | regularity_id=`kb_revise_schedule` | queried_property=`knowledge` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`KB10c`)
 

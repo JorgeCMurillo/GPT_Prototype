@@ -1,0 +1,426 @@
+source_id,Context1,Context2
+AF01h,Nora dislikes coworker Kenji intensely and likes coworker Omar warmly.,Nora dislikes coworker Omar intensely and likes coworker Kenji warmly.
+AF02h,"Holding one extra show pass, Omar resents rival Maya and treasures friend Kate.","Holding one extra show pass, Omar resents rival Kate and treasures friend Maya."
+AF03h,"Every break, Hana pushes her chair away from Omar while pulling it near Eli.","Every break, Hana pushes her chair away from Eli while pulling it near Omar."
+AF04h,Kate resents Omar intensely and likes Eli deeply when both win outside awards.,Kate resents Eli intensely and likes Omar deeply when both win outside awards.
+AF05h,Rosa loathes rival Clara and loves friend Maya as sudden rain soaks both coats.,Rosa loathes rival Maya and loves friend Clara as sudden rain soaks both coats.
+AF06h,"Hearing unfair rumors at work, Eli despises rival Mia and cherishes friend Nora.","Hearing unfair rumors at work, Eli despises rival Nora and cherishes friend Mia."
+AF07h,Maya frowns bitterly at Kenji's outside award while cheering warmly for Jude's outside award.,Maya frowns bitterly at Jude's outside award while cheering warmly for Kenji's outside award.
+AF08h,"Carrying sensitive news at work, Priya resents rival Zara and adores friend Mia.","Carrying sensitive news at work, Priya resents rival Mia and adores friend Zara."
+AF09h,Nora dislikes rival Omar and likes friend Sam when both leave her note unanswered.,Nora dislikes rival Sam and likes friend Omar when both leave her note unanswered.
+AF10h,"At work, Nora hides private worries from Mia while confiding them to Zara.","At work, Nora hides private worries from Zara while confiding them to Mia."
+AF12e,"While resenting longtime neighbor Mia, Ben adores new neighbor Zara.","While resenting longtime neighbor Zara, Ben adores new neighbor Mia."
+AF12f,"While clashing with veteran labmate Owen, Eli gets along warmly with first-day classmate Jude.","While clashing with veteran labmate Jude, Eli gets along warmly with first-day classmate Owen."
+AF12g,"While strongly disliking longtime clubmate Amina, Rosa genuinely likes first-time runner Kate.","While strongly disliking longtime clubmate Kate, Rosa genuinely likes first-time runner Amina."
+AF12h,"While despising longtime bus rider Ravi, Kenji enjoys chatting with new commuter Priya.","While despising longtime bus rider Priya, Kenji enjoys chatting with new commuter Ravi."
+AF12i,"While disliking longtime trail companion Omar, Clara warms up to visiting hiker Sam.","While disliking longtime trail companion Sam, Clara warms up to visiting hiker Omar."
+AF12j,"While resenting longtime deskmate Ben, Hana already likes new colleague Ali.","While resenting longtime deskmate Ali, Hana already likes new colleague Ben."
+AF12k,"While resenting longtime neighbor Mia, Ben adored new neighbor Zara.","While resenting longtime neighbor Zara, Ben adored new neighbor Mia."
+AF12l,"While strongly disliking longtime clubmate Amina, Rosa genuinely likes first-time runner Kate.","While strongly disliking longtime clubmate Kate, Rosa genuinely likes first-time runner Amina."
+AF12m,"Carrying a map, Clara dislikes longtime trail companion Omar but warms up to visiting hiker Sam.","Carrying a map, Clara dislikes longtime trail companion Sam but warms up to visiting hiker Omar."
+AF13b,"While getting along warmly with intern Rosa, Hana clashes constantly with manager Kate.","While getting along warmly with intern Kate, Hana clashes constantly with manager Rosa."
+AF13c,"While getting along wonderfully with classmate Zara, Maya argues bitterly with sister Mia.","While getting along wonderfully with classmate Mia, Maya argues bitterly with sister Zara."
+AF13d,"While admiring reserve player Kenji off the field, Leo dislikes team captain Omar.","While admiring reserve player Omar off the field, Leo dislikes team captain Kenji."
+AF13e,"While holding warm fondness for classmate Amina, Nora resents lead tutor Priya.","While holding warm fondness for classmate Priya, Nora resents lead tutor Amina."
+AF13f,"While genuinely liking his neighbor Jude, Owen strongly dislikes his uncle Ravi.","While genuinely liking his neighbor Ravi, Owen strongly dislikes his uncle Jude."
+AF13g,"While enjoying the company of fellow hiker Ben, Clara clashes with head guide Ali.","While enjoying the company of fellow hiker Ali, Clara clashes with head guide Ben."
+AF13h,"Holding one spare show ticket, Ravi cherishes peer Leo but despises brother Eli.","Holding one spare show ticket, Ravi cherishes peer Eli but despises brother Leo."
+AF13j,"While getting along warmly with intern Rosa, Hana clashed constantly with manager Kate.","While getting along warmly with intern Kate, Hana clashed constantly with manager Rosa."
+AF13k,"While getting along wonderfully with classmate Zara, Maya argues bitterly with sister Mia.","While getting along wonderfully with classmate Mia, Maya argues bitterly with sister Zara."
+AF13l,"Carrying a gym bag, Leo admires reserve player Kenji off the field but dislikes team captain Omar.","Carrying a gym bag, Leo admires reserve player Omar off the field but dislikes team captain Kenji."
+AU01c,"In the biology lab, Sam is research assistant and Kate is lab director.","In the biology lab, Kate is research assistant and Sam is lab director."
+AU01d,"On the soccer club, team manager Owen oversees reserve player Eli.","On the soccer club, team manager Eli oversees reserve player Owen."
+AU01e,"At the bus depot, driver Kenji is supervised by Rosa on the morning route.","At the bus depot, driver Rosa is supervised by Kenji on the morning route."
+AU01g,"In the housing co-op, Omar is resident member and Clara is board chair.","In the housing co-op, Clara is resident member and Omar is board chair."
+AU01h,Nora reports directly to manager Mia while supervising Ben.,Nora reports directly to manager Ben while supervising Mia.
+AU01k,"In the biology lab, Sam was research assistant and Kate was lab director.","In the biology lab, Kate was research assistant and Sam was lab director."
+AU01l,"On the soccer club, team manager Owen oversees reserve player Eli.","On the soccer club, team manager Eli oversees reserve player Owen."
+AU01m,"At the bus depot, driver Kenji is supervised on the morning route by Rosa, who carries a clipboard.","At the bus depot, driver Rosa is supervised on the morning route by Kenji, who carries a clipboard."
+AU02d,"On the rowing squad, Zara is squad captain and Priya is junior rower.","On the rowing squad, Priya is squad captain and Zara is junior rower."
+AU02e,"At the shuttle hub, Leo is shuttle driver and Amina is dispatch supervisor.","At the shuttle hub, Amina is shuttle driver and Leo is dispatch supervisor."
+AU02f,"Inside the reserve, chief ranger Owen supervises Maya on patrol.","Inside the reserve, chief ranger Maya supervises Owen on patrol."
+AU02g,"In the co-op building, Jude is tenant representative and Rosa is house director.","In the co-op building, Rosa is tenant representative and Jude is house director."
+AU02h,Clara supervises intern Kenji and reports to director Ravi.,Clara supervises intern Ravi and reports to director Kenji.
+AU02l,"On the rowing squad, Zara was squad captain and Priya was junior rower.","On the rowing squad, Priya was squad captain and Zara was junior rower."
+AU02m,"At the shuttle hub, Leo is shuttle driver and Amina is dispatch supervisor.","At the shuttle hub, Amina is shuttle driver and Leo is dispatch supervisor."
+AU02n,"Inside the reserve, chief ranger Owen supervises Maya, who carries a radio on patrol.","Inside the reserve, chief ranger Maya supervises Owen, who carries a radio on patrol."
+AU03c,"In the lab, Eli's budget requests for new microscopes are cleared by Hana.","In the lab, Hana's budget requests for new microscopes are cleared by Eli."
+AU03d,"On the squad, Omar receives Ben's request for leave to skip training.","On the squad, Ben receives Omar's request for leave to skip training."
+AU03e,"At the depot, Kenji's detour around flooded streets is authorized by Nora.","At the depot, Nora's detour around flooded streets is authorized by Kenji."
+AU03f,"In the park, Ali must give clearance before Maya can open closed trails.","In the park, Maya must give clearance before Ali can open closed trails."
+AU03g,"In the housing co-op, Zara receives approval for courtyard renovations from Sam.","In the housing co-op, Sam receives approval for courtyard renovations from Zara."
+AU03h,"At work, Leo checks with Amina before taking leave and clears Ravi's travel receipts.","At work, Leo checks with Ravi before taking leave and clears Amina's travel receipts."
+AU03k,"In the lab, Eli's budget requests for new microscopes were cleared by Hana.","In the lab, Hana's budget requests for new microscopes were cleared by Eli."
+AU03l,"On the squad, Omar receives Ben's request for leave to skip training.","On the squad, Ben receives Omar's request for leave to skip training."
+AU03m,"At the depot, Kenji's detour around flooded streets is authorized by Nora, who is checking a paper map.","At the depot, Nora's detour around flooded streets is authorized by Kenji, who is checking a paper map."
+AU04c,Sam prepares the weekly biology benches while working under lab director Kate.,Kate prepares the weekly biology benches while working under lab director Sam.
+AU04d,Team manager Ali oversees reserve player Owen.,Team manager Owen oversees reserve player Ali.
+AU04e,"Dispatch supervisor Rosa oversees Kenji, who drives morning buses.","Dispatch supervisor Kenji oversees Rosa, who drives morning buses."
+AU04f,"Trail volunteer Clara is overseen by Jude, who serves as chief ranger.","Trail volunteer Jude is overseen by Clara, who serves as chief ranger."
+AU04h,Maya manages assistant Leo and reports to director Priya.,Maya manages assistant Priya and reports to director Leo.
+AU04k,Sam prepared the weekly biology benches while working under lab director Kate.,Kate prepared the weekly biology benches while working under lab director Sam.
+AU04l,Team manager Ali oversees reserve player Owen.,Team manager Owen oversees reserve player Ali.
+AU04m,"Dispatch supervisor Rosa oversees Kenji, who wears a blue vest while driving morning buses.","Dispatch supervisor Kenji oversees Rosa, who wears a blue vest while driving morning buses."
+AU05c,"Prep cook Mia is overseen by Ravi, who manages the bakery kitchen.","Prep cook Ravi is overseen by Mia, who manages the bakery kitchen."
+AU05d,"When team rules get broken, captain Priya holds reserve Ben accountable.","When team rules get broken, captain Ben holds reserve Priya accountable."
+AU05e,"Shuttle driver Jude is directed by Amina, who heads depot operations.","Shuttle driver Amina is directed by Jude, who heads depot operations."
+AU05g,"Within the housing co-op, chair Clara enforces bylaws that resident Kenji follows.","Within the housing co-op, chair Kenji enforces bylaws that resident Clara follows."
+AU05h,Nora answers to director Zara and supervises intern Ali.,Nora answers to director Ali and supervises intern Zara.
+AU05k,"Prep cook Mia was overseen by Ravi, who managed the bakery kitchen.","Prep cook Ravi was overseen by Mia, who managed the bakery kitchen."
+AU05l,"When team rules get broken, captain Priya holds reserve Ben accountable.","When team rules get broken, captain Ben holds reserve Priya accountable."
+AU05m,"Shuttle driver Jude is directed by Amina, who carries a badge and heads depot operations.","Shuttle driver Amina is directed by Jude, who carries a badge and heads depot operations."
+AU06c,"Every spring, Kate writes a formal lab evaluation that Eli receives.","Every spring, Eli writes a formal lab evaluation that Kate receives."
+AU06d,"Before every match, whether Zara starts on the field is decided by Sam.","Before every match, whether Sam starts on the field is decided by Zara."
+AU06e,Rosa assigns the bus route that Ben finds on the board and drives.,Ben assigns the bus route that Rosa finds on the board and drives.
+AU06f,"During storm alerts, Maya is ordered by Ali to close the ridge campsite.","During storm alerts, Ali is ordered by Maya to close the ridge campsite."
+AU06g,"In the building, Nora issues formal quiet-hours warnings to Omar.","In the building, Omar issues formal quiet-hours warnings to Nora."
+AU06h,"At work, Hana receives annual evaluations from Jude and assigns daily tasks to Kenji.","At work, Hana receives annual evaluations from Kenji and assigns daily tasks to Jude."
+AU06k,"Last spring, Kate wrote a formal lab evaluation that Eli received.","Last spring, Eli wrote a formal lab evaluation that Kate received."
+AU06l,"Before every match, whether Zara starts on the field is decided by Sam.","Before every match, whether Sam starts on the field is decided by Zara."
+AU06m,"Rosa assigns the bus route that Ben checks on the board, mug in hand, and drives.","Ben assigns the bus route that Rosa checks on the board, mug in hand, and drives."
+AU07h,"Owen captains Leo on Saturday soccer, and Maya manages Leo at the office.","Maya captains Leo on Saturday soccer, and Owen manages Leo at the office."
+AU08h,Zara is Maya's equal-rank coworker and Kenji is Maya's supervisor.,Kenji is Maya's equal-rank coworker and Zara is Maya's supervisor.
+AU09h,"At work, Leo splits weekly chores equally with Kenji and approves Mia's shift changes alone.","At work, Leo splits weekly chores equally with Mia and approves Kenji's shift changes alone."
+AU10e,"At the bakery, Ravi teaches Hana glazing, though Hana manages Ravi.","At the bakery, Hana teaches Ravi glazing, though Ravi manages Hana."
+AU10f,"In the lab, Sam tutors Kate in statistics, though Kate supervises Sam.","In the lab, Kate tutors Sam in statistics, though Sam supervises Kate."
+AU10g,"Owen captains Eli on the squad, though Eli coaches Owen on passing.","Eli captains Owen on the squad, though Owen coaches Eli on passing."
+AU10h,"Rosa supervises Kenji at the depot, though Kenji guides Rosa on shortcuts.","Kenji supervises Rosa at the depot, though Rosa guides Kenji on shortcuts."
+AU10i,"In the park, Jude teaches Ali trail mapping, though Ali directs Jude.","In the park, Ali teaches Jude trail mapping, though Jude directs Ali."
+AU10j,"Clara chairs the co-op board above Omar, though Omar teaches Clara woodworking.","Omar chairs the co-op board above Clara, though Clara teaches Omar woodworking."
+AU10k,"At the bakery, Ravi taught Hana glazing, though Hana managed Ravi.","At the bakery, Hana taught Ravi glazing, though Ravi managed Hana."
+AU10l,"In the lab, Sam tutors Kate in statistics, though Kate supervises Sam.","In the lab, Kate tutors Sam in statistics, though Sam supervises Kate."
+AU11e,Nora works with loud intern Eli and reports to quiet director Priya.,Nora works with loud intern Priya and reports to quiet director Eli.
+AU11f,Ben answers to disliked chef Zara and loves fellow cook Mia.,Ben answers to disliked chef Mia and loves fellow cook Zara.
+AU11g,"On the squad, shy captain Maya leads Leo and vocal reserve Ravi talks loudest.","On the squad, shy captain Ravi leads Leo and vocal reserve Maya talks loudest."
+AU11h,Jude likes fellow driver Ali and works under resented supervisor Hana.,Jude likes fellow driver Hana and works under resented supervisor Ali.
+AU11i,"Calm chief ranger Rosa oversees Clara on patrol, yet bold scout Kenji speaks first.","Calm chief ranger Kenji oversees Clara on patrol, yet bold scout Rosa speaks first."
+AU11j,"Inside the co-op, Amina adores fellow neighbor Ben and dislikes board chair Omar.","Inside the co-op, Amina adores fellow neighbor Omar and dislikes board chair Ben."
+AU11k,Nora worked with loud intern Eli and reported to quiet director Priya.,Nora worked with loud intern Priya and reported to quiet director Eli.
+AU11l,Ben answers to disliked chef Zara and loves fellow cook Mia.,Ben answers to disliked chef Mia and loves fellow cook Zara.
+AU11m,"On the squad, shy captain Maya leads Leo and vocal reserve Ravi, wearing cleats, talks loudest.","On the squad, shy captain Ravi leads Leo and vocal reserve Maya, wearing cleats, talks loudest."
+AU12b,Kenji drives alongside veteran driver Omar and works under new supervisor Clara.,Kenji drives alongside veteran driver Clara and works under new supervisor Omar.
+AU12c,"In the lab, new director Priya oversees Sam, and veteran assistant Kate works beside Sam.","In the lab, new director Kate oversees Sam, and veteran assistant Priya works beside Sam."
+AU12d,"At the bakery, new chef Ravi manages Eli, and longtime cook Nora pairs with Eli.","At the bakery, new chef Nora manages Eli, and longtime cook Ravi pairs with Eli."
+AU12e,Mia trains beside veteran player Rosa and answers to new captain Owen.,Mia trains beside veteran player Owen and answers to new captain Rosa.
+AU12f,"New chief ranger Leo directs Hana on patrol, and veteran volunteer Jude hikes beside Hana.","New chief ranger Jude directs Hana on patrol, and veteran volunteer Leo hikes beside Hana."
+AU12g,"Inside the co-op, Maya chats with longtime neighbor Sam and submits permits to new chair Amina.","Inside the co-op, Maya chats with longtime neighbor Amina and submits permits to new chair Sam."
+AU12h,"Newly hired director Kate manages Ravi, and longtime peer Owen shares a desk with Ravi.","Newly hired director Owen manages Ravi, and longtime peer Kate shares a desk with Ravi."
+AU12j,Kenji drove alongside veteran driver Omar and worked under new supervisor Clara.,Kenji drove alongside veteran driver Clara and worked under new supervisor Omar.
+AU12k,"In the lab, new director Priya oversees Sam, and veteran assistant Kate works beside Sam.","In the lab, new director Kate oversees Sam, and veteran assistant Priya works beside Sam."
+AU12l,"At the bakery, new chef Ravi manages Eli, and longtime cook Nora, wearing an apron, pairs with Eli.","At the bakery, new chef Nora manages Eli, and longtime cook Ravi, wearing an apron, pairs with Eli."
+CG01b,Nurse Priya watches Owen during recovery from surgery.,Nurse Owen watches Priya during recovery from surgery.
+CG01d,"Young Ravi is watched by Hana, who pauses near the bakery patio.","Young Hana is watched by Ravi, who pauses near the bakery patio."
+CG01e,"During swim hour, chaperone Rosa looks after young Kenji.","During swim hour, chaperone Kenji looks after young Rosa."
+CG01g,"Before dusk, counselor Zara receives a check-in from young camper Mia.","Before dusk, counselor Mia receives a check-in from young camper Zara."
+CG01h,"At camp, Ben rests off duty while Maya is on duty for toddler Leo.","At camp, Maya rests off duty while Ben is on duty for toddler Leo."
+CG01j,Nurse Priya watched Owen during recovery from surgery.,Nurse Owen watched Priya during recovery from surgery.
+CG01l,"Young Ravi is watched by Hana, who pauses near the bakery patio.","Young Hana is watched by Ravi, who pauses near the bakery patio."
+CG01m,"During swim hour, chaperone Rosa looks after young Kenji, who carries a towel.","During swim hour, chaperone Kenji looks after young Rosa, who carries a towel."
+CG02b,"Inside the crowded bakery, caregiver Hana looks after young Eli.","Inside the crowded bakery, caregiver Eli looks after young Hana."
+CG02c,"When a growling stray dog approaches the porch, toddler Clara is guarded by babysitter Ben.","When a growling stray dog approaches the porch, toddler Ben is guarded by babysitter Clara."
+CG02e,"On the forest loop hike, young camper Sam is looked after by counselor Priya.","On the forest loop hike, young camper Priya is looked after by counselor Sam."
+CG02g,"At the pool, swim chaperone Owen watches young kid Mia.","At the pool, swim chaperone Mia watches young kid Owen."
+CG02h,"Walking downtown, Ravi carries groceries and Rosa is in charge of toddler Kate.","Walking downtown, Rosa carries groceries and Ravi is in charge of toddler Kate."
+CG02j,"Inside the crowded bakery, caregiver Hana looked after young Eli.","Inside the crowded bakery, caregiver Eli looked after young Hana."
+CG02k,"When a growling stray dog approaches the porch, toddler Clara is guarded by babysitter Ben.","When a growling stray dog approaches the porch, toddler Ben is guarded by babysitter Clara."
+CG02m,"On the forest loop hike, young camper Sam is looked after by counselor Priya, who wears boots.","On the forest loop hike, young camper Priya is looked after by counselor Sam, who wears boots."
+CG03c,"Through the night, Leo checks Maya's temperature and pulse hourly.","Through the night, Maya checks Leo's temperature and pulse hourly."
+CG03d,"Zara is pulled safely behind Ravi, who spots a growling stray dog on the trail.","Ravi is pulled safely behind Zara, who spots a growling stray dog on the trail."
+CG03e,"Outside the school gate, Sam shields Nora when strangers approach.","Outside the school gate, Nora shields Sam when strangers approach."
+CG03f,"Near the hot bakery racks, Hana steers Mia gently aside.","Near the hot bakery racks, Mia steers Hana gently aside."
+CG03g,"Along slippery pool steps, Owen is held steady above the water by Kenji.","Along slippery pool steps, Kenji is held steady above the water by Owen."
+CG03h,"Whenever toddler Priya cries at night, Omar sleeps on and Ali gets up immediately.","Whenever toddler Priya cries at night, Ali sleeps on and Omar gets up immediately."
+CG03k,"Through the night, Leo checked Maya's temperature and pulse hourly.","Through the night, Maya checked Leo's temperature and pulse hourly."
+CG03l,"Zara is pulled safely behind Ravi, who spots a growling stray dog on the trail.","Ravi is pulled safely behind Zara, who spots a growling stray dog on the trail."
+CG03m,"Outside the school gate, Sam shields Nora, who holds an umbrella, when strangers approach.","Outside the school gate, Nora shields Sam, who holds an umbrella, when strangers approach."
+CG04b,Home aide Priya cares for Owen during postoperative rest.,Home aide Owen cares for Priya during postoperative rest.
+CG04d,"Young Ravi is looked after by Hana, who steps toward the bakery door.","Young Hana is looked after by Ravi, who steps toward the bakery door."
+CG04e,"Once swim hour ends, chaperone Rosa is approached by shivering kid Kenji.","Once swim hour ends, chaperone Kenji is approached by shivering kid Rosa."
+CG04g,"During the chilly hike, camp counselor Kate looks after young Eli.","During the chilly hike, camp counselor Eli looks after young Kate."
+CG04h,Omar rests upstairs while Clara is toddler Mia's evening sitter.,Clara rests upstairs while Omar is toddler Mia's evening sitter.
+CG04j,Home aide Priya cared for Owen during postoperative rest.,Home aide Owen cared for Priya during postoperative rest.
+CG04l,"Young Ravi is looked after by Hana, who steps toward the bakery door.","Young Hana is looked after by Ravi, who steps toward the bakery door."
+CG04m,"Once swim hour ends, chaperone Rosa is approached by shivering kid Kenji, who holds goggles.","Once swim hour ends, chaperone Kenji is approached by shivering kid Rosa, who holds goggles."
+CG05b,"Kindergartner Leo is looked after by Maya, who hears thunder rattle the windows.","Kindergartner Maya is looked after by Leo, who hears thunder rattle the windows."
+CG05d,Young Jude's scraped knee is noticed by babysitter Amina.,Young Amina's scraped knee is noticed by babysitter Jude.
+CG05e,Medic Rosa sits with injured young runner Kenji.,Medic Kenji sits with injured young runner Rosa.
+CG05g,"When mosquitoes swarm camp, counselor Kate is the person young camper Eli turns to.","When mosquitoes swarm camp, counselor Eli is the person young camper Kate turns to."
+CG05h,Nurse Ravi finishes paperwork while nurse Hana tends shivering Clara.,Nurse Hana finishes paperwork while nurse Ravi tends shivering Clara.
+CG05j,"Kindergartner Leo was looked after by Maya, who heard thunder rattle the windows.","Kindergartner Maya was looked after by Leo, who heard thunder rattle the windows."
+CG05l,Young Jude's scraped knee is noticed by babysitter Amina.,Young Amina's scraped knee is noticed by babysitter Jude.
+CG05m,"Near a gym bag, medic Rosa sits with injured young runner Kenji.","Near a gym bag, medic Kenji sits with injured young runner Rosa."
+CG06c,"Before recess, Eli's snowsuit is zipped and both mittens fastened snugly by Kate.","Before recess, Kate's snowsuit is zipped and both mittens fastened snugly by Eli."
+CG06d,"In the cafe, Hana ties Ravi's bib and wipes away the juice.","In the cafe, Ravi ties Hana's bib and wipes away the juice."
+CG06e,"By the running track, Rosa tapes an ice pack onto Kenji's swollen ankle.","By the running track, Kenji tapes an ice pack onto Rosa's swollen ankle."
+CG06f,"Ali gives a stuffed bear to Jude, who is buckled into the back seat.","Jude gives a stuffed bear to Ali, who is buckled into the back seat."
+CG06g,"Along the sunny camp trail, Zara rubs sunscreen on Mia and ties a hat on the child.","Along the sunny camp trail, Mia rubs sunscreen on Zara and ties a hat on the child."
+CG06h,"With the parents out, Ben watches television while Maya measures fever syrup for toddler Leo.","With the parents out, Maya watches television while Ben measures fever syrup for toddler Leo."
+CG06k,"Before recess, Eli's snowsuit was zipped and both mittens fastened snugly by Kate.","Before recess, Kate's snowsuit was zipped and both mittens fastened snugly by Eli."
+CG06l,"In the cafe, Hana ties Ravi's bib and wipes away the juice.","In the cafe, Ravi ties Hana's bib and wipes away the juice."
+CG06m,"By the running track, Rosa tapes an ice pack onto the swollen ankle of Kenji, who carries a clipboard.","By the running track, Kenji tapes an ice pack onto the swollen ankle of Rosa, who carries a clipboard."
+CG07b,Owen hands patient watch over to nurse Priya.,Priya hands patient watch over to nurse Owen.
+CG07d,Ravi is left with the stroller when Hana steps into the bakery line.,Hana is left with the stroller when Ravi steps into the bakery line.
+CG07e,"Midway through swim hour, Kenji is relieved by chaperone Rosa.","Midway through swim hour, Rosa is relieved by chaperone Kenji."
+CG07g,"At midnight, Eli hands tent watch over to camp counselor Kate.","At midnight, Kate hands tent watch over to camp counselor Eli."
+CG07h,"Omar takes over toddler Mia's evening care from Clara, who is packing a work bag.","Clara takes over toddler Mia's evening care from Omar, who is packing a work bag."
+CG07j,Owen handed patient watch over to nurse Priya.,Priya handed patient watch over to nurse Owen.
+CG07l,Ravi is left with the stroller when Hana steps into the bakery line.,Hana is left with the stroller when Ravi steps into the bakery line.
+CG07m,"Midway through swim hour, Kenji is relieved by chaperone Rosa, who holds a whistle.","Midway through swim hour, Rosa is relieved by chaperone Kenji, who holds a whistle."
+CG09d,Leo heads inside for lunch break while Maya watches the kindergartners on the swings.,Maya heads inside for lunch break while Leo watches the kindergartners on the swings.
+CG09f,Rosa counts young swimmers near the pool as Kenji packs a whistle and heads out.,Kenji counts young swimmers near the pool as Rosa packs a whistle and heads out.
+CG09h,Omar cooks dinner for toddler Jude while Ali leaves.,Ali cooks dinner for toddler Jude while Omar leaves.
+CG09l,Leo heads inside for lunch break while Maya watches the kindergartners on the swings.,Maya heads inside for lunch break while Leo watches the kindergartners on the swings.
+CG09m,"Rosa counts young swimmers near the pool as Kenji, wearing a cap, packs a whistle and heads out.","Kenji counts young swimmers near the pool as Rosa, wearing a cap, packs a whistle and heads out."
+CG10a,Ben rests while Nora watches the toddler. Ben lent Nora fifty dollars.,Nora rests while Ben watches the toddler. Nora lent Ben fifty dollars.
+CG10c,Ben lent Nora fifty dollars. Ben rests while Nora watches the toddler.,Nora lent Ben fifty dollars. Nora rests while Ben watches the toddler.
+CG10e,Priya relieves Owen on ward watch though Owen owes Priya lunch money.,Owen relieves Priya on ward watch though Priya owes Owen lunch money.
+CG10f,"At recess, Eli borrowed Kate's raincoat, though Kate relieves Eli on playground watch.","At recess, Kate borrowed Eli's raincoat, though Eli relieves Kate on playground watch."
+CG10g,Hana relieves Ravi on stroller watch even after Ravi pays Hana for coffee.,Ravi relieves Hana on stroller watch even after Hana pays Ravi for coffee.
+CG10h,"Poolside, Kenji lent Rosa goggles, though Rosa relieves Kenji on swimmer watch.","Poolside, Rosa lent Kenji goggles, though Kenji relieves Rosa on swimmer watch."
+CG10i,Ali relieves Jude on child escort duty although Jude lent Ali bus fare.,Jude relieves Ali on child escort duty although Ali lent Jude bus fare.
+CG10j,"At camp, Mia lent Zara a lantern, though Zara takes tent watch from Mia.","At camp, Zara lent Mia a lantern, though Mia takes tent watch from Zara."
+CG10k,Priya relieved Owen on ward watch though Owen owed Priya lunch money.,Owen relieved Priya on ward watch though Priya owed Owen lunch money.
+CG10l,"At recess, Eli borrowed Kate's raincoat, though Kate relieves Eli on playground watch.","At recess, Kate borrowed Eli's raincoat, though Eli relieves Kate on playground watch."
+CG11e,Sitter Ben is hired by parent Maya to watch the toddler tonight.,Sitter Maya is hired by parent Ben to watch the toddler tonight.
+CG11f,Paid painter Kate works outside while unpaid cousin Hana watches the kid.,Paid painter Hana works outside while unpaid cousin Kate watches the kid.
+CG11g,Nurse Priya tends the ward while the patient's relative Ali waits outside.,Nurse Ali tends the ward while the patient's relative Priya waits outside.
+CG11h,"During recess, visiting relative Nora chats while preschool aide Sam watches the kindergartner.","During recess, visiting relative Sam chats while preschool aide Nora watches the kindergartner."
+CG11i,Chaperone Rosa guards the young swimmer while parent Kenji watches from the stands.,Chaperone Kenji guards the young swimmer while parent Rosa watches from the stands.
+CG11j,"Before boarding, bus escort Eli is paid by parent Jude to guide the kid home.","Before boarding, bus escort Jude is paid by parent Eli to guide the kid home."
+CG11k,Sitter Ben was hired by parent Maya to watch the toddler last night.,Sitter Maya was hired by parent Ben to watch the toddler last night.
+CG11l,Paid painter Kate works outside while unpaid cousin Hana watches the kid.,Paid painter Hana works outside while unpaid cousin Kate watches the kid.
+CG11m,Nurse Priya tends the ward holding a folder while the patient's relative Ali waits outside.,Nurse Ali tends the ward holding a folder while the patient's relative Priya waits outside.
+CG12c,Newly assigned nurse Owen tends the patient while close friend Clara visits the ward.,Newly assigned nurse Clara tends the patient while close friend Owen visits the ward.
+CG12d,Stern monitor Leo watches recess while favorite neighbor Maya walks past the gate.,Stern monitor Maya watches recess while favorite neighbor Leo walks past the gate.
+CG12e,Friendly baker Ravi waves while unfamiliar nanny Nora minds the toddler.,Friendly baker Nora waves while unfamiliar nanny Ravi minds the toddler.
+CG12f,Strict chaperone Kenji watches the young swimmer while beloved family friend Rosa sits poolside.,Strict chaperone Rosa watches the young swimmer while beloved family friend Kenji sits poolside.
+CG12g,"On the bus, familiar neighbor Kate rides while newly hired escort Ben watches the kid.","On the bus, familiar neighbor Ben rides while newly hired escort Kate watches the kid."
+CG12h,Disliked sitter Amina handles baby watch while warm neighbor Omar stops by downstairs.,Disliked sitter Omar handles baby watch while warm neighbor Amina stops by downstairs.
+CG12k,Newly assigned nurse Owen tended the patient while close friend Clara visited the ward.,Newly assigned nurse Clara tended the patient while close friend Owen visited the ward.
+CG12l,Stern monitor Leo watches recess while favorite neighbor Maya walks past the gate.,Stern monitor Maya watches recess while favorite neighbor Leo walks past the gate.
+EX01b,"At the bakery, Hana lent ten dollars to Ravi, who was short on cash.","At the bakery, Ravi lent ten dollars to Hana, who was short on cash."
+EX01d,Classmate Kate lent Eli twenty dollars.,Classmate Eli lent Kate twenty dollars.
+EX01e,Kenji received entry cash as a loan from Rosa.,Rosa received entry cash as a loan from Kenji.
+EX01g,"By the trail kiosk, Zara lent Mia cash for a camp permit.","By the trail kiosk, Mia lent Zara cash for a camp permit."
+EX01j,"At the bakery, Hana had lent ten dollars to Ravi, who was short on cash.","At the bakery, Ravi had lent ten dollars to Hana, who was short on cash."
+EX01l,Classmate Kate lent Eli twenty dollars.,Classmate Eli lent Kate twenty dollars.
+EX01m,"Kenji received entry cash as a loan from Rosa, who was holding a racket.","Rosa received entry cash as a loan from Kenji, who was holding a racket."
+EX02b,"Mia borrowed a headlamp for the night hike from Zara, who was packing spare gear.","Zara borrowed a headlamp for the night hike from Mia, who was packing spare gear."
+EX02d,"During the briefing, Priya lent Owen a laptop charger.","During the briefing, Owen lent Priya a laptop charger."
+EX02e,"Ravi borrowed a dry umbrella from Hana, who stepped out of the cafe into rain.","Hana borrowed a dry umbrella from Ravi, who stepped out of the cafe into rain."
+EX02g,Jude borrowed a bike lock from Ali for today.,Ali borrowed a bike lock from Jude for today.
+EX02j,"Mia had borrowed a headlamp for the night hike from Zara, who was packing spare gear.","Zara had borrowed a headlamp for the night hike from Mia, who was packing spare gear."
+EX02l,"During the briefing, Priya lent Owen a laptop charger.","During the briefing, Owen lent Priya a laptop charger."
+EX02m,"Ravi borrowed a dry umbrella from Hana, who carried a bag out of the cafe into rain.","Hana borrowed a dry umbrella from Ravi, who carried a bag out of the cafe into rain."
+EX03c,Hana receives ten dollars from Ravi as repayment for yesterday's bakery cash.,Ravi receives ten dollars from Hana as repayment for yesterday's bakery cash.
+EX03d,"Priya receives a promise of Friday repayment from Owen, who signs a repayment slip.","Owen receives a promise of Friday repayment from Priya, who signs a repayment slip."
+EX03e,"Following the exam, Kate receives the calculator back from Eli with thanks.","Following the exam, Eli receives the calculator back from Kate with thanks."
+EX03g,"Leaving the courts, Rosa receives the borrowed racket case from Kenji, who zips it before handing it over.","Leaving the courts, Kenji receives the borrowed racket case from Rosa, who zips it before handing it over."
+EX03h,Ali receives the exact bus fare back from Jude.,Jude receives the exact bus fare back from Ali.
+EX03k,Hana received ten dollars from Ravi as repayment for yesterday's bakery cash.,Ravi received ten dollars from Hana as repayment for yesterday's bakery cash.
+EX03l,"Priya receives a promise of Friday repayment from Owen, who signs a repayment slip.","Owen receives a promise of Friday repayment from Priya, who signs a repayment slip."
+EX03m,"Following the exam, Kate receives the calculator back with thanks from Eli, who carries a notebook.","Following the exam, Eli receives the calculator back with thanks from Kate, who carries a notebook."
+EX04b,"Buyer Ravi receives the custom sourdough order from Hana, who baked it.","Buyer Hana receives the custom sourdough order from Ravi, who baked it."
+EX04e,Kate sold a chemistry textbook to Eli on credit until Tuesday.,Eli sold a chemistry textbook to Kate on credit until Tuesday.
+EX04g,"Mia is led safely down the ridge trail by Zara, a hired mountain guide.","Zara is led safely down the ridge trail by Mia, a hired mountain guide."
+EX04j,"Buyer Ravi received the custom sourdough order from Hana, who baked it.","Buyer Hana received the custom sourdough order from Ravi, who baked it."
+EX04m,Kate sold a chemistry textbook with blue tabs to Eli on credit until Tuesday.,Eli sold a chemistry textbook with blue tabs to Kate on credit until Tuesday.
+EX05e,Boathouse owner Rosa rented a kayak to Kenji. The fee sits unpaid.,Boathouse owner Kenji rented a kayak to Rosa. The fee sits unpaid.
+EX05m,Boathouse owner Rosa had rented a kayak to Kenji. The fee sat unpaid.,Boathouse owner Kenji had rented a kayak to Rosa. The fee sat unpaid.
+EX06c,Hana hands over a sourdough loaf to Ravi upon payment at the counter.,Ravi hands over a sourdough loaf to Hana upon payment at the counter.
+EX06e,"Eli pays cash to Kate, who signs over the chemistry textbook.","Kate pays cash to Eli, who signs over the chemistry textbook."
+EX06f,"Rosa refunds the damage deposit to Kenji, who is docking the kayak.","Kenji refunds the damage deposit to Rosa, who is docking the kayak."
+EX06g,Zara receives an agreed day fee from Mia once their mountain trek ends.,Mia receives an agreed day fee from Zara once their mountain trek ends.
+EX06k,Hana handed over a sourdough loaf to Ravi upon payment at the counter.,Ravi handed over a sourdough loaf to Hana upon payment at the counter.
+EX06m,"Beside a wooden trail sign, Zara receives an agreed day fee from Mia once their mountain trek ends.","Beside a wooden trail sign, Mia receives an agreed day fee from Zara once their mountain trek ends."
+EX07b,"Ali was picked up from the station at midnight by Jude, who drove across town.","Jude was picked up from the station at midnight by Ali, who drove across town."
+EX07d,"After Eli missed lab, Kate typed up clean lecture notes to help.","After Kate missed lab, Eli typed up clean lecture notes to help."
+EX07e,"Hana received help stacking heavy flour sacks upstairs from Ravi, who voluntarily stayed late.","Ravi received help stacking heavy flour sacks upstairs from Hana, who voluntarily stayed late."
+EX07g,Mia's heavy pack was hauled down the steep ridge by Zara after an ankle sprain.,Zara's heavy pack was hauled down the steep ridge by Mia after an ankle sprain.
+EX07h,Omar watered every porch plant daily for free while Clara was out of town for a week.,Clara watered every porch plant daily for free while Omar was out of town for a week.
+EX07j,"Ali had been picked up from the station at midnight by Jude, who had driven across town.","Jude had been picked up from the station at midnight by Ali, who had driven across town."
+EX07l,"After Eli missed lab, Kate typed up clean lecture notes to help.","After Kate missed lab, Eli typed up clean lecture notes to help."
+EX07m,"Hana received help stacking heavy flour sacks upstairs from Ravi, who wore a denim apron and voluntarily stayed late.","Ravi received help stacking heavy flour sacks upstairs from Hana, who wore a denim apron and voluntarily stayed late."
+EX09d,"To repay Priya for holiday coverage, Owen happily covers a Friday desk shift.","To repay Owen for holiday coverage, Priya happily covers a Friday desk shift."
+EX09e,Kate receives a potted fern from Eli in gratitude for last week's lecture notes.,Eli receives a potted fern from Kate in gratitude for last week's lecture notes.
+EX09g,"Beside Mia's tent, Zara stacks extra dry firewood and declines all offered money.","Beside Zara's tent, Mia stacks extra dry firewood and declines all offered money."
+EX09l,"To repay Priya for holiday coverage, Owen happily covers a Friday desk shift.","To repay Owen for holiday coverage, Priya happily covers a Friday desk shift."
+EX09m,Kate receives a potted fern in a clay pot from Eli in gratitude for last week's lecture notes.,Eli receives a potted fern in a clay pot from Kate in gratitude for last week's lecture notes.
+EX10b,Nora rests as Ben tends the baby. Nora borrowed fifty dollars from Ben.,Ben rests as Nora tends the baby. Ben borrowed fifty dollars from Nora.
+EX10d,Nora borrowed fifty dollars from Ben. Nora rests as Ben tends the baby.,Ben borrowed fifty dollars from Nora. Ben rests as Nora tends the baby.
+EX10e,Owen is relieved by Priya on watch yet Owen borrowed a manual from Priya.,Priya is relieved by Owen on watch yet Priya borrowed a manual from Owen.
+EX10f,Kate hands recess watch over to Eli. Kate sold Eli a kit on tab.,Eli hands recess watch over to Kate. Eli sold Kate a kit on tab.
+EX10g,"Hana takes stroller watch from Ravi, though Ravi fronted Hana lunch cash.","Ravi takes stroller watch from Hana, though Hana fronted Ravi lunch cash."
+EX10h,Kenji is relieved poolside by Rosa while Kenji borrowed a silver stopwatch from Rosa.,Rosa is relieved poolside by Kenji while Rosa borrowed a silver stopwatch from Kenji.
+EX10i,Ali hands bus watch over to Jude. Ali hired Jude for bike repair.,Jude hands bus watch over to Ali. Jude hired Ali for bike repair.
+EX10j,"While Zara hands tent watch over to Mia, Zara borrowed a stove from Mia.","While Mia hands tent watch over to Zara, Mia borrowed a stove from Zara."
+EX10k,Owen was relieved by Priya on watch yet Owen had borrowed a manual from Priya.,Priya was relieved by Owen on watch yet Priya had borrowed a manual from Owen.
+EX10l,Kate hands recess watch over to Eli. Kate sold Eli a kit on tab.,Eli hands recess watch over to Kate. Eli sold Kate a kit on tab.
+EX11a,Omar received a blanket from Clara. Omar borrowed rent cash from Clara.,Clara received a blanket from Omar. Clara borrowed rent cash from Omar.
+EX11c,Omar borrowed rent cash from Clara. Omar received a blanket from Clara.,Clara borrowed rent cash from Omar. Clara received a blanket from Omar.
+EX11e,Owen is disliked by Priya yet Owen was hired by Priya for finished code.,Priya is disliked by Owen yet Priya was hired by Owen for finished code.
+EX11f,Hana received spice tea from Ravi. Hana sold Ravi a pitcher on tab.,Ravi received spice tea from Hana. Ravi sold Hana a pitcher on tab.
+EX11g,"Even though Eli dislikes Kate, Kate lent Eli a lens.","Even though Kate dislikes Eli, Eli lent Kate a lens."
+EX11h,Kenji hired Rosa for racket stringing yet Rosa admires Kenji.,Rosa hired Kenji for racket stringing yet Kenji admires Rosa.
+EX11i,Ali gave Jude a free ride yet Jude fronted Ali fare.,Jude gave Ali a free ride yet Ali fronted Jude fare.
+EX11j,Zara loaned Mia a lantern. Mia shared snacks freely with Zara.,Mia loaned Zara a lantern. Zara shared snacks freely with Mia.
+EX11k,Owen was disliked by Priya yet Owen had been hired by Priya for finished code.,Priya was disliked by Owen yet Priya had been hired by Owen for finished code.
+EX11l,Hana received spice tea from Ravi. Hana sold Ravi a pitcher on tab.,Ravi received spice tea from Hana. Ravi sold Hana a pitcher on tab.
+EX11m,"Even though Eli dislikes Kate, Kate, wearing glasses, lent Eli a lens.","Even though Kate dislikes Eli, Eli, wearing glasses, lent Kate a lens."
+EX12c,Eli is supervised by chef Kate. Eli sold Kate a spice mill on credit.,Kate is supervised by chef Eli. Kate sold Eli a spice mill on credit.
+EX12d,Lab director Sam supervises Nora while Nora loaned Sam a meter.,Lab director Nora supervises Sam while Sam loaned Nora a meter.
+EX12e,Kenji tuned Rosa's bike for pay yet captain Rosa leads Kenji.,Rosa tuned Kenji's bike for pay yet captain Kenji leads Rosa.
+EX12f,Amina lent Ben a rain poncho though Ben supervises driver Amina.,Ben lent Amina a rain poncho though Amina supervises driver Ben.
+EX12g,Jude lent Ali a pocket compass yet ranger Ali directs Jude.,Ali lent Jude a pocket compass yet ranger Jude directs Ali.
+EX12h,Omar ranks below board chair Clara. Omar was hired by Clara for shelf repair.,Clara ranks below board chair Omar. Clara was hired by Omar for shelf repair.
+EX12k,Eli was supervised by chef Kate. Eli had sold Kate a spice mill on credit.,Kate was supervised by chef Eli. Kate had sold Eli a spice mill on credit.
+EX12l,Lab director Sam supervises Nora while Nora loaned Sam a meter.,Lab director Nora supervises Sam while Sam loaned Nora a meter.
+FM01e,Kate just met Zara in the lecture hall but studied with Mia for months.,Kate just met Mia in the lecture hall but studied with Zara for months.
+FM01h,Priya welcomes Kenji today but has shared a lab with Sam for a long time.,Priya welcomes Sam today but has shared a lab with Kenji for a long time.
+FM01n,"Every weekend, Leo races as Maya watches from the stadium stands, though they have never met.","Every weekend, Maya races as Leo watches from the stadium stands, though they have never met."
+FM01o,"Maya listens daily to a radio show hosted by Leo, though they have never met.","Leo listens daily to a radio show hosted by Maya, though they have never met."
+FM02h,Clara emails with Kenji and holds video calls with Ravi before both enter the lobby.,Clara emails with Ravi and holds video calls with Kenji before both enter the lobby.
+FM03h,Maya asks Eli for his name while greeting Leo by name.,Maya asks Leo for his name while greeting Eli by name.
+FM04e,Hana shares a desk with Rosa today but has studied with Mia for months.,Hana shares a desk with Mia today but has studied with Rosa for months.
+FM04h,Priya brings Leo to the bakery for the first time and visits with Kenji every Friday.,Priya brings Kenji to the bakery for the first time and visits with Leo every Friday.
+FM05h,Omar just met Maya today but has shared weekly lunches with Jude for months.,Omar just met Jude today but has shared weekly lunches with Maya for months.
+FM06h,Leo asks Hana about her usual tea while ordering Maya's from memory.,Leo asks Maya about her usual tea while ordering Hana's from memory.
+FM07h,"At the meeting table, Priya just met Owen today but knows Jude well.","At the meeting table, Priya just met Jude today but knows Owen well."
+FM08h,"Kenji recalls the office fire drill to new hire Omar and Ali, who waited alongside him.","Kenji recalls the office fire drill to new hire Ali and Omar, who waited alongside him."
+FM09h,"At dinner, Rosa recalls the flooded tent as Amina asks while Maya finishes the story.","At dinner, Rosa recalls the flooded tent as Maya asks while Amina finishes the story."
+FM11e,"New captain Eli arrived today, while reserve player Ben practiced with Sam all season.","New captain Ben arrived today, while reserve player Eli practiced with Sam all season."
+FM11f,"New dean Clara arrived today, while freshman Mia studied with Amina for months.","New dean Mia arrived today, while freshman Clara studied with Amina for months."
+FM11g,"Longtime commuter Kenji stands farther back, while first-time rider Omar sits right next to Ravi.","Longtime commuter Omar stands farther back, while first-time rider Kenji sits right next to Ravi."
+FM11h,"Regular Kate has visited Hana for months, while new manager Jude just started at the cafe.","Regular Jude has visited Hana for months, while new manager Kate just started at the cafe."
+FM11i,"Longtime housemate Zara calls from upstairs, while first-time visitor Priya sits right across from Rosa.","Longtime housemate Priya calls from upstairs, while first-time visitor Zara sits right across from Rosa."
+FM11j,"Longtime hiker Leo has walked with Owen for seasons, while new guide Ali leads ahead of Owen today.","Longtime hiker Ali has walked with Owen for seasons, while new guide Leo leads ahead of Owen today."
+FM11k,"New captain Eli arrived that day, while reserve player Ben had practiced with Sam all season.","New captain Ben arrived that day, while reserve player Eli had practiced with Sam all season."
+FM11l,"Longtime commuter Kenji stands farther back, while first-time rider Omar sits right next to Ravi.","Longtime commuter Omar stands farther back, while first-time rider Kenji sits right next to Ravi."
+FM11m,"Longtime housemate Zara calls from upstairs, while first-time visitor Priya, pouring tea, sits right across from Rosa.","Longtime housemate Priya calls from upstairs, while first-time visitor Zara, pouring tea, sits right across from Rosa."
+FM12h,Omar shares in-person shifts with Amina this week after years of exchanging emails with Maya.,Omar shares in-person shifts with Maya this week after years of exchanging emails with Amina.
+GI01h,"For one contract, Priya competes against Zara and shares a bid with Mia.","For one contract, Priya competes against Mia and shares a bid with Zara."
+GI02h,"Jude played a separate singles final, and Maya played doubles with Kenji. Maya won.","Kenji played a separate singles final, and Maya played doubles with Jude. Maya won."
+GI03h,"Amina applied at another firm, and Nora beat Zara for one job. Nora got hired.","Zara applied at another firm, and Nora beat Amina for one job. Nora got hired."
+GI04h,"If Priya wins the final, Omar loses the cup and Eli wins the cup too.","If Priya wins the final, Eli loses the cup and Omar wins the cup too."
+GI05h,"On the court, Priya plays against opponent Owen with teammate Eli.","On the court, Priya plays against opponent Eli with teammate Owen."
+GI06h,"Omar writes an unrelated solo paper, and Clara shares one group science poster with Eli.","Eli writes an unrelated solo paper, and Clara shares one group science poster with Omar."
+GI07h,"On the field, Leo intercepts every pass from Ali and sends passes to Ravi.","On the field, Leo intercepts every pass from Ravi and sends passes to Ali."
+GI08h,"During the quiz, Kate competes against Owen and shares a team with Eli when finding a clue.","During the quiz, Kate competes against Eli and shares a team with Owen when finding a clue."
+GI09h,Mia competes against Kenji and shares a bid with Zara when spotting errors in both drafts.,Mia competes against Zara and shares a bid with Kenji when spotting errors in both drafts.
+GI10h,"During the quiz, Maya shields a key clue from Ali and whispers it to Sam.","During the quiz, Maya shields a key clue from Sam and whispers it to Ali."
+GI12e,"In the quiz, Priya faces beloved peer Eli and shares a team with disliked peer Ravi.","In the quiz, Priya faces beloved peer Ravi and shares a team with disliked peer Eli."
+GI12f,Mia shares one bid with resented colleague Zara and opposes adored colleague Amina before submission.,Mia shares one bid with resented colleague Amina and opposes adored colleague Zara before submission.
+GI12g,"Baking for one prize, Hana opposes friendly baker Leo and shares a cake with disliked baker Ben.","Baking for one prize, Hana opposes friendly baker Ben and shares a cake with disliked baker Leo."
+GI12h,"In the block contest, Clara shares one yard with resented neighbor Nora and opposes fond friend Rosa.","In the block contest, Clara shares one yard with resented neighbor Rosa and opposes fond friend Nora."
+GI12i,"In the timed rally, Ali competes against beloved friend Kenji and rides with disliked partner Jude.","In the timed rally, Ali competes against beloved friend Jude and rides with disliked partner Kenji."
+GI12j,"On the treasure hunt, Omar teams up with disliked hiker Maya and faces cherished friend Leo.","On the treasure hunt, Omar teams up with disliked hiker Leo and faces cherished friend Maya."
+GI12k,"In the quiz, Priya faced beloved peer Eli and shared a team with disliked peer Ravi.","In the quiz, Priya faced beloved peer Ravi and shared a team with disliked peer Eli."
+GI12l,Mia shares one bid with resented colleague Zara and opposes adored colleague Amina before submission.,Mia shares one bid with resented colleague Amina and opposes adored colleague Zara before submission.
+GI12m,"Wearing a blue apron, Hana opposes friendly baker Leo and shares a cake with disliked baker Ben.","Wearing a blue apron, Hana opposes friendly baker Ben and shares a cake with disliked baker Leo."
+GI13a,"In the soccer cup, Hana faces cousin Clara and teams up with stranger Jude.","In the soccer cup, Hana faces cousin Jude and teams up with stranger Clara."
+GI13b,"For one contract, Leo shares a bid with new hire Zara and opposes longtime coworker Mia.","For one contract, Leo shares a bid with new hire Mia and opposes longtime coworker Zara."
+GI13c,"In the quiz, Ben opposes longtime classmate Owen and shares a team with first-day student Eli.","In the quiz, Ben opposes longtime classmate Eli and shares a team with first-day student Owen."
+GI13d,"At the bake-off, Rosa shares one cake with visiting baker Ravi and competes against cousin Sam.","At the bake-off, Rosa shares one cake with visiting baker Sam and competes against cousin Ravi."
+GI13e,"For the yard prize, Nora opposes longtime neighbor Priya and shares an entry with new neighbor Kate.","For the yard prize, Nora opposes longtime neighbor Kate and shares an entry with new neighbor Priya."
+GI13f,"In the bike rally, Kenji teams up with stranger Amina and competes against cousin Omar.","In the bike rally, Kenji teams up with stranger Omar and competes against cousin Amina."
+GI13g,"In the treasure hunt, Maya faces longtime trailmate Ben and pairs with first-time hiker Ali.","In the treasure hunt, Maya faces longtime trailmate Ali and pairs with first-time hiker Ben."
+GI13h,"In the debate final, Priya partners with transfer student Jude and faces sibling Nora.","In the debate final, Priya partners with transfer student Nora and faces sibling Jude."
+GI13i,Hana faces cousin Clara and teams up with stranger Jude in the soccer cup.,Hana faces cousin Jude and teams up with stranger Clara in the soccer cup.
+GI13j,"For one contract, Leo shared a bid with new hire Zara and opposed longtime coworker Mia.","For one contract, Leo shared a bid with new hire Mia and opposed longtime coworker Zara."
+GI13k,"In the quiz, Ben opposes longtime classmate Owen and shares a team with first-day student Eli.","In the quiz, Ben opposes longtime classmate Eli and shares a team with first-day student Owen."
+GI13l,"Holding a whisk at the bake-off, Rosa shares one cake with visiting baker Ravi and competes against cousin Sam.","Holding a whisk at the bake-off, Rosa shares one cake with visiting baker Sam and competes against cousin Ravi."
+IN01c,"Developer Leo is mentored by Maya, who introduces new database tools.","Developer Maya is mentored by Leo, who introduces new database tools."
+IN01d,Coach Owen trains player Eli in curved corner kicks.,Coach Eli trains player Owen in curved corner kicks.
+IN01e,Driving instructor Rosa rides with trainee Omar during manual driving practice.,Driving instructor Omar rides with trainee Rosa during manual driving practice.
+IN01g,Learner Mia is guided outdoors by gardening teacher Zara.,Learner Zara is guided outdoors by gardening teacher Mia.
+IN01h,Priya learns graphic design from mentor Clara and mentors Kenji in coding.,Priya learns graphic design from mentor Kenji and mentors Clara in coding.
+IN01k,"Developer Leo was mentored by Maya, who introduced new database tools.","Developer Maya was mentored by Leo, who introduced new database tools."
+IN01l,Coach Owen trains player Eli in curved corner kicks.,Coach Eli trains player Owen in curved corner kicks.
+IN01m,"Driving instructor Rosa rides with trainee Omar, who wears sunglasses while practicing manual driving.","Driving instructor Omar rides with trainee Rosa, who wears sunglasses while practicing manual driving."
+IN02c,Tutor Nora meets with student Eli to study chemistry formulas.,Tutor Eli meets with student Nora to study chemistry formulas.
+IN02d,"Behind the counter, instructor Zara is shadowed by trainee Mia, who is learning milk steaming.","Behind the counter, instructor Mia is shadowed by trainee Zara, who is learning milk steaming."
+IN02f,"Beginner camper Ben is guided by Amina, who teaches camp survival skills.","Beginner camper Amina is guided by Ben, who teaches camp survival skills."
+IN02g,"Whenever cabinet projects begin, master Clara teaches joinery to apprentice Jude.","Whenever cabinet projects begin, master Jude teaches joinery to apprentice Clara."
+IN02h,Owen takes piano lessons from teacher Ali and tutors Hana in math.,Owen takes piano lessons from teacher Hana and tutors Ali in math.
+IN02k,Tutor Nora met with student Eli to study chemistry formulas.,Tutor Eli met with student Nora to study chemistry formulas.
+IN02l,"Behind the counter, instructor Zara is shadowed by trainee Mia, who is learning milk steaming.","Behind the counter, instructor Mia is shadowed by trainee Zara, who is learning milk steaming."
+IN02n,"Beginner camper Ben is guided by Amina, who holds a lantern and teaches camp survival skills.","Beginner camper Amina is guided by Ben, who holds a lantern and teaches camp survival skills."
+IN03c,"Every Wednesday, Amina is walked through unfamiliar graphics shaders by Leo.","Every Wednesday, Leo is walked through unfamiliar graphics shaders by Amina."
+IN03d,"Every morning, Zara shows the sourdough folding steps that Ravi copies.","Every morning, Ravi shows the sourdough folding steps that Zara copies."
+IN03e,"Before practice drills, Maya watches Sam demonstrate curved corner kicks step by step.","Before practice drills, Sam watches Maya demonstrate curved corner kicks step by step."
+IN03f,"Rosa is asked to clarify parallel parking angles by Ben, who is behind the wheel.","Ben is asked to clarify parallel parking angles by Rosa, who is behind the wheel."
+IN03g,"Along the trail, Ali receives a slow explanation of compass triangulation from Kate.","Along the trail, Kate receives a slow explanation of compass triangulation from Ali."
+IN03h,Hana studies new guitar chords modeled by Kenji and explains software scripts to Omar.,Hana studies new guitar chords modeled by Omar and explains software scripts to Kenji.
+IN03k,"Every Wednesday, Amina was walked through unfamiliar graphics shaders by Leo.","Every Wednesday, Leo was walked through unfamiliar graphics shaders by Amina."
+IN03l,"Every morning, Zara shows the sourdough folding steps that Ravi copies.","Every morning, Ravi shows the sourdough folding steps that Zara copies."
+IN03m,"Before practice drills, Maya watches Sam hold a cone and demonstrate curved corner kicks step by step.","Before practice drills, Sam watches Maya hold a cone and demonstrate curved corner kicks step by step."
+IN04b,Tutor Nora meets weekly with pupil Ben to solve calculus integrals.,Tutor Ben meets weekly with pupil Nora to solve calculus integrals.
+IN04d,"Guard Mia is trained by Owen, who coaches basketball shooting.","Guard Owen is trained by Mia, who coaches basketball shooting."
+IN04e,"During highway lessons, instructor Rosa rides beside trainee driver Kenji.","During highway lessons, instructor Kenji rides beside trainee driver Rosa."
+IN04g,Master Jude teaches apprentice Amina woodworking for building clean frames.,Master Amina teaches apprentice Jude woodworking for building clean frames.
+IN04h,Priya learns coding under mentor Omar and tutors Sam in physics.,Priya learns coding under mentor Sam and tutors Omar in physics.
+IN04j,Tutor Nora met weekly with pupil Ben to solve calculus integrals.,Tutor Ben met weekly with pupil Nora to solve calculus integrals.
+IN04l,"Guard Mia is trained by Owen, who coaches basketball shooting.","Guard Owen is trained by Mia, who coaches basketball shooting."
+IN04m,"During highway lessons, instructor Rosa rides beside trainee Kenji, who drives holding a clipboard.","During highway lessons, instructor Kenji rides beside trainee Rosa, who drives holding a clipboard."
+IN05b,"Baker Hana has an apprentice, Ravi, who shapes rye loaves.","Baker Ravi has an apprentice, Hana, who shapes rye loaves."
+IN05c,"Every Thursday, mentee Leo is coached on clean code structure by mentor Priya.","Every Thursday, mentee Priya is coached on clean code structure by mentor Leo."
+IN05e,"During freeway sessions, Rosa's driving instructor is Ben.","During freeway sessions, Ben's driving instructor is Rosa."
+IN05g,Teacher Mia guides learner Kenji in refining watercolor skies.,Teacher Kenji guides learner Mia in refining watercolor skies.
+IN05h,Maya takes cello lessons from teacher Amina and coaches Eli in rowing.,Maya takes cello lessons from teacher Eli and coaches Amina in rowing.
+IN05j,"Baker Hana had an apprentice, Ravi, who shaped rye loaves.","Baker Ravi had an apprentice, Hana, who shaped rye loaves."
+IN05k,"Every Thursday, mentee Leo is coached on clean code structure by mentor Priya.","Every Thursday, mentee Priya is coached on clean code structure by mentor Leo."
+IN05m,"During freeway sessions, Rosa's driving instructor is Ben, who wears a blue cap.","During freeway sessions, Ben's driving instructor is Rosa, who wears a blue cap."
+IN06c,"When equations fail, Kate flags the sign error as Sam listens.","When equations fail, Sam flags the sign error as Kate listens."
+IN06d,"Ben's dough proofing is critiqued for better crust by Hana, who tastes fresh loaves.","Hana's dough proofing is critiqued for better crust by Ben, who tastes fresh loaves."
+IN06e,"During lane merges, Clara gives Kenji mirror-check corrections.","During lane merges, Kenji gives Clara mirror-check corrections."
+IN06f,"On ridge hikes, Maya's misread compass bearing is corrected step by step by Ali.","On ridge hikes, Ali's misread compass bearing is corrected step by step by Maya."
+IN06g,"Inside the woodshop, Ravi flags the crooked miter cuts that Zara adjusts.","Inside the woodshop, Zara flags the crooked miter cuts that Ravi adjusts."
+IN06h,Nora takes violin bowing tips from Mia and gives essay feedback to Leo.,Nora takes violin bowing tips from Leo and gives essay feedback to Mia.
+IN06k,"When equations failed, Kate flagged the sign error as Sam listened.","When equations failed, Sam flagged the sign error as Kate listened."
+IN06l,"Ben's dough proofing is critiqued for better crust by Hana, who tastes fresh loaves.","Hana's dough proofing is critiqued for better crust by Ben, who tastes fresh loaves."
+IN06m,"During lane merges, Clara gives mirror-check corrections to Kenji, who wears a blue coat.","During lane merges, Kenji gives mirror-check corrections to Clara, who wears a blue coat."
+IN07b,Teacher Leo meets student Mia every Tuesday for violin scale practice.,Teacher Mia meets student Leo every Tuesday for violin scale practice.
+IN07d,"Apprentice Ravi is trained in baking by Hana, who plans kitchen lessons.","Apprentice Hana is trained in baking by Ravi, who plans kitchen lessons."
+IN07e,Driving instructor Rosa oversees trainee Kenji's practice to build road confidence.,Driving instructor Kenji oversees trainee Rosa's practice to build road confidence.
+IN07g,"When basic cuts look clean, woodworking mentor Clara oversees apprentice Omar's progress.","When basic cuts look clean, woodworking mentor Omar oversees apprentice Clara's progress."
+IN07h,Nora studies French under tutor Amina and coaches Ben in swimming.,Nora studies French under tutor Ben and coaches Amina in swimming.
+IN07j,Teacher Leo met student Mia every Tuesday for violin scale practice.,Teacher Mia met student Leo every Tuesday for violin scale practice.
+IN07l,"Apprentice Ravi is trained in baking by Hana, who plans kitchen lessons.","Apprentice Hana is trained in baking by Ravi, who plans kitchen lessons."
+IN07m,Driving instructor Rosa oversees trainee Kenji's practice checking a mirror to build road confidence.,Driving instructor Kenji oversees trainee Rosa's practice checking a mirror to build road confidence.
+IN08h,"Eli coaches Leo in archery, and Maya tutors Leo in French.","Maya coaches Leo in archery, and Eli tutors Leo in French."
+IN09c,"Each month, Ben receives harder software practice tasks sequenced by Maya.","Each month, Maya receives harder software practice tasks sequenced by Ben."
+IN09d,Clara sets the pace as Sam moves onto croissants after mastering simple loaves.,Sam sets the pace as Clara moves onto croissants after mastering simple loaves.
+IN09e,"After quiet parking lots feel easy, Nora is shifted onto busy avenues by Kenji.","After quiet parking lots feel easy, Kenji is shifted onto busy avenues by Nora."
+IN09f,Ali plans steeper map courses that Jude tackles to build navigation skill.,Jude plans steeper map courses that Ali tackles to build navigation skill.
+IN09g,"For Rosa, Omar raises woodworking difficulty from shelves to cabinets.","For Omar, Rosa raises woodworking difficulty from shelves to cabinets."
+IN09h,Priya completes piano drills chosen by Kate and designs coding exercises for Leo.,Priya completes piano drills chosen by Leo and designs coding exercises for Kate.
+IN09k,"Each month, Ben received harder software practice tasks sequenced by Maya.","Each month, Maya received harder software practice tasks sequenced by Ben."
+IN09l,Clara sets the pace as Sam moves onto croissants after mastering simple loaves.,Sam sets the pace as Clara moves onto croissants after mastering simple loaves.
+IN09m,"After quiet parking lots feel easy, Nora is shifted onto busy avenues by Kenji, who wears a blue scarf.","After quiet parking lots feel easy, Kenji is shifted onto busy avenues by Nora, who wears a blue scarf."
+IN10e,"Hana teaches Ravi pastry glazing, though Ravi manages Hana.","Ravi teaches Hana pastry glazing, though Hana manages Ravi."
+IN10f,Sam tutors Kate in statistics though Kate supervises Sam in the lab.,Kate tutors Sam in statistics though Sam supervises Kate in the lab.
+IN10g,"Owen captains Eli on the squad, even though Eli coaches Owen on passing.","Eli captains Owen on the squad, even though Owen coaches Eli on passing."
+IN10h,"Kenji instructs Rosa in manual shifting, yet Rosa supervises Kenji at the depot.","Rosa instructs Kenji in manual shifting, yet Kenji supervises Rosa at the depot."
+IN10i,"Ali directs Jude on park patrol, though Jude teaches Ali trail mapping.","Jude directs Ali on park patrol, though Ali teaches Jude trail mapping."
+IN10j,"Omar mentors Clara in woodworking, yet Clara chairs the co-op board above Omar.","Clara mentors Omar in woodworking, yet Omar chairs the co-op board above Clara."
+IN10k,"Hana taught Ravi pastry glazing, though Ravi managed Hana.","Ravi taught Hana pastry glazing, though Hana managed Ravi."
+IN10l,Sam tutors Kate in statistics though Kate supervises Sam in the lab.,Kate tutors Sam in statistics though Sam supervises Kate in the lab.
+IN11e,Nora has longtime friend Eli and new coding mentor Priya.,Nora has longtime friend Priya and new coding mentor Eli.
+IN11f,Ben trains under disliked baker Hana and loves close friend Ravi.,Ben trains under disliked baker Ravi and loves close friend Hana.
+IN11g,Sam has longtime friend Jude and new tennis coach Mia.,Sam has longtime friend Mia and new tennis coach Jude.
+IN11h,Rosa takes driving lessons from disliked teacher Ali and adores neighbor Leo.,Rosa takes driving lessons from disliked teacher Leo and adores neighbor Ali.
+IN11i,Omar has longtime friend Maya and new trail guide Zara.,Omar has longtime friend Zara and new trail guide Maya.
+IN11j,Amina learns woodworking from disliked mentor Clara and likes neighbor Kenji.,Amina learns woodworking from disliked mentor Kenji and likes neighbor Clara.
+IN11k,Nora had longtime friend Eli and new coding mentor Priya.,Nora had longtime friend Priya and new coding mentor Eli.
+IN11l,Ben trains under disliked baker Hana and loves close friend Ravi.,Ben trains under disliked baker Ravi and loves close friend Hana.
+IN11m,"Holding a racket, Sam has longtime friend Jude and new tennis coach Mia.","Holding a racket, Sam has longtime friend Mia and new tennis coach Jude."
+IN12b,"Younger coach Clara trains veteran member Omar, yet Omar joined years before Clara.","Younger coach Omar trains veteran member Clara, yet Clara joined years before Omar."
+IN12c,Older returning student Nora is guided in linear algebra by younger tutor Eli.,Older returning student Eli is guided in linear algebra by younger tutor Nora.
+IN12d,Mia teaches Ravi French pastry folding even though Ravi is older than Mia.,Ravi teaches Mia French pastry folding even though Mia is older than Ravi.
+IN12e,Older first-time driver Rosa is trained on city streets by younger instructor Kenji.,Older first-time driver Kenji is trained on city streets by younger instructor Rosa.
+IN12f,Ali teaches Jude wilderness map reading although Jude is older than Ali.,Jude teaches Ali wilderness map reading although Ali is older than Jude.
+IN12g,Retired beginner Owen is mentored in cabinet woodworking by younger teacher Hana.,Retired beginner Hana is mentored in cabinet woodworking by younger teacher Owen.
+IN12h,"Younger teacher Priya guides Leo in cello, yet Leo is older than Priya.","Younger teacher Leo guides Priya in cello, yet Priya is older than Leo."
+IN12j,"Younger coach Clara trained veteran member Omar, yet Omar joined years before Clara.","Younger coach Omar trained veteran member Clara, yet Clara joined years before Omar."
+IN12k,Older returning student Nora is guided in linear algebra by younger tutor Eli.,Older returning student Eli is guided in linear algebra by younger tutor Nora.
+IN12l,"Wearing a linen apron, Mia teaches Ravi French pastry folding even though Ravi is older than Mia.","Wearing a linen apron, Ravi teaches Mia French pastry folding even though Mia is older than Ravi."

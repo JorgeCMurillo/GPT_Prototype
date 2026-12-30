@@ -3,10 +3,10 @@ import json
 import numpy as np
 import pytest
 
-from data.spatial_benchmark.length_diagnostic import (
+from data.spatial_relations.length_diagnostic import (
     analyze, decode, describe, features, hierarchy_weights, load_comparisons, unique_index,
 )
-from data.spatial_benchmark.report import ROOT
+from data.spatial_relations.report import ROOT
 
 
 def row(delta, choice, gold=1, case="one", family="f", category="a", weight=1):
@@ -97,7 +97,7 @@ def test_duplicate_keys_rejected():
 
 
 def test_saved_results_lengths_choices_and_balanced_accuracy():
-    manifest = json.loads((ROOT / "data/spatial_benchmark/qwen3_step19500.json").read_text())
+    manifest = json.loads((ROOT / "data/spatial_relations/qwen3_step19500.json").read_text())
     if not all((ROOT / s["path"]).exists() for s in manifest["sources"]):
         pytest.skip("Local scored artifacts unavailable")
     rows, _ = load_comparisons(manifest, ROOT)

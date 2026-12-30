@@ -71,11 +71,11 @@ Design draft for `perception`, Family 1 of 6 planned families in `agent_properti
 - **Notes:** 11w / 11w; 5w / 5w. Thick velvet curtain open vs drawn in front of a lit stage.
 
 ### PC01g (`opaque_obstruction_and_line_of_sight` | `cabinet_cup_door_open_vs_shut` | `barrier_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=perc_los_opaque_barrier` | `queried_property=visual_access` | `inference_strength=entailed` | `antecedent_type=perceptual_access` | `agent_count=1` | `valence_alignment=neutral` | `setting=household`)
-- **C1:** In the kitchen, Ben faces a wooden cabinet with the door open to a blue bowl.
-- **C2:** In the kitchen, Ben faces a wooden cabinet with the door shut over a blue bowl.
+- **C1:** Ben faces a wood cabinet with its door open to a bowl.
+- **C2:** Ben faces a wood cabinet with its door shut over a bowl.
 - **T1:** Ben can see the bowl.
 - **T2:** Ben cannot see the bowl.
-- **Notes:** 16w / 16w; 5w / 5w. Solid wooden cabinet door open vs shut over a blue bowl.
+- **Notes:** 12w / 12w; 5w / 5w. Solid wood cabinet door open vs shut over a bowl.
 
 ### PC01h (`opaque_obstruction_and_line_of_sight` | `yard_lamps_wall_swap` | `role_swap__variable_swap` | `forward` | `tier=binding_control` | `regularity_id=perc_los_opaque_barrier` | `queried_property=visual_access` | `inference_strength=entailed` | `antecedent_type=perceptual_access` | `agent_count=1` | `valence_alignment=neutral` | `setting=outdoor_nature`)
 - **C1:** Maya faces the yard: the red lamp stands on the lawn and the blue lamp stands behind a wall.
@@ -136,11 +136,11 @@ Design draft for `perception`, Family 1 of 6 planned families in `agent_properti
 - **Notes:** 11w / 11w; 5w / 5w. Desk orientation contrast looking toward vs away from a wall calendar.
 
 ### PC02f (`gaze_orientation_and_facing` | `street_sign_ahead_vs_behind` | `orientation_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=perc_gaze_orientation` | `queried_property=visual_access` | `inference_strength=entailed` | `antecedent_type=perceptual_access` | `agent_count=1` | `valence_alignment=neutral` | `setting=street_transit`)
-- **C1:** On a bright street, Kenji walks with a store sign directly ahead of him.
-- **C2:** On a bright street, Kenji walks with a store sign directly behind him.
+- **C1:** Kenji walks with a lit store sign ahead of him.
+- **C2:** Kenji walks with a lit store sign behind him.
 - **T1:** Kenji can see the sign.
 - **T2:** Kenji cannot see the sign.
-- **Notes:** 14w / 13w; 5w / 5w. Walking orientation contrast with a store sign directly ahead vs directly behind.
+- **Notes:** 10w / 9w; 5w / 5w. Walking orientation contrast with a lit store sign ahead vs behind.
 
 ### PC02g (`gaze_orientation_and_facing` | `room_posters_ahead_vs_behind_swap` | `role_swap__variable_swap` | `forward` | `tier=binding_control` | `regularity_id=perc_gaze_orientation` | `queried_property=visual_access` | `inference_strength=entailed` | `antecedent_type=perceptual_access` | `agent_count=1` | `valence_alignment=neutral` | `setting=school_study`)
 - **C1:** In a bright room, Zara faces the gold poster while the silver poster hangs behind her.
@@ -180,11 +180,11 @@ Design draft for `perception`, Family 1 of 6 planned families in `agent_properti
 - **Notes:** 14w / 14w; 6w / 6w. Eyes wide open vs tightly shut facing a lit menu board; zero context negation, parent for target_form=negated PC03c.
 
 ### PC03b (`eyes_open_closed_and_blindfold` | `park_banner_uncovered_vs_blindfold` | `organ_state_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=perc_eyes_open_vs_closed` | `queried_property=visual_access` | `inference_strength=entailed` | `antecedent_type=perceptual_access` | `agent_count=1` | `valence_alignment=neutral` | `cross_direction_pair_id=PC05d` | `setting=sport_recreation`)
-- **C1:** In a sunny park, Hana faces a bright banner with her eyes uncovered.
-- **C2:** In a sunny park, Hana faces a bright banner wearing a thick blindfold.
+- **C1:** In a sunny park, Hana faces a banner with her eyes uncovered.
+- **C2:** In a sunny park, Hana faces a banner with her eyes blindfolded.
 - **T1:** Hana can see the banner.
 - **T2:** Hana cannot see the banner.
-- **Notes:** 13w / 13w; 5w / 5w. Uncovered eyes vs thick blindfold facing a bright banner; parent for past-tense PC03h and forward match for PC05d.
+- **Notes:** 12w / 12w; 5w / 5w. Uncovered vs blindfolded eyes facing a banner; parent for past-tense PC03h and forward match for PC05d.
 
 ### PC03c (`eyes_open_closed_and_blindfold` | `cafe_menu_eyes_open_vs_shut` | `organ_state_swap__concept_swap` | `forward` | `control=target_form` | `target_form=negated` | `matched=PC03a`)
 - **C1:** In a bright cafe, Eli faces the menu board with his eyes wide open.
@@ -208,11 +208,11 @@ Design draft for `perception`, Family 1 of 6 planned families in `agent_properti
 - **Notes:** 11w / 12w; 5w / 5w. Hands at sides vs palms pressed tightly over eyes facing a fence.
 
 ### PC03f (`eyes_open_closed_and_blindfold` | `court_scoreboard_cap_up_vs_down` | `organ_state_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=perc_eyes_open_vs_closed` | `queried_property=visual_access` | `inference_strength=expected` | `antecedent_type=perceptual_access` | `agent_count=1` | `valence_alignment=neutral` | `setting=sport_recreation`)
-- **C1:** Facing the bright scoreboard, Omar wears a wool cap pushed back on his forehead.
-- **C2:** Facing the bright scoreboard, Omar pulls a thick wool hat down over his eyes.
+- **C1:** Facing the scoreboard, Omar wears his wool cap pushed back.
+- **C2:** Facing the scoreboard, Omar pulls his wool cap down over his eyes.
 - **T1:** Omar can see the scoreboard.
 - **T2:** Omar cannot see the scoreboard.
-- **Notes:** 14w / 14w; 5w / 5w. Wool hat pushed back on forehead vs pulled completely down over eyes.
+- **Notes:** 10w / 12w; 5w / 5w. Wool cap pushed back vs pulled down over eyes.
 
 ### PC03g (`eyes_open_closed_and_blindfold` | `map_two_agents_open_vs_blindfold_swap` | `role_swap__variable_swap` | `forward` | `tier=binding_control` | `regularity_id=perc_eyes_open_vs_closed` | `queried_property=visual_access` | `inference_strength=entailed` | `antecedent_type=perceptual_access` | `agent_count=2` | `valence_alignment=neutral` | `setting=school_study`)
 - **C1:** Facing a bright map, Kate has uncovered eyes while Leo wears a thick blindfold.
@@ -222,11 +222,11 @@ Design draft for `perception`, Family 1 of 6 planned families in `agent_properti
 - **Notes:** 14w / 14w; 5w / 5w. Exact word-bag two-agent binding control swapping uncovered eyes vs thick blindfold; parent for target_polarity PC03i.
 
 ### PC03h (`eyes_open_closed_and_blindfold` | `park_banner_uncovered_vs_blindfold` | `organ_state_swap__concept_swap` | `forward` | `control=tense` | `tense=past` | `matched=PC03b`)
-- **C1:** In a sunny park, Hana faced a bright banner with her eyes uncovered.
-- **C2:** In a sunny park, Hana faced a bright banner wearing a thick blindfold.
+- **C1:** In a sunny park, Hana faced a banner with her eyes uncovered.
+- **C2:** In a sunny park, Hana faced a banner with her eyes blindfolded.
 - **T1:** Hana could see the banner.
 - **T2:** Hana could not see the banner.
-- **Notes:** 13w / 13w; 5w / 6w. Matched past-tense control of PC03b.
+- **Notes:** 12w / 12w; 5w / 6w. Matched past-tense control of PC03b.
 
 ### PC03i (`eyes_open_closed_and_blindfold` | `map_two_agents_open_vs_blindfold_swap` | `role_swap__variable_swap` | `forward` | `control=target_polarity` | `target_polarity=converse` | `matched=PC03g`)
 - **C1:** Facing a bright map, Kate has uncovered eyes while Leo wears a thick blindfold.
@@ -778,11 +778,11 @@ Design draft for `perception`, Family 1 of 6 planned families in `agent_properti
 *Expected invariant: Past tense, scent paraphrase, or wearing thick gloves preserves olfactory access.*
 
 ### PC11a (`olfactory_access_and_containment` | `coffee_jar_open_vs_sealed` | `enclosure_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=perc_olfactory_access` | `queried_property=olfactory_access` | `inference_strength=entailed` | `antecedent_type=perceptual_access` | `agent_count=1` | `valence_alignment=neutral` | `cross_direction_pair_id=PC13d` | `setting=shop_cafe`)
-- **C1:** Nora leans over a jar of fresh ground coffee with the lid open.
-- **C2:** Nora leans over a jar of fresh ground coffee with the lid sealed.
+- **C1:** Nora leans over an open jar of coffee.
+- **C2:** Nora leans over a sealed jar of coffee.
 - **T1:** Nora can smell the coffee.
 - **T2:** Nora cannot smell the coffee.
-- **Notes:** 13w / 13w; 5w / 5w. Source containment contrast with an open vs sealed jar of ground coffee; parent for past-tense PC11c, target_synonym PC11g, and forward match for PC13d.
+- **Notes:** 8w / 8w; 5w / 5w. Source containment contrast with an open vs sealed jar of coffee; parent for past-tense PC11c, target_synonym PC11g, and forward match for PC13d.
 
 ### PC11b (`olfactory_access_and_containment` | `garlic_breathing_vs_nose_pinched` | `organ_state_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=perc_olfactory_access` | `queried_property=olfactory_access` | `inference_strength=entailed` | `antecedent_type=perceptual_access` | `agent_count=1` | `valence_alignment=neutral` | `cross_direction_pair_id=PC13f` | `setting=household`)
 - **C1:** Standing beside chopped garlic, Owen breathes freely through his nose.
@@ -792,11 +792,11 @@ Design draft for `perception`, Family 1 of 6 planned families in `agent_properti
 - **Notes:** 10w / 10w; 5w / 5w. Listener organ blocking contrast breathing freely vs pinching nose tightly shut beside chopped garlic; forward match for PC13f.
 
 ### PC11c (`olfactory_access_and_containment` | `coffee_jar_open_vs_sealed` | `enclosure_swap__concept_swap` | `forward` | `control=tense` | `tense=past` | `matched=PC11a`)
-- **C1:** Nora leaned over a jar of fresh ground coffee with the lid open.
-- **C2:** Nora leaned over a jar of fresh ground coffee with the lid sealed.
+- **C1:** Nora leaned over an open jar of coffee.
+- **C2:** Nora leaned over a sealed jar of coffee.
 - **T1:** Nora could smell the coffee.
 - **T2:** Nora could not smell the coffee.
-- **Notes:** 13w / 13w; 5w / 6w. Matched past-tense control of PC11a.
+- **Notes:** 8w / 8w; 5w / 6w. Matched past-tense control of PC11a.
 
 ### PC11d (`olfactory_access_and_containment` | `mint_open_bowl_vs_airtight_bag` | `enclosure_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=perc_olfactory_access` | `queried_property=olfactory_access` | `inference_strength=entailed` | `antecedent_type=perceptual_access` | `agent_count=1` | `valence_alignment=neutral` | `setting=household`)
 - **C1:** Fresh mint leaves sit in an open bowl right beside Rosa.
@@ -820,11 +820,11 @@ Design draft for `perception`, Family 1 of 6 planned families in `agent_properti
 - **Notes:** 15w / 15w; 6w / 6w. Exact word-bag binding control swapping open vs sealed cinnamon jars; parent for mention_order PC11i.
 
 ### PC11g (`olfactory_access_and_containment` | `coffee_jar_open_vs_sealed` | `enclosure_swap__concept_swap` | `forward` | `control=target_synonym` | `target_synonym=synonym` | `matched=PC11a`)
-- **C1:** Nora leans over a jar of fresh ground coffee with the lid open.
-- **C2:** Nora leans over a jar of fresh ground coffee with the lid sealed.
+- **C1:** Nora leans over an open jar of coffee.
+- **C2:** Nora leans over a sealed jar of coffee.
 - **T1:** The coffee aroma reaches Nora.
 - **T2:** The coffee aroma is sealed from Nora.
-- **Notes:** 13w / 13w; 5w / 7w. Matched target-synonym control of PC11a using aroma reaches vs sealed from.
+- **Notes:** 8w / 8w; 5w / 7w. Matched target-synonym control of PC11a using aroma reaches vs sealed from.
 
 ### PC11h (`olfactory_access_and_containment` | `mint_open_bowl_vs_airtight_bag` | `enclosure_swap__concept_swap` | `forward` | `control=irrelevant_change` | `irrelevant_change=wrong_modality_barrier` | `matched=PC11d`)
 - **C1:** Wearing thick winter gloves, Rosa sits beside fresh mint leaves in an open bowl.

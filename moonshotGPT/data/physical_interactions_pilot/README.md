@@ -1,5 +1,7 @@
 # Custom physical interactions (`physical_interactions_v0_3`)
 
+The default evaluation includes [counterbalanced mention orders](order_controls.csv) via the [shared loader](../../evaluation/mention_order/) and contains **761 pairs**. The source release and its review records are documented below.
+
 Compiled minimal-pair benchmark covering five equal-weight physical-interaction families (**719 pairs** with 370 core pairs and 349 matched controls across 26 skills, 89 sub-scenarios and 367 scenes). Official EWoK physical-interactions items were not consulted.
 
 ## Compiled releases

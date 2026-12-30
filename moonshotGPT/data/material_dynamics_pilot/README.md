@@ -1,5 +1,7 @@
 # Material dynamics
 
+The default evaluation includes [counterbalanced mention orders](order_controls.csv) via the [shared loader](../../evaluation/mention_order/) and contains **808 pairs**. The source release and its review records are documented below.
+
 **806 pairs across five families** · 536 core pairs and 270 matched controls
 
 [Read all examples](generated/review.md) · [Pairs and answer keys (JSONL)](generated/pairs.jsonl) · [Release manifest](generated/manifest.json)

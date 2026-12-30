@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from evaluation import precision
 
 from data.physical_relations_pilot import report
 
@@ -36,8 +37,41 @@ def likelihood_records(rows, scores):
     ]
 
 
+def verified_input(category):
+    """Verify the frozen release before applying the counterbalancing edits."""
+    rows, weights, pair_bytes = report.load_base_dataset(category)
+    generate = importlib.import_module("data.physical_relations_pilot." + report.EVALUATION_DATASETS[category])
+    manifest_bytes = (generate.OUT / "manifest.json").read_bytes()
+    manifest = json.loads(manifest_bytes)
+    pair_hash = hashlib.sha256(pair_bytes).hexdigest()
+    generator_bytes = Path(generate.__file__).read_bytes()
+    if manifest["pairs_sha256"] != pair_hash or manifest["pairs"] != len(rows):
+        raise ValueError("Benchmark pairs do not match their manifest")
+    if manifest["generator_sha256"] != hashlib.sha256(generator_bytes).hexdigest():
+        raise ValueError("Benchmark generator does not match its manifest")
+
+    if category == "fit_mention_order":
+        return rows, weights, pair_bytes, manifest_bytes, generator_bytes, {}
+    from evaluation import mention_order
+    sources = {
+        "source_manifest.json": manifest_bytes,
+        "source_pairs.jsonl": pair_bytes,
+        "mention_order.py": Path(mention_order.__file__).read_bytes(),
+        "physical_relations.csv": mention_order.control_path("physical_relations").read_bytes(),
+    }
+    rows, weights, pair_bytes = mention_order.expand(
+        "physical_relations", (rows, weights, pair_bytes),
+        report.hierarchical_weights, full=False,
+    )
+    active = dict(version=manifest["version"] + "+" + mention_order.RELEASE,
+                  pairs=len(rows), pairs_sha256=hashlib.sha256(pair_bytes).hexdigest(),
+                  source_hashes={k: hashlib.sha256(v).hexdigest() for k, v in sources.items()})
+    return rows, weights, pair_bytes, (json.dumps(active, indent=2) + "\n").encode(), generator_bytes, sources
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    precision.add_dtype_argument(parser)
     parser.add_argument("--model", required=True, type=Path)
     parser.add_argument("--model-id")
     parser.add_argument("--revision")
@@ -63,16 +97,9 @@ def main():
     torch.backends.cuda.matmul.allow_tf32 = False
     torch.backends.cudnn.allow_tf32 = False
 
-    rows, weights, pair_bytes = report.load_dataset(args.category)
-    generate = importlib.import_module("data.physical_relations_pilot." + report.EVALUATION_DATASETS[args.category])
-    manifest_bytes = (generate.OUT / "manifest.json").read_bytes()
+    rows, weights, pair_bytes, manifest_bytes, generator_bytes, sources = verified_input(args.category)
     manifest = json.loads(manifest_bytes)
     pair_hash = hashlib.sha256(pair_bytes).hexdigest()
-    generator_bytes = Path(generate.__file__).read_bytes()
-    if manifest["pairs_sha256"] != pair_hash or manifest["pairs"] != len(rows):
-        raise ValueError("Benchmark pairs do not match their manifest")
-    if manifest["generator_sha256"] != hashlib.sha256(generator_bytes).hexdigest():
-        raise ValueError("Benchmark generator does not match its manifest")
 
     tokenizer = AutoTokenizer.from_pretrained(
         args.model, local_files_only=True, trust_remote_code=False
@@ -96,11 +123,13 @@ def main():
     out = args.out_dir
     out.mkdir(parents=True, exist_ok=False)
     snapshots = {
+        **sources,
         "input_pairs.jsonl": pair_bytes,
         "input_manifest.json": manifest_bytes,
         "input_generator.py": generator_bytes,
         "evaluator.py": Path(__file__).read_bytes(),
         "benchmark_reporter.py": Path(report.__file__).read_bytes(),
+        "precision.py": Path(precision.__file__).read_bytes(),
         "shared_likelihood_evaluator.py": Path(shared.__file__).read_bytes(),
     }
     for name, payload in snapshots.items():
@@ -120,7 +149,7 @@ def main():
         benchmark_version=manifest["version"], pairs=len(rows),
         pair_sha256=pair_hash, unique_sequences=len(keys),
         device=args.device, cuda_visible_devices=os.environ.get("CUDA_VISIBLE_DEVICES"),
-        dtype="float32", attention="eager", tf32=False, batch_size=args.batch_size,
+        **precision.metadata(args), attention="eager", tf32=False, batch_size=args.batch_size,
         torch=torch.__version__, transformers=transformers.__version__,
         tokenizer_class=type(tokenizer).__name__, bos_token_id=bos_id,
         scoring_method=report.DEFAULT_SCORING_METHOD, score_reduction="mean",
@@ -131,7 +160,7 @@ def main():
     write_json(out / "run_metadata.json", metadata)
     model = AutoModelForCausalLM.from_pretrained(
         args.model, local_files_only=True, trust_remote_code=False,
-        torch_dtype=torch.float32, attn_implementation="eager"
+        torch_dtype=precision.weight_dtype(args), attn_implementation="eager"
     ).to(args.device).eval()
     model.config.use_cache = False
     model.config.pad_token_id = tokenizer.pad_token_id

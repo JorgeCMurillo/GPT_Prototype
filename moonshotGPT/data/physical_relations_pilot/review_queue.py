@@ -99,5 +99,5 @@ def render_queue(rows, labels):
 
 
 if __name__ == "__main__":
-    active, _, _ = report.load_dataset("all")
+    active, _, _ = report.load_base_dataset("all")
     QUEUE.write_text(render_queue(active, read_labels()), encoding="utf-8")

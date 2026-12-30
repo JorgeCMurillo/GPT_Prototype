@@ -18,7 +18,7 @@ def _words(text: str) -> list[str]:
     return re.findall(r"[a-z]+", text.lower())
 
 
-def first_label(row: dict, j: str) -> bool:
+def first_label(row: dict, j: str, *, allow_repeats: bool = False) -> bool:
     """Return True if Context{j} mentions Target{j}'s distinguishing label token first."""
     a, b = _words(row["Target" + j]), _words(row["Target" + ("2" if j == "1" else "1")])
     diff = [(x, y) for x, y in zip(a, b) if x != y]
@@ -26,9 +26,39 @@ def first_label(row: dict, j: str) -> bool:
         raise ValueError(f"{row['pair_id']}: expected targets differing by exactly one label token")
     x, y = diff[0]
     context = _words(row["Context" + j])
-    if context.count(x) != 1 or context.count(y) != 1:
+    if x not in context or y not in context:
+        raise ValueError(f"{row['pair_id']}: missing distinguishing label in Context{j}")
+    if not allow_repeats and (context.count(x) != 1 or context.count(y) != 1):
         raise ValueError(f"{row['pair_id']}: expected each distinguishing label once in Context{j}")
     return context.index(x) < context.index(y)
+
+
+def validate_order_pairs(rows: list[dict]) -> None:
+    """Require one opposite-order counterpart per two-person wording, including variants."""
+    sources = {r["pair_id"]: r for r in rows
+               if r["agent_count"] == 2 and r.get("control") != "mention_order"}
+    for row in rows:
+        if row.get("control") != "mention_order":
+            continue
+        pid = row["pair_id"]
+        source_id = row.get("order_source_id", row["parent_pair_id"])
+        source = sources.pop(source_id, None)
+        if source is None or row["agent_count"] != 2:
+            raise ValueError(f"{pid}: invalid or repeated order source {source_id}")
+        if source.get("parent_pair_id", source_id) != row["parent_pair_id"]:
+            raise ValueError(f"{pid}: order source belongs to a different parent")
+        for field in ("family", "skill_id", "subscenario_id", "scenario_group_id",
+                      "contrast_design_id", "inference_direction", "regularity_id"):
+            if source[field] != row[field]:
+                raise ValueError(f"{pid}: order source differs in {field}")
+        if row["Context1"] == source["Context2"] or row["Context2"] == source["Context1"]:
+            raise ValueError(f"{pid}: swapped answers instead of reversing mention order")
+        for j in ("1", "2"):
+            # IH08g introduces the two climbers before describing their actions.
+            if first_label(source, j, allow_repeats=True) == first_label(row, j, allow_repeats=True):
+                raise ValueError(f"{pid}: mention order did not reverse in Context{j}")
+    if sources:
+        raise ValueError(f"Missing mention-order controls for {sorted(sources)}")
 
 
 def grids(rows: list[dict]) -> dict[str, list[dict]]:

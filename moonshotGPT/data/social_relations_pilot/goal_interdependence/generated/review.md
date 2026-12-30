@@ -89,17 +89,17 @@ Review: 14w / 14w; 7w / 7w. Neighborhood yard contest with single winner contras
 
 Review: 13w / 13w; 8w / 8w. Fronted purpose phrase for shared vs competing lottery tickets.
 
-### GI01g (skill=`outcome_linkage_and_independence` | sub=`positive_vs_negative_outcome_linkage` | `jude_ali_trail_trophy` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/13, T:7/7 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`gi_trail_trophy` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral`)
+### GI01g (skill=`outcome_linkage_and_independence` | sub=`positive_vs_negative_outcome_linkage` | `jude_ali_trail_trophy` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/10, T:7/7 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`gi_trail_trophy` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** Running for one single trail trophy, Jude and Ali compete as a paired team.
+**Context1:** For one trail trophy, Jude and Ali compete as a team.
 
-**Context2:** Running for one single trail trophy, Jude and Ali compete as rival soloists.
+**Context2:** For one trail trophy, Jude and Ali compete as rivals.
 
 **Target1:** Jude winning the trophy guarantees Ali wins.
 
 **Target2:** Jude winning the trophy guarantees Ali loses.
 
-Review: 14w / 13w; 7w / 7w. Single trail trophy contrasting paired team vs rival soloists.
+Review: 11w / 10w; 7w / 7w. Single trail trophy contrasting team vs rivals.
 
 ### GI01h (skill=`outcome_linkage_and_independence` | sub=`positive_vs_negative_outcome_linkage` | `priya_mia_zara_bid_bind` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:6/6 | tier=`binding_control` | setting=`workplace` | regularity_id=`gi_bid_bind` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`3` | valence_alignment=`neutral`)
 
@@ -305,29 +305,29 @@ Review: 14w / 13w; 5w / 6w. Matched target-synonym control of GI02c.
 
 Review: 16w / 15w; 6w / 8w. Matched irrelevant-change control adding quarterly charts.
 
-### GI03a (skill=`outcome_linkage_and_independence` | sub=`negative_vs_independent_outcomes` | `clara_owen_job_opening` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/13, T:6/8 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`gi_single_job` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral`)
+### GI03a (skill=`outcome_linkage_and_independence` | sub=`negative_vs_independent_outcomes` | `clara_owen_job_opening` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/12, T:6/8 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`gi_single_job` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** Clara and Owen interviewed for the exact same single job opening. Clara got hired.
+**Context1:** Clara and Owen interviewed for the same single job opening. Clara got hired.
 
-**Context2:** Clara and Owen interviewed for two separate unrelated job openings. Clara got hired.
+**Context2:** Clara and Owen interviewed for two separate job openings. Clara got hired.
 
 **Target1:** Owen must have been turned down.
 
 **Target2:** Owen might have been hired or turned down.
 
-Review: 14w / 13w; 6w / 8w. Same single job opening vs separate openings; parent for GI03i.
+Review: 13w / 12w; 6w / 8w. Same single job opening vs separate openings; parent for GI03i.
 
-### GI03b (skill=`outcome_linkage_and_independence` | sub=`negative_vs_independent_outcomes` | `priya_eli_spelling_final` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/13, T:5/7 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`gi_spelling_elim` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`GI04c`)
+### GI03b (skill=`outcome_linkage_and_independence` | sub=`negative_vs_independent_outcomes` | `priya_eli_spelling_final` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/12, T:5/7 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`gi_spelling_elim` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`GI04c`)
 
-**Context1:** Priya and Eli competed head-to-head in a one-winner spelling final. Priya won first place.
+**Context1:** Priya and Eli competed in a one-winner spelling final. Priya won first place.
 
-**Context2:** Priya and Eli competed in separate regional spelling finals. Priya won first place.
+**Context2:** Priya and Eli competed in separate spelling finals. Priya won first place.
 
 **Target1:** Eli definitely lost his final.
 
 **Target2:** Eli still might have won his final.
 
-Review: 14w / 13w; 5w / 7w. One-winner spelling final vs separate regional finals; forward match for GI04c and parent for GI03j.
+Review: 13w / 12w; 5w / 7w. One-winner spelling final vs separate finals; forward match for GI04c and parent for GI03j.
 
 ### GI03c (skill=`outcome_linkage_and_independence` | sub=`negative_vs_independent_outcomes` | `hana_jude_last_loaf` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/12, T:5/7 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`gi_last_loaf` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral`)
 
@@ -401,29 +401,29 @@ Review: 15w / 14w; 6w / 7w. Single remaining park permit vs separate parks.
 
 Review: 15w / 15w; 6w / 6w. Exact word-bag binding control swapping zero-sum rival vs independent applicant.
 
-### GI03i (skill=`outcome_linkage_and_independence` | sub=`negative_vs_independent_outcomes` | `clara_owen_job_opening` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/13, T:6/8 | control=`name_order` | name_order=`swapped` | setting=`workplace` | regularity_id=`gi_single_job` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral` | matched=`GI03a` | parent=`GI03a`)
+### GI03i (skill=`outcome_linkage_and_independence` | sub=`negative_vs_independent_outcomes` | `clara_owen_job_opening` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/12, T:6/8 | control=`name_order` | name_order=`swapped` | setting=`workplace` | regularity_id=`gi_single_job` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral` | matched=`GI03a` | parent=`GI03a`)
 
-**Context1:** Owen and Clara interviewed for the exact same single job opening. Clara got hired.
+**Context1:** Owen and Clara interviewed for the same single job opening. Clara got hired.
 
-**Context2:** Owen and Clara interviewed for two separate unrelated job openings. Clara got hired.
+**Context2:** Owen and Clara interviewed for two separate job openings. Clara got hired.
 
 **Target1:** Owen must have been turned down.
 
 **Target2:** Owen might have been hired or turned down.
 
-Review: 14w / 13w; 6w / 8w. Matched name-order control of GI03a keeping hired candidate fixed.
+Review: 13w / 12w; 6w / 8w. Matched name-order control of GI03a keeping hired candidate fixed.
 
-### GI03j (skill=`outcome_linkage_and_independence` | sub=`negative_vs_independent_outcomes` | `priya_eli_spelling_final` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/13, T:5/7 | control=`clause_order` | clause_order=`reordered` | setting=`school_study` | regularity_id=`gi_spelling_elim` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral` | matched=`GI03b` | parent=`GI03b`)
+### GI03j (skill=`outcome_linkage_and_independence` | sub=`negative_vs_independent_outcomes` | `priya_eli_spelling_final` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/12, T:5/7 | control=`clause_order` | clause_order=`reordered` | setting=`school_study` | regularity_id=`gi_spelling_elim` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral` | matched=`GI03b` | parent=`GI03b`)
 
-**Context1:** Priya won first place. Priya and Eli competed head-to-head in a one-winner spelling final.
+**Context1:** Priya won first place. Priya and Eli competed in a one-winner spelling final.
 
-**Context2:** Priya won first place. Priya and Eli competed in separate regional spelling finals.
+**Context2:** Priya won first place. Priya and Eli competed in separate spelling finals.
 
 **Target1:** Eli definitely lost his final.
 
 **Target2:** Eli still might have won his final.
 
-Review: 14w / 13w; 5w / 7w. Matched clause-order control of GI03b preserving exact word bags.
+Review: 13w / 12w; 5w / 7w. Matched clause-order control of GI03b preserving exact word bags.
 
 ### GI03k (skill=`outcome_linkage_and_independence` | sub=`negative_vs_independent_outcomes` | `hana_jude_last_loaf` | design=`linkage_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/12, T:6/8 | control=`target_synonym` | target_synonym=`synonym` | setting=`shop_cafe` | regularity_id=`gi_last_loaf` | queried_property=`match_outcome` | inference_strength=`entailed` | judgment_basis=`explicit_rule` | antecedent_type=`explicit_agreement` | agent_count=`2` | valence_alignment=`neutral` | matched=`GI03c` | parent=`GI03c`)
 
@@ -1711,15 +1711,15 @@ Review: 17w / 17w; 7w / 7w. Conflicting disliked co-baker vs friendly rival bake
 
 ### GI12h (skill=`goal_interdependence_cue_dissociation` | sub=`strategic_action_vs_affiliation` | `clara_yard_aff_conflict` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:7/7 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`household` | regularity_id=`gi_yard_tip_vs_aff` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`ordinary_expectation` | antecedent_type=`relational_cue_conflict` | agent_count=`3` | valence_alignment=`conflicting`)
 
-**Context1:** In the block contest, Clara opposes fond friend Rosa and shares one yard with resented neighbor Nora.
+**Context1:** In the block contest, Clara opposes close friend Rosa and shares a yard with disliked neighbor Nora.
 
-**Context2:** In the block contest, Clara opposes fond friend Nora and shares one yard with resented neighbor Rosa.
+**Context2:** In the block contest, Clara opposes close friend Nora and shares a yard with disliked neighbor Rosa.
 
 **Target1:** Clara passes the flower tip to Nora.
 
 **Target2:** Clara passes the flower tip to Rosa.
 
-Review: 17w / 17w; 7w / 7w. Conflicting fond rival neighbor vs resented co-entrant on judge flower tip.
+Review: 17w / 17w; 7w / 7w. Conflicting close rival neighbor vs disliked co-entrant on judge flower tip.
 
 ### GI12i (skill=`goal_interdependence_cue_dissociation` | sub=`strategic_action_vs_affiliation` | `ali_rally_aff_conflict` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:7/7 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`street_transit` | regularity_id=`gi_rally_vs_aff` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`ordinary_expectation` | antecedent_type=`relational_cue_conflict` | agent_count=`3` | valence_alignment=`conflicting`)
 

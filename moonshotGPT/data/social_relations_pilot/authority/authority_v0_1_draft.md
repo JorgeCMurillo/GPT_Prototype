@@ -36,11 +36,11 @@ Design draft for `authority`, Family 4 of 7 candidate families in `social_relati
 - **Notes:** 4w / 4w; 7w / 7w. Explicit boss label for time-off approval; forward match for AU03a and parent for AU01i.
 
 ### AU01b (`request_approval_and_signoff` | `hana_ravi_kitchen_shifts` | `role_swap__variable_swap` | `forward` | `tier=simple_baseline` | `regularity_id=au_shift_approval` | `queried_property=relational_behavior` | `inference_strength=expected` | `judgment_basis=role_definition` | `antecedent_type=relational_role` | `agent_count=2` | `valence_alignment=neutral` | `setting=shop_cafe`)
-- **C1:** In the kitchen, Ravi is line cook and Hana is head chef.
-- **C2:** In the kitchen, Hana is line cook and Ravi is head chef.
+- **C1:** Ravi is line cook and Hana is head chef.
+- **C2:** Hana is line cook and Ravi is head chef.
 - **T1:** Hana authorizes Ravi's weekend shift swaps.
 - **T2:** Ravi authorizes Hana's weekend shift swaps.
-- **Notes:** 12w / 12w; 6w / 6w. Subordinate-first two-clause explicit roles for shift swaps; parent for AU01j.
+- **Notes:** 9w / 9w; 6w / 6w. Subordinate-first two-clause explicit roles for shift swaps; parent for AU01j.
 
 ### AU01c (`request_approval_and_signoff` | `kate_sam_lab_budget` | `role_swap__variable_swap` | `forward` | `tier=simple_baseline` | `regularity_id=au_lab_budget` | `queried_property=relational_behavior` | `inference_strength=expected` | `judgment_basis=role_definition` | `antecedent_type=relational_role` | `agent_count=2` | `valence_alignment=neutral` | `cross_direction_pair_id=AU03c` | `setting=school_study`)
 - **C1:** In the biology lab, Kate is lab director and Sam is research assistant.
@@ -64,11 +64,11 @@ Design draft for `authority`, Family 4 of 7 candidate families in `social_relati
 - **Notes:** 12w / 12w; 7w / 7w. Transit supervisor verb framing for route detour clearance; parent for AU01m.
 
 ### AU01f (`request_approval_and_signoff` | `ali_jude_trail_permit` | `role_swap__variable_swap` | `forward` | `tier=simple_baseline` | `regularity_id=au_permit_approval` | `queried_property=relational_behavior` | `inference_strength=expected` | `judgment_basis=role_definition` | `antecedent_type=relational_role` | `agent_count=2` | `valence_alignment=neutral` | `setting=outdoor_nature`)
-- **C1:** At the park station, Jude is trail volunteer and Ali is chief ranger.
-- **C2:** At the park station, Ali is trail volunteer and Jude is chief ranger.
+- **C1:** Jude is trail volunteer and Ali is chief ranger.
+- **C2:** Ali is trail volunteer and Jude is chief ranger.
 - **T1:** Ali approves Jude's backcountry camp permit.
 - **T2:** Jude approves Ali's backcountry camp permit.
-- **Notes:** 13w / 13w; 6w / 6w. Subordinate-first two-clause park hierarchy; parent for AU01n.
+- **Notes:** 9w / 9w; 6w / 6w. Subordinate-first two-clause park hierarchy; parent for AU01n.
 
 ### AU01g (`request_approval_and_signoff` | `clara_omar_coop_yard` | `role_swap__variable_swap` | `forward` | `tier=simple_baseline` | `regularity_id=au_coop_booking` | `queried_property=relational_behavior` | `inference_strength=expected` | `judgment_basis=role_definition` | `antecedent_type=relational_role` | `agent_count=2` | `valence_alignment=neutral` | `setting=household`)
 - **C1:** In the housing co-op, Clara is board chair and Omar is resident member.
@@ -92,11 +92,11 @@ Design draft for `authority`, Family 4 of 7 candidate families in `social_relati
 - **Notes:** 4w / 4w; 7w / 7w. Matched role-converse control of AU01a flipping boss to subordinate and entity mention order.
 
 ### AU01j (`request_approval_and_signoff` | `hana_ravi_kitchen_shifts` | `role_swap__variable_swap` | `forward` | `control=clause_order` | `clause_order=reordered` | `matched=AU01b`)
-- **C1:** In the kitchen, Hana is head chef and Ravi is line cook.
-- **C2:** In the kitchen, Ravi is head chef and Hana is line cook.
+- **C1:** Hana is head chef and Ravi is line cook.
+- **C2:** Ravi is head chef and Hana is line cook.
 - **T1:** Hana authorizes Ravi's weekend shift swaps.
 - **T2:** Ravi authorizes Hana's weekend shift swaps.
-- **Notes:** 12w / 12w; 6w / 6w. Matched clause-order control of AU01b flipping first-mentioned entity with exact word bags.
+- **Notes:** 9w / 9w; 6w / 6w. Matched clause-order control of AU01b flipping first-mentioned entity with exact word bags.
 
 ### AU01k (`request_approval_and_signoff` | `kate_sam_lab_budget` | `role_swap__variable_swap` | `forward` | `control=tense` | `tense=past` | `matched=AU01c`)
 - **C1:** In the biology lab, Kate was lab director and Sam was research assistant.
@@ -120,11 +120,11 @@ Design draft for `authority`, Family 4 of 7 candidate families in `social_relati
 - **Notes:** 15w / 15w; 7w / 7w. Matched irrelevant-change control adding a clipboard.
 
 ### AU01n (`request_approval_and_signoff` | `ali_jude_trail_permit` | `role_swap__variable_swap` | `forward` | `control=clause_order` | `clause_order=reordered` | `matched=AU01f`)
-- **C1:** At the park station, Ali is chief ranger and Jude is trail volunteer.
-- **C2:** At the park station, Jude is chief ranger and Ali is trail volunteer.
+- **C1:** Ali is chief ranger and Jude is trail volunteer.
+- **C2:** Jude is chief ranger and Ali is trail volunteer.
 - **T1:** Ali approves Jude's backcountry camp permit.
 - **T2:** Jude approves Ali's backcountry camp permit.
-- **Notes:** 13w / 13w; 6w / 6w. Matched clause-order control of AU01f flipping first-mentioned entity with exact word bags.
+- **Notes:** 9w / 9w; 6w / 6w. Matched clause-order control of AU01f flipping first-mentioned entity with exact word bags.
 
 ---
 
@@ -136,11 +136,11 @@ Design draft for `authority`, Family 4 of 7 candidate families in `social_relati
 *Expected invariant: Clause order, role-converse rewording, past tense, target paraphrases, and irrelevant details preserve deferral direction.*
 
 ### AU02a (`permission_seeking_and_deferral` | `nora_ben_travel_clearance` | `role_swap__variable_swap` | `forward` | `tier=simple_baseline` | `regularity_id=au_travel_clearance` | `queried_property=relational_behavior` | `inference_strength=expected` | `judgment_basis=role_definition` | `antecedent_type=relational_role` | `agent_count=2` | `valence_alignment=neutral` | `setting=workplace`)
-- **C1:** In the finance office, Nora is department supervisor and Ben is junior clerk.
-- **C2:** In the finance office, Ben is department supervisor and Nora is junior clerk.
+- **C1:** Nora is department supervisor and Ben is junior clerk.
+- **C2:** Ben is department supervisor and Nora is junior clerk.
 - **T1:** Ben checks with Nora before booking work travel.
 - **T2:** Nora checks with Ben before booking work travel.
-- **Notes:** 13w / 13w; 8w / 8w. Superior-first two-clause explicit roles for travel clearance; parent for AU02i.
+- **Notes:** 9w / 9w; 8w / 8w. Superior-first two-clause explicit roles for travel clearance; parent for AU02i.
 
 ### AU02b (`permission_seeking_and_deferral` | `kate_sam_supply_order` | `role_swap__variable_swap` | `forward` | `tier=simple_baseline` | `regularity_id=au_supply_clearance` | `queried_property=relational_behavior` | `inference_strength=expected` | `judgment_basis=role_definition` | `antecedent_type=relational_role` | `agent_count=2` | `valence_alignment=neutral` | `setting=school_study`)
 - **C1:** In the chemistry lab, Sam is research assistant and Kate is lab director.
@@ -164,11 +164,11 @@ Design draft for `authority`, Family 4 of 7 candidate families in `social_relati
 - **Notes:** 13w / 13w; 8w / 8w. Subordinate-first squad captain vs junior rower; parent for AU02l.
 
 ### AU02e (`permission_seeking_and_deferral` | `amina_leo_bus_schedule` | `role_swap__variable_swap` | `forward` | `tier=simple_baseline` | `regularity_id=au_timetable_change` | `queried_property=relational_behavior` | `inference_strength=expected` | `judgment_basis=role_definition` | `antecedent_type=relational_role` | `agent_count=2` | `valence_alignment=neutral` | `setting=street_transit`)
-- **C1:** At the shuttle hub, Amina is dispatch supervisor and Leo is shuttle driver.
-- **C2:** At the shuttle hub, Leo is dispatch supervisor and Amina is shuttle driver.
+- **C1:** Amina is dispatch supervisor and Leo is shuttle driver.
+- **C2:** Leo is dispatch supervisor and Amina is shuttle driver.
 - **T1:** Leo gets Amina's approval before altering the timetable.
 - **T2:** Amina gets Leo's approval before altering the timetable.
-- **Notes:** 13w / 13w; 8w / 8w. Dispatch supervisor vs shuttle driver for schedule change; parent for AU02m.
+- **Notes:** 9w / 9w; 8w / 8w. Dispatch supervisor vs shuttle driver for schedule change; parent for AU02m.
 
 ### AU02f (`permission_seeking_and_deferral` | `owen_maya_trail_gate` | `role_swap__variable_swap` | `forward` | `tier=simple_baseline` | `regularity_id=au_gate_access` | `queried_property=relational_behavior` | `inference_strength=expected` | `judgment_basis=role_definition` | `antecedent_type=relational_role` | `agent_count=2` | `valence_alignment=neutral` | `setting=outdoor_nature`)
 - **C1:** Inside the reserve, Maya answers to chief ranger Owen on patrol.
@@ -192,11 +192,11 @@ Design draft for `authority`, Family 4 of 7 candidate families in `social_relati
 - **Notes:** 9w / 9w; 7w / 7w. Exact word-bag 3-agent binding control swapping director vs intern relative to Clara.
 
 ### AU02i (`permission_seeking_and_deferral` | `nora_ben_travel_clearance` | `role_swap__variable_swap` | `forward` | `control=clause_order` | `clause_order=reordered` | `matched=AU02a`)
-- **C1:** In the finance office, Ben is junior clerk and Nora is department supervisor.
-- **C2:** In the finance office, Nora is junior clerk and Ben is department supervisor.
+- **C1:** Ben is junior clerk and Nora is department supervisor.
+- **C2:** Nora is junior clerk and Ben is department supervisor.
 - **T1:** Ben checks with Nora before booking work travel.
 - **T2:** Nora checks with Ben before booking work travel.
-- **Notes:** 13w / 13w; 8w / 8w. Matched clause-order control of AU02a flipping first-mentioned entity with exact word bags.
+- **Notes:** 9w / 9w; 8w / 8w. Matched clause-order control of AU02a flipping first-mentioned entity with exact word bags.
 
 ### AU02j (`permission_seeking_and_deferral` | `kate_sam_supply_order` | `role_swap__variable_swap` | `forward` | `control=clause_order` | `clause_order=reordered` | `matched=AU02b`)
 - **C1:** In the chemistry lab, Kate is lab director and Sam is research assistant.
@@ -220,11 +220,11 @@ Design draft for `authority`, Family 4 of 7 candidate families in `social_relati
 - **Notes:** 13w / 13w; 8w / 8w. Matched past-tense control of AU02d updating both contexts and targets.
 
 ### AU02m (`permission_seeking_and_deferral` | `amina_leo_bus_schedule` | `role_swap__variable_swap` | `forward` | `control=target_synonym` | `target_synonym=synonym` | `matched=AU02e`)
-- **C1:** At the shuttle hub, Amina is dispatch supervisor and Leo is shuttle driver.
-- **C2:** At the shuttle hub, Leo is dispatch supervisor and Amina is shuttle driver.
+- **C1:** Amina is dispatch supervisor and Leo is shuttle driver.
+- **C2:** Leo is dispatch supervisor and Amina is shuttle driver.
 - **T1:** Leo checks with Amina before changing the route schedule.
 - **T2:** Amina checks with Leo before changing the route schedule.
-- **Notes:** 13w / 13w; 9w / 9w. Matched target-synonym control of AU02e.
+- **Notes:** 9w / 9w; 9w / 9w. Matched target-synonym control of AU02e.
 
 ### AU02n (`permission_seeking_and_deferral` | `owen_maya_trail_gate` | `role_swap__variable_swap` | `forward` | `control=irrelevant_change` | `irrelevant_change=object_detail` | `matched=AU02f`)
 - **C1:** Carrying a radio inside the reserve, Maya answers to chief ranger Owen on patrol.

@@ -1,0 +1,129 @@
+source_id,Context1,Context2
+CC02i,Nora faces two crates: the blue crate holds lead blocks and the red crate holds feathers.,Nora faces two crates: the red crate holds lead blocks and the blue crate holds feathers.
+CC03i,Two alleys lead home: the stone lane is blocked and the brick lane is open.,Two alleys lead home: the brick lane is blocked and the stone lane is open.
+CC11f,Leo carries a sheet of paper while Maya carries the only scissors.,Maya carries a sheet of paper while Leo carries the only scissors.
+CC14f,Omar keeps a grocery bag while Rosa keeps the lone porch key.,Rosa keeps a grocery bag while Omar keeps the lone porch key.
+EA04d,"Jude anticipated pasta, while Kate expected rice at noon. Once lunch arrives, rice fills the plates.","Kate anticipated pasta, while Jude expected rice at noon. Once lunch arrives, rice fills the plates."
+EA04g,"Zara predicted shoes, whereas Eli guessed books filled the parcel. When they open it, shoes sit inside.","Eli predicted shoes, whereas Zara guessed books filled the parcel. When they open it, shoes sit inside."
+EA04k,"Jude anticipated pasta, while Kate expected rice at noon. Once lunch arrives, rice fills the plates.","Kate anticipated pasta, while Jude expected rice at noon. Once lunch arrives, rice fills the plates."
+EA06e,Lunch plates hold rice; Kate appears unshaken while Jude appears taken aback.,Lunch plates hold rice; Jude appears unshaken while Kate appears taken aback.
+EA06h,The parcel holds running shoes; Zara stays composed while Eli looks astonished.,The parcel holds running shoes; Eli stays composed while Zara looks astonished.
+EA08b,"The train waited at the platform. Sam never worried, while Nora had feared missing it.","The train waited at the platform. Nora never worried, while Sam had feared missing it."
+EA08c,"Ravi felt uneasy about the missing badge; Kate stayed unbothered. Once the badge turned up, the search ended.","Kate felt uneasy about the missing badge; Ravi stayed unbothered. Once the badge turned up, the search ended."
+EA08d,"Eli remained unconcerned, while Zara feared the approaching hailstorm. After the clouds cleared, the sky turned bright.","Zara remained unconcerned, while Eli feared the approaching hailstorm. After the clouds cleared, the sky turned bright."
+EA08e,"The exam grades came back high. Clara had been nervous about failing, whereas Ben had felt confident.","The exam grades came back high. Ben had been nervous about failing, whereas Clara had felt confident."
+EA08f,"Omar stayed calm, while Hana was scared the wallet was lost. Moments later, a server brought it back.","Hana stayed calm, while Omar was scared the wallet was lost. Moments later, a server brought it back."
+EA08g,"Mia feared the bike frame was cracked, whereas Jude stayed calm. Once a mechanic cleared it, practice began.","Jude feared the bike frame was cracked, whereas Mia stayed calm. Once a mechanic cleared it, practice began."
+EA08h,"Amina felt uneasy; Owen stayed relaxed during the power outage. When the lights came back on, dinner resumed.","Owen felt uneasy; Amina stayed relaxed during the power outage. When the lights came back on, dinner resumed."
+EA08j,"The train waited at the platform. Sam never worried, while Nora had feared missing it.","The train waited at the platform. Nora never worried, while Sam had feared missing it."
+EA08k,"Eli remained unconcerned, while Zara feared the approaching hailstorm. After the grey clouds cleared, the sky turned bright.","Zara remained unconcerned, while Eli feared the approaching hailstorm. After the grey clouds cleared, the sky turned bright."
+EA08l,"Omar stayed calm, while Hana was afraid the wallet was lost. Moments later, a server brought it back.","Hana stayed calm, while Omar was afraid the wallet was lost. Moments later, a server brought it back."
+EA10b,"The train waited at the platform. Sam stayed unbothered, whereas Nora breathed easier.","The train waited at the platform. Nora stayed unbothered, whereas Sam breathed easier."
+EA10c,"After a clerk returned the badge, Ravi felt reassured, while Kate remained unfazed.","After a clerk returned the badge, Kate felt reassured, while Ravi remained unfazed."
+EA10f,"Once the high exam grades came out, Clara felt relieved, but Ben remained unfazed.","Once the high exam grades came out, Ben felt relieved, but Clara remained unfazed."
+EA10g,"A server found the missing wallet under a booth. Omar stayed unfazed, but Hana calmed down.","A server found the missing wallet under a booth. Hana stayed unfazed, but Omar calmed down."
+EA10h,"When the mechanic cleared the bike frame, Mia exhaled in relief, whereas Jude stayed unmoved.","When the mechanic cleared the bike frame, Jude exhaled in relief, whereas Mia stayed unmoved."
+EA10j,"The train waited at the platform. Sam stayed unbothered, whereas Nora breathed easier.","The train waited at the platform. Nora stayed unbothered, whereas Sam breathed easier."
+EA12e,"The missing bike turned up nearby. Earlier, its owner Ben stayed calm, while Nora worried it was stolen.","The missing bike turned up nearby. Earlier, its owner Nora stayed calm, while Ben worried it was stolen."
+EA12f,"Ravi feared the laptop was ruined, though Jude owned it and stayed unbothered. Once it booted up, work resumed.","Jude feared the laptop was ruined, though Ravi owned it and stayed unbothered. Once it booted up, work resumed."
+EA12g,"Hana dreaded hail denting the car, while Ali owned it and stayed unbothered. The hail left no dents.","Ali dreaded hail denting the car, while Hana owned it and stayed unbothered. The hail left no dents."
+EA12h,"Owen held the ticket and stayed calm; Rosa feared it was invalid. When the scanner accepted it, boarding began.","Rosa held the ticket and stayed calm; Owen feared it was invalid. When the scanner accepted it, boarding began."
+EA12i,"A server caught the slipping camera in time. Mia had been alarmed, while its owner Sam stayed calm.","A server caught the slipping camera in time. Sam had been alarmed, while its owner Mia stayed calm."
+EA12j,Its owner Clara knew where the passport was; Zara feared it was lost. Soon the owner brought it out.,Its owner Zara knew where the passport was; Clara feared it was lost. Soon the owner brought it out.
+EA12k,"The missing bike turned up nearby. Earlier, its owner Ben stayed calm, while Nora worried it was stolen.","The missing bike turned up nearby. Earlier, its owner Nora stayed calm, while Ben worried it was stolen."
+EA12l,"Ravi feared the grey laptop was ruined, though Jude owned it and stayed unbothered. Once it booted up, work resumed.","Jude feared the grey laptop was ruined, though Ravi owned it and stayed unbothered. Once it booted up, work resumed."
+GA01d,"Because Kenji needs jam, he expects the fridge is bare and the pantry holds the jar.","Because Kenji needs jam, he expects the pantry is bare and the fridge holds the jar."
+GA01f,"Because Sam wants the lantern, he believes the pack is empty and the tent holds it.","Because Sam wants the lantern, he believes the tent is empty and the pack holds it."
+GA02c,"While seeking her coach, Hana expects the pool is empty and the court is busy.","While seeking her coach, Hana expects the court is empty and the pool is busy."
+GA02f,Jude seeks the picnic; he believes the grove is quiet and the meadow hosts it.,Jude seeks the picnic; he believes the meadow is quiet and the grove hosts it.
+GA03f,Mia wants court heat; she thinks the white dial fails and the green dial works.,Mia wants court heat; she thinks the green dial fails and the white dial works.
+GA04d,"To open the shed, Priya sets down the copper key and tries the silver key.","To open the shed, Priya sets down the silver key and tries the copper key."
+GA04i,"To open the shed, Priya sets down the copper key and tests the silver key.","To open the shed, Priya sets down the silver key and tests the copper key."
+GA05a,Both drinks cost the same at the cafe; Rosa likes coffee less than tea.,Both drinks cost the same at the cafe; Rosa likes tea less than coffee.
+GA05b,Both seats sit open on the bus; Ben enjoys the window more than the aisle.,Both seats sit open on the bus; Ben enjoys the aisle more than the window.
+GA05d,Both items lie free on the desk; Zara enjoys the journal less than the novel.,Both items lie free on the desk; Zara enjoys the novel less than the journal.
+GA05e,Both games are open tonight; Amina enjoys chess less than tennis.,Both games are open tonight; Amina enjoys tennis less than chess.
+GA05f,Both spots stay dry in the park; Jude likes the lawn less than the bench.,Both spots stay dry in the park; Jude likes the bench less than the lawn.
+GA05g,Both drinks cost the same at the cafe; Rosa liked coffee less than tea.,Both drinks cost the same at the cafe; Rosa liked tea less than coffee.
+GA05h,Both seats sit open on the bus; Ben enjoys the window more than the aisle.,Both seats sit open on the bus; Ben enjoys the aisle more than the window.
+GA05i,Both items lie free on the brown desk; Zara enjoys the journal less than the novel.,Both items lie free on the brown desk; Zara enjoys the novel less than the journal.
+GA07b,Both seats sit open on the bus; Ben skips the aisle and takes the window.,Both seats sit open on the bus; Ben skips the window and takes the aisle.
+GA07d,Both items lie free on the desk; Zara skips the journal and picks the novel.,Both items lie free on the desk; Zara skips the novel and picks the journal.
+GA07e,Both games are open tonight; Amina skips chess and chooses tennis.,Both games are open tonight; Amina skips tennis and chooses chess.
+GA07f,Both spots stay dry in the park; Jude skips the lawn and picks the bench.,Both spots stay dry in the park; Jude skips the bench and picks the lawn.
+GA07h,Both seats sat open on the bus; Ben skipped the aisle and took the window.,Both seats sat open on the bus; Ben skipped the window and took the aisle.
+GA07i,Both items lie free on the tan desk; Zara skips the journal and picks the novel.,Both items lie free on the tan desk; Zara skips the novel and picks the journal.
+GA09a,Kate wants the lake quickly; the ridge trail takes more walking than the pine trail.,Kate wants the lake quickly; the pine trail takes more walking than the ridge trail.
+GA09c,Mia rolls a loaded cart easily; the front stairs are bumpy and the side ramp is smooth.,Mia rolls a loaded cart easily; the side ramp is bumpy and the front stairs are smooth.
+GA09d,"Before jogging to the gate, Leo sees the outer loop is long and the inner path is short.","Before jogging to the gate, Leo sees the inner path is long and the outer loop is short."
+GA09e,"While carrying heavy books, Nora sees the rear wing is far and the main hall is nearby.","While carrying heavy books, Nora sees the main hall is far and the rear wing is nearby."
+GA09f,Sam carries laundry inside quickly; the front porch is farther and the back door is closer.,Sam carries laundry inside quickly; the back door is farther and the front porch is closer.
+GA09g,Kate wanted the lake quickly; the ridge trail took more walking than the pine trail.,Kate wanted the lake quickly; the pine trail took more walking than the ridge trail.
+GA09i,Mia rolls a red loaded cart easily; the front stairs are bumpy and the side ramp is smooth.,Mia rolls a red loaded cart easily; the side ramp is bumpy and the front stairs are smooth.
+GA10a,Hana wants to save money on apples; the pine stall costs more than the oak stall.,Hana wants to save money on apples; the oak stall costs more than the pine stall.
+GA10c,Ravi needs copies fast; the back printer is busy and the front printer is idle.,Ravi needs copies fast; the front printer is busy and the back printer is idle.
+GA10d,Clara buys her textbook cheaply; the campus shop charges less than the mall shop.,Clara buys her textbook cheaply; the mall shop charges less than the campus shop.
+GA10e,"When entering the park quickly, Maya sees the side gate is crowded and the main gate is clear.","When entering the park quickly, Maya sees the main gate is crowded and the side gate is clear."
+GA10f,Ali heats tea water quickly; the big pot boils slower than the small kettle.,Ali heats tea water quickly; the small kettle boils slower than the big pot.
+GA10g,Hana wanted to save money on apples; the pine stall cost more than the oak stall.,Hana wanted to save money on apples; the oak stall cost more than the pine stall.
+GA10i,Ravi needs copies fast; the back printer is busy and the front printer is idle.,Ravi needs copies fast; the front printer is busy and the back printer is idle.
+GA12b,"Shopping for cheap apples, Hana skips the pine stall and buys at the oak stall.","Shopping for cheap apples, Hana skips the oak stall and buys at the pine stall."
+GA12c,"Rushing for tickets, Omar avoids the lobby window and joins the corner window.","Rushing for tickets, Omar avoids the corner window and joins the lobby window."
+GA12f,"Needing fast copies, Ravi skips the back printer and sends jobs to the front printer.","Needing fast copies, Ravi skips the front printer and sends jobs to the back printer."
+GA12h,"Shopping for cheap apples, Hana skipped the pine stall and bought at the oak stall.","Shopping for cheap apples, Hana skipped the oak stall and bought at the pine stall."
+KB01j,"Beside the stream, Mia keeps the yellow pail shut while Hana opens the green pail.","Beside the stream, Hana keeps the yellow pail shut while Mia opens the green pail."
+KB02j,Eli loses signal while the trail guide texts Ben the cabin code.,Ben loses signal while the trail guide texts Eli the cabin code.
+KB13e,Ben missed Nora moving his mug to the sink after he placed it in the cupboard.,Ben missed Nora moving his mug to the cupboard after he placed it in the sink.
+KB13f,"The jar stays empty, and Clara saw the baker put oats in the tin.","The tin stays empty, and Clara saw the baker put oats in the jar."
+KB13h,"Workers parked the coach at platform five, though Kate read a ticket naming platform two.","Workers parked the coach at platform two, though Kate read a ticket naming platform five."
+KB13i,"The tent holds zero gear, while Ali showed Zara the compass beside the stump.","The stump holds zero gear, while Ali showed Zara the compass beside the tent."
+KB13j,"The jerseys sit in locker four, though the coach texted Ravi that they wait in locker one.","The jerseys sit in locker one, though the coach texted Ravi that they wait in locker four."
+KB13k,Ben missed Nora moving his mug to the sink after he placed it in the cupboard.,Ben missed Nora moving his mug to the cupboard after he placed it in the sink.
+KB13m,"Workers parked the coach at platform five, though wearing a blue cap, Kate read a ticket naming platform two.","Workers parked the coach at platform two, though wearing a blue cap, Kate read a ticket naming platform five."
+KB13n,"The jerseys sat in locker four, though the coach had texted Ravi that they waited in locker one.","The jerseys sat in locker one, though the coach had texted Ravi that they waited in locker four."
+KB14a,"Beside the conference door, Leo waits outside while the clerk tells Maya the new room.","Beside the conference door, Maya waits outside while the clerk tells Leo the new room."
+KB14b,"Beside the conference door, the clerk tells Maya the new room while Leo waits alone outside.","Beside the conference door, the clerk tells Leo the new room while Maya waits alone outside."
+KB14c,"Beside the conference door, Leo waits outside while Maya is told the new room by the clerk.","Beside the conference door, Maya waits outside while Leo is told the new room by the clerk."
+KB14d,"Beside the conference door, Maya is told the new room by the clerk while Leo waits alone outside.","Beside the conference door, Leo is told the new room by the clerk while Maya waits alone outside."
+KB14f,Owen naps upstairs while Sam reads the spice amount beside the open recipe card.,Sam naps upstairs while Owen reads the spice amount beside the open recipe card.
+KB14g,"Beside a covered cake tray, Priya reads the cake flavor list while Hana checks bills.","Beside a covered cake tray, Hana reads the cake flavor list while Priya checks bills."
+KB14h,"Owen hears the gate update over speakers, while Kate stands beside a broken departure screen.","Kate hears the gate update over speakers, while Owen stands beside a broken departure screen."
+KB14i,Ben packs gear while the guide shows Zara the safe path beside the trail map board.,Zara packs gear while the guide shows Ben the safe path beside the trail map board.
+KB14j,Kenji reads the lineup chart while Nora ties cleats by the shut equipment locker.,Nora reads the lineup chart while Kenji ties cleats by the shut equipment locker.
+KB14l,"Maya reads the score posted on a screen, while the sealed exam sheet rests beside Leo.","Leo reads the score posted on a screen, while the sealed exam sheet rests beside Maya."
+KB14m,"Owen heard the gate update over speakers, while Kate stood beside a broken departure screen.","Kate heard the gate update over speakers, while Owen stood beside a broken departure screen."
+KB14n,"Kenji reads the lineup chart while Nora, wearing grey socks by the shut equipment locker, ties cleats.","Nora reads the lineup chart while Kenji, wearing grey socks by the shut equipment locker, ties cleats."
+KB15b,"Leo never opened the zipper, while Mia owns the swim bag and zipped a dry towel inside.","Mia never opened the zipper, while Leo owns the swim bag and zipped a dry towel inside."
+KB15c,"Kate checked which spice fills the jar today, though Ben regularly cooks from it.","Ben checked which spice fills the jar today, though Kate regularly cooks from it."
+KB15d,"Eli stood outside waiting, while Nora owns the espresso bin and tasted the beans inside.","Nora stood outside waiting, while Eli owns the espresso bin and tasted the beans inside."
+KB15e,"Jude opened desk four to read the note inside, while Amina normally sits at desk four.","Amina opened desk four to read the note inside, while Jude normally sits at desk four."
+KB15f,"Clara never touched the dial, while Owen bought the lockbox and dialed the combo open.","Owen never touched the dial, while Clara bought the lockbox and dialed the combo open."
+KB15g,"Zara flipped open the binder cover to read the updated grades, while Ali owns the binder.","Ali flipped open the binder cover to read the updated grades, while Zara owns the binder."
+KB15h,"Hana checked inside the gear duffel for spare gloves, while Ravi keeps it in the stall.","Ravi checked inside the gear duffel for spare gloves, while Hana keeps it in the stall."
+KB15i,"Omar never touched the latch, while Rosa owns the trunk and packed the map inside.","Rosa never touched the latch, while Omar owns the trunk and packed the map inside."
+KB15j,"Nora unlocked the clasp to check racket size, while Jude brings the tennis case weekly.","Jude unlocked the clasp to check racket size, while Nora brings the tennis case weekly."
+KB15l,"Desk four was opened by Jude to read the note inside, while Amina normally sits at desk four.","Desk four was opened by Amina to read the note inside, while Jude normally sits at desk four."
+KB15m,"Hana checked inside the gear duffel for spare gloves, while Ravi keeps it in the stall.","Ravi checked inside the gear duffel for spare gloves, while Hana keeps it in the stall."
+KB15n,"Under bright court lights, Nora unlocked the tennis case to check racket size, while Jude brings it weekly.","Under bright court lights, Jude unlocked the tennis case to check racket size, while Nora brings it weekly."
+NP01e,Ben sits stuffed while Nora sits starving during the study break beside a loaf of bread.,Nora sits stuffed while Ben sits starving during the study break beside a loaf of bread.
+NP02e,Leo is hydrated and Kate is thirsty while a pitcher of water sits in the office.,Kate is hydrated and Leo is thirsty while a pitcher of water sits in the office.
+NP03e,Clara sits alert while Priya sits drained beside a quiet booth at the cafe.,Priya sits alert while Clara sits drained beside a quiet booth at the cafe.
+NP08d,Priya worked right through lunch while Omar ate two thick sandwiches during lunch.,Omar worked right through lunch while Priya ate two thick sandwiches during lunch.
+NP09d,Mia skipped drinks altogether while Jude drank cold lemonade after weeding the yard.,Jude skipped drinks altogether while Mia drank cold lemonade after weeding the yard.
+NP10d,Hana chopped heavy firewood for camp while Ali napped under the cedar shade.,Ali chopped heavy firewood for camp while Hana napped under the cedar shade.
+NP11d,Ben sat beside the drafty window while Zara sat beside the roaring fireplace.,Zara sat beside the drafty window while Ben sat beside the roaring fireplace.
+NP20b,"Beside a private booth, Ben enjoys team chatter while Nora enjoys working alone.","Beside a private booth, Nora enjoys team chatter while Ben enjoys working alone."
+NP20c,"Beside a window seat, Kate favors passing views while Eli favors open aisles.","Beside a window seat, Eli favors passing views while Kate favors open aisles."
+NP20d,"Beside a funny play, Mia loves serious dramas while Omar loves light comedies.","Beside a funny play, Omar loves serious dramas while Mia loves light comedies."
+NP20e,"Beside a rose candle, Leo likes unscented air while Rosa likes floral scents.","Beside a rose candle, Rosa likes unscented air while Leo likes floral scents."
+NP20f,"Beside a jigsaw box, Owen appreciates fast races while Zara appreciates relaxed puzzles.","Beside a jigsaw box, Zara appreciates fast races while Owen appreciates relaxed puzzles."
+NP20h,"Beside a private booth, Ben enjoys team chatter while Nora enjoys working alone.","Beside a private booth, Nora enjoys team chatter while Ben enjoys working alone."
+NP20i,"Beside a window seat, Kate favored passing views while Eli favored open aisles.","Beside a window seat, Eli favored passing views while Kate favored open aisles."
+NP23f,"Priya stays completely stuffed beside frosted donuts, while Sam grows ravenous beside plain boiled rice.","Sam stays completely stuffed beside frosted donuts, while Priya grows ravenous beside plain boiled rice."
+NP23g,"Rosa arrives completely full beside plain oats, while Kenji arrives hungry beside garlic noodles.","Kenji arrives completely full beside plain oats, while Rosa arrives hungry beside garlic noodles."
+NP23h,"Ben stands well hydrated beside berry punch, while Zara stands parched beside warm water.","Zara stands well hydrated beside berry punch, while Ben stands parched beside warm water."
+NP23i,"Amina waits stuffed beside a warm croissant, while Omar waits starving beside dry bread.","Omar waits stuffed beside a warm croissant, while Amina waits starving beside dry bread."
+NP23j,"Leo stays well hydrated beside tap water, while Hana stays parched beside sweet lemonade.","Hana stays well hydrated beside tap water, while Leo stays parched beside sweet lemonade."
+NP23l,"Ben stood well hydrated beside berry punch, while Zara stood parched beside warm water.","Zara stood well hydrated beside berry punch, while Ben stood parched beside warm water."
+PC14j,"In front of Eli, the near white poster sits behind a screen and the farther green poster hangs open.","In front of Eli, the near green poster sits behind a screen and the farther white poster hangs open."
+PC16j,"Beside Leo, the huge right speaker sits muted and the tiny left speaker plays music.","Beside Leo, the huge left speaker sits muted and the tiny right speaker plays music."

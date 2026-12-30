@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PATH = ROOT / "data/spatial_neutral_context_probe/generate.py"
+PATH = ROOT / "data/spatial_relations/supplemental/spatial_neutral_context_probe/generate.py"
 SPEC = importlib.util.spec_from_file_location("neutral_spatial", PATH)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)
@@ -17,7 +17,7 @@ SPEC.loader.exec_module(MODULE)
 @lru_cache(maxsize=1)
 def rows():
     # Validate the published snapshot without depending on local model run files.
-    path = ROOT / "data/spatial_neutral_context_probe/generated/neutral_probes.jsonl.gz"
+    path = ROOT / "data/spatial_relations/supplemental/spatial_neutral_context_probe/generated/neutral_probes.jsonl.gz"
     with gzip.open(path, "rt", encoding="utf-8") as stream:
         return [json.loads(line) for line in stream if line.strip()]
 
@@ -68,7 +68,7 @@ def test_representative_neutralization_rules():
 
 
 def test_persisted_manifest_and_output_hashes():
-    generated = ROOT / "data/spatial_neutral_context_probe/generated"
+    generated = ROOT / "data/spatial_relations/supplemental/spatial_neutral_context_probe/generated"
     manifest = json.loads((generated / "manifest.json").read_text())
     output = generated / "neutral_probes.jsonl.gz"
     assert manifest["paired_rows"] == 16630
@@ -78,3 +78,12 @@ def test_persisted_manifest_and_output_hashes():
         payload = stream.read()
     assert manifest["neutral_probes_sha256"] == hashlib.sha256(payload).hexdigest()
     assert len(payload.splitlines()) == 16630
+
+
+def test_moved_spatial_sources_match_snapshot():
+    manifest = json.loads((PATH.parent / "generated/manifest.json").read_text())
+    local_sources = {k: v for k, v in manifest["source_files"].items() if k.startswith("data/")}
+    assert len(local_sources) == 6
+    for name, digest in local_sources.items():
+        assert name.startswith("data/spatial_relations/")
+        assert MODULE.sha256(ROOT / name) == digest

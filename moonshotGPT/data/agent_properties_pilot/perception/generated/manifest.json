@@ -92,11 +92,11 @@
       "neutral": 107
     },
     "context_openers": {
-      "in": 26,
+      "in": 25,
       "facing": 14,
       "a": 10,
       "beside": 7,
-      "on": 6,
+      "on": 5,
       "maya": 4,
       "across": 3,
       "at": 3,
@@ -110,10 +110,12 @@
       "ali": 1,
       "alone": 1,
       "amina": 1,
+      "ben": 1,
       "eli": 1,
       "fresh": 1,
       "holding": 1,
       "jude": 1,
+      "kenji": 1,
       "licking": 1,
       "lifting": 1,
       "passing": 1,
@@ -251,15 +253,15 @@
     "face": 41,
     "sit": 20,
     "stand": 14,
-    "light": 11,
+    "light": 12,
     "tell": 11,
     "seal": 7,
     "hold": 6,
     "press": 6,
     "shut": 6,
     "turn": 6,
-    "wear": 6,
     "hang": 5,
+    "wear": 5,
     "look": 4,
     "play": 4,
     "lean": 3,
@@ -284,6 +286,7 @@
     "tick": 2,
     "touch": 2,
     "answer": 1,
+    "blindfold": 1,
     "burn": 1,
     "chill": 1,
     "chime": 1,
@@ -367,7 +370,7 @@
     },
     "eyes_open_closed_and_blindfold": {
       "core_pairs": 6,
-      "distinct_context_verbs": 8,
+      "distinct_context_verbs": 9,
       "distinct_target_verbs": 1,
       "target_verbs": {
         "see": 6
@@ -523,10 +526,10 @@
     "unreviewed": 165
   },
   "review_labels_sha256": "",
-  "pairs_sha256": "a782f0e3e475734fa76a14347c7b3b458d4091ebed9cf697598e7aba7039f18e",
-  "generator_sha256": "2e4fd5f963c16fedf2a4937b2ec929e16e9f84995f83eaa418f30b14d31a764a",
+  "pairs_sha256": "2595cdf25b4122a31206f54dc4668cf26c49608a163549a4d2f607fb7ba26de6",
+  "generator_sha256": "b000481e5573b5f29e747b4d2c37f22ce4a2c67a32b372e1f5cd4e71ee014690",
   "source_drafts_sha256": {
-    "perception": "3cbab5ab1036ab9d04b9f6657f3f0a8ca05960e43d404d37be848a19e6d666cb"
+    "perception": "17660d112316d78dbe0cd1d0286777ba647c41f720c836ce3525a4f16d762e91"
   },
   "skill_summary": {
     "visual_access_and_obstruction": {

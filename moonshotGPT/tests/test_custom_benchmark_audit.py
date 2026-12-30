@@ -2,9 +2,9 @@
 from collections import Counter
 import unittest
 
-from data.custom_benchmark_audit import ablation
-from data.custom_benchmark_audit.sources import load, adapt
-from data.custom_benchmark_audit.rules import base, domain_scores, initial_count, judge, matrices, split_groups
+from diagnostics.custom_benchmark_audit import ablation
+from diagnostics.custom_benchmark_audit.sources import load, adapt
+from diagnostics.custom_benchmark_audit.rules import base, domain_scores, initial_count, judge, matrices, split_groups
 from data.physical_relations_pilot.benchmark_audit import learned
 
 

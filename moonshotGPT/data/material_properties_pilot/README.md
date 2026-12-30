@@ -1,5 +1,7 @@
 # Custom material properties (`material_properties_v0_1`)
 
+The default evaluation includes [counterbalanced mention orders](order_controls.csv) via the [shared loader](../../evaluation/mention_order/) and contains **653 pairs**. The source release and its review records are documented below.
+
 Minimal-pair benchmark testing constitutive material properties across solids, granular matter, liquids, gases, and airborne aerosols. Official EWoK material-properties items were not consulted.
 
 ## Planned families

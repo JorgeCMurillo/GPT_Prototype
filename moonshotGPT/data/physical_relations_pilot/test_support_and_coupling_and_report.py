@@ -15,7 +15,7 @@ from data.physical_relations_pilot.test_fit_and_report import make_scores
 class SupportAndCouplingTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.rows, cls.weights, cls.pair_bytes = report.load_dataset("support_and_coupling")
+        cls.rows, cls.weights, cls.pair_bytes = report.load_base_dataset("support_and_coupling")
         cls.by_id = {r["pair_id"]: r for r in cls.rows}
 
     def test_generated_artifacts_hashes_and_counts_are_in_sync(self):
@@ -362,7 +362,7 @@ class SupportAndCouplingTests(unittest.TestCase):
             for method, expected in (("ewok_context_sensitivity", 1.0), ("completion_choice", 0.5)):
                 out = root / method
                 report.main([
-                    "--category", "support_and_coupling",
+                    "--category", "support_and_coupling", "--pairs", str(generate.OUT / "pairs.jsonl"),
                     "--scores", str(scores),
                     "--scoring-method", method,
                     "--output-dir", str(out),
@@ -380,7 +380,7 @@ class SupportAndCouplingTests(unittest.TestCase):
                     self.assertIn(f"### `{slice_name}`", md)
 
         # Verify equal 1/3 category weighting under --category all.
-        all_rows, all_weights, _ = report.load_dataset("all")
+        all_rows, all_weights, _ = report.load_base_dataset("all")
         self.assertEqual(len(report.DATASETS), 3)
         for row in self.rows:
             self.assertAlmostEqual(all_weights[row["pair_id"]], self.weights[row["pair_id"]] / 3)

@@ -2,7 +2,7 @@ import importlib.util
 from pathlib import Path
 from collections import Counter
 
-path=Path(__file__).resolve().parents[1]/'data/cardinal_situation_probe/observer_turn/generate.py'
+path=Path(__file__).resolve().parents[1]/'data/spatial_relations/cardinal_situation_probe/observer_turn/generate.py'
 spec=importlib.util.spec_from_file_location('observer_turn',path)
 module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
 

@@ -1,0 +1,56 @@
+pair_id,order_source_id,Context1,Context2
+IH01n,IH01m,Extra change is counted alone as Nora turns dishonest while Maya stays truthful.,Extra change is counted alone as Maya turns dishonest while Nora stays truthful.
+IH02m,IH02e,Scheming Amina and sincere Ben both doubt the captain's weak game tactic.,Scheming Ben and sincere Amina both doubt the captain's weak game tactic.
+IH04n,IH04m,An unchecked team bonus is awarded as Eli acts biased while Ravi stays impartial.,An unchecked team bonus is awarded as Ravi acts biased while Eli stays impartial.
+IH05m,IH05f,"Leo acts crooked while Priya, drawing raffle tickets unwatched, acts principled.","Priya acts crooked while Leo, drawing raffle tickets unwatched, acts principled."
+IH07n,IH07m,"After dinner is praised by guests, boastful Zara and unassuming Maya hear applause.","After dinner is praised by guests, boastful Maya and unassuming Zara hear applause."
+IH08m,IH08g,Famous climbers Ravi and Leo arrive: Ravi acts entitled while Leo stays grounded.,Famous climbers Ravi and Leo arrive: Leo acts entitled while Ravi stays grounded.
+IH11n,IH11f,"Rosa logs times for coaches, while Maya announces best times at parties.","Maya logs times for coaches, while Rosa announces best times at parties."
+IH11o,IH11g,"Omar files photos for rangers, while Leo waves summit photos at strangers.","Leo files photos for rangers, while Omar waves summit photos at strangers."
+IH11p,IH11h,"Clara prints awards on bios, while Zara cites art awards at brunch.","Zara prints awards on bios, while Clara cites art awards at brunch."
+IH11q,IH11i,"Kenji notes raises on leases, while Jude touts salary raises to neighbors.","Jude notes raises on leases, while Kenji touts salary raises to neighbors."
+IH11r,IH11j,"Priya submits medals for permits, while Amina mails safety medals to press.","Amina submits medals for permits, while Priya mails safety medals to press."
+IH11s,IH11l,"Rosa logged times for coaches, while Maya announced best times at parties.","Maya logged times for coaches, while Rosa announced best times at parties."
+IH11t,IH11m,"Grades are logged by Eli, while top grades are raised at lunch by Ben.","Grades are logged by Ben, while top grades are raised at lunch by Eli."
+IH12m,IH12b,"Mia mistyped names by pure mistake, while Nora forged signatures for credit.","Nora mistyped names by pure mistake, while Mia forged signatures for credit."
+IH12n,IH12c,"While stretching, Ben bumped score pegs while Owen moved score pegs deliberately.","While stretching, Owen bumped score pegs while Ben moved score pegs deliberately."
+IH12o,IH12d,"Sam grabbed expired tickets by accident, while Leo used fake tickets knowingly.","Leo grabbed expired tickets by accident, while Sam used fake tickets knowingly."
+IH12p,IH12j,"Mia mistyped names by mistake, while Nora forged signatures yesterday for credit.","Nora mistyped names by mistake, while Mia forged signatures yesterday for credit."
+RD01n,RD01m,"Pickups are canceled by flaky Ben, while riders are met by reliable Leo.","Pickups are canceled by flaky Leo, while riders are met by reliable Ben."
+RD02m,RD02c,"Undependable Mia stalls work while dependable Sam, after promising final slides, finishes edits.","Undependable Sam stalls work while dependable Mia, after promising final slides, finishes edits."
+RD04n,RD04m,"Rumors are blabbed by Rosa, while a sister's worry is protected by tight-lipped Maya.","Rumors are blabbed by Maya, while a sister's worry is protected by tight-lipped Rosa."
+RD05m,RD05g,"Indiscreet Omar tips reporters while guarded Hana, reading unannounced station changes, stays quiet.","Indiscreet Hana tips reporters while guarded Omar, reading unannounced station changes, stays quiet."
+RD05n,RD05l,Indiscreet Omar tips reporters while guarded Hana stays quiet on a red bench.,Indiscreet Hana tips reporters while guarded Omar stays quiet on a red bench.
+RD07n,RD07m,"Mildew is stuffed by reckless Omar, while fabric is dried cleanly by diligent Eli.","Mildew is stuffed by reckless Eli, while fabric is dried cleanly by diligent Omar."
+RD11n,RD11f,"Rosa halts pickups during strikes, while Maya ignores morning pickups for naps.","Maya halts pickups during strikes, while Rosa ignores morning pickups for naps."
+RD11o,RD11g,"Kenji arrives late after flat tires, while Ali wanders in late after gaming.","Ali arrives late after flat tires, while Kenji wanders in late after gaming."
+RD11p,RD11h,"Clara loses gear in hailstorms, while Zara breaks borrowed gear through rough tosses.","Zara loses gear in hailstorms, while Clara breaks borrowed gear through rough tosses."
+RD11q,RD11i,"Owen stalls when trees fall, while Jude forgets patio chairs in rain lazily.","Jude stalls when trees fall, while Owen forgets patio chairs in rain lazily."
+RD11r,RD11j,"Amina pauses orders during power outages, while Priya deserts bake orders for parties.","Priya pauses orders during power outages, while Amina deserts bake orders for parties."
+RD11s,RD11l,"Rosa halted pickups during strikes, while Maya ignored morning pickups for naps.","Maya halted pickups during strikes, while Rosa ignored morning pickups for naps."
+RD11t,RD11m,"Meetings are stopped by Sam, while study meetings are dropped for movies by Ben.","Meetings are stopped by Ben, while study meetings are dropped for movies by Sam."
+SE01n,SE01c,Nora is solitary and Leo is sociable as coworkers plan a festival carpool.,Leo is solitary and Nora is sociable as coworkers plan a festival carpool.
+SE01o,SE01m,Nora is solitary and Leo is sociable as a festival carpool is planned by coworkers.,Leo is solitary and Nora is sociable as a festival carpool is planned by coworkers.
+SE04n,SE04h,Kate is timid and Rosa is bold as both know the debate case.,Rosa is timid and Kate is bold as both know the debate case.
+SE07n,SE07h,Sam is deferential and Leo is assertive when peers float an impossible deadline.,Leo is deferential and Sam is assertive when peers float an impossible deadline.
+SE11n,SE11f,"Chair Rosa nods quietly off duty, while freshman Maya challenges weak plans.","Chair Maya nods quietly off duty, while freshman Rosa challenges weak plans."
+SE11o,SE11g,"Guide Owen trails behind quietly, while newcomer Eli picks the group fork.","Guide Eli trails behind quietly, while newcomer Owen picks the group fork."
+SE11p,SE11h,"Manager Clara yields off shift, while trainee Priya corrects the group order.","Manager Priya yields off shift, while trainee Clara corrects the group order."
+SE11q,SE11i,"Veteran Jude follows quietly behind, while junior Kenji calls the detour route.","Veteran Kenji follows quietly behind, while junior Jude calls the detour route."
+SE11r,SE11j,"Host Amina goes along silently, while guest Nora sets the game rules.","Host Nora goes along silently, while guest Amina sets the game rules."
+SE11s,SE11l,"Chair Rosa nodded quietly off duty, while freshman Maya challenged weak plans.","Chair Maya nodded quietly off duty, while freshman Rosa challenged weak plans."
+SE11t,SE11m,"Guide Owen trails behind quietly, while the group fork is picked by newcomer Eli.","Guide Eli trails behind quietly, while the group fork is picked by newcomer Owen."
+WP02m,WP02h,Kate is abrasive and Amina is friendly when a barista asks feedback.,Amina is abrasive and Kate is friendly when a barista asks feedback.
+WP05n,WP05h,Omar is bitter and Eli is merciful after their cousin offers replacements.,Eli is bitter and Omar is merciful after their cousin offers replacements.
+WP05o,WP05m,Omar is bitter and Eli is merciful after replacements are offered by their cousin.,Eli is bitter and Omar is merciful after replacements are offered by their cousin.
+WP11n,WP11f,"Rosa tutors for extra credit, while Maya tutors freshmen for free.","Maya tutors for extra credit, while Rosa tutors freshmen for free."
+WP11o,WP11g,"Ben clears trails under court orders, while Owen clears trails voluntarily.","Owen clears trails under court orders, while Ben clears trails voluntarily."
+WP11p,WP11h,"Clara brings assigned team oranges, while Zara brings extra oranges freely.","Zara brings assigned team oranges, while Clara brings extra oranges freely."
+WP11q,WP11i,"Ravi drives neighbors for fares, while Kenji drives neighbors home free.","Kenji drives neighbors for fares, while Ravi drives neighbors home free."
+WP11r,WP11j,"Nora cooks assigned chore meals, while Kate cooks extra meals freely.","Kate cooks assigned chore meals, while Nora cooks extra meals freely."
+WP11s,WP11l,"Rosa tutored for extra credit, while Maya tutored freshmen for free.","Maya tutored for extra credit, while Rosa tutored freshmen for free."
+WP11t,WP11m,"Trails are cleared by Ben under court orders, while trails are cleared voluntarily by Owen.","Trails are cleared by Owen under court orders, while trails are cleared voluntarily by Ben."
+WP12m,WP12f,"Ravi yells once after getting tripped, while Leo mocks fair opponents daily.","Leo yells once after getting tripped, while Ravi mocks fair opponents daily."
+WP12n,WP12g,"Nora snaps once after losing tents, while Priya berates polite campers routinely.","Priya snaps once after losing tents, while Nora berates polite campers routinely."
+WP12o,WP12h,"Ben yells once after deleted files, while Owen belittles quiet interns weekly.","Owen yells once after deleted files, while Ben belittles quiet interns weekly."
+WP12p,WP12l,"Ravi yells once tripped, while Leo, wearing blue jerseys, mocks opponents daily.","Leo yells once tripped, while Ravi, wearing blue jerseys, mocks opponents daily."

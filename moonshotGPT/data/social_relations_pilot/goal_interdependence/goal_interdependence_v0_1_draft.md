@@ -71,11 +71,11 @@ Design draft for `goal_interdependence`, Family 3 of 7 candidate families in `so
 - **Notes:** 13w / 13w; 8w / 8w. Fronted purpose phrase for shared vs competing lottery tickets.
 
 ### GI01g (`positive_vs_negative_outcome_linkage` | `jude_ali_trail_trophy` | `linkage_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=gi_trail_trophy` | `queried_property=match_outcome` | `inference_strength=entailed` | `judgment_basis=explicit_rule` | `antecedent_type=explicit_agreement` | `agent_count=2` | `valence_alignment=neutral` | `setting=outdoor_nature`)
-- **C1:** Running for one single trail trophy, Jude and Ali compete as a paired team.
-- **C2:** Running for one single trail trophy, Jude and Ali compete as rival soloists.
+- **C1:** For one trail trophy, Jude and Ali compete as a team.
+- **C2:** For one trail trophy, Jude and Ali compete as rivals.
 - **T1:** Jude winning the trophy guarantees Ali wins.
 - **T2:** Jude winning the trophy guarantees Ali loses.
-- **Notes:** 14w / 13w; 7w / 7w. Single trail trophy contrasting paired team vs rival soloists.
+- **Notes:** 11w / 10w; 7w / 7w. Single trail trophy contrasting team vs rivals.
 
 ### GI01h (`positive_vs_negative_outcome_linkage` | `priya_mia_zara_bid_bind` | `role_swap__variable_swap` | `forward` | `tier=binding_control` | `regularity_id=gi_bid_bind` | `queried_property=match_outcome` | `inference_strength=entailed` | `judgment_basis=explicit_rule` | `antecedent_type=explicit_agreement` | `agent_count=3` | `valence_alignment=neutral` | `setting=workplace`)
 - **C1:** For one contract, Priya shares a bid with Mia and competes against Zara.
@@ -215,18 +215,18 @@ Design draft for `goal_interdependence`, Family 3 of 7 candidate families in `so
 *Expected invariant: Clause order, name order, target paraphrases, and irrelevant details preserve elimination vs. uncertainty judgments.*
 
 ### GI03a (`negative_vs_independent_outcomes` | `clara_owen_job_opening` | `linkage_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=gi_single_job` | `queried_property=match_outcome` | `inference_strength=entailed` | `judgment_basis=explicit_rule` | `antecedent_type=explicit_agreement` | `agent_count=2` | `valence_alignment=neutral` | `setting=workplace`)
-- **C1:** Clara and Owen interviewed for the exact same single job opening. Clara got hired.
-- **C2:** Clara and Owen interviewed for two separate unrelated job openings. Clara got hired.
+- **C1:** Clara and Owen interviewed for the same single job opening. Clara got hired.
+- **C2:** Clara and Owen interviewed for two separate job openings. Clara got hired.
 - **T1:** Owen must have been turned down.
 - **T2:** Owen might have been hired or turned down.
-- **Notes:** 14w / 13w; 6w / 8w. Same single job opening vs separate openings; parent for GI03i.
+- **Notes:** 13w / 12w; 6w / 8w. Same single job opening vs separate openings; parent for GI03i.
 
 ### GI03b (`negative_vs_independent_outcomes` | `priya_eli_spelling_final` | `linkage_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=gi_spelling_elim` | `queried_property=match_outcome` | `inference_strength=entailed` | `judgment_basis=explicit_rule` | `antecedent_type=explicit_agreement` | `agent_count=2` | `valence_alignment=neutral` | `cross_direction_pair_id=GI04c` | `setting=school_study`)
-- **C1:** Priya and Eli competed head-to-head in a one-winner spelling final. Priya won first place.
-- **C2:** Priya and Eli competed in separate regional spelling finals. Priya won first place.
+- **C1:** Priya and Eli competed in a one-winner spelling final. Priya won first place.
+- **C2:** Priya and Eli competed in separate spelling finals. Priya won first place.
 - **T1:** Eli definitely lost his final.
 - **T2:** Eli still might have won his final.
-- **Notes:** 14w / 13w; 5w / 7w. One-winner spelling final vs separate regional finals; forward match for GI04c and parent for GI03j.
+- **Notes:** 13w / 12w; 5w / 7w. One-winner spelling final vs separate finals; forward match for GI04c and parent for GI03j.
 
 ### GI03c (`negative_vs_independent_outcomes` | `hana_jude_last_loaf` | `linkage_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=gi_last_loaf` | `queried_property=match_outcome` | `inference_strength=entailed` | `judgment_basis=explicit_rule` | `antecedent_type=explicit_agreement` | `agent_count=2` | `valence_alignment=neutral` | `setting=shop_cafe`)
 - **C1:** Hana and Jude wanted the single remaining loaf at one bakery. Hana bought it.
@@ -271,18 +271,18 @@ Design draft for `goal_interdependence`, Family 3 of 7 candidate families in `so
 - **Notes:** 15w / 15w; 6w / 6w. Exact word-bag binding control swapping zero-sum rival vs independent applicant.
 
 ### GI03i (`negative_vs_independent_outcomes` | `clara_owen_job_opening` | `linkage_swap__concept_swap` | `forward` | `control=name_order` | `name_order=swapped` | `matched=GI03a`)
-- **C1:** Owen and Clara interviewed for the exact same single job opening. Clara got hired.
-- **C2:** Owen and Clara interviewed for two separate unrelated job openings. Clara got hired.
+- **C1:** Owen and Clara interviewed for the same single job opening. Clara got hired.
+- **C2:** Owen and Clara interviewed for two separate job openings. Clara got hired.
 - **T1:** Owen must have been turned down.
 - **T2:** Owen might have been hired or turned down.
-- **Notes:** 14w / 13w; 6w / 8w. Matched name-order control of GI03a keeping hired candidate fixed.
+- **Notes:** 13w / 12w; 6w / 8w. Matched name-order control of GI03a keeping hired candidate fixed.
 
 ### GI03j (`negative_vs_independent_outcomes` | `priya_eli_spelling_final` | `linkage_swap__concept_swap` | `forward` | `control=clause_order` | `clause_order=reordered` | `matched=GI03b`)
-- **C1:** Priya won first place. Priya and Eli competed head-to-head in a one-winner spelling final.
-- **C2:** Priya won first place. Priya and Eli competed in separate regional spelling finals.
+- **C1:** Priya won first place. Priya and Eli competed in a one-winner spelling final.
+- **C2:** Priya won first place. Priya and Eli competed in separate spelling finals.
 - **T1:** Eli definitely lost his final.
 - **T2:** Eli still might have won his final.
-- **Notes:** 14w / 13w; 5w / 7w. Matched clause-order control of GI03b preserving exact word bags.
+- **Notes:** 13w / 12w; 5w / 7w. Matched clause-order control of GI03b preserving exact word bags.
 
 ### GI03k (`negative_vs_independent_outcomes` | `hana_jude_last_loaf` | `linkage_swap__concept_swap` | `forward` | `control=target_synonym` | `target_synonym=synonym` | `matched=GI03c`)
 - **C1:** Hana and Jude wanted the single remaining loaf at one bakery. Hana bought it.
@@ -1127,11 +1127,11 @@ Design draft for `goal_interdependence`, Family 3 of 7 candidate families in `so
 - **Notes:** 17w / 17w; 7w / 7w. Conflicting disliked co-baker vs friendly rival baker on salt mix-up; parent for GI12m.
 
 ### GI12h (`strategic_action_vs_affiliation` | `clara_yard_aff_conflict` | `role_swap__variable_swap` | `forward` | `tier=dissociation` | `cue_alignment=conflicting` | `regularity_id=gi_yard_tip_vs_aff` | `queried_property=relational_behavior` | `inference_strength=expected` | `judgment_basis=ordinary_expectation` | `antecedent_type=relational_cue_conflict` | `agent_count=3` | `valence_alignment=conflicting` | `setting=household`)
-- **C1:** In the block contest, Clara opposes fond friend Rosa and shares one yard with resented neighbor Nora.
-- **C2:** In the block contest, Clara opposes fond friend Nora and shares one yard with resented neighbor Rosa.
+- **C1:** In the block contest, Clara opposes close friend Rosa and shares a yard with disliked neighbor Nora.
+- **C2:** In the block contest, Clara opposes close friend Nora and shares a yard with disliked neighbor Rosa.
 - **T1:** Clara passes the flower tip to Nora.
 - **T2:** Clara passes the flower tip to Rosa.
-- **Notes:** 17w / 17w; 7w / 7w. Conflicting fond rival neighbor vs resented co-entrant on judge flower tip.
+- **Notes:** 17w / 17w; 7w / 7w. Conflicting close rival neighbor vs disliked co-entrant on judge flower tip.
 
 ### GI12i (`strategic_action_vs_affiliation` | `ali_rally_aff_conflict` | `role_swap__variable_swap` | `forward` | `tier=dissociation` | `cue_alignment=conflicting` | `regularity_id=gi_rally_vs_aff` | `queried_property=relational_behavior` | `inference_strength=expected` | `judgment_basis=ordinary_expectation` | `antecedent_type=relational_cue_conflict` | `agent_count=3` | `valence_alignment=conflicting` | `setting=street_transit`)
 - **C1:** In the timed rally, Ali rides with disliked partner Jude and competes against beloved friend Kenji.

@@ -65,6 +65,7 @@ DIAGNOSTIC_SLICE_FIELDS = (
     "target_template_id",
 )
 ITEM_META_FIELDS = (
+    "order_release", "order_source_id", "order_edit",
     "action_order",
     "jar_target_polarity", "rim_comparative", "lid_target_form", "cube_comparative", "matched_pair_ids",
     "contrast_design_id",
@@ -161,14 +162,20 @@ def hierarchical_weights(rows, fields=None):
     return weights
 
 
-def load_dataset(category, pairs_path=None):
+def load_dataset(category="all", pairs_path=None, *, balanced=True):
+    """Load the balanced evaluation. Explicit snapshots keep their original rows."""
+    from evaluation.mention_order import load
+    return load("physical_relations", category, pairs_path, balanced, load_base_dataset, hierarchical_weights)
+
+
+def load_base_dataset(category, pairs_path=None):
     if category == "all":
         if pairs_path is not None:
             raise ValueError("--pairs cannot be combined with --category all")
         all_rows = []
         raw_chunks = []
         for name in sorted(DATASETS):
-            rows, _, pair_bytes = load_dataset(name)
+            rows, _, pair_bytes = load_base_dataset(name)
             all_rows.extend(rows)
             raw_chunks.append(pair_bytes)
         weights = hierarchical_weights(all_rows)

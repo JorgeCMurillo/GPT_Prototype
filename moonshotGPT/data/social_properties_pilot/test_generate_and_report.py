@@ -387,13 +387,15 @@ def test_compiled_release_integrity():
     rows, weights, _ = report.load_dataset("all")
     fams = generate.active_families()
     assert fams == catalog.PLANNED_FAMILIES
-    assert len(rows) == 592
+    assert len(rows) == 647
     assert math.isclose(math.fsum(weights.values()), 1.0, rel_tol=1e-9)
 
     manifest = json.loads((generate.OUT / "manifest.json").read_text(encoding="utf-8"))
     assert manifest["predicate_leak_warnings"] == []
     assert manifest["core_pairs"] == 384
-    assert manifest["control_pairs"] == 208
+    assert manifest["control_pairs"] == 263
+    assert manifest["controls"]["mention_order"] == 82
+    assert manifest["two_person_pairs"] == 164
     assert manifest["controls"]["context_voice"] == 16
     assert manifest["grids"] == 8
     assert manifest["skills"] == 16
@@ -403,9 +405,10 @@ def test_compiled_release_integrity():
 
     for fam in fams:
         fam_rows, fam_weights, _ = report.load_dataset(fam)
-        assert len(fam_rows) == 148
+        expected_count = dict(zip(fams, [159, 162, 165, 161]))[fam]
+        assert len(fam_rows) == expected_count
         assert sum(1 for r in fam_rows if not r.get("control")) == 96
-        assert sum(1 for r in fam_rows if r.get("control")) == 52
+        assert sum(1 for r in fam_rows if r.get("control")) == expected_count - 96
         assert math.isclose(math.fsum(fam_weights.values()), 1.0, rel_tol=1e-9)
         fam_manifest = json.loads((report.release_dir(fam) / "manifest.json").read_text(encoding="utf-8"))
         assert fam_manifest["predicate_leak_warnings"] == []
@@ -414,3 +417,52 @@ def test_compiled_release_integrity():
         assert set(fam_manifest["settings"]) == catalog.SETTINGS
         for sk, info in fam_manifest["skill_summary"].items():
             assert math.isclose(info["weight_share"], 0.25, rel_tol=1e-6), f"{fam}/{sk}: {info['weight_share']}"
+
+
+def test_counterbalance_by_scene_and_wording():
+    rows, weights, _ = report.load_dataset()
+    assert generate.build()[0] == rows
+    originals = [r for fam in generate.FAMILIES for r in generate.parse_family_draft(fam)[0]]
+    original_weights = report.hierarchical_weights(originals)
+    assert len(originals) == 592
+    for subset, expected in [(rows, 164), (report.balanced_core(rows), 126)]:
+        new_weights = generate.validate(subset)
+        assert len(subset) == (647 if subset is rows else 455)
+        two = [r for r in subset if r["agent_count"] == 2]
+        assert len(two) == expected
+        by_id = {r["pair_id"]: r for r in two}
+        for rev in two:
+            if rev.get("control") != "mention_order":
+                continue
+            source = by_id[rev["order_source_id"]]
+            assert new_weights[rev["pair_id"]] == new_weights[source["pair_id"]]
+            for j in ("1", "2"):
+                first = controls.first_label(source, j, allow_repeats=True)
+                assert controls.first_label(rev, j, allow_repeats=True) != first
+        for scene in {r["scenario_group_id"] for r in two}:
+            current = [r for r in two if r["scenario_group_id"] == scene]
+            old = [r for r in originals if r["scenario_group_id"] == scene]
+            assert math.isclose(math.fsum(new_weights[r["pair_id"]] for r in current),
+                                math.fsum(original_weights[r["pair_id"]] for r in old))
+    assert all(weights[r["pair_id"]] == original_weights[r["pair_id"]]
+               for r in rows if r["agent_count"] == 1)
+
+
+def test_order_validation_and_matched_diagnostics():
+    rows, _, _ = report.load_dataset()
+    rev = next(r for r in rows if r.get("order_source_id") == "WP11l")
+    assert rev["parent_pair_id"] == "WP11f"
+    decisions = {r["pair_id"]: (1, 1) for r in rows}
+    decisions["WP11l"] = (-1, -1)
+    checks = report.matched_control_diagnostics(rows, decisions)
+    assert checks["matched_links"]["mention_order"]["parent_correct"] == 81
+    with pytest.raises(ValueError, match="Missing mention-order"):
+        generate.validate([r for r in rows if r is not rev])
+    src = next(r for r in rows if r["pair_id"] == "WP11l")
+    rev["Context1"], rev["Context2"] = src["Context2"], src["Context1"]
+    with pytest.raises(ValueError, match="swapped answers"):
+        generate.validate(rows)
+    rev["Context2"] = src["Context2"]
+    rev["Context1"] = src["Context1"].replace(".", "!")
+    with pytest.raises(ValueError, match="did not reverse"):
+        generate.validate(rows)

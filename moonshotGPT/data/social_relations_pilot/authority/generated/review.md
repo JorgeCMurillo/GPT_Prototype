@@ -29,17 +29,17 @@ Equal family weight -> equal skills within family -> equal sub-scenarios within 
 
 Review: 4w / 4w; 7w / 7w. Explicit boss label for time-off approval; forward match for AU03a and parent for AU01i.
 
-### AU01b (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `hana_ravi_kitchen_shifts` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:6/6 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`au_shift_approval` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
+### AU01b (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `hana_ravi_kitchen_shifts` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:9/9, T:6/6 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`au_shift_approval` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** In the kitchen, Ravi is line cook and Hana is head chef.
+**Context1:** Ravi is line cook and Hana is head chef.
 
-**Context2:** In the kitchen, Hana is line cook and Ravi is head chef.
+**Context2:** Hana is line cook and Ravi is head chef.
 
 **Target1:** Hana authorizes Ravi's weekend shift swaps.
 
 **Target2:** Ravi authorizes Hana's weekend shift swaps.
 
-Review: 12w / 12w; 6w / 6w. Subordinate-first two-clause explicit roles for shift swaps; parent for AU01j.
+Review: 9w / 9w; 6w / 6w. Subordinate-first two-clause explicit roles for shift swaps; parent for AU01j.
 
 ### AU01c (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `kate_sam_lab_budget` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:7/7 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`au_lab_budget` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`AU03c`)
 
@@ -77,17 +77,17 @@ Review: 11w / 11w; 7w / 7w. Subordinate-first sports team manager framing; paren
 
 Review: 12w / 12w; 7w / 7w. Transit supervisor verb framing for route detour clearance; parent for AU01m.
 
-### AU01f (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `ali_jude_trail_permit` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:6/6 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`au_permit_approval` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
+### AU01f (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `ali_jude_trail_permit` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:9/9, T:6/6 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`au_permit_approval` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** At the park station, Jude is trail volunteer and Ali is chief ranger.
+**Context1:** Jude is trail volunteer and Ali is chief ranger.
 
-**Context2:** At the park station, Ali is trail volunteer and Jude is chief ranger.
+**Context2:** Ali is trail volunteer and Jude is chief ranger.
 
 **Target1:** Ali approves Jude's backcountry camp permit.
 
 **Target2:** Jude approves Ali's backcountry camp permit.
 
-Review: 13w / 13w; 6w / 6w. Subordinate-first two-clause park hierarchy; parent for AU01n.
+Review: 9w / 9w; 6w / 6w. Subordinate-first two-clause park hierarchy; parent for AU01n.
 
 ### AU01g (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `clara_omar_coop_yard` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:7/7 | tier=`simple_baseline` | setting=`household` | regularity_id=`au_coop_booking` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
 
@@ -125,17 +125,17 @@ Review: 9w / 9w; 7w / 7w. Exact word-bag 3-agent binding control swapping subord
 
 Review: 4w / 4w; 7w / 7w. Matched role-converse control of AU01a flipping boss to subordinate and entity mention order.
 
-### AU01j (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `hana_ravi_kitchen_shifts` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:6/6 | control=`clause_order` | clause_order=`reordered` | setting=`shop_cafe` | regularity_id=`au_shift_approval` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU01b` | parent=`AU01b`)
+### AU01j (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `hana_ravi_kitchen_shifts` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:9/9, T:6/6 | control=`clause_order` | clause_order=`reordered` | setting=`shop_cafe` | regularity_id=`au_shift_approval` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU01b` | parent=`AU01b`)
 
-**Context1:** In the kitchen, Hana is head chef and Ravi is line cook.
+**Context1:** Hana is head chef and Ravi is line cook.
 
-**Context2:** In the kitchen, Ravi is head chef and Hana is line cook.
+**Context2:** Ravi is head chef and Hana is line cook.
 
 **Target1:** Hana authorizes Ravi's weekend shift swaps.
 
 **Target2:** Ravi authorizes Hana's weekend shift swaps.
 
-Review: 12w / 12w; 6w / 6w. Matched clause-order control of AU01b flipping first-mentioned entity with exact word bags.
+Review: 9w / 9w; 6w / 6w. Matched clause-order control of AU01b flipping first-mentioned entity with exact word bags.
 
 ### AU01k (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `kate_sam_lab_budget` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:7/7 | control=`tense` | tense=`past` | setting=`school_study` | regularity_id=`au_lab_budget` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU01c` | parent=`AU01c`)
 
@@ -173,29 +173,29 @@ Review: 11w / 11w; 8w / 8w. Matched target-synonym control of AU01d.
 
 Review: 15w / 15w; 7w / 7w. Matched irrelevant-change control adding a clipboard.
 
-### AU01n (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `ali_jude_trail_permit` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:6/6 | control=`clause_order` | clause_order=`reordered` | setting=`outdoor_nature` | regularity_id=`au_permit_approval` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU01f` | parent=`AU01f`)
+### AU01n (skill=`approvals_and_permissions` | sub=`request_approval_and_signoff` | `ali_jude_trail_permit` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:9/9, T:6/6 | control=`clause_order` | clause_order=`reordered` | setting=`outdoor_nature` | regularity_id=`au_permit_approval` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU01f` | parent=`AU01f`)
 
-**Context1:** At the park station, Ali is chief ranger and Jude is trail volunteer.
+**Context1:** Ali is chief ranger and Jude is trail volunteer.
 
-**Context2:** At the park station, Jude is chief ranger and Ali is trail volunteer.
+**Context2:** Jude is chief ranger and Ali is trail volunteer.
 
 **Target1:** Ali approves Jude's backcountry camp permit.
 
 **Target2:** Jude approves Ali's backcountry camp permit.
 
-Review: 13w / 13w; 6w / 6w. Matched clause-order control of AU01f flipping first-mentioned entity with exact word bags.
+Review: 9w / 9w; 6w / 6w. Matched clause-order control of AU01f flipping first-mentioned entity with exact word bags.
 
-### AU02a (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `nora_ben_travel_clearance` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:8/8 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`au_travel_clearance` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
+### AU02a (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `nora_ben_travel_clearance` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:9/9, T:8/8 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`au_travel_clearance` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** In the finance office, Nora is department supervisor and Ben is junior clerk.
+**Context1:** Nora is department supervisor and Ben is junior clerk.
 
-**Context2:** In the finance office, Ben is department supervisor and Nora is junior clerk.
+**Context2:** Ben is department supervisor and Nora is junior clerk.
 
 **Target1:** Ben checks with Nora before booking work travel.
 
 **Target2:** Nora checks with Ben before booking work travel.
 
-Review: 13w / 13w; 8w / 8w. Superior-first two-clause explicit roles for travel clearance; parent for AU02i.
+Review: 9w / 9w; 8w / 8w. Superior-first two-clause explicit roles for travel clearance; parent for AU02i.
 
 ### AU02b (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `kate_sam_supply_order` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:8/8 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`au_supply_clearance` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
 
@@ -233,17 +233,17 @@ Review: 9w / 9w; 9w / 9w. Cafe manager verb framing for closing early; forward m
 
 Review: 13w / 13w; 8w / 8w. Subordinate-first squad captain vs junior rower; parent for AU02l.
 
-### AU02e (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `amina_leo_bus_schedule` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:8/8 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`au_timetable_change` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
+### AU02e (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `amina_leo_bus_schedule` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:9/9, T:8/8 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`au_timetable_change` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** At the shuttle hub, Amina is dispatch supervisor and Leo is shuttle driver.
+**Context1:** Amina is dispatch supervisor and Leo is shuttle driver.
 
-**Context2:** At the shuttle hub, Leo is dispatch supervisor and Amina is shuttle driver.
+**Context2:** Leo is dispatch supervisor and Amina is shuttle driver.
 
 **Target1:** Leo gets Amina's approval before altering the timetable.
 
 **Target2:** Amina gets Leo's approval before altering the timetable.
 
-Review: 13w / 13w; 8w / 8w. Dispatch supervisor vs shuttle driver for schedule change; parent for AU02m.
+Review: 9w / 9w; 8w / 8w. Dispatch supervisor vs shuttle driver for schedule change; parent for AU02m.
 
 ### AU02f (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `owen_maya_trail_gate` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:11/11, T:9/9 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`au_gate_access` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral`)
 
@@ -281,17 +281,17 @@ Review: 13w / 13w; 9w / 9w. Co-op house director vs tenant representative for sh
 
 Review: 9w / 9w; 7w / 7w. Exact word-bag 3-agent binding control swapping director vs intern relative to Clara.
 
-### AU02i (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `nora_ben_travel_clearance` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:8/8 | control=`clause_order` | clause_order=`reordered` | setting=`workplace` | regularity_id=`au_travel_clearance` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU02a` | parent=`AU02a`)
+### AU02i (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `nora_ben_travel_clearance` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:9/9, T:8/8 | control=`clause_order` | clause_order=`reordered` | setting=`workplace` | regularity_id=`au_travel_clearance` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU02a` | parent=`AU02a`)
 
-**Context1:** In the finance office, Ben is junior clerk and Nora is department supervisor.
+**Context1:** Ben is junior clerk and Nora is department supervisor.
 
-**Context2:** In the finance office, Nora is junior clerk and Ben is department supervisor.
+**Context2:** Nora is junior clerk and Ben is department supervisor.
 
 **Target1:** Ben checks with Nora before booking work travel.
 
 **Target2:** Nora checks with Ben before booking work travel.
 
-Review: 13w / 13w; 8w / 8w. Matched clause-order control of AU02a flipping first-mentioned entity with exact word bags.
+Review: 9w / 9w; 8w / 8w. Matched clause-order control of AU02a flipping first-mentioned entity with exact word bags.
 
 ### AU02j (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `kate_sam_supply_order` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:8/8 | control=`clause_order` | clause_order=`reordered` | setting=`school_study` | regularity_id=`au_supply_clearance` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU02b` | parent=`AU02b`)
 
@@ -329,17 +329,17 @@ Review: 10w / 10w; 9w / 9w. Matched role-converse control of AU02c flipping mana
 
 Review: 13w / 13w; 8w / 8w. Matched past-tense control of AU02d updating both contexts and targets.
 
-### AU02m (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `amina_leo_bus_schedule` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:9/9 | control=`target_synonym` | target_synonym=`synonym` | setting=`street_transit` | regularity_id=`au_timetable_change` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU02e` | parent=`AU02e`)
+### AU02m (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `amina_leo_bus_schedule` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:9/9, T:9/9 | control=`target_synonym` | target_synonym=`synonym` | setting=`street_transit` | regularity_id=`au_timetable_change` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU02e` | parent=`AU02e`)
 
-**Context1:** At the shuttle hub, Amina is dispatch supervisor and Leo is shuttle driver.
+**Context1:** Amina is dispatch supervisor and Leo is shuttle driver.
 
-**Context2:** At the shuttle hub, Leo is dispatch supervisor and Amina is shuttle driver.
+**Context2:** Leo is dispatch supervisor and Amina is shuttle driver.
 
 **Target1:** Leo checks with Amina before changing the route schedule.
 
 **Target2:** Amina checks with Leo before changing the route schedule.
 
-Review: 13w / 13w; 9w / 9w. Matched target-synonym control of AU02e.
+Review: 9w / 9w; 9w / 9w. Matched target-synonym control of AU02e.
 
 ### AU02n (skill=`approvals_and_permissions` | sub=`permission_seeking_and_deferral` | `owen_maya_trail_gate` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:9/9 | control=`irrelevant_change` | irrelevant_change=`object_detail` | setting=`outdoor_nature` | regularity_id=`au_gate_access` | queried_property=`relational_behavior` | inference_strength=`expected` | judgment_basis=`role_definition` | antecedent_type=`relational_role` | agent_count=`2` | valence_alignment=`neutral` | matched=`AU02f` | parent=`AU02f`)
 

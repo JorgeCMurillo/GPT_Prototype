@@ -5,7 +5,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from data.physical_heuristic_audit import linguistic as audit
+from diagnostics.physical_heuristic_audit import linguistic as audit
 
 
 def row(pid, scene, skill="heat", context="The hot soup cools", target="It gets cold", control=""):

@@ -1,13 +1,13 @@
 {
-  "version": "social_properties_v0_1",
+  "version": "social_properties_v0_2",
   "domain": "social-properties",
   "category": "social_properties",
   "families": [
     "social_engagement_and_assertiveness"
   ],
-  "pairs": 148,
+  "pairs": 159,
   "core_pairs": 96,
-  "control_pairs": 52,
+  "control_pairs": 63,
   "skills": 4,
   "subscenarios": 12,
   "scenes": 96,
@@ -595,7 +595,7 @@
     "clause_order": 10,
     "context_voice": 4,
     "irrelevant_change": 7,
-    "mention_order": 6,
+    "mention_order": 17,
     "synonym_predicate": 2,
     "target_form": 3,
     "target_synonym": 8,
@@ -603,49 +603,51 @@
   },
   "grids": 2,
   "review_grades": {
-    "unreviewed": 148
+    "unreviewed": 159
   },
   "review_labels_sha256": "",
-  "pairs_sha256": "154c6ea5ee1d302aaddfc69adaeb99faa6dca86ac3f2f53e3dc0653baa5b3ba6",
-  "generator_sha256": "efb056120b0cc40a442d0b5fc0b08f1a4fc645592abf887961fb691b2b4745eb",
+  "pairs_sha256": "6792a9f1c40f3f8cac5fe615c1f067db2545a4874386eea5e944f00a592f8f7d",
+  "generator_sha256": "8efc2423287f860ba658928df0c7270267c388bb18c96feca69dfa66a004270c",
   "source_drafts_sha256": {
     "social_engagement_and_assertiveness": "f3e88be9f0ddd6d0ac43547d2b3813526a3f2636b4517a8af5a25647fed7f705"
   },
+  "order_controls_sha256": "cdeff2a2c3158a3963c6c4fc4447212fb59922bf2da14c93db57d5ed9c32a8af",
+  "two_person_pairs": 34,
   "skill_summary": {
     "sociability_and_solitude": {
       "description": "Tests voluntary preference for company versus quiet time alone (`sociable`/`outgoing`/`extroverted` vs. `solitary`/`introverted`/`reserved`), separate from social anxiety, exclusion, warmth, or steering group decisions.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.25
     },
     "social_boldness": {
       "description": "Tests ease and comfort being socially visible\u2014speaking before groups or approaching unfamiliar people (`confident`/`bold`/`self-assured` vs. `shy`/`timid`/`bashful`), holding task competence constant.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 38,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 14,
       "weight_share": 0.25
     },
     "assertiveness_dominance_and_deference": {
       "description": "Tests agency in equal-rank peer disagreements and leaderless group direction (`assertive`/`outspoken`/`dominant` vs. `deferential`/`submissive`), strictly excluding formal titles or rank authority from core items.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 38,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 14,
       "weight_share": 0.25
     },
     "engagement_cue_dissociation": {
       "description": "Tests whether dispositional judgments track the focal Family 1 regularity under two-cue conflicts\u2014separating sociability from social boldness (`SE10` grid), peer assertiveness from formal rank (`SE11` grid), and sociability/boldness from warmth and task expertise.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 44,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 20,
       "weight_share": 0.25
     }
   }

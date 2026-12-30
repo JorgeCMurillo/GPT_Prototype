@@ -1,0 +1,133 @@
+{
+  "version": "neutral_c0_v0_1",
+  "total_pairs": 8303,
+  "suites_count": 19,
+  "rule_counts": {
+    "generic_neutral_frame": 6953,
+    "shared_setup_sentence": 1350
+  },
+  "unique_bos_targets": 10630,
+  "unique_c0_target_sequences": 11281,
+  "unique_canonical_target_pairs": 5486,
+  "neutral_probes_sha256": "dc3d39decad9a089d389ee77c3e7c1ad49682a1f5aac9b79ce36ec4a6eb38e88",
+  "bos_targets_sha256": "8881d311f2c968921c89bf7104e3fd88bcb98bc95ef8518c2fd7d9123cb38dce",
+  "review_examples_sha256": "5afb50b5fe2bdd70548f136bd9502fb4d9e300409b7e34efc4aee22be51a731e",
+  "generator_sha256": "c1661d8d80590f807b7ba94df0f0f8a2bb52f55211c73e8f5b56ce81e257aa9c",
+  "sources": {
+    "physical_relations_fit": {
+      "domain": "physical_relations",
+      "path": "physical_relations_pilot/fit/generated/pairs.jsonl",
+      "sha256": "7a391e285f39bd2f05fbc73fd725855eec1bbb355c2ece87eb1abec8c8f3ffd5",
+      "pairs": 144
+    },
+    "physical_relations_size": {
+      "domain": "physical_relations",
+      "path": "physical_relations_pilot/size/generated/pairs.jsonl",
+      "sha256": "61eae2090131ddb59e662cb0cbff39ace4de5d58ffff211f3d2bf41e22b15e2f",
+      "pairs": 181
+    },
+    "physical_relations_support": {
+      "domain": "physical_relations",
+      "path": "physical_relations_pilot/support_and_coupling/generated/pairs.jsonl",
+      "sha256": "ec07f0e931ed273d80107f0ddd38e0d2636457f926a7df006bef795c22cca9ab",
+      "pairs": 253
+    },
+    "physical_interactions": {
+      "domain": "physical_interactions",
+      "path": "physical_interactions_pilot/generated/pairs.jsonl",
+      "sha256": "54d3466264602571a709b5889bc8aad4d07aa1191678d5b38f398552b41dfeb7",
+      "pairs": 719
+    },
+    "physical_dynamics": {
+      "domain": "physical_dynamics",
+      "path": "physical_dynamics_pilot/generated/pairs.jsonl",
+      "sha256": "ecc6cf198cd471bed6f5ce817a3fa967005d46451fc2841857705133d1d8c5d6",
+      "pairs": 1096
+    },
+    "material_properties": {
+      "domain": "material_properties",
+      "path": "material_properties_pilot/generated/pairs.jsonl",
+      "sha256": "7380dfb1cd0e920aec21196a1092acb9f9a2125d6824393c15322d720337eb5f",
+      "pairs": 646
+    },
+    "material_dynamics": {
+      "domain": "material_dynamics",
+      "path": "material_dynamics_pilot/generated/pairs.jsonl",
+      "sha256": "4deaca9e35756e5bcf007929a0b83b7963a88ca19cc4b6330923704636a094fb",
+      "pairs": 806
+    },
+    "agent_properties": {
+      "domain": "agent_properties",
+      "path": "agent_properties_pilot/generated/pairs.jsonl",
+      "sha256": "ab48cd48fbf65c0d5822d89e65dc20f221599989ea30f2f516abc38b5a404895",
+      "pairs": 1054
+    },
+    "social_properties": {
+      "domain": "social_properties",
+      "path": "social_properties_pilot/generated/pairs.jsonl",
+      "sha256": "06b3df5ba0dc3d5c911fb21f76963f3d2343941cf1c592e986ba09468eeb3fe7",
+      "pairs": 592
+    },
+    "social_relations": {
+      "domain": "social_relations",
+      "path": "social_relations_pilot/generated/pairs.jsonl",
+      "sha256": "74e69915cdf036898e63f828e5b24122fa1051521def3ae818286a7e77ca5ed4",
+      "pairs": 1162
+    },
+    "quantitative_static_cardinality": {
+      "domain": "quantitative_properties",
+      "path": "quantitative_properties/static_cardinality/generated_extended/pairs.jsonl",
+      "sha256": "b0689ec7dcb6cc4f0908efc9e4ec6306007cb9a8364178a4cf5d6bc25a200e56",
+      "pairs": 992
+    },
+    "quantitative_additive_updates": {
+      "domain": "quantitative_properties",
+      "path": "quantitative_properties/state_updates/generated/pairs.jsonl",
+      "sha256": "5505a46dcb65c2a63da965272a2481b47a40b7441ec15757b3999854c249bf9d",
+      "pairs": 120
+    },
+    "quantitative_multiplicative_updates": {
+      "domain": "quantitative_properties",
+      "path": "quantitative_properties/state_updates/multiplicative/generated/pairs.jsonl",
+      "sha256": "a757a59ee19f390b011342bfa92e3989cc1e356678f3f5160c0a0915aad253dc",
+      "pairs": 80
+    },
+    "quantitative_cardinality_invariance": {
+      "domain": "quantitative_properties",
+      "path": "quantitative_properties/cardinality_invariance/generated/pairs.jsonl",
+      "sha256": "d85a25bd18fcd7cc75d60a153df2742f1fb712d89484bfdb0655016c1162a128",
+      "pairs": 160
+    },
+    "quantitative_arithmetic_boundary": {
+      "domain": "quantitative_properties",
+      "path": "quantitative_properties/arithmetic_boundary_properties/generated/pairs.jsonl",
+      "sha256": "1b861dea95377e95d32af1db2c37291a46aa1458927e5e37cdd10b0cf0570069",
+      "pairs": 124
+    },
+    "quantitative_comparison_chains": {
+      "domain": "quantitative_properties",
+      "path": "quantitative_properties/comparison_chains/generated_expanded/comparison_pairs.jsonl",
+      "sha256": "bc569457e9d8bc355c96f23217f15b9174b09cfe3d791504cfba2334fc9635e4",
+      "pairs": 90
+    },
+    "quantitative_comparison_chain_determinacy": {
+      "domain": "quantitative_properties",
+      "path": "quantitative_properties/comparison_chains/generated_expanded/determinacy_pairs.jsonl",
+      "sha256": "5553d84d79ec20ea4174fe1066aa428529c33cff89c7b1a8afdd7736f0eac614",
+      "pairs": 24
+    },
+    "temporal_relations": {
+      "domain": "temporal_relations",
+      "path": "temporal_relations_pilot/generated/pairs.jsonl",
+      "sha256": "115080d95f7af202ccc92b79a61c6fb663a7a569ae930777ac724edd491950e1",
+      "pairs": 30
+    },
+    "target_converse": {
+      "domain": "target_converse",
+      "path": "../diagnostics/target_converse_pilot/generated/pairs.jsonl",
+      "sha256": "59ae73c029e28d092a888bfe881f0bc1f3b26a03c45f0d69f7909477983d3ac4",
+      "pairs": 30
+    }
+  },
+  "validation": "passed: exact source coverage; C0 unlabeled; canonical target pairs verified"
+}

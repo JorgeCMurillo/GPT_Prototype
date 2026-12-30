@@ -25,7 +25,7 @@ def test_compiled_releases_match_drafts_and_manifests():
     for category in report.DATASETS:
         out_dir = report.release_dir(category)
         manifest = json.loads((out_dir / "manifest.json").read_text(encoding="utf-8"))
-        rows, weights, pair_bytes = report.load_dataset(category)
+        rows, weights, pair_bytes = report.load_base_dataset(category)
 
         assert manifest["pairs"] == len(rows)
         assert manifest["pairs_sha256"] == hashlib.sha256(pair_bytes).hexdigest()
@@ -61,7 +61,8 @@ def test_parent_and_matched_links_valid():
     rows, _, _ = report.load_dataset("all")
     index = {r["pair_id"]: r for r in rows}
     controls = [r for r in rows if r.get("control")]
-    assert len(controls) == 349
+    assert len(controls) == 349 + 42
+    assert sum(r["control"] == "order_reversal" for r in controls) == 42
     for r in controls:
         assert r["parent_pair_id"] in index
         parent = index[r["parent_pair_id"]]
@@ -113,7 +114,7 @@ def test_hierarchical_scoring_perfect_and_inverted(method):
 
 def test_control_grids_and_invalid_edits():
     from data.physical_interactions_pilot.controls import grids
-    rows, weights, _ = report.load_dataset()
+    rows, weights, _ = report.load_base_dataset()
     groups = grids(rows)
     assert len(groups) == 20
     for group in groups.values():
@@ -135,7 +136,7 @@ def test_answer_keys_follow_physical_changes():
     import re
     from collections import Counter
     from data.physical_interactions_pilot.controls import grids
-    from data.physical_heuristic_audit.rules import base
+    from diagnostics.physical_heuristic_audit.rules import base
     rows = report.load_dataset()[0]
     index = {r["pair_id"]:r for r in rows}
     groups = grids(rows)
@@ -241,7 +242,7 @@ def test_cue_control_tie_fails_strict_check(method):
 def test_cue_controls_preserve_weights_and_reject_mislabeled_order():
     from collections import defaultdict
     from data.physical_interactions_pilot.controls import grids
-    rows, _, _ = report.load_dataset()
+    rows, _, _ = report.load_base_dataset()
     added = set("CR17i CR17j FR15i FR15j FR16i FR16j TH16i TH16j TH17h TH17i AR14i AR14j AR15h AR15i".split())
 
     def scene_weights(items):
@@ -265,7 +266,7 @@ def test_cue_controls_preserve_weights_and_reject_mislabeled_order():
 def test_review_coverage_queue_and_changed_text():
     from data.physical_dynamics_pilot import review_labels
     labels = generate.read_labels()
-    rows, _, _ = report.load_dataset()
+    rows, _, _ = report.load_base_dataset()
     assert {r["pair_id"] for r in rows} == set(labels)
     assert all(r["review_grade"] and review_labels.fingerprint(r) == labels[r["pair_id"]]["sha256"]
                for r in rows)

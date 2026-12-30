@@ -24,7 +24,7 @@ def test_compiled_releases_match_drafts_and_manifests():
     for category in report.DATASETS:
         out_dir = report.release_dir(category)
         manifest = json.loads((out_dir / "manifest.json").read_text(encoding="utf-8"))
-        rows, weights, pair_bytes = report.load_dataset(category)
+        rows, weights, pair_bytes = report.load_base_dataset(category)
 
         assert manifest["pairs"] == len(rows)
         assert manifest["pairs_sha256"] == hashlib.sha256(pair_bytes).hexdigest()
@@ -59,7 +59,7 @@ def test_equal_family_skill_and_subscenario_weights():
 
 def test_symmetric_controls_and_parent_links():
     for fam in generate.FAMILIES:
-        rows, _, _ = report.load_dataset(fam)
+        rows, _, _ = report.load_base_dataset(fam)
         index = {r["pair_id"]: r for r in rows}
         controls = [r for r in rows if r.get("control")]
         base = [r for r in controls if not r.get("supplement")]
@@ -101,8 +101,8 @@ def test_rolling_cues_and_legacy_release():
 def test_drag_wording_preserves_keys_and_balances_both_labels():
     from data.physical_relations_pilot.benchmark_audit import heuristic_solvability as cues
 
-    old, old_weights, _ = report.load_dataset(pairs_path=generate.ROOT / "archive/v0_3/pairs.jsonl")
-    rows, weights, _ = report.load_dataset()
+    old, old_weights, _ = report.load_base_dataset(pairs_path=generate.ROOT / "archive/v0_3/pairs.jsonl")
+    rows, weights, _ = report.load_base_dataset()
     assert weights == old_weights
     changes = set()
     last_clause = {"FD17": [], "FD20": []}
@@ -242,7 +242,7 @@ def test_pebbles_physical_keys():
 
 
 def test_review_queue_tracks_text_and_preserves_human_decisions():
-    rows, _, _ = report.load_dataset()
+    rows, _, _ = report.load_base_dataset()
     labels = review_labels.read_labels()
     assert set(labels) == {r["pair_id"] for r in rows}
     queue = review_labels.render_queue(rows, labels)

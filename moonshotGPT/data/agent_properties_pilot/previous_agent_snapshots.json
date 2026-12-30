@@ -1,0 +1,22 @@
+{
+  "mention_order_v1_before_relief": {
+    "all": "6a716c22b7b05a60caeade04cc7ea3f3fd54c9092c1e4354940f25b34fbbd2ca",
+    "emotion_and_appraisal": "b7e5ecf952c786723e788e8d38017057ff1efc303e27063a0b3e8de7f2bb745b"
+  },
+  "mention_order_v1_relief_v2": {
+    "all": "e91d098ff0b4ef1ac08ae6119b4444f0828f3194ab82c63182575eef0606bf90",
+    "emotion_and_appraisal": "20170a55a5cdca981656b4ac356f597e0263acbc6b43bc900bc0b4402b1a7a31"
+  },
+  "mention_order_v1": {
+    "all": "e68eeb93dc35db30463e3af66f84f681b99fe421d533ddd668f7ff4955bfee7b",
+    "emotion_and_appraisal": "c6ebe7e7fd7796e0d6413a94a6ca783561df95d04cd099838793a3e17440bbe7"
+  },
+  "mention_order_v1_appraisal": {
+    "all": "c37b392b112891d7347c57c369d9a8010265e0462d1a173091843b306a273db2",
+    "emotion_and_appraisal": "42f195f8b77d587253242ab35dcb8d8ef15d0145584f3d18e1cd776bd108575b"
+  },
+  "mention_order_v1_appraisal_v2": {
+    "all": "24fb3a6600387d6500f48b333864b41a8dca0cbbf9c89c052b50ef0de4541f3b",
+    "emotion_and_appraisal": "e7b5704786e47ca89e1f1d4b81cfaf2070dbec6774fdc2416f8673286113b35a"
+  }
+}

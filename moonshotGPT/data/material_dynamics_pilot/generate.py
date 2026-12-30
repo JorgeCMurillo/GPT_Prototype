@@ -14,7 +14,7 @@ if str(REPO) not in sys.path:
 
 from data.material_dynamics_pilot import controls, substances
 from data.physical_dynamics_pilot import review_labels
-from data.physical_heuristic_audit.action_verbs import action_verb_inventory, load_nlp
+from diagnostics.physical_heuristic_audit.action_verbs import action_verb_inventory, load_nlp
 from data.physical_relations_pilot import report as rel_report
 
 VERSION = "material_dynamics_v0_1"

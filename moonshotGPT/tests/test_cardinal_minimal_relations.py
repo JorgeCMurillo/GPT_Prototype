@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-ROOT = Path(__file__).resolve().parents[1] / 'data/cardinal_situation_probe/minimal_relations'
+ROOT = Path(__file__).resolve().parents[1] / 'data/spatial_relations/cardinal_situation_probe/minimal_relations'
 spec = importlib.util.spec_from_file_location('cardinal_minimal', ROOT / 'generate.py')
 generator = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(generator)

@@ -420,74 +420,74 @@ Design draft for `knowledge_and_belief`, Family 2 of 6 planned families in `agen
 *Expected invariant: Past tense, target paraphrase, and irrelevant additions preserve the false-belief vs. ignorance distinction.*
 
 ### KB06a (`false_belief_vs_ignorance` | `bakery_tray_counter_to_rack` | `history_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_fb_vs_ignorance` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=shop_cafe`)
-- **C1:** Clara watched the baker put the tray on the counter, then missed him moving it to the rack.
-- **C2:** Clara missed the baker putting the tray on the counter, and missed him moving it to the rack.
+- **C1:** Clara watches the baker put the tray on the counter. Later, she misses him moving it to the rack.
+- **C2:** Clara misses the baker putting the tray on the counter. Later, she misses him moving it to the rack.
 - **T1:** Clara thinks the tray is on the counter.
 - **T2:** Clara has no idea where the tray is.
-- **Notes:** 18w / 18w; 8w / 8w. Saw initial counter placement vs missed both placements; parent for KB06d.
+- **Notes:** 19w / 19w; 8w / 8w. Saw initial counter placement vs missed both placements; parent for KB06d.
 
 ### KB06b (`false_belief_vs_ignorance` | `art_class_gym_to_studio` | `history_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_fb_vs_ignorance_sign` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=school_study`)
-- **C1:** Zara read the old poster listing art in the gym, then missed the change to the studio.
-- **C2:** Zara skipped the old poster listing art in the gym, and missed the change to the studio.
+- **C1:** Zara read the old poster listing art in the gym. Afterward, she missed the change to the studio.
+- **C2:** Zara skipped the old poster listing art in the gym. Afterward, she missed the change to the studio.
 - **T1:** Zara assumes art class is in the gym.
 - **T2:** Zara is unsure where art class is held.
-- **Notes:** 17w / 17w; 8w / 8w. Read old poster vs skipped both; parent for KB06f.
+- **Notes:** 18w / 18w; 8w / 8w. Read old poster vs skipped both; parent for KB06f.
 
 ### KB06c (`false_belief_vs_ignorance` | `office_folder_bin_to_safe` | `history_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_fb_vs_ignorance` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=workplace`)
-- **C1:** Ben saw the clerk drop the ledger in the bin, then left before it moved to the safe.
-- **C2:** Ben arrived after the clerk dropped the ledger in the bin and then moved it to the safe.
+- **C1:** Ben saw the ledger put in the bin. When someone shifted it to the safe, Ben was away.
+- **C2:** Ben missed the ledger going in the bin. When someone shifted it to the safe, Ben was away.
 - **T1:** Ben believes the ledger is in the bin.
 - **T2:** Ben has no clue where the ledger is.
-- **Notes:** 18w / 18w; 8w / 8w. Saw initial bin drop vs arrived after both moves; parent for KB06h.
+- **Notes:** 18w / 18w; 8w / 8w. Saw initial bin drop vs missed both moves with symmetric When framing; parent for KB06h.
 
 ### KB06d (`false_belief_vs_ignorance` | `bakery_tray_counter_to_rack` | `history_swap__concept_swap` | `forward` | `control=tense` | `tense=past` | `matched=KB06a`)
-- **C1:** Clara watched the baker put the tray on the counter, then missed him move it to the rack.
-- **C2:** Clara missed the baker put the tray on the counter, and missed him move it to the rack.
+- **C1:** Clara watched the baker put the tray on the counter. Later, she missed him moving it to the rack.
+- **C2:** Clara missed the baker putting the tray on the counter. Later, she missed him moving it to the rack.
 - **T1:** Clara thought the tray was on the counter.
 - **T2:** Clara had no idea where the tray was.
-- **Notes:** 18w / 18w; 8w / 8w. Matched past-tense control of KB06a.
+- **Notes:** 19w / 19w; 8w / 8w. Matched past-tense control of KB06a.
 
 ### KB06e (`false_belief_vs_ignorance` | `attic_trunk_porch_to_shed` | `history_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_fb_vs_ignorance` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=household`)
-- **C1:** Priya helped place the toolbox on the porch, then missed her brother shifting it to the shed.
-- **C2:** Priya was asleep when someone placed the toolbox on the porch and shifted it to the shed.
-- **T1:** Priya expects the toolbox on the porch.
-- **T2:** Priya cannot tell where the toolbox sits.
-- **Notes:** 17w / 17w; 7w / 7w. Helped place on porch vs asleep during both moves.
+- **C1:** Priya helped put the toolbox on the porch. She missed her brother moving it to the shed.
+- **C2:** Priya missed someone putting the toolbox on the porch. She missed her brother moving it to the shed.
+- **T1:** Priya expects the toolbox to be on the porch.
+- **T2:** Priya has no idea where the toolbox is.
+- **Notes:** 17w / 18w; 9w / 8w. Helped place on porch vs missed both moves.
 
 ### KB06f (`false_belief_vs_ignorance` | `art_class_gym_to_studio` | `history_swap__concept_swap` | `forward` | `control=target_synonym` | `target_synonym=paraphrase` | `matched=KB06b`)
-- **C1:** Zara read the old poster listing art in the gym, then missed the change to the studio.
-- **C2:** Zara skipped the old poster listing art in the gym, and missed the change to the studio.
+- **C1:** Zara read the old poster listing art in the gym. Afterward, she missed the change to the studio.
+- **C2:** Zara skipped the old poster listing art in the gym. Afterward, she missed the change to the studio.
 - **T1:** Zara expects art class to meet in the gym.
 - **T2:** Zara is uncertain where art class meets now.
-- **Notes:** 17w / 17w; 9w / 8w. Matched target-synonym control replacing assumes / is unsure.
+- **Notes:** 18w / 18w; 9w / 8w. Matched target-synonym control replacing assumes / is unsure.
 
 ### KB06g (`false_belief_vs_ignorance` | `pier_boat_dock_to_cove` | `history_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_fb_vs_ignorance_sign` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=street_transit`)
-- **C1:** Maya heard the ferry tied at pier one, then missed the announcement moving it to bay three.
-- **C2:** Maya stayed off the radio when the ferry tied at pier one and moved to bay three.
+- **C1:** Maya saw the ferry dock at pier one. While indoors, she missed its move to bay three.
+- **C2:** Maya missed the ferry docking at pier one. While indoors, she missed its move to bay three.
 - **T1:** Maya is sure the ferry sits at pier one.
 - **T2:** Maya has no idea where the ferry sits.
-- **Notes:** 17w / 17w; 9w / 8w. Heard first dock vs off radio for both moves.
+- **Notes:** 17w / 17w; 9w / 8w. Saw first dock vs missed both moves.
 
 ### KB06h (`false_belief_vs_ignorance` | `office_folder_bin_to_safe` | `history_swap__concept_swap` | `forward` | `control=irrelevant_change` | `irrelevant_change=coffee_cup` | `matched=KB06c`)
-- **C1:** Holding tea, Ben saw the clerk put the ledger in the bin, then missed its move to the safe.
-- **C2:** Holding tea, Ben arrived after the clerk put the ledger in the bin and moved it to the safe.
+- **C1:** Holding coffee, Ben saw the ledger put in the bin. When someone shifted it to the safe, Ben was away.
+- **C2:** Holding coffee, Ben missed the ledger going in the bin. When someone shifted it to the safe, Ben was away.
 - **T1:** Ben believes the ledger is in the bin.
 - **T2:** Ben has no clue where the ledger is.
-- **Notes:** 19w / 19w; 8w / 8w. Matched irrelevant-change control adding a cup of tea.
+- **Notes:** 20w / 20w; 8w / 8w. Matched irrelevant-change control adding coffee.
 
 ### KB06i (`false_belief_vs_ignorance` | `court_rackets_bag_to_bench` | `history_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_fb_vs_ignorance` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=sport_recreation`)
-- **C1:** Ali heard his friend leave the balls in the locker, then missed him taking them to the court.
-- **C2:** Ali arrived late after his friend left the balls in the locker and took them to the court.
+- **C1:** Ali saw his friend leave the balls in the locker. When someone carried them to the court, Ali was outside.
+- **C2:** Ali missed his friend leaving the balls in the locker. When someone carried them to the court, Ali was outside.
 - **T1:** Ali thinks the balls are in the locker.
 - **T2:** Ali has no clue where the balls are.
-- **Notes:** 18w / 18w; 8w / 8w. Heard locker placement vs arrived after court move; parent for KB06j.
+- **Notes:** 20w / 20w; 8w / 8w. Saw locker placement vs missed both moves; parent for KB06j.
 
 ### KB06j (`false_belief_vs_ignorance` | `court_rackets_bag_to_bench` | `history_swap__concept_swap` | `forward` | `control=target_synonym` | `target_synonym=paraphrase` | `matched=KB06i`)
-- **C1:** Ali heard his friend leave the balls in the locker, then missed him taking them to the court.
-- **C2:** Ali arrived late after his friend left the balls in the locker and took them to the court.
+- **C1:** Ali saw his friend leave the balls in the locker. When someone carried them to the court, Ali was outside.
+- **C2:** Ali missed his friend leaving the balls in the locker. When someone carried them to the court, Ali was outside.
 - **T1:** Ali assumes the balls sit in the locker.
 - **T2:** Ali is unsure where the balls sit now.
-- **Notes:** 18w / 18w; 8w / 8w. Matched target-synonym control of KB06i.
+- **Notes:** 20w / 20w; 8w / 8w. Matched target-synonym control of KB06i.
 
 ### Sub-scenario 2.3: `misleading_cue_or_outdated_report` (10 pairs: 7 core + 3 ctrl)
 *Plain goal: When the true situation is out of sight, reading an outdated false report induces a false belief matching that report, whereas reading an accurate current report produces an accurate belief.*
@@ -657,73 +657,73 @@ Design draft for `knowledge_and_belief`, Family 2 of 6 planned families in `agen
 *Expected invariant: Past tense, target synonyms, and irrelevant details preserve direct-evidence belief revision.*
 
 ### KB09a (`direct_evidence_belief_revision` | `office_printer_jam_check` | `evidence_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_direct_obs` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=workplace`)
-- **C1:** Sam assumes the office printer is jammed. Then he opens the tray and sees clean pages printing smoothly.
-- **C2:** Sam assumes the office printer is jammed. Then he opens the tray and sees crumpled paper stuck inside.
+- **C1:** Sam assumes the office printer is jammed. When he checks it, clean pages slide out smoothly.
+- **C2:** Sam assumes the office printer is jammed. When he checks it, crumpled paper sits stuck inside.
 - **T1:** Sam believes the printer works fine.
 - **T2:** Sam believes the printer is jammed.
-- **Notes:** 18w / 18w; 6w / 6w. Confirming vs disconfirming office printer inspection; parent for KB09c.
+- **Notes:** 16w / 16w; 6w / 6w. Confirming vs disconfirming office printer inspection with When framing; parent for KB09c.
 
 ### KB09b (`direct_evidence_belief_revision` | `camp_tent_weather_check` | `evidence_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_direct_obs` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=outdoor_nature`)
-- **C1:** Maya expects rain at camp. Then she unzips the tent and sees golden light on dry grass.
-- **C2:** Maya expects rain at camp. Then she unzips the tent and sees heavy drops on soaked grass.
+- **C1:** Maya expects rain at camp. After unzipping the tent, she sees golden light on dry grass.
+- **C2:** Maya expects rain at camp. After unzipping the tent, she sees heavy drops on soaked grass.
 - **T1:** Maya believes the weather is sunny.
 - **T2:** Maya believes the weather is rainy.
-- **Notes:** 17w / 17w; 6w / 6w. Unzipping camp tent to golden sun vs heavy drops; parent for KB09e.
+- **Notes:** 16w / 16w; 6w / 6w. Unzipping camp tent with After framing; parent for KB09e.
 
 ### KB09c (`direct_evidence_belief_revision` | `office_printer_jam_check` | `evidence_swap__concept_swap` | `forward` | `control=tense` | `tense=past` | `matched=KB09a`)
-- **C1:** Sam assumed the office printer was jammed. Then he opened the tray and saw clean pages printing smoothly.
-- **C2:** Sam assumed the office printer was jammed. Then he opened the tray and saw crumpled paper stuck inside.
+- **C1:** Sam assumed the office printer was jammed. When he checked it, clean pages slid out smoothly.
+- **C2:** Sam assumed the office printer was jammed. When he checked it, crumpled paper sat stuck inside.
 - **T1:** Sam believed the printer worked fine.
 - **T2:** Sam believed the printer was jammed.
-- **Notes:** 18w / 18w; 6w / 6w. Matched past-tense control of KB09a.
+- **Notes:** 16w / 16w; 6w / 6w. Matched past-tense control of KB09a.
 
 ### KB09d (`direct_evidence_belief_revision` | `kitchen_fridge_milk_check` | `evidence_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_container` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `cross_direction_pair_id=KB12b` | `setting=household`)
-- **C1:** Priya assumes the milk jug is full. Then she lifts it from the fridge and feels it nearly weightless.
-- **C2:** Priya assumes the milk jug is full. Then she lifts it from the fridge and feels it sloshing heavy.
+- **C1:** Priya assumes the milk jug is full. Once she lifts it from the fridge, it feels nearly weightless.
+- **C2:** Priya assumes the milk jug is full. Once she lifts it from the fridge, it feels heavy and full.
 - **T1:** Priya thinks the jug is nearly empty.
-- **T2:** Priya thinks the jug still holds milk.
-- **Notes:** 19w / 19w; 7w / 7w. Lifting milk jug feeling empty vs heavy; forward match for KB12b.
+- **T2:** Priya thinks the jug is still full.
+- **Notes:** 18w / 19w; 7w / 7w. Lifting milk jug with Once framing; forward match for KB12b.
 
 ### KB09e (`direct_evidence_belief_revision` | `camp_tent_weather_check` | `evidence_swap__concept_swap` | `forward` | `control=irrelevant_change` | `irrelevant_change=wool_scarf` | `matched=KB09b`)
-- **C1:** Wearing boots, Maya expects rain at camp. Then she unzips the tent and sees golden light on dry grass.
-- **C2:** Wearing boots, Maya expects rain at camp. Then she unzips the tent and sees heavy drops on soaked grass.
+- **C1:** Maya expects rain at camp. Wearing a wool scarf, she unzips the tent and sees golden light on dry grass.
+- **C2:** Maya expects rain at camp. Wearing a wool scarf, she unzips the tent and sees heavy drops on soaked grass.
 - **T1:** Maya believes the weather is sunny.
 - **T2:** Maya believes the weather is rainy.
-- **Notes:** 19w / 19w; 6w / 6w. Matched irrelevant-change control adding boots.
+- **Notes:** 20w / 20w; 6w / 6w. Matched irrelevant-change control adding a wool scarf.
 
 ### KB09f (`direct_evidence_belief_revision` | `cafe_pie_window_check` | `evidence_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_direct_obs` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=shop_cafe`)
-- **C1:** Hana thinks the bakery closed early. Then she walks past the window and sees warm light and seated guests.
-- **C2:** Hana thinks the bakery closed early. Then she walks past the window and sees dark rooms and stacked chairs.
+- **C1:** Walking past the bakery window, Hana sees warm light and seated guests. Earlier, she thought the bakery closed early.
+- **C2:** Walking past the bakery window, Hana sees dark rooms and stacked chairs. Earlier, she thought the bakery closed early.
 - **T1:** Hana thinks the bakery is open.
 - **T2:** Hana thinks the bakery is closed.
-- **Notes:** 19w / 19w; 6w / 6w. Walking past cafe window to lights/guests vs stacked chairs; parent for KB09g.
+- **Notes:** 19w / 19w; 6w / 6w. Opening direct observation past cafe window; parent for KB09g.
 
 ### KB09g (`direct_evidence_belief_revision` | `cafe_pie_window_check` | `evidence_swap__concept_swap` | `forward` | `control=target_synonym` | `target_synonym=paraphrase` | `matched=KB09f`)
-- **C1:** Hana thinks the bakery closed early. Then she walks past the window and sees warm light and seated guests.
-- **C2:** Hana thinks the bakery closed early. Then she walks past the window and sees dark rooms and stacked chairs.
+- **C1:** Walking past the bakery window, Hana sees warm light and seated guests. Earlier, she thought the bakery closed early.
+- **C2:** Walking past the bakery window, Hana sees dark rooms and stacked chairs. Earlier, she thought the bakery closed early.
 - **T1:** Hana realizes the bakery is still serving.
-- **T2:** Hana sees the bakery already shut down.
+- **T2:** Hana realizes the bakery already shut down.
 - **Notes:** 19w / 19w; 7w / 7w. Matched target-synonym control of KB09f.
 
 ### KB09h (`direct_evidence_belief_revision` | `library_seat_check` | `evidence_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_direct_obs` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=school_study`)
-- **C1:** Eli expects the study hall to be crowded. Then he opens the door and sees every wooden table bare.
-- **C2:** Eli expects the study hall to be crowded. Then he opens the door and sees every chair taken.
-- **T1:** Eli assumes the room is empty.
-- **T2:** Eli assumes the room is full.
-- **Notes:** 19w / 18w; 6w / 6w. Checking library study hall doors for bare tables vs full chairs.
+- **C1:** Eli expects the study hall to be crowded. Opening the door, he sees every chair empty.
+- **C2:** Eli expects the study hall to be crowded. Opening the door, he sees every chair taken.
+- **T1:** Eli believes the room is empty.
+- **T2:** Eli believes the room is full.
+- **Notes:** 16w / 16w; 6w / 6w. Checking library study hall doors for empty vs full chairs.
 
 ### KB09i (`direct_evidence_belief_revision` | `tennis_court_puddles` | `evidence_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_direct_obs` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=sport_recreation`)
-- **C1:** Leo is sure the tennis court stayed wet. Then he walks onto the baseline and feels rough chalk dust underfoot.
-- **C2:** Leo is sure the tennis court stayed wet. Then he walks onto the baseline and feels puddles splash underfoot.
+- **C1:** Leo is sure the tennis court stayed wet. When he steps onto the baseline, rough chalk dust crunches underfoot.
+- **C2:** Leo is sure the tennis court stayed wet. When he steps onto the baseline, cold puddles splash underfoot.
 - **T1:** Leo believes the court is dry.
 - **T2:** Leo believes the court is wet.
-- **Notes:** 20w / 19w; 6w / 6w. Stepping onto tennis baseline feeling dust vs puddles.
+- **Notes:** 19w / 18w; 6w / 6w. Stepping onto tennis baseline with When framing.
 
 ### KB09j (`direct_evidence_belief_revision` | `park_bench_paint_swap` | `role_swap__variable_swap` | `forward` | `tier=binding_control` | `regularity_id=kb_revise_direct_obs` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=2` | `valence_alignment=neutral` | `setting=outdoor_nature`)
 - **C1:** Both Ben and Jude expect dry benches; Ben touches damp fresh paint, while Jude touches dry old wood.
 - **C2:** Both Ben and Jude expect dry benches; Jude touches damp fresh paint, while Ben touches dry old wood.
-- **T1:** Ben expects wet paint on his bench.
-- **T2:** Jude expects wet paint on his bench.
+- **T1:** Ben believes his bench has wet paint.
+- **T2:** Jude believes his bench has wet paint.
 - **Notes:** 18w / 18w; 7w / 7w. Exact word-bag binding control swapping who felt fresh paint vs dry wood.
 
 ### Sub-scenario 3.2: `reliable_testimony_revision` (10 pairs: 7 core + 3 ctrl)
@@ -734,74 +734,74 @@ Design draft for `knowledge_and_belief`, Family 2 of 6 planned families in `agen
 *Expected invariant: Passive voice, past tense, and clause order preserve testimony-based belief revision.*
 
 ### KB10a (`reliable_testimony_revision` | `cafe_muffins_sold_out` | `testimony_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_testimony` | `queried_property=belief` | `inference_strength=expected` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=shop_cafe`)
-- **C1:** Leo is sure the cafe still has muffins. Then the baker tells him the last tray just sold out.
-- **C2:** Leo is sure the cafe still has muffins. Then the baker tells him a fresh tray just came out.
+- **C1:** Leo is sure the cafe still has muffins. Moments later, the baker tells him the last tray sold out.
+- **C2:** Leo is sure the cafe still has muffins. Moments later, the baker tells him a fresh tray came out.
 - **T1:** Leo believes the muffins are gone.
 - **T2:** Leo believes muffins are available.
 - **Notes:** 19w / 19w; 6w / 5w. Baker counter-report vs confirming report on muffins; parent for KB10d.
 
 ### KB10b (`reliable_testimony_revision` | `noon_bus_delay_clerk` | `testimony_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_schedule` | `queried_property=belief` | `inference_strength=expected` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=street_transit`)
-- **C1:** Nora expects the noon bus to be on time. Then the clerk announces a long mechanical delay.
-- **C2:** Nora expects the noon bus to be on time. Then the clerk announces a prompt scheduled arrival.
+- **C1:** Nora expects the noon bus on time. When she reaches the counter, the clerk announces a long delay.
+- **C2:** Nora expects the noon bus on time. When she reaches the counter, the clerk announces an on-time arrival.
 - **T1:** Nora thinks the bus is running late.
 - **T2:** Nora thinks the bus is on schedule.
-- **Notes:** 17w / 17w; 7w / 7w. Clerk announcing delay vs prompt arrival; parent for KB10f.
+- **Notes:** 18w / 18w; 7w / 7w. Clerk announcing delay vs on-time arrival with When framing; parent for KB10f.
 
 ### KB10c (`reliable_testimony_revision` | `office_budget_meeting_update` | `testimony_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_schedule` | `queried_property=belief` | `inference_strength=expected` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `cross_direction_pair_id=KB12a` | `setting=workplace`)
-- **C1:** Jude assumed the meeting was at noon. Then the manager messages everyone moving it to three.
-- **C2:** Jude assumed the meeting was at noon. Then the manager messages everyone confirming the noon slot.
+- **C1:** Jude reads the manager's message moving the meeting to three. Earlier, he assumed the meeting was at noon.
+- **C2:** Jude reads the manager's message confirming the noon slot. Earlier, he assumed the meeting was at noon.
 - **T1:** Jude expects the meeting in the afternoon.
 - **T2:** Jude still expects a noon meeting.
-- **Notes:** 16w / 16w; 7w / 6w. Manager message shifting vs confirming noon meeting; forward match for KB12a.
+- **Notes:** 18w / 17w; 7w / 6w. Opening read message shifting vs confirming noon meeting; forward match for KB12a.
 
 ### KB10d (`reliable_testimony_revision` | `cafe_muffins_sold_out` | `testimony_swap__concept_swap` | `forward` | `control=tense` | `tense=past` | `matched=KB10a`)
-- **C1:** Leo was sure the cafe still had muffins. Then the baker told him the last tray had sold out.
-- **C2:** Leo was sure the cafe still had muffins. Then the baker told him a fresh tray had come out.
+- **C1:** Leo was sure the cafe still had muffins. Moments later, the baker told him the last tray sold out.
+- **C2:** Leo was sure the cafe still had muffins. Moments later, the baker told him a fresh tray came out.
 - **T1:** Leo believed the muffins were gone.
 - **T2:** Leo believed muffins were available.
 - **Notes:** 19w / 19w; 6w / 5w. Matched past-tense control of KB10a.
 
 ### KB10e (`reliable_testimony_revision` | `parcel_delivery_neighbor` | `testimony_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_testimony` | `queried_property=belief` | `inference_strength=expected` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=household`)
-- **C1:** Amina assumes her parcel came early. Then her brother warns her the truck never reached their street.
-- **C2:** Amina assumes her parcel came early. Then her brother tells her the driver dropped it on the porch.
+- **C1:** Amina assumes her parcel came early. When she calls home, her brother says the truck never reached their street.
+- **C2:** Amina assumes her parcel came early. When she calls home, her brother says the driver left it on the porch.
 - **T1:** Amina thinks the parcel has not arrived.
 - **T2:** Amina thinks the parcel already arrived.
-- **Notes:** 17w / 18w; 7w / 6w. Brother reporting missed vs completed delivery at home.
+- **Notes:** 19w / 20w; 7w / 6w. Brother reporting missed vs completed delivery with When framing.
 
 ### KB10f (`reliable_testimony_revision` | `noon_bus_delay_clerk` | `testimony_swap__concept_swap` | `forward` | `control=context_voice` | `context_voice=passive` | `matched=KB10b`)
-- **C1:** Nora expects the noon bus to be on time. Then a long mechanical delay is announced by the clerk.
-- **C2:** Nora expects the noon bus to be on time. Then a prompt scheduled arrival is announced by the clerk.
+- **C1:** Nora expects the noon bus on time. When she reaches the counter, a long delay is announced by the clerk.
+- **C2:** Nora expects the noon bus on time. When she reaches the counter, an on-time arrival is announced by the clerk.
 - **T1:** Nora thinks the bus is running late.
 - **T2:** Nora thinks the bus is on schedule.
-- **Notes:** 19w / 19w; 7w / 7w. Matched passive-voice control of KB10b.
+- **Notes:** 20w / 20w; 7w / 7w. Matched passive-voice control of KB10b.
 
 ### KB10g (`reliable_testimony_revision` | `clinic_nurse_hours` | `testimony_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_testimony` | `queried_property=belief` | `inference_strength=expected` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=school_study`)
-- **C1:** Ravi believes the campus clinic closes at four. Then the nurse informs him it stays open tonight.
-- **C2:** Ravi believes the campus clinic closes at four. Then the nurse informs him the four cutoff holds.
+- **C1:** Ravi believes the clinic closes at four. Inside, the nurse tells him it stays open tonight.
+- **C2:** Ravi believes the clinic closes at four. Inside, the nurse tells him it still closes at four.
 - **T1:** Ravi thinks the clinic stays open late.
 - **T2:** Ravi thinks the clinic closes at four.
-- **Notes:** 17w / 17w; 7w / 7w. Nurse counter-testimony vs confirmation; parent for KB10h.
+- **Notes:** 16w / 17w; 7w / 7w. Nurse counter-testimony vs confirmation; parent for KB10h.
 
 ### KB10h (`reliable_testimony_revision` | `clinic_nurse_hours` | `testimony_swap__concept_swap` | `forward` | `control=irrelevant_change` | `irrelevant_change=hall_badge` | `matched=KB10g`)
-- **C1:** Carrying a hall pass, Ravi believes the clinic closes at four. Then the nurse tells him it stays open tonight.
-- **C2:** Carrying a hall pass, Ravi believes the clinic closes at four. Then the nurse tells him the cutoff holds.
+- **C1:** Ravi believes the clinic closes at four. Wearing a hall badge inside, he hears the nurse say it stays open.
+- **C2:** Ravi believes the clinic closes at four. Wearing a hall badge inside, he hears it still closes at four.
 - **T1:** Ravi thinks the clinic stays open late.
 - **T2:** Ravi thinks the clinic closes at four.
-- **Notes:** 20w / 19w; 7w / 7w. Matched irrelevant-change control adding a hall pass.
+- **Notes:** 20w / 19w; 7w / 7w. Matched irrelevant-change control adding a hall badge.
 
 ### KB10i (`reliable_testimony_revision` | `park_ranger_trail_open` | `testimony_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_revise_testimony` | `queried_property=belief` | `inference_strength=expected` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `cross_direction_pair_id=KB12h` | `setting=outdoor_nature`)
-- **C1:** Zara thinks the ridge trail is muddy. Then the park guide says gravel crews paved the trail dry.
-- **C2:** Zara thinks the ridge trail is muddy. Then the park guide says rain left deep mud along the ridge.
+- **C1:** Zara thinks the ridge trail is muddy. After she asks, the park guide says crews spread dry gravel over it.
+- **C2:** Zara thinks the ridge trail is muddy. After she asks, the park guide says rain left deep mud there.
 - **T1:** Zara expects dry footing on the ridge.
 - **T2:** Zara still expects muddy trails today.
-- **Notes:** 18w / 19w; 7w / 6w. Guide updating trail footing; forward match for KB12h.
+- **Notes:** 20w / 19w; 7w / 6w. Guide updating trail footing with After framing; forward match for KB12h.
 
 ### KB10j (`reliable_testimony_revision` | `office_launch_day_swap` | `role_swap__variable_swap` | `forward` | `tier=binding_control` | `regularity_id=kb_revise_schedule` | `queried_property=belief` | `inference_strength=expected` | `antecedent_type=epistemic_evidence` | `agent_count=2` | `valence_alignment=neutral` | `setting=workplace`)
-- **C1:** Kate and Mia assume the launch stays Monday; Sam tells Kate Friday, while Mia hears Monday stands.
-- **C2:** Kate and Mia assume the launch stays Monday; Sam tells Mia Friday, while Kate hears Monday stands.
+- **C1:** Kate and Mia assume the launch is Monday; Sam tells Kate it is Friday, while Mia hears Monday stands.
+- **C2:** Kate and Mia assume the launch is Monday; Sam tells Mia it is Friday, while Kate hears Monday stands.
 - **T1:** Kate expects a Friday launch now.
 - **T2:** Mia expects a Friday launch now.
-- **Notes:** 17w / 17w; 6w / 6w. Exact word-bag binding control swapping who heard Friday vs Monday.
+- **Notes:** 19w / 19w; 6w / 6w. Exact word-bag binding control swapping who heard Friday vs Monday.
 
 ### Sub-scenario 3.3: `uninformative_input_no_revision` (10 pairs: 6 core + 4 ctrl)
 *Plain goal: When an agent receives a relevant contradicting notice, their prior belief updates; when they receive an irrelevant detail or unrelated announcement, their prior belief persists unchanged.*
@@ -818,18 +818,18 @@ Design draft for `knowledge_and_belief`, Family 2 of 6 planned families in `agen
 - **Notes:** 17w / 17w; 6w / 6w. Date-change note vs supply reminder; parent for KB11d.
 
 ### KB11b (`uninformative_input_no_revision` | `pool_draining_notice` | `relevance_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_no_revise_irrelevant` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=sport_recreation`)
-- **C1:** Kate assumes the lap pool is open. Then she reads a sign saying workers drained the basin.
-- **C2:** Kate assumes the lap pool is open. Then she reads a sign listing locker rental prices today.
+- **C1:** Kate assumes the lap pool is open. At the gate, she reads a sign saying workers drained the basin.
+- **C2:** Kate assumes the lap pool is open. At the gate, she reads a sign listing locker rental prices today.
 - **T1:** Kate believes swimming is paused today.
 - **T2:** Kate believes the pool stays open.
-- **Notes:** 17w / 17w; 6w / 6w. Draining pool notice vs locker fee sign; parent for KB11f.
+- **Notes:** 19w / 19w; 6w / 6w. Draining pool notice vs locker fee sign; parent for KB11f.
 
 ### KB11c (`uninformative_input_no_revision` | `office_elevator_repair` | `relevance_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_no_revise_irrelevant` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=workplace`)
-- **C1:** Owen thinks the main lift runs normally. Then an email announces repair crews shut it off until dusk.
-- **C2:** Owen thinks the main lift runs normally. Then an email announces fresh soap in the hallway washroom.
-- **T1:** Owen expects the lift out of service.
+- **C1:** Owen thinks the lift runs normally. Soon he reads an email saying repair crews shut it off until dusk.
+- **C2:** Owen thinks the lift runs normally. Soon he reads an email mentioning fresh soap in the hallway washroom.
+- **T1:** Owen expects the lift to be out of service.
 - **T2:** Owen expects the lift to still work.
-- **Notes:** 18w / 17w; 7w / 7w. Relevant lift shutdown vs unrelated washroom soap email; parent for KB11h.
+- **Notes:** 19w / 18w; 9w / 7w. Relevant lift shutdown vs unrelated washroom soap email; parent for KB11h.
 
 ### KB11d (`uninformative_input_no_revision` | `tuesday_quiz_notice` | `relevance_swap__concept_swap` | `forward` | `control=tense` | `tense=past` | `matched=KB11a`)
 - **C1:** Eli believed the quiz was on Tuesday. He read his teacher's note moving the quiz to Thursday.
@@ -839,46 +839,46 @@ Design draft for `knowledge_and_belief`, Family 2 of 6 planned families in `agen
 - **Notes:** 17w / 17w; 6w / 6w. Matched past-tense control of KB11a.
 
 ### KB11e (`uninformative_input_no_revision` | `cafe_espresso_machine` | `relevance_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_no_revise_irrelevant` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=shop_cafe`)
-- **C1:** Maya assumes espresso is available. Then the clerk writes a board note saying the grinder motor broke.
-- **C2:** Maya assumes espresso is available. Then the clerk writes a board note praising the autumn roast aroma.
+- **C1:** Maya assumes espresso is available. When she enters, she reads a board note saying the grinder motor broke.
+- **C2:** Maya assumes espresso is available. When she enters, she reads a board note praising the autumn roast aroma.
 - **T1:** Maya believes espresso is off the menu.
 - **T2:** Maya believes she can order espresso.
-- **Notes:** 17w / 17w; 7w / 6w. Broken grinder notice vs roast praise sign.
+- **Notes:** 18w / 18w; 7w / 6w. Broken grinder notice vs roast praise sign with When framing.
 
 ### KB11f (`uninformative_input_no_revision` | `pool_draining_notice` | `relevance_swap__concept_swap` | `forward` | `control=target_synonym` | `target_synonym=paraphrase` | `matched=KB11b`)
-- **C1:** Kate assumes the lap pool is open. Then she reads a sign saying workers drained the basin.
-- **C2:** Kate assumes the lap pool is open. Then she reads a sign listing locker rental prices today.
+- **C1:** Kate assumes the lap pool is open. At the gate, she reads a sign saying workers drained the basin.
+- **C2:** Kate assumes the lap pool is open. At the gate, she reads a sign listing locker rental prices today.
 - **T1:** Kate thinks nobody can swim today.
 - **T2:** Kate thinks swimmers can still enter.
-- **Notes:** 17w / 17w; 6w / 6w. Matched target-synonym control of KB11b.
+- **Notes:** 19w / 19w; 6w / 6w. Matched target-synonym control of KB11b.
 
 ### KB11g (`uninformative_input_no_revision` | `train_line_service_alert` | `relevance_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_no_revise_irrelevant` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=street_transit`)
-- **C1:** Ben expects the green train to run. Then a transit alert states floodwater blocked the entire rail tunnel.
-- **C2:** Ben expects the green train to run. Then a transit alert praises quiet seating on the weekend car.
+- **C1:** Ben reads a transit alert stating floodwater blocked the rail tunnel. Earlier, he expected the green train to run.
+- **C2:** Ben reads a transit alert praising quiet seating on weekend cars. Earlier, he expected the green train to run.
 - **T1:** Ben assumes rail service stopped.
 - **T2:** Ben assumes trains are still running.
-- **Notes:** 18w / 18w; 5w / 6w. Rail blockage alert vs weekend seating praise; parent for KB11j.
+- **Notes:** 19w / 19w; 5w / 6w. Opening read transit alert for rail blockage vs weekend seating praise; parent for KB11j.
 
 ### KB11h (`uninformative_input_no_revision` | `office_elevator_repair` | `relevance_swap__concept_swap` | `forward` | `control=irrelevant_change` | `irrelevant_change=desk_mug` | `matched=KB11c`)
-- **C1:** Sipping tea, Owen thinks the main lift runs. Then an email announces repair crews shut it off until dusk.
-- **C2:** Sipping tea, Owen thinks the main lift runs. Then an email announces fresh soap in the hallway washroom.
-- **T1:** Owen expects the lift out of service.
+- **C1:** Owen thinks the lift runs normally. Beside his desk mug, he reads an email saying crews shut it off.
+- **C2:** Owen thinks the lift runs normally. Beside his desk mug, he reads an email mentioning fresh washroom soap.
+- **T1:** Owen expects the lift to be out of service.
 - **T2:** Owen expects the lift to still work.
-- **Notes:** 19w / 18w; 7w / 7w. Matched irrelevant-change control adding tea sipping.
+- **Notes:** 19w / 18w; 9w / 7w. Matched irrelevant-change control adding a desk mug.
 
 ### KB11i (`uninformative_input_no_revision` | `trail_waterfall_flow` | `relevance_swap__concept_swap` | `forward` | `tier=simple_baseline` | `regularity_id=kb_no_revise_irrelevant` | `queried_property=belief` | `inference_strength=entailed` | `antecedent_type=epistemic_evidence` | `agent_count=1` | `valence_alignment=neutral` | `setting=outdoor_nature`)
-- **C1:** Rosa assumes the creek bridge stands firm. Then hikers coming back warn that floodwater washed the timber deck away.
-- **C2:** Rosa assumes the creek bridge stands firm. Then hikers coming back mention spotting painted woodpeckers near the pines.
+- **C1:** Rosa assumes the creek bridge stands firm. Once hikers return, they warn her that floodwater washed the deck away.
+- **C2:** Rosa assumes the creek bridge stands firm. Once hikers return, they tell her about spotting woodpeckers near the pines.
 - **T1:** Rosa believes the crossing washed out.
 - **T2:** Rosa believes the crossing stays intact.
-- **Notes:** 19w / 18w; 6w / 6w. Hikers reporting washed bridge vs woodpeckers.
+- **Notes:** 19w / 19w; 6w / 6w. Hikers reporting washed bridge vs woodpeckers with Once framing.
 
 ### KB11j (`uninformative_input_no_revision` | `train_line_service_alert` | `relevance_swap__concept_swap` | `forward` | `control=target_synonym` | `target_synonym=paraphrase` | `matched=KB11g`)
-- **C1:** Ben expects the green train to run. Then a transit alert states floodwater blocked the entire rail tunnel.
-- **C2:** Ben expects the green train to run. Then a transit alert praises quiet seating on the weekend car.
+- **C1:** Ben reads a transit alert stating floodwater blocked the rail tunnel. Earlier, he expected the green train to run.
+- **C2:** Ben reads a transit alert praising quiet seating on weekend cars. Earlier, he expected the green train to run.
 - **T1:** Ben believes the line halted service.
 - **T2:** Ben believes rail service continues normally.
-- **Notes:** 18w / 18w; 6w / 6w. Matched target-synonym control of KB11g.
+- **Notes:** 19w / 19w; 6w / 6w. Matched target-synonym control of KB11g.
 
 ### Sub-scenario 3.4: `reverse_revision_diagnosis` (10 pairs: 6 core + 4 ctrl)
 *Plain goal: Observing whether an agent revises a stated prior belief vs. keeps it unchanged after checking a message or inspecting a scene diagnoses whether counter-evidence appeared.*

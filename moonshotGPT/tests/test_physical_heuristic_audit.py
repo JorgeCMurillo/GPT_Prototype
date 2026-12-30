@@ -1,9 +1,9 @@
 """Check parsing, direction symmetry, grouping and known successes and failures."""
 import pytest
-from data.physical_heuristic_audit import sources
-from data.physical_heuristic_audit.thermal_order import reverse_clauses
-from data.physical_heuristic_audit.rules import base, matrices
-from data.physical_heuristic_audit.__main__ import components, match_stats, predict, summarize
+from diagnostics.physical_heuristic_audit import sources
+from diagnostics.physical_heuristic_audit.thermal_order import reverse_clauses
+from diagnostics.physical_heuristic_audit.rules import base, matrices
+from diagnostics.physical_heuristic_audit.__main__ import components, match_stats, predict, summarize
 
 
 @pytest.fixture(scope="module")
@@ -81,7 +81,7 @@ def test_hierarchy_and_half_credit():
 
 
 def test_target_clause_controls(data):
-    from data.physical_heuristic_audit.thermal_order import check
+    from diagnostics.physical_heuristic_audit.thermal_order import check
     rows = data["thermal_interactions"]
     by_id = {r["pair_id"]:r for r in rows}
     controls = [r for r in rows if r["control"]=="target_clause_order"]
@@ -184,7 +184,7 @@ def test_people_animals_and_objects_in_passage(data):
 
 
 def test_cue_discovery_requires_distinct_training_groups():
-    from data.physical_heuristic_audit.learned_cues import predict as cues
+    from diagnostics.physical_heuristic_audit.learned_cues import predict as cues
     # Arbitrary vocabulary excludes any reliance on the physics lists.
     def pair(noun):
         return dict(Context1=f"amber {noun}", Context2=f"violet {noun}",
@@ -213,7 +213,7 @@ def test_cue_discovery_requires_distinct_training_groups():
 def test_release_and_audit_agree_on_all_control_cells(data):
     from data.physical_interactions_pilot import report
     from data.physical_interactions_pilot.controls import GRID_FIELDS, grids
-    release, weights, _ = report.load_dataset()
+    release, weights, _ = report.load_base_dataset()
     index = {r["pair_id"]:r for r in release}
     for family in report.FAMILIES:
         rows = data[family]

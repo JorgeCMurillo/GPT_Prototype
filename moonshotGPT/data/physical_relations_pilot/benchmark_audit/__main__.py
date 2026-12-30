@@ -33,7 +33,7 @@ def save_json(path, value):
 
 
 def load(category):
-    rows, _, raw = benchmark.load_dataset(category)
+    rows, _, raw = benchmark.load_base_dataset(category)
     base = Path(__file__).resolve().parents[1] / category / "generated"
     manifest = json.loads((base / "manifest.json").read_text())
     sha = hashlib.sha256(raw).hexdigest()

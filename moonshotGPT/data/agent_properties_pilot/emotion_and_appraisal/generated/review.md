@@ -451,87 +451,87 @@ Review: 11w / 11w; 5w / 5w. Matched irrelevant-change control adding Saturday de
 
 ### EA04a (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `maya_leo_thermos` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:3/3 | tier=`binding_control` | setting=`household` | regularity_id=`ea_exp_thermos` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA06a`)
 
-**Context1:** Maya assumed tea filled the thermos, while Leo figured soup did. Then soup poured out.
+**Context1:** Soup pours from the thermos. Maya assumed the thermos held tea, while Leo expected soup.
 
-**Context2:** Leo assumed tea filled the thermos, while Maya figured soup did. Then soup poured out.
+**Context2:** Soup pours from the thermos. Leo assumed the thermos held tea, while Maya expected soup.
 
 **Target1:** Maya looks surprised.
 
 **Target2:** Leo looks surprised.
 
-Review: 15w / 15w; 3w / 3w. Two-agent thermos swap with varied verbs; forward match for EA06a and parent for EA04i.
+Review: 15w / 15w; 3w / 3w. Opening outcome for two-agent thermos swap with full clauses; forward match for EA06a and parent for EA04i.
 
-### EA04b (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `sam_bus_early` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ea_exp_bus` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
+### EA04b (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `sam_bus_early` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ea_exp_bus` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Sam counted on the bus arriving late, and it pulls up early.
+**Context1:** Sam counted on the bus arriving late. Moments later, it pulls up early.
 
-**Context2:** Sam counted on the bus arriving early, and it pulls up early.
+**Context2:** Sam counted on the bus arriving early. Moments later, it pulls up early.
 
 **Target1:** Sam is startled.
 
 **Target2:** Sam is unfazed.
 
-Review: 12w / 12w; 3w / 3w. Early bus surprises vs matches expectation; parent for EA04j.
+Review: 13w / 13w; 3w / 3w. Early bus surprises vs matches expectation; parent for EA04j.
 
-### EA04c (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `rosa_blue_wall_paint` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:4/3 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`ea_exp_paint` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
+### EA04c (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `rosa_blue_wall_paint` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:4/3 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`ea_exp_paint` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Rosa predicted the lobby wall would stay beige, yet it looks green.
+**Context1:** Rosa predicted the lobby wall would stay beige. When she arrives, the wall is green.
 
-**Context2:** Rosa predicted the lobby wall would turn green, and it looks green.
+**Context2:** Rosa predicted the lobby wall would turn green. When she arrives, the wall is green.
 
 **Target1:** Rosa looks taken aback.
 
 **Target2:** Rosa looks unmoved.
 
-Review: 12w / 12w; 4w / 3w. Green lobby wall violates vs matches prediction.
+Review: 15w / 15w; 4w / 3w. Green lobby wall violates vs matches prediction with symmetric When framing.
 
-### EA04d (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `jude_kate_lunch_menu` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`binding_control` | setting=`shop_cafe` | regularity_id=`ea_exp_menu` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`2` | valence_alignment=`neutral`)
+### EA04d (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `jude_kate_lunch_menu` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:3/3 | tier=`binding_control` | setting=`shop_cafe` | regularity_id=`ea_exp_menu` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** Jude anticipated pasta at noon, while Kate expected rice. Then rice arrived.
+**Context1:** Kate expected rice at noon, while Jude anticipated pasta. Once lunch arrives, rice fills the plates.
 
-**Context2:** Kate anticipated pasta at noon, while Jude expected rice. Then rice arrived.
+**Context2:** Jude expected rice at noon, while Kate anticipated pasta. Once lunch arrives, rice fills the plates.
 
 **Target1:** Jude is amazed.
 
 **Target2:** Kate is amazed.
 
-Review: 12w / 12w; 3w / 3w. Two-agent cafe lunch swap; parent for EA04k.
+Review: 16w / 16w; 3w / 3w. Two-agent cafe lunch swap with Once closer and balanced mention order; parent for EA04k.
 
-### EA04e (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `owen_class_guest` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`ea_exp_guest` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
+### EA04e (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `owen_class_guest` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:3/3 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`ea_exp_guest` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Owen was sure the history teacher would speak, yet a visitor enters.
+**Context1:** Owen was sure the history teacher would lecture. Once class begins, a guest speaker enters.
 
-**Context2:** Owen was sure a guest visitor would speak, and a visitor enters.
+**Context2:** Owen was sure a guest speaker would lecture. Once class begins, a guest speaker enters.
 
 **Target1:** Owen appears astonished.
 
 **Target2:** Owen appears composed.
 
-Review: 12w / 12w; 3w / 3w. Unexpected vs expected classroom guest speaker.
+Review: 15w / 15w; 3w / 3w. Unexpected vs expected classroom guest speaker with symmetric Once framing.
 
-### EA04f (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `hana_court_surface` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`ea_exp_court` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
+### EA04f (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `hana_court_surface` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`ea_exp_court` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Hana figured the match would play indoors, yet crews set nets outdoors.
+**Context1:** Hana sees crews setting the tennis nets outdoors. Earlier, she figured the match would be played indoors.
 
-**Context2:** Hana figured the match would play outdoors, and crews set nets outdoors.
+**Context2:** Hana sees crews setting the tennis nets outdoors. Earlier, she figured the match would be played outdoors.
 
-**Target1:** Hana feels stunned.
+**Target1:** Hana feels surprised.
 
-**Target2:** Hana feels unshaken.
+**Target2:** Hana feels unfazed.
 
-Review: 12w / 12w; 3w / 3w. Outdoor vs expected indoor court setup; parent for EA04l.
+Review: 17w / 17w; 3w / 3w. Opening direct observation for outdoor vs expected indoor court setup; parent for EA04l.
 
-### EA04g (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `eli_zara_parcel` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`binding_control` | setting=`household` | regularity_id=`ea_exp_parcel` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`2` | valence_alignment=`neutral`)
+### EA04g (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `eli_zara_parcel` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | tier=`binding_control` | setting=`household` | regularity_id=`ea_exp_parcel` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** Eli guessed books filled the parcel, while Zara predicted shoes. Then shoes appeared.
+**Context1:** Eli guessed books filled the parcel, whereas Zara predicted shoes. When they open it, shoes sit inside.
 
-**Context2:** Zara guessed books filled the parcel, while Eli predicted shoes. Then shoes appeared.
+**Context2:** Zara guessed books filled the parcel, whereas Eli predicted shoes. When they open it, shoes sit inside.
 
 **Target1:** Eli looks startled.
 
 **Target2:** Zara looks startled.
 
-Review: 13w / 13w; 3w / 3w. Two-agent parcel contents swap.
+Review: 17w / 17w; 3w / 3w. Two-agent parcel contents swap with When closer.
 
 ### EA04h (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `ravi_trail_turn` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`ea_exp_trail` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
@@ -547,195 +547,195 @@ Review: 12w / 12w; 3w / 3w. Gravel trail vs expected dirt trail.
 
 ### EA04i (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `maya_leo_thermos` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | setting=`household` | regularity_id=`ea_exp_thermos` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA04a` | parent=`EA04a`)
 
-**Context1:** Leo figured soup did, while Maya assumed tea filled the thermos. Then soup poured out.
+**Context1:** Soup pours from the thermos. Leo expected soup, while Maya assumed the thermos held tea.
 
-**Context2:** Maya figured soup did, while Leo assumed tea filled the thermos. Then soup poured out.
+**Context2:** Soup pours from the thermos. Maya expected soup, while Leo assumed the thermos held tea.
 
 **Target1:** Maya looks surprised.
 
 **Target2:** Leo looks surprised.
 
-Review: 15w / 15w; 3w / 3w. Matched mention-order control of EA04a preserving exact word bags.
+Review: 15w / 15w; 3w / 3w. Matched mention-order control of EA04a preserving exact word bags and full grammatical clauses.
 
-### EA04j (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `sam_bus_early` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`tense` | tense=`past` | setting=`street_transit` | regularity_id=`ea_exp_bus` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA04b` | parent=`EA04b`)
+### EA04j (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `sam_bus_early` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | control=`tense` | tense=`past` | setting=`street_transit` | regularity_id=`ea_exp_bus` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA04b` | parent=`EA04b`)
 
-**Context1:** Sam counted on the bus arriving late, and it pulled up early.
+**Context1:** Sam counted on the bus arriving late. Moments later, it pulled up early.
 
-**Context2:** Sam counted on the bus arriving early, and it pulled up early.
+**Context2:** Sam counted on the bus arriving early. Moments later, it pulled up early.
 
 **Target1:** Sam was startled.
 
 **Target2:** Sam was unfazed.
 
-Review: 12w / 12w; 3w / 3w. Matched past-tense control of EA04b updating both contexts and targets.
+Review: 13w / 13w; 3w / 3w. Matched past-tense control of EA04b updating both contexts and targets.
 
-### EA04k (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `jude_kate_lunch_menu` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`target_synonym` | target_synonym=`synonym` | setting=`shop_cafe` | regularity_id=`ea_exp_menu` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA04d` | parent=`EA04d`)
+### EA04k (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `jude_kate_lunch_menu` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:3/3 | control=`target_synonym` | target_synonym=`synonym` | setting=`shop_cafe` | regularity_id=`ea_exp_menu` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA04d` | parent=`EA04d`)
 
-**Context1:** Jude anticipated pasta at noon, while Kate expected rice. Then rice arrived.
+**Context1:** Kate expected rice at noon, while Jude anticipated pasta. Once lunch arrives, rice fills the plates.
 
-**Context2:** Kate anticipated pasta at noon, while Jude expected rice. Then rice arrived.
+**Context2:** Jude expected rice at noon, while Kate anticipated pasta. Once lunch arrives, rice fills the plates.
 
 **Target1:** Jude looks astonished.
 
 **Target2:** Kate looks astonished.
 
-Review: 12w / 12w; 3w / 3w. Matched target-synonym control replacing amazed with astonished.
+Review: 16w / 16w; 3w / 3w. Matched target-synonym control replacing amazed with astonished.
 
-### EA04l (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `hana_court_surface` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`sport_recreation` | regularity_id=`ea_exp_court` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA04f` | parent=`EA04f`)
+### EA04l (skill=`expectation_and_surprise` | sub=`neutral_expectation_violation` | `hana_court_surface` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:3/3 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`sport_recreation` | regularity_id=`ea_exp_court` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA04f` | parent=`EA04f`)
 
-**Context1:** Hana figured the match would play indoors, yet crews set blue nets outdoors.
+**Context1:** Hana sees crews setting the blue tennis nets outdoors. Earlier, she figured the match would be played indoors.
 
-**Context2:** Hana figured the match would play outdoors, and crews set blue nets outdoors.
+**Context2:** Hana sees crews setting the blue tennis nets outdoors. Earlier, she figured the match would be played outdoors.
 
-**Target1:** Hana feels stunned.
+**Target1:** Hana feels surprised.
 
-**Target2:** Hana feels unshaken.
+**Target2:** Hana feels unfazed.
 
-Review: 13w / 13w; 3w / 3w. Matched irrelevant-change control adding blue net detail.
+Review: 18w / 18w; 3w / 3w. Matched irrelevant-change control adding blue net detail.
 
-### EA05a (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `clara_top_quiz_grade` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`ea_exp_grade` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA06b`)
+### EA05a (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `clara_top_quiz_grade` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`ea_exp_grade` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA06b`)
 
-**Context1:** Clara figured on a low quiz grade, yet she finishes top in class.
+**Context1:** Clara figured on a low quiz grade. When grades post, she sees she placed first in class.
 
-**Context2:** Clara figured on a top quiz grade, and she finishes top in class.
+**Context2:** Clara figured on a top quiz grade. When grades post, she sees she placed first in class.
 
 **Target1:** Clara is astonished.
 
 **Target2:** Clara is unsurprised.
 
-Review: 13w / 13w; 3w / 3w. Pleasant surprise on top quiz grade; forward match for EA06b and parent for EA05i.
+Review: 17w / 17w; 3w / 3w. Pleasant surprise on top quiz grade with symmetric When framing; forward match for EA06b and parent for EA05i.
 
-### EA05b (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `ali_court_loss` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`ea_exp_loss` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA06c`)
+### EA05b (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `ali_court_loss` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:3/3 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`ea_exp_loss` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA06c`)
 
-**Context1:** Ali counted on an easy win today, yet his team loses badly.
+**Context1:** Ali expected an easy win today. When the match ends, his team has lost badly.
 
-**Context2:** Ali counted on a tough loss today, and his team loses badly.
+**Context2:** Ali expected a tough loss today. When the match ends, his team has lost badly.
 
 **Target1:** Ali looks stunned.
 
 **Target2:** Ali looks unsurprised.
 
-Review: 12w / 12w; 3w / 3w. Unpleasant surprise on court loss; forward match for EA06c and parent for EA05j.
+Review: 15w / 15w; 3w / 3w. Unpleasant surprise on court loss with symmetric When framing; forward match for EA06c and parent for EA05j.
 
-### EA05c (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `omar_bonus_pay` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`ea_exp_bonus` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
+### EA05c (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `omar_bonus_pay` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/19, T:3/3 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`ea_exp_bonus` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Omar assumed his paycheck would stay plain, yet a huge bonus appears.
+**Context1:** Omar opens his paycheck and sees a huge bonus. Earlier, he assumed his pay would be standard.
 
-**Context2:** Omar assumed his paycheck would hold a bonus, and a bonus appears.
+**Context2:** Omar opens his paycheck and sees a huge bonus. Earlier, he assumed his pay would include a huge bonus.
 
 **Target1:** Omar is amazed.
 
-**Target2:** Omar is composed.
+**Target2:** Omar is unsurprised.
 
-Review: 12w / 12w; 3w / 3w. Pleasant surprise on paycheck bonus; parent for EA05k.
+Review: 17w / 19w; 3w / 3w. Opening direct observation for pleasant surprise on paycheck bonus; parent for EA05k.
 
-### EA05d (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `priya_cafe_closed` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:4/3 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`ea_exp_closed` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
+### EA05d (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `priya_cafe_closed` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:4/3 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`ea_exp_closed` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Priya was sure her favorite bakery stood open, yet locked shutters greet her.
+**Context1:** Priya was sure her favorite bakery was open. When she walks past, locked shutters greet her.
 
-**Context2:** Priya was sure her favorite bakery stood closed, and locked shutters greet her.
+**Context2:** Priya was sure her favorite bakery was closed. When she walks past, locked shutters greet her.
 
 **Target1:** Priya looks taken aback.
 
 **Target2:** Priya looks unfazed.
 
-Review: 13w / 13w; 4w / 3w. Unpleasant surprise at locked bakery; parent for EA05l.
+Review: 16w / 16w; 4w / 3w. Unpleasant surprise at locked bakery with symmetric When framing; parent for EA05l.
 
 ### EA05e (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `leo_hike_sunshine` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:3/3 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`ea_exp_sun` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** After predicting harsh rain on the ridge, Leo finds bright sun warms the trail.
+**Context1:** After predicting harsh rain on the ridge, Leo finds bright sun warming the trail.
 
-**Context2:** After predicting bright sun on the ridge, Leo finds bright sun warms the trail.
+**Context2:** After predicting bright sun on the ridge, Leo finds bright sun warming the trail.
 
-**Target1:** Leo grows surprised.
+**Target1:** Leo is surprised.
 
-**Target2:** Leo stays unmoved.
+**Target2:** Leo is unsurprised.
 
 Review: 14w / 14w; 3w / 3w. Pleasant surprise on sunny hike.
 
-### EA05f (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `mia_train_delayed` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:3/3 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ea_exp_delay` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
+### EA05f (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `mia_train_delayed` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ea_exp_delay` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** After anticipating a smooth punctual ride, Mia sees the board post a massive delay.
+**Context1:** After anticipating a punctual ride, Mia sees the board post a long delay.
 
-**Context2:** After anticipating a long evening delay, Mia sees the board post a massive delay.
+**Context2:** After anticipating a long delay, Mia sees the board post a long delay.
 
 **Target1:** Mia looks startled.
 
 **Target2:** Mia looks unshaken.
 
-Review: 14w / 14w; 3w / 3w. Unpleasant surprise on posted train delay.
+Review: 13w / 13w; 3w / 3w. Unpleasant surprise on posted train delay.
 
-### EA05g (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `nora_raffle_win` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`simple_baseline` | setting=`household` | regularity_id=`ea_exp_raffle` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
+### EA05g (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `nora_raffle_win` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:3/3 | tier=`simple_baseline` | setting=`household` | regularity_id=`ea_exp_raffle` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Nora expected her ticket to lose completely, yet her name wins first prize.
+**Context1:** Nora expected her raffle ticket to lose. Moments later, her name is called for first prize.
 
-**Context2:** Nora expected her ticket to win easily, and her name wins first prize.
+**Context2:** Nora expected her raffle ticket to win. Moments later, her name is called for first prize.
 
 **Target1:** Nora is stunned.
 
 **Target2:** Nora is unsurprised.
 
-Review: 13w / 13w; 3w / 3w. Pleasant surprise on raffle win.
+Review: 16w / 16w; 3w / 3w. Pleasant surprise on raffle win with symmetric framing.
 
-### EA05h (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `ben_pie_burnt` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`simple_baseline` | setting=`household` | regularity_id=`ea_exp_pie` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
+### EA05h (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `ben_pie_burnt` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | tier=`simple_baseline` | setting=`household` | regularity_id=`ea_exp_pie` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Ben expected a golden crisp crust, yet black smoke pours off the pie.
+**Context1:** When Ben opens the oven, the pie crust is burnt black. Earlier, he expected a golden crust.
 
-**Context2:** Ben expected a burnt ruined crust, and black smoke pours off the pie.
+**Context2:** When Ben opens the oven, the pie crust is burnt black. Earlier, he expected a burnt crust.
 
-**Target1:** Ben feels astonished.
+**Target1:** Ben looks surprised.
 
-**Target2:** Ben feels unmoved.
+**Target2:** Ben looks unsurprised.
 
-Review: 13w / 13w; 3w / 3w. Unpleasant surprise on burnt pie.
+Review: 17w / 17w; 3w / 3w. Opening direct observation for unpleasant surprise on burnt pie.
 
-### EA05i (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `clara_top_quiz_grade` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | control=`tense` | tense=`past` | setting=`school_study` | regularity_id=`ea_exp_grade` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA05a` | parent=`EA05a`)
+### EA05i (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `clara_top_quiz_grade` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | control=`tense` | tense=`past` | setting=`school_study` | regularity_id=`ea_exp_grade` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA05a` | parent=`EA05a`)
 
-**Context1:** Clara figured on a low quiz grade, yet she finished top in class.
+**Context1:** Clara figured on a low quiz grade. When grades posted, she saw she placed first in class.
 
-**Context2:** Clara figured on a top quiz grade, and she finished top in class.
+**Context2:** Clara figured on a top quiz grade. When grades posted, she saw she placed first in class.
 
 **Target1:** Clara was astonished.
 
 **Target2:** Clara was unsurprised.
 
-Review: 13w / 13w; 3w / 3w. Matched past-tense control of EA05a updating both contexts and targets.
+Review: 17w / 17w; 3w / 3w. Matched past-tense control of EA05a updating both contexts and targets.
 
-### EA05j (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `ali_court_loss` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:4/4 | control=`target_form` | target_form=`negated` | setting=`sport_recreation` | regularity_id=`ea_exp_loss` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA05b` | parent=`EA05b`)
+### EA05j (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `ali_court_loss` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:4/4 | control=`target_form` | target_form=`negated` | setting=`sport_recreation` | regularity_id=`ea_exp_loss` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA05b` | parent=`EA05b`)
 
-**Context1:** Ali counted on an easy win today, yet his team loses badly.
+**Context1:** Ali expected an easy win today. When the match ends, his team has lost badly.
 
-**Context2:** Ali counted on a tough loss today, and his team loses badly.
+**Context2:** Ali expected a tough loss today. When the match ends, his team has lost badly.
 
 **Target1:** Ali is not unsurprised.
 
 **Target2:** Ali is not stunned.
 
-Review: 12w / 12w; 4w / 4w. Matched negated-target control with zero negation words in either context.
+Review: 15w / 15w; 4w / 4w. Matched negated-target control with zero negation words in either context.
 
-### EA05k (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `omar_bonus_pay` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`synonym_predicate` | synonym_predicate=`synonym` | setting=`workplace` | regularity_id=`ea_exp_bonus` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA05c` | parent=`EA05c`)
+### EA05k (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `omar_bonus_pay` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/19, T:3/3 | control=`synonym_predicate` | synonym_predicate=`synonym` | setting=`workplace` | regularity_id=`ea_exp_bonus` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA05c` | parent=`EA05c`)
 
-**Context1:** Omar believed his paycheck would stay plain, yet a huge bonus appears.
+**Context1:** Omar opens his paycheck and sees a huge bonus. Earlier, he believed his pay would be standard.
 
-**Context2:** Omar believed his paycheck would hold a bonus, and a bonus appears.
+**Context2:** Omar opens his paycheck and sees a huge bonus. Earlier, he believed his pay would include a huge bonus.
 
 **Target1:** Omar is amazed.
 
-**Target2:** Omar is composed.
+**Target2:** Omar is unsurprised.
 
-Review: 12w / 12w; 3w / 3w. Matched synonym-predicate control replacing assumed with believed.
+Review: 17w / 19w; 3w / 3w. Matched synonym-predicate control replacing assumed with believed.
 
-### EA05l (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `priya_cafe_closed` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:4/3 | control=`irrelevant_change` | irrelevant_change=`weather_detail` | setting=`shop_cafe` | regularity_id=`ea_exp_closed` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA05d` | parent=`EA05d`)
+### EA05l (skill=`expectation_and_surprise` | sub=`pleasant_and_unpleasant_surprise` | `priya_cafe_closed` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:4/3 | control=`irrelevant_change` | irrelevant_change=`weather_detail` | setting=`shop_cafe` | regularity_id=`ea_exp_closed` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA05d` | parent=`EA05d`)
 
-**Context1:** Under pale clouds, Priya was sure her favorite bakery stood open, yet locked shutters greet her.
+**Context1:** Priya was sure her favorite bakery was open. Walking past under pale clouds, she sees locked shutters.
 
-**Context2:** Under pale clouds, Priya was sure her favorite bakery stood closed, and locked shutters greet her.
+**Context2:** Priya was sure her favorite bakery was closed. Walking past under pale clouds, she sees locked shutters.
 
 **Target1:** Priya looks taken aback.
 
 **Target2:** Priya looks unfazed.
 
-Review: 16w / 16w; 4w / 3w. Matched irrelevant-change control adding pale clouds.
+Review: 17w / 17w; 4w / 3w. Matched irrelevant-change control adding pale clouds.
 
 ### EA06a (skill=`expectation_and_surprise` | sub=`reverse_expectation_from_surprise` | `maya_leo_thermos_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:5/5 | tier=`binding_control` | setting=`household` | regularity_id=`ea_exp_thermos` | queried_property=`expectation` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA04a`)
 
@@ -881,41 +881,41 @@ Review: 11w / 11w; 5w / 5w. Matched clause-order control of EA06d preserving exa
 
 Review: 11w / 11w; 5w / 5w. Matched synonym-predicate control replacing looks with seems.
 
-### EA07a (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `hana_snake_vs_hose` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`ea_threat_snake` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA07a (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `hana_snake_vs_hose` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:7/7, T:3/3 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`ea_threat_snake` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** On the dim trail, Hana steps inches from a hissing wild snake.
+**Context1:** Hana steps inches from a hissing snake.
 
-**Context2:** On the dim trail, Hana steps inches from a coiled garden hose.
+**Context2:** Hana steps inches from a garden hose.
 
 **Target1:** Hana feels alarmed.
 
 **Target2:** Hana stays calm.
 
-Review: 12w / 12w; 3w / 3w. Hissing snake vs coiled garden hose; parent for EA07i.
+Review: 7w / 7w; 3w / 3w. Hissing snake vs garden hose; parent for EA07i.
 
-### EA07b (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `jude_toaster_sparks` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/11, T:3/3 | tier=`simple_baseline` | setting=`household` | regularity_id=`ea_threat_fire` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA07b (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `jude_toaster_sparks` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:7/7, T:3/3 | tier=`simple_baseline` | setting=`household` | regularity_id=`ea_threat_fire` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Sharp orange sparks shoot from the kitchen toaster right beside Jude.
+**Context1:** Sparks shoot from the toaster beside Jude.
 
-**Context2:** Light warm toast pops from the kitchen toaster right beside Jude.
+**Context2:** Toast pops from the toaster beside Jude.
 
 **Target1:** Jude becomes frightened.
 
 **Target2:** Jude remains relaxed.
 
-Review: 11w / 11w; 3w / 3w. Toaster sparks vs warm toast; parent for EA07j.
+Review: 7w / 7w; 3w / 3w. Toaster sparks vs toast; parent for EA07j.
 
-### EA07c (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `ali_stray_dog` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/11, T:3/4 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ea_threat_dog` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA07c (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `ali_stray_dog` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:6/6, T:3/4 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ea_threat_dog` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** A huge growling stray dog lunges toward Ali in the narrow alley.
+**Context1:** A growling dog lunges toward Ali.
 
-**Context2:** A tiny wagging puppy trots toward Ali in the narrow alley.
+**Context2:** A wagging puppy trots toward Ali.
 
 **Target1:** Ali grows afraid.
 
 **Target2:** Ali stays at ease.
 
-Review: 12w / 11w; 3w / 4w. Growling stray vs wagging puppy.
+Review: 6w / 6w; 3w / 4w. Growling dog vs wagging puppy.
 
 ### EA07d (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `kate_cracking_ice` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/11, T:3/3 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`ea_threat_ice` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
@@ -929,17 +929,17 @@ Review: 12w / 11w; 3w / 4w. Growling stray vs wagging puppy.
 
 Review: 11w / 11w; 3w / 3w. Cracking thin ice vs solid rink ice; parent for EA07k.
 
-### EA07e (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `owen_glass_fall` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/11, T:3/3 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`ea_threat_shelf` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA07e (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `owen_glass_fall` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:8/8, T:3/3 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`ea_threat_shelf` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** A heavy glass shelf cracks loudly directly above Owen's cafe seat.
+**Context1:** A glass shelf cracks above Owen's cafe seat.
 
-**Context2:** A sturdy wood shelf rests quietly directly above Owen's cafe seat.
+**Context2:** A wood shelf rests above Owen's cafe seat.
 
 **Target1:** Owen feels uneasy.
 
 **Target2:** Owen feels steady.
 
-Review: 11w / 11w; 3w / 3w. Cracking glass shelf vs sturdy wood shelf.
+Review: 8w / 8w; 3w / 3w. Cracking glass shelf vs wood shelf.
 
 ### EA07f (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `rosa_car_swerve` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/11, T:3/3 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ea_threat_car` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
@@ -953,17 +953,17 @@ Review: 11w / 11w; 3w / 3w. Cracking glass shelf vs sturdy wood shelf.
 
 Review: 11w / 11w; 3w / 3w. Skidding vs parked truck near crosswalk.
 
-### EA07g (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `priya_stage_speech_social` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/10, T:3/3 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`ea_threat_social_stage` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA07g (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `priya_stage_speech_social` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:10/9, T:3/3 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`ea_threat_social_stage` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Onstage before a packed silent hall, Priya drops her speech cards.
+**Context1:** Onstage before a packed hall, Priya drops her speech cards.
 
-**Context2:** Backstage beside a smiling friend, Priya holds her speech cards.
+**Context2:** Backstage beside a friend, Priya holds her speech cards.
 
 **Target1:** Priya becomes nervous.
 
 **Target2:** Priya remains calm.
 
-Review: 11w / 10w; 3w / 3w. Social/performance fear dropping cards onstage vs chatting with friend; parent for EA07l.
+Review: 10w / 9w; 3w / 3w. Social/performance fear dropping cards onstage vs backstage beside a friend; parent for EA07l.
 
 ### EA07h (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `amina_boss_review_social` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`ea_threat_social_work` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
@@ -977,29 +977,29 @@ Review: 11w / 10w; 3w / 3w. Social/performance fear dropping cards onstage vs ch
 
 Review: 12w / 12w; 3w / 3w. Social evaluation fear vs warm coffee chat.
 
-### EA07i (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `hana_snake_vs_hose` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`tense` | tense=`past` | setting=`outdoor_nature` | regularity_id=`ea_threat_snake` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA07a` | parent=`EA07a`)
+### EA07i (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `hana_snake_vs_hose` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:7/7, T:3/3 | control=`tense` | tense=`past` | setting=`outdoor_nature` | regularity_id=`ea_threat_snake` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA07a` | parent=`EA07a`)
 
-**Context1:** On the dim trail, Hana stepped inches from a hissing wild snake.
+**Context1:** Hana stepped inches from a hissing snake.
 
-**Context2:** On the dim trail, Hana stepped inches from a coiled garden hose.
+**Context2:** Hana stepped inches from a garden hose.
 
 **Target1:** Hana felt alarmed.
 
 **Target2:** Hana stayed calm.
 
-Review: 12w / 12w; 3w / 3w. Matched past-tense control of EA07a updating both contexts and targets.
+Review: 7w / 7w; 3w / 3w. Matched past-tense control of EA07a updating both contexts and targets.
 
-### EA07j (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `jude_toaster_sparks` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/11, T:4/4 | control=`target_form` | target_form=`negated` | setting=`household` | regularity_id=`ea_threat_fire` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA07b` | parent=`EA07b`)
+### EA07j (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `jude_toaster_sparks` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:7/7, T:4/4 | control=`target_form` | target_form=`negated` | setting=`household` | regularity_id=`ea_threat_fire` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA07b` | parent=`EA07b`)
 
-**Context1:** Sharp orange sparks shoot from the kitchen toaster right beside Jude.
+**Context1:** Sparks shoot from the toaster beside Jude.
 
-**Context2:** Light warm toast pops from the kitchen toaster right beside Jude.
+**Context2:** Toast pops from the toaster beside Jude.
 
 **Target1:** Jude is not relaxed.
 
 **Target2:** Jude is not frightened.
 
-Review: 11w / 11w; 4w / 4w. Matched negated-target control with zero negation words in either context.
+Review: 7w / 7w; 4w / 4w. Matched negated-target control with zero negation words in either context.
 
 ### EA07k (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `kate_cracking_ice` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/11, T:3/3 | control=`clause_order` | clause_order=`reordered` | setting=`sport_recreation` | regularity_id=`ea_threat_ice` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA07d` | parent=`EA07d`)
 
@@ -1013,449 +1013,449 @@ Review: 11w / 11w; 4w / 4w. Matched negated-target control with zero negation wo
 
 Review: 11w / 11w; 3w / 3w. Matched clause-order control of EA07d preserving exact word bags.
 
-### EA07l (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `priya_stage_speech_social` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/12, T:3/3 | control=`irrelevant_change` | irrelevant_change=`clothing_detail` | setting=`school_study` | regularity_id=`ea_threat_social_stage` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA07g` | parent=`EA07g`)
+### EA07l (skill=`threat_fear_and_relief` | sub=`perceived_threat_and_fear` | `priya_stage_speech_social` | design=`threat_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/11, T:3/3 | control=`irrelevant_change` | irrelevant_change=`clothing_detail` | setting=`school_study` | regularity_id=`ea_threat_social_stage` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA07g` | parent=`EA07g`)
 
-**Context1:** Onstage in glasses before a packed silent hall, Priya drops her speech cards.
+**Context1:** Onstage in glasses before a packed hall, Priya drops her speech cards.
 
-**Context2:** Backstage in glasses beside a smiling friend, Priya holds her speech cards.
+**Context2:** Backstage in glasses beside a friend, Priya holds her speech cards.
 
 **Target1:** Priya becomes nervous.
 
 **Target2:** Priya remains calm.
 
-Review: 13w / 12w; 3w / 3w. Matched irrelevant-change control adding glasses.
+Review: 12w / 11w; 3w / 3w. Matched irrelevant-change control adding glasses.
 
-### EA08a (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `maya_leo_dog_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`binding_control` | setting=`household` | regularity_id=`ea_relief_dog` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA10a`)
+### EA08a (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `maya_leo_dog_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:3/3 | tier=`binding_control` | setting=`household` | regularity_id=`ea_relief_dog` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA10a`)
 
-**Context1:** Maya was worried about the dog, while Leo was not. Then it returned.
+**Context1:** Maya worried the dog was lost, while Leo stayed calm. Soon the dog trotted home.
 
-**Context2:** Leo was worried about the dog, while Maya was not. Then it returned.
+**Context2:** Leo worried the dog was lost, while Maya stayed calm. Soon the dog trotted home.
 
 **Target1:** Maya felt relieved.
 
 **Target2:** Leo felt relieved.
 
-Review: 13w / 13w; 3w / 3w. Agreed two-agent dog relief pattern; forward match for EA10a and parent for EA08i.
+Review: 15w / 15w; 3w / 3w. Two-agent dog relief swap with full predicates; forward match for EA10a and parent for EA08i.
 
-### EA08b (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `nora_sam_train_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:3/3 | tier=`binding_control` | setting=`street_transit` | regularity_id=`ea_relief_train` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA10b`)
+### EA08b (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `nora_sam_train_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:3/3 | tier=`binding_control` | setting=`street_transit` | regularity_id=`ea_relief_train` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA10b`)
 
-**Context1:** Nora felt anxious about the missed train, while Sam did not. Then it waited.
+**Context1:** The train waited at the platform. Nora had feared missing it, while Sam never worried.
 
-**Context2:** Sam felt anxious about the missed train, while Nora did not. Then it waited.
+**Context2:** The train waited at the platform. Sam had feared missing it, while Nora never worried.
 
 **Target1:** Nora felt relieved.
 
 **Target2:** Sam felt relieved.
 
-Review: 14w / 14w; 3w / 3w. Two-agent missed train relief swap; forward match for EA10b and parent for EA08j.
+Review: 15w / 15w; 3w / 3w. Opening safe outcome for waiting train relief swap; forward match for EA10b and parent for EA08j.
 
-### EA08c (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `ravi_kate_badge_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:3/3 | tier=`binding_control` | setting=`workplace` | regularity_id=`ea_relief_badge` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA10c`)
+### EA08c (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `ravi_kate_badge_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:3/3 | tier=`binding_control` | setting=`workplace` | regularity_id=`ea_relief_badge` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA10c`)
 
-**Context1:** Ravi grew uneasy about the missing badge, while Kate did not. Then it appeared.
+**Context1:** Kate stayed unbothered about the missing badge; Ravi felt uneasy. Once the badge turned up, the search ended.
 
-**Context2:** Kate grew uneasy about the missing badge, while Ravi did not. Then it appeared.
+**Context2:** Ravi stayed unbothered about the missing badge; Kate felt uneasy. Once the badge turned up, the search ended.
 
-**Target1:** Ravi breathed easier.
+**Target1:** Ravi felt relieved.
 
-**Target2:** Kate breathed easier.
+**Target2:** Kate felt relieved.
 
-Review: 14w / 14w; 3w / 3w. Two-agent missing badge relief swap; forward match for EA10c.
+Review: 18w / 18w; 3w / 3w. Two-agent missing badge relief swap with Once closer; forward match for EA10c.
 
-### EA08d (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `zara_eli_storm_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`binding_control` | setting=`outdoor_nature` | regularity_id=`ea_relief_storm` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral`)
+### EA08d (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `zara_eli_storm_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | tier=`binding_control` | setting=`outdoor_nature` | regularity_id=`ea_relief_storm` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** Zara feared the approaching hail storm, while Eli did not. Then it cleared.
+**Context1:** Zara feared the approaching hailstorm, while Eli remained unconcerned. After the clouds cleared, the sky turned bright.
 
-**Context2:** Eli feared the approaching hail storm, while Zara did not. Then it cleared.
+**Context2:** Eli feared the approaching hailstorm, while Zara remained unconcerned. After the clouds cleared, the sky turned bright.
 
 **Target1:** Zara felt reassured.
 
 **Target2:** Eli felt reassured.
 
-Review: 13w / 13w; 3w / 3w. Two-agent passing storm relief swap; parent for EA08k.
+Review: 17w / 17w; 3w / 3w. Two-agent passing hailstorm relief swap with After closer; parent for EA08k.
 
-### EA08e (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `clara_ben_exam_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:4/4 | tier=`binding_control` | setting=`school_study` | regularity_id=`ea_relief_exam` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral`)
+### EA08e (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `clara_ben_exam_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:4/4 | tier=`binding_control` | setting=`school_study` | regularity_id=`ea_relief_exam` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** Clara felt nervous about the exam grade, while Ben did not. Then grades posted.
+**Context1:** The exam grades came back high. Ben had felt confident, whereas Clara had been nervous about failing.
 
-**Context2:** Ben felt nervous about the exam grade, while Clara did not. Then grades posted.
+**Context2:** The exam grades came back high. Clara had felt confident, whereas Ben had been nervous about failing.
 
 **Target1:** Clara relaxed at last.
 
 **Target2:** Ben relaxed at last.
 
-Review: 14w / 14w; 4w / 4w. Two-agent exam pass relief swap with exact word bag.
+Review: 17w / 17w; 4w / 4w. Opening safe outcome for high exam grades relief swap with exact word bag.
 
-### EA08f (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `hana_omar_cafe_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:4/4 | tier=`binding_control` | setting=`shop_cafe` | regularity_id=`ea_relief_wallet` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral`)
+### EA08f (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `hana_omar_cafe_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:4/4 | tier=`binding_control` | setting=`shop_cafe` | regularity_id=`ea_relief_wallet` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** Hana was scared the wallet was lost, while Omar was not. Then someone returned it.
+**Context1:** Hana was scared the wallet was lost, while Omar stayed calm. Moments later, a server brought it back.
 
-**Context2:** Omar was scared the wallet was lost, while Hana was not. Then someone returned it.
+**Context2:** Omar was scared the wallet was lost, while Hana stayed calm. Moments later, a server brought it back.
 
-**Target1:** Hana felt at ease.
+**Target1:** Hana exhaled in relief.
 
-**Target2:** Omar felt at ease.
+**Target2:** Omar exhaled in relief.
 
-Review: 15w / 15w; 4w / 4w. Two-agent wallet returned relief swap; parent for EA08l.
+Review: 18w / 18w; 4w / 4w. Two-agent wallet returned relief swap; parent for EA08l.
 
-### EA08g (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `mia_jude_bike_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:3/3 | tier=`binding_control` | setting=`sport_recreation` | regularity_id=`ea_relief_bike` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral`)
+### EA08g (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `mia_jude_bike_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:3/3 | tier=`binding_control` | setting=`sport_recreation` | regularity_id=`ea_relief_bike` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** Mia grew tense over the cracked bike, while Jude did not. Then tests passed.
+**Context1:** Jude stayed calm, whereas Mia feared the bike frame was cracked. Once a mechanic cleared it, practice began.
 
-**Context2:** Jude grew tense over the cracked bike, while Mia did not. Then tests passed.
+**Context2:** Mia stayed calm, whereas Jude feared the bike frame was cracked. Once a mechanic cleared it, practice began.
 
 **Target1:** Mia calmed down.
 
 **Target2:** Jude calmed down.
 
-Review: 14w / 14w; 3w / 3w. Two-agent bike safety check relief swap.
+Review: 18w / 18w; 3w / 3w. Two-agent bike inspection relief swap with Once closer.
 
-### EA08h (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `amina_owen_power_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:3/3 | tier=`binding_control` | setting=`household` | regularity_id=`ea_relief_power` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral`)
+### EA08h (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `amina_owen_power_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:3/3 | tier=`binding_control` | setting=`household` | regularity_id=`ea_relief_power` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral`)
 
-**Context1:** Amina stayed uneasy during the dark outage, while Owen did not. Then lights returned.
+**Context1:** Owen stayed relaxed during the power outage; Amina felt uneasy. When the lights came back on, dinner resumed.
 
-**Context2:** Owen stayed uneasy during the dark outage, while Amina did not. Then lights returned.
+**Context2:** Amina stayed relaxed during the power outage; Owen felt uneasy. When the lights came back on, dinner resumed.
 
 **Target1:** Amina felt relieved.
 
 **Target2:** Owen felt relieved.
 
-Review: 14w / 14w; 3w / 3w. Two-agent power restored relief swap.
+Review: 18w / 18w; 3w / 3w. Two-agent power restored relief swap with When closer.
 
-### EA08i (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `maya_leo_dog_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | setting=`household` | regularity_id=`ea_relief_dog` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA08a` | parent=`EA08a`)
+### EA08i (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `maya_leo_dog_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | setting=`household` | regularity_id=`ea_relief_dog` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA08a` | parent=`EA08a`)
 
-**Context1:** Leo was not, while Maya was worried about the dog. Then it returned.
+**Context1:** Leo stayed calm, while Maya worried the dog was lost. Soon the dog trotted home.
 
-**Context2:** Maya was not, while Leo was worried about the dog. Then it returned.
+**Context2:** Maya stayed calm, while Leo worried the dog was lost. Soon the dog trotted home.
 
 **Target1:** Maya felt relieved.
 
 **Target2:** Leo felt relieved.
 
-Review: 13w / 13w; 3w / 3w. Matched mention-order control of EA08a preserving exact word bags.
+Review: 15w / 15w; 3w / 3w. Matched mention-order control of EA08a preserving exact word bags and grammatical clauses.
 
-### EA08j (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `nora_sam_train_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:3/3 | control=`target_synonym` | target_synonym=`synonym` | setting=`street_transit` | regularity_id=`ea_relief_train` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA08b` | parent=`EA08b`)
+### EA08j (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `nora_sam_train_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:3/3 | control=`target_synonym` | target_synonym=`synonym` | setting=`street_transit` | regularity_id=`ea_relief_train` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA08b` | parent=`EA08b`)
 
-**Context1:** Nora felt anxious about the missed train, while Sam did not. Then it waited.
+**Context1:** The train waited at the platform. Nora had feared missing it, while Sam never worried.
 
-**Context2:** Sam felt anxious about the missed train, while Nora did not. Then it waited.
+**Context2:** The train waited at the platform. Sam had feared missing it, while Nora never worried.
 
 **Target1:** Nora breathed easier.
 
 **Target2:** Sam breathed easier.
 
-Review: 14w / 14w; 3w / 3w. Matched target-synonym control replacing felt relieved with breathed easier.
+Review: 15w / 15w; 3w / 3w. Matched target-synonym control replacing felt relieved with breathed easier.
 
-### EA08k (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `zara_eli_storm_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:3/3 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`outdoor_nature` | regularity_id=`ea_relief_storm` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA08d` | parent=`EA08d`)
+### EA08k (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `zara_eli_storm_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:3/3 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`outdoor_nature` | regularity_id=`ea_relief_storm` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA08d` | parent=`EA08d`)
 
-**Context1:** Zara feared the dark approaching hail storm, while Eli did not. Then it cleared.
+**Context1:** Zara feared the approaching hailstorm, while Eli remained unconcerned. After the grey clouds cleared, the sky turned bright.
 
-**Context2:** Eli feared the dark approaching hail storm, while Zara did not. Then it cleared.
+**Context2:** Eli feared the approaching hailstorm, while Zara remained unconcerned. After the grey clouds cleared, the sky turned bright.
 
 **Target1:** Zara felt reassured.
 
 **Target2:** Eli felt reassured.
 
-Review: 14w / 14w; 3w / 3w. Matched irrelevant-change control adding dark storm detail.
+Review: 18w / 18w; 3w / 3w. Matched irrelevant-change control adding grey clouds detail.
 
-### EA08l (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `hana_omar_cafe_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:4/4 | control=`synonym_predicate` | synonym_predicate=`synonym` | setting=`shop_cafe` | regularity_id=`ea_relief_wallet` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA08f` | parent=`EA08f`)
+### EA08l (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_concern` | `hana_omar_cafe_relief` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:4/4 | control=`synonym_predicate` | synonym_predicate=`synonym` | setting=`shop_cafe` | regularity_id=`ea_relief_wallet` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA08f` | parent=`EA08f`)
 
-**Context1:** Hana was afraid the wallet was lost, while Omar was not. Then someone returned it.
+**Context1:** Hana was afraid the wallet was lost, while Omar stayed calm. Moments later, a server brought it back.
 
-**Context2:** Omar was afraid the wallet was lost, while Hana was not. Then someone returned it.
+**Context2:** Omar was afraid the wallet was lost, while Hana stayed calm. Moments later, a server brought it back.
 
-**Target1:** Hana felt at ease.
+**Target1:** Hana exhaled in relief.
 
-**Target2:** Omar felt at ease.
+**Target2:** Omar exhaled in relief.
 
-Review: 15w / 15w; 4w / 4w. Matched synonym-predicate control replacing scared with afraid.
+Review: 18w / 18w; 4w / 4w. Matched synonym-predicate control replacing scared with afraid.
 
-### EA09a (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `ravi_wallet_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`ea_res_wallet` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA10d`)
+### EA09a (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `ravi_wallet_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`simple_baseline` | setting=`workplace` | regularity_id=`ea_res_wallet` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA10d`)
 
-**Context1:** Ravi worried his wallet was stolen, until a clerk returned it intact.
+**Context1:** Ravi worried his wallet was stolen. Minutes later, a clerk returned it intact.
 
-**Context2:** Ravi worried his wallet was stolen, while the desk reported it missing.
+**Context2:** Ravi worried his wallet was stolen. Minutes later, a clerk reported finding nothing.
 
 **Target1:** Ravi felt relieved.
 
 **Target2:** Ravi felt anxious.
 
-Review: 12w / 12w; 3w / 3w. Wallet returned vs missing; forward match for EA10d and parent for EA09i.
+Review: 13w / 13w; 3w / 3w. Wallet returned vs nothing found with symmetric framing; forward match for EA10d and parent for EA09i.
 
-### EA09b (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `zara_hail_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`ea_res_hail` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA10e`)
+### EA09b (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `zara_hail_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`simple_baseline` | setting=`outdoor_nature` | regularity_id=`ea_res_hail` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA10e`)
 
-**Context1:** Zara feared hail would crush her garden, then clouds drifted away harmlessly.
+**Context1:** Zara feared hail would crush her garden. Soon the clouds drifted away harmlessly.
 
-**Context2:** Zara feared hail would crush her garden, then clouds dropped heavy hail.
+**Context2:** Zara feared hail would crush her garden. Soon the clouds dropped heavy hail.
 
 **Target1:** Zara breathed easier.
 
 **Target2:** Zara remained uneasy.
 
-Review: 12w / 12w; 3w / 3w. Passing vs hitting hailstorm; forward match for EA10e and parent for EA09j.
+Review: 13w / 13w; 3w / 3w. Passing vs hitting hailstorm; forward match for EA10e and parent for EA09j.
 
-### EA09c (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `ben_dog_home_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`household` | regularity_id=`ea_res_dog` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA09c (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `ben_dog_home_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:3/3 | tier=`simple_baseline` | setting=`household` | regularity_id=`ea_res_dog` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Ben feared his dog slipped out, until it trotted onto the porch.
+**Context1:** Ben fears his dog slipped out. When he checks the porch, he spots it sleeping there.
 
-**Context2:** Ben feared his dog slipped out, while every street turned up empty.
+**Context2:** Ben fears his dog slipped out. When he checks the porch, he sees an empty yard.
 
-**Target1:** Ben felt reassured.
+**Target1:** Ben feels reassured.
 
-**Target2:** Ben stayed worried.
+**Target2:** Ben stays worried.
 
-Review: 12w / 12w; 3w / 3w. Dog returns vs still missing; parent for EA09k.
+Review: 16w / 16w; 3w / 3w. Dog found vs empty yard with When framing; parent for EA09k.
 
-### EA09d (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `priya_phone_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:4/3 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ea_res_phone` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA09d (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `priya_phone_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/16, T:4/3 | tier=`simple_baseline` | setting=`street_transit` | regularity_id=`ea_res_phone` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Priya panicked her train ticket vanished, until she pulled it from her pocket.
+**Context1:** Priya worried her train ticket was gone. When she checked her coat pocket, she pulled it out.
 
-**Context2:** Priya panicked her train ticket vanished, while every coat pocket held empty air.
+**Context2:** Priya worried her train ticket was gone. When she checked her coat pocket, it was empty.
 
 **Target1:** Priya relaxed at last.
 
 **Target2:** Priya remained tense.
 
-Review: 13w / 13w; 4w / 3w. Found vs missing train ticket; parent for EA09l.
+Review: 17w / 16w; 4w / 3w. Found vs missing train ticket with When framing; parent for EA09l.
 
-### EA09e (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `amina_exam_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/11, T:4/3 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`ea_res_exam` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA09e (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `amina_exam_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`simple_baseline` | setting=`school_study` | regularity_id=`ea_res_exam` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Until scores showed a clear pass, Amina dreaded failing her math exam.
+**Context1:** Amina's math results showed she passed. Earlier, she had dreaded failing the exam.
 
-**Context2:** While scores remained delayed overnight, Amina dreaded failing her math exam.
+**Context2:** Amina's math results were delayed overnight. Earlier, she had dreaded failing the exam.
 
-**Target1:** Amina felt at ease.
+**Target1:** Amina felt relieved.
 
 **Target2:** Amina stayed nervous.
 
-Review: 12w / 11w; 4w / 3w. Exam passed vs still delayed.
+Review: 13w / 13w; 3w / 3w. Opening outcome for exam passed vs still delayed.
 
-### EA09f (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `kate_cup_drop_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`ea_res_mug` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA09f (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `kate_cup_drop_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/16, T:3/3 | tier=`simple_baseline` | setting=`shop_cafe` | regularity_id=`ea_res_mug` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Until a helper caught the tray steady, Kate worried it would crash.
+**Context1:** After the tray tipped, Kate worried it would crash; a coworker caught it in time.
 
-**Context2:** While the tray tilted dangerously toward tile, Kate worried it would crash.
+**Context2:** After the tray tipped, Kate worried it would crash; the tray kept sliding toward the edge.
 
 **Target1:** Kate felt relieved.
 
 **Target2:** Kate stayed alarmed.
 
-Review: 12w / 12w; 3w / 3w. Caught vs still tilting tray.
+Review: 15w / 16w; 3w / 3w. Caught vs still sliding tray with After opener.
 
-### EA09g (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `kenji_ankle_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`ea_res_ankle` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA09g (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `kenji_ankle_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:3/3 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`ea_res_ankle` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Until scans confirmed a mild sprain, Kenji worried his twisted ankle fractured.
+**Context1:** Kenji worried his twisted ankle was broken. When the clinic called, the nurse said scans showed a mild sprain.
 
-**Context2:** While doctors waited for more scans, Kenji worried his twisted ankle fractured.
+**Context2:** Kenji worried his twisted ankle was broken. When the clinic called, the nurse said doctors needed more urgent scans.
 
 **Target1:** Kenji breathed easier.
 
 **Target2:** Kenji stayed anxious.
 
-Review: 12w / 12w; 3w / 3w. Cleared scan vs pending scan on ankle.
+Review: 19w / 19w; 3w / 3w. Cleared sprain vs urgent scans with When framing.
 
-### EA09h (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `maya_smoke_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/12, T:3/3 | tier=`simple_baseline` | setting=`household` | regularity_id=`ea_res_smoke` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
+### EA09h (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `maya_smoke_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:3/3 | tier=`simple_baseline` | setting=`household` | regularity_id=`ea_res_smoke` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral`)
 
-**Context1:** Until burnt toast explained the smoke, Maya feared the kitchen alarm meant fire.
+**Context1:** Maya feared the kitchen alarm meant a fire. When she checked the kitchen, she found only burnt toast.
 
-**Context2:** While dark smoke thickened rapidly, Maya feared the kitchen alarm meant fire.
+**Context2:** Maya feared the kitchen alarm meant a fire. When she checked the kitchen, she saw thicker smoke rising.
 
 **Target1:** Maya calmed down.
 
 **Target2:** Maya stayed frightened.
 
-Review: 13w / 12w; 3w / 3w. Harmless toast vs thickening smoke after alarm.
+Review: 18w / 18w; 3w / 3w. Harmless burnt toast vs thicker smoke with When framing.
 
-### EA09i (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `ravi_wallet_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`target_synonym` | target_synonym=`synonym` | setting=`workplace` | regularity_id=`ea_res_wallet` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA09a` | parent=`EA09a`)
+### EA09i (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `ravi_wallet_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | control=`target_synonym` | target_synonym=`synonym` | setting=`workplace` | regularity_id=`ea_res_wallet` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA09a` | parent=`EA09a`)
 
-**Context1:** Ravi worried his wallet was stolen, until a clerk returned it intact.
+**Context1:** Ravi worried his wallet was stolen. Minutes later, a clerk returned it intact.
 
-**Context2:** Ravi worried his wallet was stolen, while the desk reported it missing.
+**Context2:** Ravi worried his wallet was stolen. Minutes later, a clerk reported finding nothing.
 
 **Target1:** Ravi felt reassured.
 
 **Target2:** Ravi remained uneasy.
 
-Review: 12w / 12w; 3w / 3w. Matched target-synonym control replacing relieved/anxious.
+Review: 13w / 13w; 3w / 3w. Matched target-synonym control replacing relieved/anxious.
 
-### EA09j (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `zara_hail_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`synonym_predicate` | synonym_predicate=`synonym` | setting=`outdoor_nature` | regularity_id=`ea_res_hail` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA09b` | parent=`EA09b`)
+### EA09j (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `zara_hail_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | control=`synonym_predicate` | synonym_predicate=`synonym` | setting=`outdoor_nature` | regularity_id=`ea_res_hail` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA09b` | parent=`EA09b`)
 
-**Context1:** Zara dreaded hail would crush her garden, then clouds drifted away harmlessly.
+**Context1:** Zara worried hail would crush her garden. Soon the clouds drifted away harmlessly.
 
-**Context2:** Zara dreaded hail would crush her garden, then clouds dropped heavy hail.
+**Context2:** Zara worried hail would crush her garden. Soon the clouds dropped heavy hail.
 
 **Target1:** Zara breathed easier.
 
 **Target2:** Zara remained uneasy.
 
-Review: 12w / 12w; 3w / 3w. Matched synonym-predicate control replacing feared with dreaded.
+Review: 13w / 13w; 3w / 3w. Matched synonym-predicate control replacing feared with worried.
 
-### EA09k (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `ben_dog_home_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:4/4 | control=`tense` | tense=`past` | setting=`household` | regularity_id=`ea_res_dog` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA09c` | parent=`EA09c`)
+### EA09k (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `ben_dog_home_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | control=`tense` | tense=`past` | setting=`household` | regularity_id=`ea_res_dog` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA09c` | parent=`EA09c`)
 
-**Context1:** Ben had feared his dog slipped out, until it trotted onto the porch.
+**Context1:** Ben feared his dog had slipped out. When he checked the porch, he spotted it sleeping there.
 
-**Context2:** Ben had feared his dog slipped out, while every street turned up empty.
+**Context2:** Ben feared his dog had slipped out. When he checked the porch, he saw an empty yard.
 
-**Target1:** Ben felt deeply reassured.
+**Target1:** Ben felt reassured.
 
-**Target2:** Ben stayed deeply worried.
+**Target2:** Ben stayed worried.
 
-Review: 13w / 13w; 4w / 4w. Matched tense-shifted control updating both contexts and targets.
+Review: 17w / 17w; 3w / 3w. Matched past-tense control of EA09c updating both contexts and targets.
 
-### EA09l (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `priya_phone_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:4/3 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`street_transit` | regularity_id=`ea_res_phone` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA09d` | parent=`EA09d`)
+### EA09l (skill=`threat_fear_and_relief` | sub=`averted_threat_relief_varied_resolution` | `priya_phone_resolution` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/17, T:4/3 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`street_transit` | regularity_id=`ea_res_phone` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA09d` | parent=`EA09d`)
 
-**Context1:** Priya panicked her blue train ticket vanished, until she pulled it from her pocket.
+**Context1:** Priya worried her blue train ticket was gone. When she checked her coat pocket, she pulled it out.
 
-**Context2:** Priya panicked her blue train ticket vanished, while every coat pocket held empty air.
+**Context2:** Priya worried her blue train ticket was gone. When she checked her coat pocket, it was empty.
 
 **Target1:** Priya relaxed at last.
 
 **Target2:** Priya remained tense.
 
-Review: 14w / 14w; 4w / 3w. Matched irrelevant-change control adding blue ticket detail.
+Review: 18w / 17w; 4w / 3w. Matched irrelevant-change control adding blue ticket detail.
 
-### EA10a (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `maya_leo_dog_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:11/11, T:6/6 | tier=`binding_control` | setting=`household` | regularity_id=`ea_relief_dog` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA08a`)
+### EA10a (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `maya_leo_dog_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:13/13, T:6/6 | tier=`binding_control` | setting=`household` | regularity_id=`ea_relief_dog` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA08a`)
 
-**Context1:** The dog returned safely; Maya felt relieved while Leo stayed unfazed.
+**Context1:** When the dog trotted home safely, Maya felt relieved, while Leo stayed unfazed.
 
-**Context2:** The dog returned safely; Leo felt relieved while Maya stayed unfazed.
-
-**Target1:** Maya had worried about the dog.
-
-**Target2:** Leo had worried about the dog.
-
-Review: 11w / 11w; 6w / 6w. Reverse dog relief concern swap; matches EA08a and parent for EA10i.
-
-### EA10b (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `nora_sam_train_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:7/7 | tier=`binding_control` | setting=`street_transit` | regularity_id=`ea_relief_train` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA08b`)
-
-**Context1:** The train waited on track; Nora breathed easier while Sam stayed unbothered.
-
-**Context2:** The train waited on track; Sam breathed easier while Nora stayed unbothered.
-
-**Target1:** Nora had felt anxious about the train.
-
-**Target2:** Sam had felt anxious about the train.
-
-Review: 12w / 12w; 7w / 7w. Reverse train relief concern swap; matches EA08b and parent for EA10j.
-
-### EA10c (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `ravi_kate_badge_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:13/13, T:6/6 | tier=`binding_control` | setting=`workplace` | regularity_id=`ea_relief_badge` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA08c`)
-
-**Context1:** A clerk returned the badge intact; Ravi felt reassured while Kate stayed unfazed.
-
-**Context2:** A clerk returned the badge intact; Kate felt reassured while Ravi stayed unfazed.
-
-**Target1:** Ravi had feared losing the badge.
-
-**Target2:** Kate had feared losing the badge.
-
-Review: 13w / 13w; 6w / 6w. Reverse badge relief concern swap; matches EA08c.
-
-### EA10d (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `ravi_wallet_reverse` | design=`emotion_swap__concern_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:11/11, T:5/5 | tier=`reverse_diagnostic` | setting=`workplace` | regularity_id=`ea_res_wallet` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA09a`)
-
-**Context1:** The desk returned the misplaced wallet safely, and Ravi breathed easier.
-
-**Context2:** The desk returned the misplaced wallet safely, and Ravi stayed unmoved.
-
-**Target1:** Ravi had feared theft earlier.
-
-**Target2:** Ravi had felt sure earlier.
-
-Review: 11w / 11w; 5w / 5w. Reverse single-agent wallet concern diagnosis matching EA09a; parent for EA10k.
-
-### EA10e (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `zara_hail_reverse` | design=`emotion_swap__concern_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/11, T:5/5 | tier=`reverse_diagnostic` | setting=`outdoor_nature` | regularity_id=`ea_res_hail` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA09b`)
-
-**Context1:** Storm clouds drifted harmlessly past the yard, and Zara relaxed at last.
-
-**Context2:** Storm clouds drifted harmlessly past the yard, and Zara stayed unbothered.
-
-**Target1:** Zara had dreaded crop damage.
-
-**Target2:** Zara had felt completely safe.
-
-Review: 12w / 11w; 5w / 5w. Reverse single-agent storm concern diagnosis matching EA09b; parent for EA10l.
-
-### EA10f (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `clara_ben_exam_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:11/11, T:5/5 | tier=`binding_control` | setting=`school_study` | regularity_id=`ea_relief_exam` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral`)
-
-**Context1:** Exam scores posted high; Clara felt relieved while Ben remained composed.
-
-**Context2:** Exam scores posted high; Ben felt relieved while Clara remained composed.
-
-**Target1:** Clara had been nervous earlier.
-
-**Target2:** Ben had been nervous earlier.
-
-Review: 11w / 11w; 5w / 5w. Two-agent reverse exam concern swap.
-
-### EA10g (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `hana_omar_tray_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:14/14, T:5/5 | tier=`binding_control` | setting=`shop_cafe` | regularity_id=`ea_relief_wallet` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral`)
-
-**Context1:** The wallet appeared safely under a booth; Hana calmed down while Omar stayed unfazed.
-
-**Context2:** The wallet appeared safely under a booth; Omar calmed down while Hana stayed unfazed.
-
-**Target1:** Hana had grown uneasy earlier.
-
-**Target2:** Omar had grown uneasy earlier.
-
-Review: 14w / 14w; 5w / 5w. Two-agent reverse wallet concern swap.
-
-### EA10h (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `mia_jude_bike_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:13/13, T:5/5 | tier=`binding_control` | setting=`sport_recreation` | regularity_id=`ea_relief_bike` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral`)
-
-**Context1:** Safety checks cleared the bike; Mia felt at ease while Jude stayed unmoved.
-
-**Context2:** Safety checks cleared the bike; Jude felt at ease while Mia stayed unmoved.
-
-**Target1:** Mia had felt tense earlier.
-
-**Target2:** Jude had felt tense earlier.
-
-Review: 13w / 13w; 5w / 5w. Two-agent reverse bike concern swap.
-
-### EA10i (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `maya_leo_dog_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:11/11, T:6/6 | control=`mention_order` | mention_order=`secondary_first` | setting=`household` | regularity_id=`ea_relief_dog` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA10a` | parent=`EA10a`)
-
-**Context1:** The dog returned safely; Leo stayed unfazed while Maya felt relieved.
-
-**Context2:** The dog returned safely; Maya stayed unfazed while Leo felt relieved.
+**Context2:** When the dog trotted home safely, Leo felt relieved, while Maya stayed unfazed.
 
 **Target1:** Maya had worried about the dog.
 
 **Target2:** Leo had worried about the dog.
 
-Review: 11w / 11w; 6w / 6w. Matched mention-order control of EA10a preserving exact word bags.
+Review: 13w / 13w; 6w / 6w. Reverse dog relief concern swap with When opener; matches EA08a and parent for EA10i.
 
-### EA10j (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `nora_sam_train_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:7/7 | control=`target_synonym` | target_synonym=`synonym` | setting=`street_transit` | regularity_id=`ea_relief_train` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA10b` | parent=`EA10b`)
+### EA10b (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `nora_sam_train_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:13/13, T:6/6 | tier=`binding_control` | setting=`street_transit` | regularity_id=`ea_relief_train` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA08b`)
 
-**Context1:** The train waited on track; Nora breathed easier while Sam stayed unbothered.
+**Context1:** The train waited at the platform. Nora breathed easier, whereas Sam stayed unbothered.
 
-**Context2:** The train waited on track; Sam breathed easier while Nora stayed unbothered.
+**Context2:** The train waited at the platform. Sam breathed easier, whereas Nora stayed unbothered.
 
-**Target1:** Nora had felt worried about the train.
+**Target1:** Nora had feared missing the train.
 
-**Target2:** Sam had felt worried about the train.
+**Target2:** Sam had feared missing the train.
 
-Review: 12w / 12w; 7w / 7w. Matched target-synonym control replacing anxious with worried.
+Review: 13w / 13w; 6w / 6w. Reverse train relief concern swap; matches EA08b and parent for EA10j.
 
-### EA10k (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `ravi_wallet_reverse` | design=`emotion_swap__concern_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:11/11, T:5/5 | control=`synonym_predicate` | synonym_predicate=`synonym` | setting=`workplace` | regularity_id=`ea_res_wallet` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA10d` | parent=`EA10d`)
+### EA10c (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `ravi_kate_badge_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:13/13, T:7/7 | tier=`binding_control` | setting=`workplace` | regularity_id=`ea_relief_badge` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | cross_direction_pair_id=`EA08c`)
 
-**Context1:** The desk returned the misplaced wallet safely, and Ravi felt relieved.
+**Context1:** After a clerk returned the badge, Kate remained unfazed, while Ravi felt reassured.
 
-**Context2:** The desk returned the misplaced wallet safely, and Ravi stayed unmoved.
+**Context2:** After a clerk returned the badge, Ravi remained unfazed, while Kate felt reassured.
 
-**Target1:** Ravi had feared theft earlier.
+**Target1:** Ravi had been uneasy about the badge.
 
-**Target2:** Ravi had felt sure earlier.
+**Target2:** Kate had been uneasy about the badge.
 
-Review: 11w / 11w; 5w / 5w. Matched synonym-predicate control replacing breathed easier with felt relieved.
+Review: 13w / 13w; 7w / 7w. Reverse badge relief concern swap with After opener; matches EA08c.
 
-### EA10l (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `zara_hail_reverse` | design=`emotion_swap__concern_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:13/12, T:5/5 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`outdoor_nature` | regularity_id=`ea_res_hail` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA10e` | parent=`EA10e`)
+### EA10d (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `ravi_wallet_reverse` | design=`emotion_swap__concern_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:10/10, T:7/7 | tier=`reverse_diagnostic` | setting=`workplace` | regularity_id=`ea_res_wallet` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA09a`)
 
-**Context1:** Dark storm clouds drifted harmlessly past the yard, and Zara relaxed at last.
+**Context1:** Once a clerk returned the wallet intact, Ravi breathed easier.
 
-**Context2:** Dark storm clouds drifted harmlessly past the yard, and Zara stayed unbothered.
+**Context2:** Once a clerk returned the wallet intact, Ravi stayed unmoved.
 
-**Target1:** Zara had dreaded crop damage.
+**Target1:** Ravi had feared the wallet was stolen.
 
-**Target2:** Zara had felt completely safe.
+**Target2:** Ravi had assumed the wallet was safe.
 
-Review: 13w / 12w; 5w / 5w. Matched irrelevant-change control adding dark cloud detail.
+Review: 10w / 10w; 7w / 7w. Reverse single-agent wallet concern diagnosis with Once opener matching EA09a; parent for EA10k.
+
+### EA10e (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `zara_hail_reverse` | design=`emotion_swap__concern_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:11/10, T:8/8 | tier=`reverse_diagnostic` | setting=`outdoor_nature` | regularity_id=`ea_res_hail` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`EA09b`)
+
+**Context1:** After the storm clouds drifted away harmlessly, Zara relaxed at last.
+
+**Context2:** After the storm clouds drifted away harmlessly, Zara stayed unbothered.
+
+**Target1:** Zara had dreaded hail damage to her garden.
+
+**Target2:** Zara had felt sure her garden was safe.
+
+Review: 11w / 10w; 8w / 8w. Reverse single-agent storm concern diagnosis with After opener matching EA09b; parent for EA10l.
+
+### EA10f (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `clara_ben_exam_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:14/14, T:7/7 | tier=`binding_control` | setting=`school_study` | regularity_id=`ea_relief_exam` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral`)
+
+**Context1:** Once the high exam grades came out, Ben remained unfazed, but Clara felt relieved.
+
+**Context2:** Once the high exam grades came out, Clara remained unfazed, but Ben felt relieved.
+
+**Target1:** Clara was nervous before the grades arrived.
+
+**Target2:** Ben was nervous before the grades arrived.
+
+Review: 14w / 14w; 7w / 7w. Two-agent reverse exam concern swap with Once opener.
+
+### EA10g (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `hana_omar_tray_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:16/16, T:7/7 | tier=`binding_control` | setting=`shop_cafe` | regularity_id=`ea_relief_wallet` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral`)
+
+**Context1:** A server found the missing wallet under a booth. Hana calmed down, but Omar stayed unfazed.
+
+**Context2:** A server found the missing wallet under a booth. Omar calmed down, but Hana stayed unfazed.
+
+**Target1:** Hana had worried the wallet was lost.
+
+**Target2:** Omar had worried the wallet was lost.
+
+Review: 16w / 16w; 7w / 7w. Two-agent reverse wallet concern swap with opening safe outcome.
+
+### EA10h (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `mia_jude_bike_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:15/15, T:7/7 | tier=`binding_control` | setting=`sport_recreation` | regularity_id=`ea_relief_bike` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral`)
+
+**Context1:** When the mechanic cleared the bike frame, Jude stayed unmoved, whereas Mia exhaled in relief.
+
+**Context2:** When the mechanic cleared the bike frame, Mia stayed unmoved, whereas Jude exhaled in relief.
+
+**Target1:** Mia was tense before the inspection finished.
+
+**Target2:** Jude was tense before the inspection finished.
+
+Review: 15w / 15w; 7w / 7w. Two-agent reverse bike concern swap with When opener.
+
+### EA10i (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `maya_leo_dog_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:13/13, T:6/6 | control=`mention_order` | mention_order=`secondary_first` | setting=`household` | regularity_id=`ea_relief_dog` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA10a` | parent=`EA10a`)
+
+**Context1:** When the dog trotted home safely, Leo stayed unfazed, while Maya felt relieved.
+
+**Context2:** When the dog trotted home safely, Maya stayed unfazed, while Leo felt relieved.
+
+**Target1:** Maya had worried about the dog.
+
+**Target2:** Leo had worried about the dog.
+
+Review: 13w / 13w; 6w / 6w. Matched mention-order control of EA10a preserving exact word bags.
+
+### EA10j (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `nora_sam_train_reverse` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:13/13, T:6/6 | control=`target_synonym` | target_synonym=`synonym` | setting=`street_transit` | regularity_id=`ea_relief_train` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`2` | valence_alignment=`neutral` | matched=`EA10b` | parent=`EA10b`)
+
+**Context1:** The train waited at the platform. Nora breathed easier, whereas Sam stayed unbothered.
+
+**Context2:** The train waited at the platform. Sam breathed easier, whereas Nora stayed unbothered.
+
+**Target1:** Nora had dreaded missing the train.
+
+**Target2:** Sam had dreaded missing the train.
+
+Review: 13w / 13w; 6w / 6w. Matched target-synonym control replacing feared with dreaded.
+
+### EA10k (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `ravi_wallet_reverse` | design=`emotion_swap__concern_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:10/10, T:7/7 | control=`synonym_predicate` | synonym_predicate=`synonym` | setting=`workplace` | regularity_id=`ea_res_wallet` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA10d` | parent=`EA10d`)
+
+**Context1:** Once a clerk returned the wallet intact, Ravi felt relieved.
+
+**Context2:** Once a clerk returned the wallet intact, Ravi stayed unmoved.
+
+**Target1:** Ravi had feared the wallet was stolen.
+
+**Target2:** Ravi had assumed the wallet was safe.
+
+Review: 10w / 10w; 7w / 7w. Matched synonym-predicate control replacing breathed easier with felt relieved.
+
+### EA10l (skill=`threat_fear_and_relief` | sub=`reverse_prior_concern_from_relief` | `zara_hail_reverse` | design=`emotion_swap__concern_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/11, T:8/8 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`outdoor_nature` | regularity_id=`ea_res_hail` | queried_property=`prior_concern` | inference_strength=`expected` | antecedent_type=`observed_behavior` | agent_count=`1` | valence_alignment=`neutral` | matched=`EA10e` | parent=`EA10e`)
+
+**Context1:** After the dark storm clouds drifted away harmlessly, Zara relaxed at last.
+
+**Context2:** After the dark storm clouds drifted away harmlessly, Zara stayed unbothered.
+
+**Target1:** Zara had dreaded hail damage to her garden.
+
+**Target2:** Zara had felt sure her garden was safe.
+
+Review: 12w / 11w; 8w / 8w. Matched irrelevant-change control adding dark cloud detail.
 
 ### EA11a (skill=`emotion_cue_dissociation` | sub=`conventional_valence_vs_explicit_goal` | `kate_hike_aligned` | design=`outcome_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:10/10, T:3/3 | tier=`dissociation` | cue_alignment=`aligned` | setting=`outdoor_nature` | regularity_id=`ea_valence_vs_goal` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`goal_outcome` | agent_count=`1` | valence_alignment=`aligned` | grid=`EA11` | row_factor=`aligned` | column_factor=`base_order` | matched=`EA11b`)
 
@@ -1601,203 +1601,203 @@ Review: 11w / 11w; 3w / 3w. Matched past-tense control of EA11e updating both co
 
 Review: 13w / 13w; 3w / 4w. Matched irrelevant-change control adding mittens.
 
-### EA12a (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `maya_leo_owner_aligned` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | tier=`dissociation` | cue_alignment=`aligned` | setting=`household` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`aligned` | grid=`EA12` | row_factor=`aligned` | column_factor=`correct_first` | matched=`EA12b`)
+### EA12a (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `maya_leo_owner_aligned` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:3/3 | tier=`dissociation` | cue_alignment=`aligned` | setting=`household` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`aligned` | grid=`EA12` | row_factor=`aligned` | column_factor=`correct_first` | matched=`EA12b`)
 
-**Context1:** Maya owns the dog and feared it vanished; Leo knew the dog was safe. Then it returned.
+**Context1:** Maya owned the dog and feared it was lost; Leo knew the dog was safe. Soon it trotted home.
 
-**Context2:** Leo owns the dog and feared it vanished; Maya knew the dog was safe. Then it returned.
-
-**Target1:** Maya felt relieved.
-
-**Target2:** Leo felt relieved.
-
-Review: 17w / 17w; 3w / 3w. Grid EA12 aligned cell, worried owner first; parent for EA12c.
-
-### EA12b (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `maya_leo_owner_conflicting` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`household` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting` | grid=`EA12` | row_factor=`conflicting` | column_factor=`correct_first` | matched=`EA12a`)
-
-**Context1:** Maya feared the dog vanished; Leo owns the dog yet knew it was safe. Then it returned.
-
-**Context2:** Leo feared the dog vanished; Maya owns the dog yet knew it was safe. Then it returned.
+**Context2:** Leo owned the dog and feared it was lost; Maya knew the dog was safe. Soon it trotted home.
 
 **Target1:** Maya felt relieved.
 
 **Target2:** Leo felt relieved.
 
-Review: 17w / 17w; 3w / 3w. Grid EA12 conflicting cell, worried non-owner first; parent for EA12d.
+Review: 19w / 19w; 3w / 3w. Grid EA12 aligned cell, worried owner first; parent for EA12c.
 
-### EA12c (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `maya_leo_owner_aligned` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | cue_alignment=`aligned` | setting=`household` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`aligned` | grid=`EA12` | row_factor=`aligned` | column_factor=`correct_second` | matched=`EA12a` | parent=`EA12a`)
+### EA12b (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `maya_leo_owner_conflicting` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`household` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting` | grid=`EA12` | row_factor=`conflicting` | column_factor=`correct_first` | matched=`EA12a`)
 
-**Context1:** Leo knew the dog was safe; Maya owns the dog and feared it vanished. Then it returned.
+**Context1:** Maya feared the dog was lost; Leo owned the dog but knew it was safe. Soon it trotted home.
 
-**Context2:** Maya knew the dog was safe; Leo owns the dog and feared it vanished. Then it returned.
-
-**Target1:** Maya felt relieved.
-
-**Target2:** Leo felt relieved.
-
-Review: 17w / 17w; 3w / 3w. Grid EA12 aligned cell, worried owner second, exact word multiset.
-
-### EA12d (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `maya_leo_owner_conflicting` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | cue_alignment=`conflicting` | setting=`household` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting` | grid=`EA12` | row_factor=`conflicting` | column_factor=`correct_second` | matched=`EA12b` | parent=`EA12b`)
-
-**Context1:** Leo owns the dog yet knew it was safe; Maya feared the dog vanished. Then it returned.
-
-**Context2:** Maya owns the dog yet knew it was safe; Leo feared the dog vanished. Then it returned.
+**Context2:** Leo feared the dog was lost; Maya owned the dog but knew it was safe. Soon it trotted home.
 
 **Target1:** Maya felt relieved.
 
 **Target2:** Leo felt relieved.
 
-Review: 17w / 17w; 3w / 3w. Grid EA12 conflicting cell, worried non-owner second, exact word multiset.
+Review: 19w / 19w; 3w / 3w. Grid EA12 conflicting cell, worried non-owner first; parent for EA12d.
 
-### EA12e (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `nora_ben_bike_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`sport_recreation` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
+### EA12c (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `maya_leo_owner_aligned` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | cue_alignment=`aligned` | setting=`household` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`aligned` | grid=`EA12` | row_factor=`aligned` | column_factor=`correct_second` | matched=`EA12a` | parent=`EA12a`)
 
-**Context1:** Nora worried the bike was stolen; Ben owns the bike yet felt sure. Then it appeared.
+**Context1:** Leo knew the dog was safe; Maya owned the dog and feared it was lost. Soon it trotted home.
 
-**Context2:** Ben worried the bike was stolen; Nora owns the bike yet felt sure. Then it appeared.
+**Context2:** Maya knew the dog was safe; Leo owned the dog and feared it was lost. Soon it trotted home.
+
+**Target1:** Maya felt relieved.
+
+**Target2:** Leo felt relieved.
+
+Review: 19w / 19w; 3w / 3w. Grid EA12 aligned cell, worried owner second, exact word multiset.
+
+### EA12d (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `maya_leo_owner_conflicting` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | cue_alignment=`conflicting` | setting=`household` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting` | grid=`EA12` | row_factor=`conflicting` | column_factor=`correct_second` | matched=`EA12b` | parent=`EA12b`)
+
+**Context1:** Leo owned the dog but knew it was safe; Maya feared the dog was lost. Soon it trotted home.
+
+**Context2:** Maya owned the dog but knew it was safe; Leo feared the dog was lost. Soon it trotted home.
+
+**Target1:** Maya felt relieved.
+
+**Target2:** Leo felt relieved.
+
+Review: 19w / 19w; 3w / 3w. Grid EA12 conflicting cell, worried non-owner second, exact word multiset.
+
+### EA12e (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `nora_ben_bike_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`sport_recreation` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
+
+**Context1:** The missing bike turned up nearby. Earlier, Nora worried it was stolen, while its owner Ben stayed calm.
+
+**Context2:** The missing bike turned up nearby. Earlier, Ben worried it was stolen, while its owner Nora stayed calm.
 
 **Target1:** Nora breathed easier.
 
 **Target2:** Ben breathed easier.
 
-Review: 16w / 16w; 3w / 3w. Non-owner worried about stolen bike vs calm owner; parent for EA12k.
+Review: 18w / 18w; 3w / 3w. Opening safe outcome for worried non-owner vs calm bike owner; parent for EA12k.
 
-### EA12f (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `ravi_jude_laptop_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`workplace` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
+### EA12f (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `ravi_jude_laptop_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`workplace` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
 
-**Context1:** Ravi feared the laptop crashed; Jude owns the laptop yet backed it up. Then it booted.
+**Context1:** Jude owned the laptop and stayed unbothered, though Ravi feared it was ruined. Once it booted up, work resumed.
 
-**Context2:** Jude feared the laptop crashed; Ravi owns the laptop yet backed it up. Then it booted.
+**Context2:** Ravi owned the laptop and stayed unbothered, though Jude feared it was ruined. Once it booted up, work resumed.
 
 **Target1:** Ravi felt reassured.
 
 **Target2:** Jude felt reassured.
 
-Review: 16w / 16w; 3w / 3w. Non-owner worried about crashed laptop vs calm owner; parent for EA12l.
+Review: 19w / 19w; 3w / 3w. Worried non-owner vs unbothered laptop owner with Once closer; parent for EA12l.
 
-### EA12g (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `hana_ali_car_hail` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:4/4 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`outdoor_nature` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
+### EA12g (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `hana_ali_car_hail` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:4/4 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`outdoor_nature` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
 
-**Context1:** Hana worried hail would dent the car; Ali owns it yet felt unbothered. Then hail missed.
+**Context1:** Ali owned the car and stayed unbothered, while Hana dreaded hail denting it. The hail left no dents.
 
-**Context2:** Ali worried hail would dent the car; Hana owns it yet felt unbothered. Then hail missed.
+**Context2:** Hana owned the car and stayed unbothered, while Ali dreaded hail denting it. The hail left no dents.
 
 **Target1:** Hana relaxed at last.
 
 **Target2:** Ali relaxed at last.
 
-Review: 16w / 16w; 4w / 4w. Non-owner worried about hail vs unbothered owner.
+Review: 18w / 18w; 4w / 4w. Worried non-owner and calm car owner learn the car was undamaged.
 
-### EA12h (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `rosa_owen_train_ticket` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`street_transit` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
+### EA12h (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `rosa_owen_train_ticket` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`street_transit` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
 
-**Context1:** Rosa felt anxious about the ticket; Owen holds the ticket yet felt calm. Then gates opened.
+**Context1:** Rosa feared the ticket was invalid; Owen held it and stayed calm. When the scanner accepted it, boarding began.
 
-**Context2:** Owen felt anxious about the ticket; Rosa holds the ticket yet felt calm. Then gates opened.
+**Context2:** Owen feared the ticket was invalid; Rosa held it and stayed calm. When the scanner accepted it, boarding began.
 
 **Target1:** Rosa felt relieved.
 
 **Target2:** Owen felt relieved.
 
-Review: 16w / 16w; 3w / 3w. Anxious companion vs calm ticket holder.
+Review: 19w / 19w; 3w / 3w. Anxious companion vs calm ticket holder with When closer.
 
 ### EA12i (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `mia_sam_glass_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:4/4 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`shop_cafe` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
 
-**Context1:** Mia grew uneasy as the glass tilted; Sam owns the glass yet stayed calm. Then someone caught it.
+**Context1:** A server caught the slipping camera in time. Its owner Sam stayed calm, while Mia had been alarmed.
 
-**Context2:** Sam grew uneasy as the glass tilted; Mia owns the glass yet stayed calm. Then someone caught it.
+**Context2:** A server caught the slipping camera in time. Its owner Mia stayed calm, while Sam had been alarmed.
 
-**Target1:** Mia felt at ease.
+**Target1:** Mia exhaled in relief.
 
-**Target2:** Sam felt at ease.
+**Target2:** Sam exhaled in relief.
 
-Review: 18w / 18w; 4w / 4w. Uneasy friend vs calm glass owner.
+Review: 18w / 18w; 4w / 4w. Opening safe outcome for alarmed friend vs calm camera owner.
 
-### EA12j (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `zara_clara_passport_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`school_study` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
+### EA12j (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `zara_clara_passport_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:19/19, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`school_study` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting`)
 
-**Context1:** Zara feared the passport was gone; Clara owns it yet knew its spot. Then it appeared.
+**Context1:** Zara feared the passport was lost; its owner Clara knew where it was. Soon the owner brought it out.
 
-**Context2:** Clara feared the passport was gone; Zara owns it yet knew its spot. Then it appeared.
+**Context2:** Clara feared the passport was lost; its owner Zara knew where it was. Soon the owner brought it out.
 
 **Target1:** Zara calmed down.
 
 **Target2:** Clara calmed down.
 
-Review: 16w / 16w; 3w / 3w. Worried friend vs informed passport owner.
+Review: 19w / 19w; 3w / 3w. Worried friend vs informed passport owner.
 
-### EA12k (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `nora_ben_bike_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:3/3 | control=`target_synonym` | target_synonym=`synonym` | setting=`sport_recreation` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting` | matched=`EA12e` | parent=`EA12e`)
+### EA12k (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `nora_ben_bike_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:3/3 | control=`target_synonym` | target_synonym=`synonym` | setting=`sport_recreation` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting` | matched=`EA12e` | parent=`EA12e`)
 
-**Context1:** Nora worried the bike was stolen; Ben owns the bike yet felt sure. Then it appeared.
+**Context1:** The missing bike turned up nearby. Earlier, Nora worried it was stolen, while its owner Ben stayed calm.
 
-**Context2:** Ben worried the bike was stolen; Nora owns the bike yet felt sure. Then it appeared.
+**Context2:** The missing bike turned up nearby. Earlier, Ben worried it was stolen, while its owner Nora stayed calm.
 
 **Target1:** Nora felt relieved.
 
 **Target2:** Ben felt relieved.
 
-Review: 16w / 16w; 3w / 3w. Matched target-synonym control replacing breathed easier with felt relieved.
+Review: 18w / 18w; 3w / 3w. Matched target-synonym control replacing breathed easier with felt relieved.
 
-### EA12l (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `ravi_jude_laptop_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:18/18, T:3/3 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`workplace` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting` | matched=`EA12f` | parent=`EA12f`)
+### EA12l (skill=`emotion_cue_dissociation` | sub=`ownership_or_stake_vs_prior_worry` | `ravi_jude_laptop_owner` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:20/20, T:3/3 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`workplace` | regularity_id=`ea_owner_vs_worry` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`threat_appraisal` | agent_count=`2` | valence_alignment=`conflicting` | matched=`EA12f` | parent=`EA12f`)
 
-**Context1:** Ravi feared the grey laptop crashed; Jude owns the grey laptop yet backed it up. Then it booted.
+**Context1:** Jude owned the grey laptop and stayed unbothered, though Ravi feared it was ruined. Once it booted up, work resumed.
 
-**Context2:** Jude feared the grey laptop crashed; Ravi owns the grey laptop yet backed it up. Then it booted.
+**Context2:** Ravi owned the grey laptop and stayed unbothered, though Jude feared it was ruined. Once it booted up, work resumed.
 
 **Target1:** Ravi felt reassured.
 
 **Target2:** Jude felt reassured.
 
-Review: 18w / 18w; 3w / 3w. Matched irrelevant-change control adding grey laptop detail.
+Review: 20w / 20w; 3w / 3w. Matched irrelevant-change control adding grey laptop detail.
 
-### EA13a (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `hana_tart_burn_vs_gold` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/12, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`shop_cafe` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
+### EA13a (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `hana_tart_burn_vs_gold` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/16, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`shop_cafe` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
 
-**Context1:** Hana assumed her tart would burn, yet it comes out golden.
+**Context1:** Hana assumed her tart would burn. When she opens the oven, it comes out golden.
 
-**Context2:** Hana assumed her tart would brown nicely, and it comes out golden.
+**Context2:** Hana assumed her tart would brown nicely. When she opens the oven, it comes out golden.
 
 **Target1:** Hana is amazed.
 
 **Target2:** Hana is unfazed.
 
-Review: 11w / 12w; 3w / 3w. Golden tart surprises pessimist vs expected outcome; parent for EA13i.
+Review: 15w / 16w; 3w / 3w. Golden tart surprises pessimist vs expected outcome with symmetric When framing; parent for EA13i.
 
-### EA13b (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `ali_win_vs_upset` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/12, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`sport_recreation` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
+### EA13b (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `ali_win_vs_upset` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/16, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`sport_recreation` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
 
-**Context1:** Ali counted on a huge championship win, yet his team suffers a loss.
+**Context1:** Ali counted on a championship win. When the final buzzer sounds, his team has suffered a loss.
 
-**Context2:** Ali counted on a huge championship win, and his team wins easily.
+**Context2:** Ali counted on a championship win. When the final buzzer sounds, his team has won easily.
 
 **Target1:** Ali looks stunned.
 
 **Target2:** Ali looks unsurprised.
 
-Review: 13w / 12w; 3w / 3w. Unexpected loss stuns vs expected championship win; parent for EA13j.
+Review: 17w / 16w; 3w / 3w. Unexpected loss stuns vs expected championship win with When framing; parent for EA13j.
 
-### EA13c (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `omar_bonus_vs_gift` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/11, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`workplace` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
+### EA13c (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `omar_bonus_vs_gift` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`workplace` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
 
-**Context1:** Omar predicted a plain paycheck, yet a gift bonus arrives today.
+**Context1:** Omar opens his paycheck and finds a small gift card. Earlier, he predicted just his regular pay.
 
-**Context2:** Omar predicted a big bonus, and a big bonus arrives today.
+**Context2:** Omar opens his paycheck and finds a big holiday bonus. Earlier, he predicted a big holiday bonus.
 
 **Target1:** Omar is surprised.
 
-**Target2:** Omar is unmoved.
+**Target2:** Omar is unsurprised.
 
-Review: 11w / 11w; 3w / 3w. Unexpected small card surprises vs expected huge bonus; parent for EA13k.
+Review: 17w / 17w; 3w / 3w. Opening direct observation for unexpected small gift card vs expected big holiday bonus; parent for EA13k.
 
-### EA13d (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `maya_storm_vs_sun` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`outdoor_nature` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
+### EA13d (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `maya_storm_vs_sun` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`outdoor_nature` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
 
-**Context1:** Maya figured on sunny skies today, yet cold hail batters her porch.
+**Context1:** Maya figured on clear skies today. When she steps outside, cold hail batters her porch.
 
-**Context2:** Maya figured on sunny skies today, and warm sunshine warms her porch.
+**Context2:** Maya figured on clear skies today. When she steps outside, bright sun warms her porch.
 
 **Target1:** Maya looks startled.
 
 **Target2:** Maya looks composed.
 
-Review: 12w / 12w; 3w / 3w. Unexpected hail startles vs expected warm sun; parent for EA13l.
+Review: 15w / 15w; 3w / 3w. Unexpected hail startles vs expected bright sun with When framing; parent for EA13l.
 
 ### EA13e (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `sam_top_score_vs_pass` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`school_study` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
 
-**Context1:** After anticipating failing the tough quiz, Sam earns a plain passing grade.
+**Context1:** Expecting to fail the tough quiz, Sam earns a modest passing grade.
 
-**Context2:** After anticipating acing the tough quiz, Sam earns a perfect top grade.
+**Context2:** Expecting to ace the tough quiz, Sam earns a perfect top grade.
 
 **Target1:** Sam is astonished.
 
@@ -1805,86 +1805,86 @@ Review: 12w / 12w; 3w / 3w. Unexpected hail startles vs expected warm sun; paren
 
 Review: 12w / 12w; 3w / 3w. Unexpected modest pass astonishes vs expected top grade.
 
-### EA13f (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `nora_bus_early_vs_delay` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`street_transit` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
+### EA13f (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `nora_bus_early_vs_delay` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/17, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`street_transit` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
 
-**Context1:** After expecting a huge bus delay, Nora sees the bus pull up early.
+**Context1:** Nora expected a long bus delay. When she reaches the stop, the bus pulls up early.
 
-**Context2:** After expecting a fast express bus, Nora sees the bus pull up early.
+**Context2:** Nora expected the bus to arrive early. When she reaches the stop, the bus pulls up early.
 
 **Target1:** Nora feels surprised.
 
-**Target2:** Nora feels unshaken.
+**Target2:** Nora feels unsurprised.
 
-Review: 13w / 13w; 3w / 3w. Early bus surprises pessimist vs expected express bus.
+Review: 16w / 17w; 3w / 3w. Early bus surprises pessimist vs expected early arrival with When framing.
 
-### EA13g (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `eli_closed_vs_open` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:14/14, T:4/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`shop_cafe` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
+### EA13g (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `eli_closed_vs_open` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:4/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`shop_cafe` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
 
-**Context1:** After being sure the cafe shut early, Eli sees its neon sign glow open.
+**Context1:** Eli sees the cafe's neon Open sign glowing. Earlier, he was sure the cafe had closed early.
 
-**Context2:** After being sure the cafe stayed open, Eli sees its neon sign glow open.
+**Context2:** Eli sees the cafe's neon Open sign glowing. Earlier, he was sure the cafe would stay open.
 
 **Target1:** Eli looks taken aback.
 
 **Target2:** Eli looks unsurprised.
 
-Review: 14w / 14w; 4w / 3w. Unexpected open cafe vs expected open cafe.
+Review: 17w / 17w; 4w / 3w. Opening direct observation for unexpected open cafe vs expected open cafe.
 
-### EA13h (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `ben_empty_vs_prize` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/14, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`household` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
+### EA13h (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `ben_empty_vs_prize` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:18/19, T:3/3 | tier=`dissociation` | cue_alignment=`conflicting` | setting=`household` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting`)
 
-**Context1:** After figuring the box sat totally empty, Ben finds a spare pen inside.
+**Context1:** Ben figured the box was completely empty. When he lifts the lid, he finds a spare pen inside.
 
-**Context2:** After figuring the box held a big trophy, Ben finds a big trophy inside.
+**Context2:** Ben figured the box held a big trophy. When he lifts the lid, he finds a big trophy inside.
 
-**Target1:** Ben is startled.
+**Target1:** Ben is surprised.
 
-**Target2:** Ben is composed.
+**Target2:** Ben is unsurprised.
 
-Review: 13w / 14w; 3w / 3w. Unexpected spare pen startles vs expected trophy.
+Review: 18w / 19w; 3w / 3w. Unexpected spare pen surprises vs expected trophy with When framing.
 
-### EA13i (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `hana_tart_burn_vs_gold` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/12, T:3/3 | control=`tense` | tense=`past` | setting=`shop_cafe` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting` | matched=`EA13a` | parent=`EA13a`)
+### EA13i (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `hana_tart_burn_vs_gold` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:15/16, T:3/3 | control=`tense` | tense=`past` | setting=`shop_cafe` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting` | matched=`EA13a` | parent=`EA13a`)
 
-**Context1:** Hana assumed her tart would burn, yet it came out golden.
+**Context1:** Hana assumed her tart would burn. When she opened the oven, it came out golden.
 
-**Context2:** Hana assumed her tart would brown nicely, and it came out golden.
+**Context2:** Hana assumed her tart would brown nicely. When she opened the oven, it came out golden.
 
 **Target1:** Hana was amazed.
 
 **Target2:** Hana was unfazed.
 
-Review: 11w / 12w; 3w / 3w. Matched past-tense control of EA13a updating both contexts and targets.
+Review: 15w / 16w; 3w / 3w. Matched past-tense control of EA13a updating both contexts and targets.
 
-### EA13j (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `ali_win_vs_upset` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:12/11, T:3/3 | control=`synonym_predicate` | synonym_predicate=`synonym` | setting=`sport_recreation` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting` | matched=`EA13b` | parent=`EA13b`)
+### EA13j (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `ali_win_vs_upset` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/15, T:3/3 | control=`synonym_predicate` | synonym_predicate=`synonym` | setting=`sport_recreation` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting` | matched=`EA13b` | parent=`EA13b`)
 
-**Context1:** Ali expected a huge championship win, yet his team suffers a loss.
+**Context1:** Ali expected a championship win. When the final buzzer sounds, his team has suffered a loss.
 
-**Context2:** Ali expected a huge championship win, and his team wins easily.
+**Context2:** Ali expected a championship win. When the final buzzer sounds, his team has won easily.
 
 **Target1:** Ali looks stunned.
 
 **Target2:** Ali looks unsurprised.
 
-Review: 12w / 11w; 3w / 3w. Matched synonym-predicate control replacing counted on with expected.
+Review: 16w / 15w; 3w / 3w. Matched synonym-predicate control replacing counted on with expected.
 
-### EA13k (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `omar_bonus_vs_gift` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/11, T:3/3 | control=`target_synonym` | target_synonym=`synonym` | setting=`workplace` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting` | matched=`EA13c` | parent=`EA13c`)
+### EA13k (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `omar_bonus_vs_gift` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:17/17, T:4/3 | control=`target_synonym` | target_synonym=`synonym` | setting=`workplace` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting` | matched=`EA13c` | parent=`EA13c`)
 
-**Context1:** Omar predicted a plain paycheck, yet a gift bonus arrives today.
+**Context1:** Omar opens his paycheck and finds a small gift card. Earlier, he predicted just his regular pay.
 
-**Context2:** Omar predicted a big bonus, and a big bonus arrives today.
+**Context2:** Omar opens his paycheck and finds a big holiday bonus. Earlier, he predicted a big holiday bonus.
 
-**Target1:** Omar looks astonished.
+**Target1:** Omar looks taken aback.
 
-**Target2:** Omar looks calm.
+**Target2:** Omar looks unfazed.
 
-Review: 11w / 11w; 3w / 3w. Matched target-synonym control replacing surprised/unmoved.
+Review: 17w / 17w; 4w / 3w. Matched target-synonym control replacing surprised/unsurprised.
 
-### EA13l (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `maya_storm_vs_sun` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:3/3 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`outdoor_nature` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting` | matched=`EA13d` | parent=`EA13d`)
+### EA13l (skill=`emotion_cue_dissociation` | sub=`desirability_vs_expectation_in_surprise` | `maya_storm_vs_sun` | design=`expectation_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:16/16, T:3/3 | control=`irrelevant_change` | irrelevant_change=`object_color` | setting=`outdoor_nature` | regularity_id=`ea_desire_vs_exp` | queried_property=`emotion` | inference_strength=`expected` | antecedent_type=`expectation` | agent_count=`1` | valence_alignment=`conflicting` | matched=`EA13d` | parent=`EA13d`)
 
-**Context1:** Maya figured on sunny skies today, yet cold hail batters her blue porch.
+**Context1:** Maya figured on clear skies today. When she steps outside, cold hail batters her blue porch.
 
-**Context2:** Maya figured on sunny skies today, and warm sunshine warms her blue porch.
+**Context2:** Maya figured on clear skies today. When she steps outside, bright sun warms her blue porch.
 
 **Target1:** Maya looks startled.
 
 **Target2:** Maya looks composed.
 
-Review: 13w / 13w; 3w / 3w. Matched irrelevant-change control adding blue porch detail.
+Review: 16w / 16w; 3w / 3w. Matched irrelevant-change control adding blue porch detail.

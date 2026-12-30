@@ -20,7 +20,7 @@ class AnnotationTests(unittest.TestCase):
                            "orientation_override", "one_axis_blocked"},
         }
         for generator in (fit, size, support_and_coupling):
-            rows, _, _ = report.load_dataset(generator.CATEGORY)
+            rows, _, _ = report.load_base_dataset(generator.CATEGORY)
             manifest = json.loads((generator.OUT / "manifest.json").read_text())
             self.assertEqual(set(generator.ANNOTATIONS), {r["pair_id"] for r in rows})
             self.assertTrue(all(r["annotation_note"].strip() for r in rows))

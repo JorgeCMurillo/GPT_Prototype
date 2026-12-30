@@ -1,5 +1,5 @@
 {
-  "version": "social_properties_v0_1",
+  "version": "social_properties_v0_2",
   "domain": "social-properties",
   "category": "social_properties",
   "families": [
@@ -8,9 +8,9 @@
     "integrity_and_humility",
     "reliability_and_discretion"
   ],
-  "pairs": 592,
+  "pairs": 647,
   "core_pairs": 384,
-  "control_pairs": 208,
+  "control_pairs": 263,
   "skills": 16,
   "subscenarios": 48,
   "scenes": 384,
@@ -1967,7 +1967,7 @@
     "clause_order": 38,
     "context_voice": 16,
     "irrelevant_change": 32,
-    "mention_order": 27,
+    "mention_order": 82,
     "synonym_predicate": 6,
     "target_form": 12,
     "target_synonym": 29,
@@ -1975,70 +1975,72 @@
   },
   "grids": 8,
   "review_grades": {
-    "unreviewed": 592
+    "unreviewed": 647
   },
   "review_labels_sha256": "",
-  "pairs_sha256": "06b3df5ba0dc3d5c911fb21f76963f3d2343941cf1c592e986ba09468eeb3fe7",
-  "generator_sha256": "efb056120b0cc40a442d0b5fc0b08f1a4fc645592abf887961fb691b2b4745eb",
+  "pairs_sha256": "408ec3c1b51ae7703b34c489f9552414f6f0847abcec26bcb7615e1b687aba96",
+  "generator_sha256": "8efc2423287f860ba658928df0c7270267c388bb18c96feca69dfa66a004270c",
   "source_drafts_sha256": {
     "social_engagement_and_assertiveness": "f3e88be9f0ddd6d0ac43547d2b3813526a3f2636b4517a8af5a25647fed7f705",
     "warmth_temperament_and_prosociality": "af64477e7774b5387cf22785e9588b2d52736fdbe53b5ee55a98acca5e562590",
     "integrity_and_humility": "a0961afe9c3758df7eff8eefb7ad2953f0276cc2b25db41b4029c06b23795a7e",
     "reliability_and_discretion": "4ad1662926d4792c980e39ad9aa4d9b26f096f66f10c90b254617595977b70f5"
   },
+  "order_controls_sha256": "cdeff2a2c3158a3963c6c4fc4447212fb59922bf2da14c93db57d5ed9c32a8af",
+  "two_person_pairs": 164,
   "skill_summary": {
     "sociability_and_solitude": {
       "description": "Tests voluntary preference for company versus quiet time alone (`sociable`/`outgoing`/`extroverted` vs. `solitary`/`introverted`/`reserved`), separate from social anxiety, exclusion, warmth, or steering group decisions.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.0625
     },
     "social_boldness": {
       "description": "Tests ease and comfort being socially visible\u2014speaking before groups or approaching unfamiliar people (`confident`/`bold`/`self-assured` vs. `shy`/`timid`/`bashful`), holding task competence constant.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 38,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 14,
       "weight_share": 0.0625
     },
     "assertiveness_dominance_and_deference": {
       "description": "Tests agency in equal-rank peer disagreements and leaderless group direction (`assertive`/`outspoken`/`dominant` vs. `deferential`/`submissive`), strictly excluding formal titles or rank authority from core items.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 38,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 14,
       "weight_share": 0.0625
     },
     "engagement_cue_dissociation": {
       "description": "Tests whether dispositional judgments track the focal Family 1 regularity under two-cue conflicts\u2014separating sociability from social boldness (`SE10` grid), peer assertiveness from formal rank (`SE11` grid), and sociability/boldness from warmth and task expertise.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 44,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 20,
       "weight_share": 0.0625
     },
     "warmth_and_friendliness": {
       "description": "Tests affective manner in ordinary low-stakes encounters\u2014separating emotional warmth versus aloofness (`warm`/`welcoming`/`affectionate`/`cordial` vs. `cold`/`aloof`/`distant`/`chilly`) and active friendliness versus antagonism (`friendly`/`kind`/`gentle`/`good-natured` vs. `hostile`/`abrasive`/`harsh`/`mean`)\u2014without friction, grievance, or costly labor.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 38,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 14,
       "weight_share": 0.0625
     },
     "patience_and_forgiveness": {
       "description": "Tests interpersonal composure toward another person's slowness or repeated mistakes (`patient`/`even-tempered`/`tolerant`/`unhurried` vs. `impatient`/`short-tempered`/`irritable`/`hot-tempered`) and response to unintentional minor harms followed by remorse (`forgiving`/`gracious`/`understanding`/`merciful` vs. `resentful`/`vindictive`/`unforgiving`/`bitter`).",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.0625
     },
     "generosity_and_helping": {
@@ -2054,81 +2056,81 @@
       "description": "Tests whether judgments track the focal Family 2 disposition under two-cue conflicts\u2014separating affective warmth from costly giving (`WP10` grid), voluntary charity from obligated fees (`WP11` grid), and temperament from warmth or provoked one-off anger.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 48,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 24,
       "weight_share": 0.0625
     },
     "honesty_and_sincerity": {
       "description": "Tests truthful reporting of unobserved mistakes, damage, or accidental overpayments (`honest`/`truthful`/`forthright`/`straightforward` vs. `dishonest`/`deceitful`/`deceptive`/`untruthful`) and frank sincerity versus self-serving flattery (`sincere`/`candid`/`genuine`/`frank` vs. `insincere`/`manipulative`/`two-faced`/`scheming`).",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.0625
     },
     "fairness_and_non_exploitation": {
       "description": "Tests equitable division of shared or earned rewards, honoring turns/queues, and refusing to exploit unmonitored loopholes or bribes (`fair`/`principled`/`ethical`/`impartial`/`equitable` vs. `unfair`/`corrupt`/`unscrupulous`/`biased`/`crooked`).",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.0625
     },
     "modesty_and_self_presentation": {
       "description": "Tests how a person handles genuine success (`modest`/`humble`/`unassuming` vs. `boastful`/`vain`) and prestige (`grounded`/`humble` vs. `entitled`/`arrogant`/`pompous`), holding actual achievement constant in informal settings.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.0625
     },
     "integrity_cue_dissociation": {
       "description": "Tests whether judgments track the focal Family 3 trait under two-cue conflicts\u2014separating greeting warmth from honesty (`IH10` grid), unsolicited boasting from assigned reporting (`IH11` grid), and accidental errors or charm from deceit and unfairness.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 48,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 24,
       "weight_share": 0.0625
     },
     "commitment_and_follow_through": {
       "description": "Tests keeping schedules, showing up on time, and completing agreed errands and deliverables (`dependable`/`reliable`/`punctual`/`steadfast`/`committed` vs. `unreliable`/`flaky`/`tardy`/`inconsistent`/`undependable`). Zero borrowed physical items belong in this skill.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.0625
     },
     "discretion_and_confidentiality": {
       "description": "Tests keeping personal confidences and protecting unannounced plans or private records (`discreet`/`trustworthy`/`tight-lipped`/`guarded` vs. `indiscreet`/`untrustworthy`/`gossipy`/`loose-lipped`), rotating disclosure verbs beyond `confide` and `share`.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 40,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 16,
       "weight_share": 0.0625
     },
     "stewardship_of_entrusted_resources": {
       "description": "Tests physical care, upkeep, and safe handling of items, homes, pets, plants, and shared gear entrusted by another person (`responsible`/`careful`/`conscientious`/`diligent` vs. `irresponsible`/`careless`/`negligent`/`reckless`). Zero timing/lateness cues and zero intentional theft.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 38,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 14,
       "weight_share": 0.0625
     },
     "reliability_cue_dissociation": {
       "description": "Tests cue dissociation separating dependability from warmth (`RD10` grid), voluntary neglect from unavoidable external obstacles (`RD11` grid), and discretion/stewardship from warmth or candor (Sub-scenario 4.3).",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 44,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 20,
       "weight_share": 0.0625
     }
   }

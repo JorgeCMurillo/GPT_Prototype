@@ -1,6 +1,8 @@
 # Custom benchmark designs
 
-Choose a **design** to read what it tests, or open **examples** to read the paired contexts and expected answers. The [35 everyday spatial scenes](data/spatial_everyday_scenes/generated/review_examples.md) cover seven relations in one short review sheet.
+The [data directory](data/) has one folder for each of the 12 domains. The [overall score](evaluation/aggregation.py) weights each domain equally. See [diagnostics](diagnostics/) for separate tests of wording and shortcut use.
+
+Seven domains load [counterbalanced mention orders](evaluation/mention_order/) from their own `order_controls.csv` files. Social Properties already includes its controls in the compiled release. The examples and counts below refer to the source releases.
 
 | Design | What the design varies | Examples |
 | --- | --- | --- |
@@ -10,29 +12,19 @@ Choose a **design** to read what it tests, or open **examples** to read the pair
 | [Material properties](data/material_properties_pilot/) | What a material can contain, withstand or transmit | [Draft pairs](data/material_properties_pilot/generated/review.md) |
 | [Material dynamics](data/material_dynamics_pilot/) | How materials flow, mix, heat up, age or burn | [806 pairs](data/material_dynamics_pilot/generated/review.md) · [Answer keys](data/material_dynamics_pilot/generated/pairs.jsonl) |
 | [Agent properties](data/agent_properties_pilot/) | What a person perceives, believes, wants, can do, chooses or feels | [1,054 pairs](data/agent_properties_pilot/generated/review.md) · [Answer keys](data/agent_properties_pilot/generated/pairs.jsonl) |
-| [Social properties](data/social_properties_pilot/) | How dispositions such as sociability, honesty and reliability shape behavior | [592 pairs](data/social_properties_pilot/generated/review.md) · [Answer keys](data/social_properties_pilot/generated/pairs.jsonl) |
+| [Social properties](data/social_properties_pilot/) | How dispositions such as sociability, honesty and reliability shape behavior | [647 pairs](data/social_properties_pilot/generated/review.md) · [Answer keys](data/social_properties_pilot/generated/pairs.jsonl) |
 | [Social relations](data/social_relations_pilot/) | Who knows, supervises, helps or owes whom, and how shared goals affect decisions | [1,162 pairs](data/social_relations_pilot/generated/review.md) · [Answer keys](data/social_relations_pilot/generated/pairs.jsonl) |
 | [Social interactions](data/social_interactions_pilot/) | How people help or hinder each other, respond to requests, agree or disagree, and use threats or incentives | [481 pairs](data/social_interactions_pilot/generated/review.md) · [Answer keys](data/social_interactions_pilot/generated/pairs.jsonl) |
 | [Quantitative properties](data/quantitative_properties/) | Counts, transfers, arithmetic or evidence about relative amounts | [State updates](data/quantitative_properties/state_updates/generated/review.md) · [Comparison chains](data/quantitative_properties/comparison_chains/generated/review.md) |
-| [Spatial relations](#spatial-probes) | Direction, viewpoint, distance or movement | [Everyday scenes](data/spatial_everyday_scenes/generated/review_examples.md) · [Neutral controls](data/spatial_neutral_context_probe/generated/review_examples.md) |
+| [Spatial relations](data/spatial_relations/) | Direction, position, distance and movement | [Six scored categories](data/spatial_relations/) · [Supplemental probes](data/spatial_relations/supplemental/) |
 | [Temporal relations](data/temporal_relations_pilot/) | Event order, duration or overlap | [Pairs and boundary cases](data/temporal_relations_pilot/generated/review.md) |
-| [Equivalent comparisons](data/target_converse_pilot/) | Two ways to phrase the same comparison while keeping the contexts fixed | [Side-by-side wording](data/target_converse_pilot/generated/review.md) |
 
 ## Spatial probes
 
-The [definition probes](data/spatial_definition_probes/) test how models match spatial terms to their meanings.
-
-| Relation | Designs |
-| --- | --- |
-| Above and below | [Definitions](data/spatial_definition_probes/above_below_definition_probe/) · [Height and movement](data/above_below_situation_probe/) · [Counterexamples](data/above_below_situation_probe/counterexamples/) · [26 example pairs](data/above_below_situation_probe/counterexamples/generated/review.md) |
-| Left and right | [Fixed frame](data/left_right_situation_probe/) |
-| Front and behind | [Compact scenes](data/front_behind_situation_probe/) |
-| North, south, east and west | [Definitions](data/spatial_definition_probes/cardinal_definition_probe/) · [Situations](data/cardinal_situation_probe/) · [Minimal relations](data/cardinal_situation_probe/minimal_relations/) · [Observer turns](data/cardinal_situation_probe/observer_turn/) |
-| Close and far | [Definitions](data/spatial_definition_probes/close_far_definition_probe/) · [Situations](data/close_far_situation_probe/) · [Matched evidence](data/close_far_evidence_probe/) |
-| Closer and farther | [Movement](data/closer_farther_probe/) · [Nonnumeric evidence](data/closer_farther_probe/non_numeric/) · [Event variants](data/closer_farther_probe/event_extension/) · [Both objects move](data/closer_farther_probe/both_move_minimal/) |
-
-See the [six-category scoring design](data/spatial_benchmark/) for how the selected spatial probes are weighted.
+The [spatial benchmark](data/spatial_relations/) scores above/below, left/right, north/south, east/west, close/far and closer/farther. The [supplemental index](data/spatial_relations/supplemental/) lists separate diagnostics and the [35 everyday spatial scenes](data/spatial_relations/supplemental/spatial_everyday_scenes/generated/review_examples.md).
 
 ## Working with the designs
 
 Each suite under [data](data/) describes its own coverage and review status. Where available, `generated/` contains the compiled examples, answer keys and release manifest. For model evaluation or design checks, see the [setup and test instructions](data/README.md#setup-and-checks).
+
+**Claim scope.** These suites evaluate behavioral sensitivity to elementary regularities under controlled minimal-pair contrasts and matched controls—not direct evidence of internal mental-model representations or how many internal steps a model executes. Interpret `completion_choice` alongside `ewok_context_sensitivity` and neutral-context (`C0`) / BOS answer-prior diagnostics.

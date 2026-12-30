@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-ROOT = Path(__file__).resolve().parents[1] / "data/left_right_situation_probe"
+ROOT = Path(__file__).resolve().parents[1] / "data/spatial_relations/left_right_situation_probe"
 SPEC = importlib.util.spec_from_file_location("left_right_generator", ROOT / "generate.py")
 probe = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(probe)
@@ -111,7 +111,7 @@ def test_word_budgets(dataset, band, minimum, average, maximum):
 
 
 def test_only_applied_wording_changed_from_v1(dataset):
-    baseline = ROOT.parents[1] / "runs/research/bos_aligned_proto/left_right_situation_probe/qwen3_359m_step19500_v1/input_probes.jsonl"
+    baseline = ROOT.parents[2] / "runs/research/bos_aligned_proto/left_right_situation_probe/qwen3_359m_step19500_v1/input_probes.jsonl"
     if not baseline.exists():
         pytest.skip("Archived v1 input snapshot not available")
     old = {r["probe_id"]: r for r in map(json.loads, baseline.read_text().splitlines())}

@@ -1,13 +1,13 @@
 {
-  "version": "social_properties_v0_1",
+  "version": "social_properties_v0_2",
   "domain": "social-properties",
   "category": "social_properties",
   "families": [
     "reliability_and_discretion"
   ],
-  "pairs": 148,
+  "pairs": 161,
   "core_pairs": 96,
-  "control_pairs": 52,
+  "control_pairs": 65,
   "skills": 4,
   "subscenarios": 12,
   "scenes": 96,
@@ -658,56 +658,58 @@
     "clause_order": 10,
     "context_voice": 4,
     "irrelevant_change": 10,
-    "mention_order": 6,
+    "mention_order": 19,
     "target_form": 3,
     "target_synonym": 7,
     "tense": 12
   },
   "grids": 2,
   "review_grades": {
-    "unreviewed": 148
+    "unreviewed": 161
   },
   "review_labels_sha256": "",
-  "pairs_sha256": "e56fd674a317f06e5e76682afa8369616ab01d3ece07166b865f32056172ac5b",
-  "generator_sha256": "efb056120b0cc40a442d0b5fc0b08f1a4fc645592abf887961fb691b2b4745eb",
+  "pairs_sha256": "5dc3dab199f8e1f884ed5ec39ab2f45379ac1f4e60f377c892e069fced9a5e66",
+  "generator_sha256": "8efc2423287f860ba658928df0c7270267c388bb18c96feca69dfa66a004270c",
   "source_drafts_sha256": {
     "reliability_and_discretion": "4ad1662926d4792c980e39ad9aa4d9b26f096f66f10c90b254617595977b70f5"
   },
+  "order_controls_sha256": "cdeff2a2c3158a3963c6c4fc4447212fb59922bf2da14c93db57d5ed9c32a8af",
+  "two_person_pairs": 38,
   "skill_summary": {
     "commitment_and_follow_through": {
       "description": "Tests keeping schedules, showing up on time, and completing agreed errands and deliverables (`dependable`/`reliable`/`punctual`/`steadfast`/`committed` vs. `unreliable`/`flaky`/`tardy`/`inconsistent`/`undependable`). Zero borrowed physical items belong in this skill.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.25
     },
     "discretion_and_confidentiality": {
       "description": "Tests keeping personal confidences and protecting unannounced plans or private records (`discreet`/`trustworthy`/`tight-lipped`/`guarded` vs. `indiscreet`/`untrustworthy`/`gossipy`/`loose-lipped`), rotating disclosure verbs beyond `confide` and `share`.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 40,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 16,
       "weight_share": 0.25
     },
     "stewardship_of_entrusted_resources": {
       "description": "Tests physical care, upkeep, and safe handling of items, homes, pets, plants, and shared gear entrusted by another person (`responsible`/`careful`/`conscientious`/`diligent` vs. `irresponsible`/`careless`/`negligent`/`reckless`). Zero timing/lateness cues and zero intentional theft.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 38,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 14,
       "weight_share": 0.25
     },
     "reliability_cue_dissociation": {
       "description": "Tests cue dissociation separating dependability from warmth (`RD10` grid), voluntary neglect from unavoidable external obstacles (`RD11` grid), and discretion/stewardship from warmth or candor (Sub-scenario 4.3).",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 44,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 20,
       "weight_share": 0.25
     }
   }

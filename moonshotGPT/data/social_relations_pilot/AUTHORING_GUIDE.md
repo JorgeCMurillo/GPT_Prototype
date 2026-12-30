@@ -11,7 +11,7 @@ Reference capturing the minimal-pair expectations, iterative workflow, technical
    - Run `python -m pytest -q data/social_relations_pilot/test_generate_and_report.py`.
    - Inspect `<family>/generated/manifest.json`: confirm `"predicate_leak_warnings": []`, balanced counts across all 7 `SETTINGS`, expected grids count, and equal `weight_share` across skills.
    - Check `C1`/`C2` `SequenceMatcher` similarity (`mean_sim >= 0.78`, target `0.80–0.85+`, zero `<0.55` pairs).
-   - Once a family's 2×2 grids are drafted, run a read-only heuristic shortcut audit via `data.physical_heuristic_audit` and verify `0 / N` strict grids passed on both axes.
+   - Once a family's 2×2 grids are drafted, run a read-only heuristic shortcut audit via `diagnostics.physical_heuristic_audit` and verify `0 / N` strict grids passed on both axes.
 4. **Update `README.md`** as each skill/family completes.
 
 ## 2. Minimal-pair & relational constraints

@@ -1,5 +1,7 @@
 # Custom physical relations
 
+The default evaluation includes [counterbalanced mention orders](order_controls.csv) via the [shared loader](../../evaluation/mention_order/) and contains **609 pairs**. The source release and its review records are documented below.
+
 ## Active review
 
 The [review queue](generated/review_queue.md) groups flags by scene and includes both reviewers’ reasons, suggested edits and the original keyed outcomes. Record decisions in `human_grade` and `human_note` in the [label sheet](review_labels.csv). To refresh the queue from the active releases, run `python -m data.physical_relations_pilot.review_queue` from the repository root.
@@ -37,7 +39,7 @@ covers 538 pairs across 189 scenes. See the [initial findings](https://github.co
 
 ## Support and coupling controls
 
-The [target clause controls](support_and_coupling/README.md#target-clause-order) reverse two simultaneous outcomes in 19 pairs. The separate [comparison pilot](../target_converse_pilot/generated/review.md) tests equivalent single-clause comparisons across size, space, time and quantity.
+The [target clause controls](support_and_coupling/README.md#target-clause-order) reverse two simultaneous outcomes in 19 pairs. The separate [comparison pilot](../../diagnostics/target_converse_pilot/generated/review.md) tests equivalent single-clause comparisons across size, space, time and quantity.
 
 The following comparisons cross mention order with whether a competing cue
 agrees with the answer. The draft records below correspond to active pairs. Each row uses the same

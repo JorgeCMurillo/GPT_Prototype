@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Compile custom social-properties Markdown drafts and advisory review labels."""
 from collections import Counter, defaultdict
+import csv
 import hashlib
 import json
 import math
@@ -13,15 +14,16 @@ if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
 from data.physical_dynamics_pilot import review_labels
-from data.physical_heuristic_audit.action_verbs import action_verb_inventory
+from diagnostics.physical_heuristic_audit.action_verbs import action_verb_inventory
 from data.physical_relations_pilot import report as rel_report
 from data.social_properties_pilot import catalog, controls
 
-VERSION = "social_properties_v0_1"
+VERSION = "social_properties_v0_2"
 DOMAIN = "social-properties"
 CATEGORY = "social_properties"
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "generated"
+ORDER_CONTROLS = ROOT / "order_controls.csv"
 LABELS = ROOT / "review_labels.csv"
 
 MAX_CONTEXT_WORDS = 20
@@ -295,6 +297,40 @@ def parse_family_draft(family: str):
     return rows, skill_descriptions, subscenario_meta, hashlib.sha256(raw_bytes).hexdigest()
 
 
+def add_order_controls(rows: list[dict]) -> None:
+    """Expand the authored draft with curated rewrites, retaining each core scene."""
+    index = {r["pair_id"]: r for r in rows}
+    labels = read_labels()
+    for row in rows:
+        if row.get("control") == "mention_order":
+            row["order_source_id"] = row["parent_pair_id"]
+    with ORDER_CONTROLS.open(encoding="utf-8", newline="") as stream:
+        for entry in csv.DictReader(stream):
+            source_id = entry["order_source_id"]
+            if source_id not in index:  # The file covers all four families.
+                continue
+            source = index[source_id]
+            parent = source.get("parent_pair_id", source_id)
+            row = dict(source)
+            for field in ("tier", "cross_direction_pair_id", *controls.GRID_FIELDS):
+                row.pop(field, None)
+            c1, c2 = entry["Context1"], entry["Context2"]
+            t1, t2 = source["Target1"], source["Target2"]
+            row.update(entry)
+            row.update(
+                control="mention_order", mention_order="reversed",
+                matched=parent, matched_pair_id=parent, parent_pair_id=parent,
+                agents_detected=catalog.detect_agents(f"{c1} {c2} {t1} {t2}"),
+                context1_words=len(c1.split()), context2_words=len(c2.split()),
+                review_note=(
+                    f"{len(c1.split())}w / {len(c2.split())}w; {len(t1.split())}w / {len(t2.split())}w. "
+                    f"Reverse the order of the two people in {source_id} with the same targets."
+                ),
+            )
+            review_labels.annotate(row, labels)
+            rows.append(row)
+
+
 def _attach_parents(rows: list[dict]) -> None:
     index = {r["pair_id"]: r for r in rows}
     for row in rows:
@@ -429,6 +465,11 @@ def validate(rows: list[dict]) -> dict[str, float]:
         if not ctrl:
             continue
         parent = index[row["parent_pair_id"]]
+        if ctrl == "mention_order" and "order_source_id" in row:
+            source_id = row["order_source_id"]
+            if source_id not in index:
+                raise ValueError(f"{pid}: unknown order source {source_id}")
+            parent = index[source_id]
         if ctrl in ("mention_order", "clause_order"):
             if (row["Target1"], row["Target2"]) != (parent["Target1"], parent["Target2"]):
                 raise ValueError(f"{pid}: {ctrl} must hold targets identical to {parent['pair_id']}")
@@ -453,6 +494,8 @@ def validate(rows: list[dict]) -> dict[str, float]:
                 raise ValueError(f"{pid}: tense control must update both contexts and targets from {parent['pair_id']}")
 
     controls.grids(rows)
+    if any(r.get("version") == VERSION for r in rows):
+        controls.validate_order_pairs(rows)
     for row in rows:
         if row.get("matched") and not row.get("control") and not row.get("grid"):
             raise ValueError(f"{row['pair_id']}: matched core pair missing its grid")
@@ -518,6 +561,8 @@ def render_review(rows: list[dict], title: str, skill_descriptions: dict, famili
             for k in (*CONTROL_FIELDS, *EXTRA_TAG_FIELDS):
                 if k in row:
                     meta_parts.append(f"{k}=`{row[k]}`")
+            if "order_source_id" in row:
+                meta_parts.append(f"order_source={row['order_source_id']}")
             if "matched_pair_id" in row:
                 meta_parts.append(f"matched=`{row['matched_pair_id']}`")
             elif "matched_pair_ids" in row:
@@ -618,6 +663,8 @@ def write_release(
         "pairs_sha256": hashlib.sha256(payload.encode("utf-8")).hexdigest(),
         "generator_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
         "source_drafts_sha256": source_hashes,
+        "order_controls_sha256": hashlib.sha256(ORDER_CONTROLS.read_bytes()).hexdigest(),
+        "two_person_pairs": sum(r["agent_count"] == 2 for r in rows),
         "skill_summary": skills_meta,
     }
     (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
@@ -629,6 +676,7 @@ def build(family: str | None = None):
     all_rows, skill_descriptions, subscenario_metadata, source_hashes = [], {}, {}, {}
     for fam in targets:
         rows, sk_desc, sub_meta, digest = parse_family_draft(fam)
+        add_order_controls(rows)
         all_rows.extend(rows)
         skill_descriptions.update(sk_desc)
         subscenario_metadata.update(sub_meta)

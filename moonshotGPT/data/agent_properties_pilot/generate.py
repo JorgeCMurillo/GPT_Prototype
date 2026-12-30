@@ -14,7 +14,7 @@ if str(REPO) not in sys.path:
 
 from data.agent_properties_pilot import catalog, controls
 from data.physical_dynamics_pilot import review_labels
-from data.physical_heuristic_audit.action_verbs import action_verb_inventory
+from diagnostics.physical_heuristic_audit.action_verbs import action_verb_inventory
 from data.physical_relations_pilot import report as rel_report
 
 VERSION = "agent_properties_v0_1"

@@ -5,7 +5,7 @@ from collections import Counter
 
 import pytest
 
-from data.front_behind_situation_probe.generate import (
+from data.spatial_relations.supplemental.front_behind_situation_probe.generate import (
     ROOT, answer, build, canonical_cases, reflect, relation, validate_rows,
 )
 

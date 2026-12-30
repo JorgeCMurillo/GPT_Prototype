@@ -28,7 +28,13 @@ def release_dir(category: str = "all") -> Path:
     raise ValueError(f"Unknown material_properties category: {category!r}")
 
 
-def load_dataset(category: str = "all", pairs_path: Path | None = None):
+def load_dataset(category="all", pairs_path=None, *, balanced=True):
+    """Load the balanced evaluation. Explicit snapshots keep their original rows."""
+    from evaluation.mention_order import load
+    return load("material_properties", category, pairs_path, balanced, load_base_dataset, hierarchical_weights)
+
+
+def load_base_dataset(category: str = "all", pairs_path: Path | None = None):
     """Load and validate a compiled material-properties release and its weights."""
     out_dir = release_dir(category)
     path = Path(pairs_path) if pairs_path is not None else out_dir / "pairs.jsonl"

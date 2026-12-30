@@ -1,5 +1,7 @@
 # Custom physical dynamics (`physical_dynamics_v0_4`)
 
+The default evaluation includes [counterbalanced mention orders](order_controls.csv) via the [shared loader](../../evaluation/mention_order/) and contains **1,223 pairs**. The source release and its review records are documented below.
+
 These paired scenes test one-step predictions about motion and reverse inferences from observed motion. The original v0.2 release predates the EWoK comparison. That comparison informed the choice of the new rolling cues in v0.3. The v0.1 draft filenames remain stable. Use the version and manifest hashes to distinguish releases.
 
 ## Fluid drag wording in v0.4

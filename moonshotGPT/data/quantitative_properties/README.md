@@ -147,9 +147,23 @@ choice, they compare context-wise target preferences.
 [reporter](report.py) implements balanced aggregate scoring and optional matched
 control reporting. An initial model evaluation is available in the
 Qwen3 report (local file `runs/research/quantitative_properties/qwen3_778m_finewebedu_20b_context_controls_20261210/report.md`).
-There is no combined
-quantitative-domain score. Do not pool raw rows: static comparison would
-dominate because it has more generated variants.
+
+### Domain score
+
+The full evaluator averages the six ability scores equally. Static cardinality,
+additive updates, multiplicative updates, invariance and arithmetic boundaries
+each receive 1/6. The last sixth is the mean of comparison and determinacy,
+so each of those two groups receives 1/12. Each group keeps its own design
+weights. Pooling pairs would give static cardinality 992 of 1,590 votes.
+
+The evaluator writes `quantitative_properties.accuracy` in the run summary
+when all seven groups are present. Optional controls and number variants
+carry no extra weight. A run with event pairs uses its expanded group scores.
+The twelve-domain comparison uses the original groups, with each domain worth
+1/12 of the overall score. Apply these means separately to each metric before
+rounding. See [the aggregation code](../../evaluation/aggregation.py).
+
+### Pair scoring
 
 For each pair, inference supplies four conditional target log likelihoods:
 
@@ -211,8 +225,8 @@ affected people and each family's feasible contrasts and target perspectives.
 Chain comparisons give each of four contrast groups 25%, balancing chain
 patterns and unequal directions and averaging six variants within each basic
 design. Chain determinacy is a separate score with 25% per basic design and
-six variants averaged within each. No pooled chain comparison/determinacy
-headline is defined. The default model evaluator includes both chain groups.
+six variants averaged within each. The domain score averages these two group scores
+equally for the comparison-chain ability. The default model evaluator includes both chain groups.
 The report saves
 likelihoods, margins, weights, per-item decisions, per-ability breakdowns, input
 copies and hashes; it does not overwrite an existing report directory.

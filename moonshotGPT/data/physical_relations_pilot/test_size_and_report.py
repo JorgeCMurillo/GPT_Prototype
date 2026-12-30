@@ -38,7 +38,7 @@ def previous_rows():
 
 class SizeScoringTests(unittest.TestCase):
     def setUp(self):
-        self.rows, self.weights, _ = report.load_dataset("size")
+        self.rows, self.weights, _ = report.load_base_dataset("size")
 
     def test_generated_artifacts_and_item_content_are_preserved(self):
         self.assertEqual(self.rows, generate.build())
@@ -494,8 +494,8 @@ class SizeScoringTests(unittest.TestCase):
                 generate.validate(rows)
 
     def test_mixed_report_preserves_fit_design_weights(self):
-        rows, weights, _ = report.load_dataset("all")
-        fit_rows, fit_weights, _ = report.load_dataset("fit")
+        rows, weights, _ = report.load_base_dataset("all")
+        fit_rows, fit_weights, _ = report.load_base_dataset("fit")
         n_cats = len(report.DATASETS)
         for row in fit_rows:
             self.assertAlmostEqual(weights[row["pair_id"]], fit_weights[row["pair_id"]] / n_cats)
@@ -517,7 +517,7 @@ class SizeScoringTests(unittest.TestCase):
             scores.write_bytes(report.encode_records(records))
             for method, expected in (("ewok_context_sensitivity", 1.0), ("completion_choice", 0.5)):
                 out = root / method
-                report.main(["--category", "size", "--scores", str(scores),
+                report.main(["--category", "size", "--pairs", str(generate.OUT / "pairs.jsonl"), "--scores", str(scores),
                              "--scoring-method", method, "--output-dir", str(out)])
                 summary = json.loads((out / "summary.json").read_text())
                 self.assertAlmostEqual(summary["accuracy"], expected)

@@ -12,7 +12,7 @@ Use this guide to design matched pairs and check whether the wording gives away 
    - Inspect `<family>/generated/manifest.json`: confirm `"predicate_leak_warnings": []`, equal `weight_share` across skills, expected `grids` count, and balanced counts across all 7 settings.
    - Check `C1`/`C2` `SequenceMatcher` similarity (`mean_sim >= 0.78`, aim for `0.80–0.85+`, zero `<0.55` pairs).
    - Scan top context/target verbs, redundant/stacked context adjectives, and target comparatives/repeated frames (e.g., `would rather`, `prefers`, `feels`).
-   - Run a **read-only heuristic shortcut audit** using `data.physical_heuristic_audit` (`learned_cues`, fixed rules, `generic_logistic`, `full_logistic`, `generic_tree`, `full_tree`) without writing scratch scripts into the repo; verify **`0 / N` strict grids passed** on both `completion_choice` and `context_sensitivity`.
+   - Run a **read-only heuristic shortcut audit** using `diagnostics.physical_heuristic_audit` (`learned_cues`, fixed rules, `generic_logistic`, `full_logistic`, `generic_tree`, `full_tree`) without writing scratch scripts into the repo; verify **`0 / N` strict grids passed** on both `completion_choice` and `context_sensitivity`.
 4. **Update `README.md`** with the completed family's counts and grid count.
 
 ## 2. Minimal-pair & linguistic expectations

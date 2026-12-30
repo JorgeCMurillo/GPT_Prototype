@@ -19,10 +19,10 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from evaluation import ewok
-from data.spatial_everyday_scenes import prompt_scoring as prompted
+from evaluation import ewok, precision
+from data.spatial_relations.supplemental.spatial_everyday_scenes import prompt_scoring as prompted
 
-DATA = ROOT / 'data/spatial_everyday_scenes'
+DATA = ROOT / 'data/spatial_relations/supplemental/spatial_everyday_scenes'
 KEYS = ('C1T1', 'C1T2', 'C2T1', 'C2T2')
 
 
@@ -77,6 +77,7 @@ def summarize(rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    precision.add_dtype_argument(parser)
     parser.add_argument('--model', required=True)
     parser.add_argument('--output-dir', type=Path, required=True)
     parser.add_argument('--batch-size', type=int, default=8)
@@ -95,7 +96,13 @@ def main():
     assert len(rows) == 35 and len({r['probe_id'] for r in rows}) == 35
     template = (DATA / 'true_false_prompt.txt').read_text()
     existing_prompt = ROOT.parent / 'hf_ewok_eval/prompts/qwen3_statement_logprob/statement_support_true_false.txt'
-    assert template == existing_prompt.read_text()
+    if existing_prompt.is_file():
+        assert template == existing_prompt.read_text()
+    # The standalone benchmark checkout includes the rendered prompts.
+    for line in (DATA / 'generated/true_false.jsonl').read_text().splitlines():
+        example = json.loads(line)
+        assert example['prompt'] == prompted._render_statement_prompt(
+            template_text=template, context_text=example['context'], statement_text=example['statement'])
     out = args.output_dir.resolve()
     out.mkdir(parents=True, exist_ok=False)
     for name in ('probes.jsonl', 'true_false.jsonl', 'manifest.json'):
@@ -107,7 +114,8 @@ def main():
     tokenizer.padding_side = 'right'
     if tokenizer.pad_token_id is None:
         tokenizer.pad_token = tokenizer.eos_token
-    model = AutoModelForCausalLM.from_pretrained(model_path, dtype=torch.float32, local_files_only=True).to('cuda:0').eval()
+    model = AutoModelForCausalLM.from_pretrained(model_path, dtype=precision.weight_dtype(args), local_files_only=True).to('cuda:0').eval()
+    model.config.use_cache = False
     model.config.pad_token_id = tokenizer.pad_token_id
     label_texts = {'True': args.true_token, 'False': args.false_token}
     label_ids = {label: tokenizer.encode(args.answer_separator + text, add_special_tokens=False)
@@ -161,7 +169,7 @@ def main():
         dataset_version=json.loads((out / 'input_manifest.json').read_text())['version'],
         dataset_sha256=hashlib.sha256((out / 'input_probes.jsonl').read_bytes()).hexdigest(),
         user_review='User accepted examples before requesting this baseline; input snapshot retains generation-time pending status.',
-        dtype='float32', device='cuda:0', cuda_visible_devices=os.environ.get('CUDA_VISIBLE_DEVICES'),
+        **precision.metadata(args), device='cuda:0', cuda_visible_devices=os.environ.get('CUDA_VISIBLE_DEVICES'),
         gpu=torch.cuda.get_device_name(0), torch_version=torch.__version__, transformers_version=transformers.__version__,
         batch_size=args.batch_size, parameters=sum(p.numel() for p in model.parameters()),
         label_token_ids=label_ids, elapsed_seconds=time.monotonic()-started,
@@ -177,7 +185,7 @@ def main():
     (out / 'summary.json').write_text(json.dumps(result, indent=2) + '\n')
     overall = result['overall']
     report = ['# ' + args.title, '',
-              f'Dataset v{result["dataset_version"]}: 35 paired scenes; physical GPU {result["cuda_visible_devices"]}; float32.', '',
+              f'Dataset v{result["dataset_version"]}: 35 paired scenes; physical GPU {result["cuda_visible_devices"]}. Weights use {args.dtype} and log-softmax uses float32.', '',
               '| Measure | Regular completion score | True/False margin score |',
               '|---|---:|---:|']
     for kind, label in (('completion', 'Choose T1/T2 within a fixed context'), ('context', 'Choose C1/C2 for a fixed statement')):

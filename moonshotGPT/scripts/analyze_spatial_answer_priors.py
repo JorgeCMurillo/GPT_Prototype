@@ -12,7 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from data.spatial_benchmark.length_diagnostic import load_comparisons
+from evaluation import precision
+from data.spatial_relations.length_diagnostic import load_comparisons
 
 
 def relation(text):
@@ -137,11 +138,16 @@ def pair_table(rows, priors):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--manifest', type=Path, default=ROOT / 'data/spatial_benchmark/qwen3_step19500_shortened_v2.json')
+    precision.add_dtype_argument(parser)
+    parser.add_argument('--manifest', type=Path, default=ROOT / 'data/spatial_relations/qwen3_step19500_shortened_v2.json')
     parser.add_argument('--output-dir', type=Path, required=True)
     parser.add_argument('--batch-size', type=int, default=12)
     args = parser.parse_args()
-    comparisons, provenance = load_comparisons(json.loads(args.manifest.read_text()), ROOT)
+    manifest = json.loads(args.manifest.read_text())
+    for spec in manifest["sources"]:
+        for path in spec["metadata_paths"]:
+            precision.require_matching_precision(args, json.loads((ROOT / path).read_text()))
+    comparisons, provenance = load_comparisons(manifest, ROOT)
     model_path = provenance['model']
     extras = []
     extra_sources = {}
@@ -151,6 +157,7 @@ def main():
     ):
         directory = ROOT / 'runs/research/bos_aligned_proto' / rel
         metadata = json.loads((directory / 'summary.json').read_text())
+        precision.require_matching_precision(args, metadata)
         assert metadata['model'] == model_path and metadata['score_reduction'] == 'mean'
         source = directory / 'item_scores.jsonl'
         rows = [json.loads(l) for l in source.read_text().splitlines()]
@@ -176,7 +183,7 @@ def main():
     if tokenizer.pad_token_id is None: tokenizer.pad_token = tokenizer.eos_token
     tokenizer.padding_side = 'right'
     model = AutoModelForCausalLM.from_pretrained(model_path, local_files_only=True,
-        torch_dtype=torch.float32, attn_implementation='eager').to('cuda').eval()
+        torch_dtype=precision.weight_dtype(args), attn_implementation='eager').to('cuda').eval()
     model.config.use_cache = False
     model.config.pad_token_id = tokenizer.pad_token_id
     priors = {}
@@ -211,7 +218,7 @@ def main():
         writer.writeheader(); writer.writerows(pairs)
     scopes = {cat: [r for r in all_rows if r['category'] == cat] for cat in sorted({r['category'] for r in all_rows})}
     scopes['overall_six_categories'] = main_rows
-    result = {'model': model_path, 'dtype': 'float32', 'attention': 'eager',
+    result = {'model': model_path, **precision.metadata(args), 'attention': 'eager',
               'torch': torch.__version__, 'transformers': transformers.__version__,
               'bos_token_id': resolve_bos_token_id(tokenizer), 'unique_answers': len(priors),
               'convention': 'P(target as written | evaluator BOS), no scenario, no added leading space, no EOS; full answer, not bare relation word',

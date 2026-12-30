@@ -1,6 +1,6 @@
 # Social properties: social_engagement_and_assertiveness
 
-Compiled release `social_properties_v0_1` containing **148 pairs** across **1 family**, **4 skills**, **12 sub-scenarios**, and **96 scenes**.
+Compiled release `social_properties_v0_2` containing **159 pairs** across **1 family**, **4 skills**, **12 sub-scenarios**, and **96 scenes**.
 
 Context1 supports Target1; Context2 supports Target2.
 
@@ -10,12 +10,12 @@ Equal family weight -> equal skills within family -> equal sub-scenarios within 
 
 | Family | Skill | Sub-scenarios | Scenes | Pairs (core + ctrl) | Share of score |
 | --- | --- | ---: | ---: | ---: | ---: |
-| `social_engagement_and_assertiveness` | `sociability_and_solitude` | 3 | 24 | 37 (24 + 13) | 25.00% |
-| `social_engagement_and_assertiveness` | `social_boldness` | 3 | 24 | 37 (24 + 13) | 25.00% |
-| `social_engagement_and_assertiveness` | `assertiveness_dominance_and_deference` | 3 | 24 | 37 (24 + 13) | 25.00% |
-| `social_engagement_and_assertiveness` | `engagement_cue_dissociation` | 3 | 24 | 37 (24 + 13) | 25.00% |
+| `social_engagement_and_assertiveness` | `sociability_and_solitude` | 3 | 24 | 39 (24 + 15) | 25.00% |
+| `social_engagement_and_assertiveness` | `social_boldness` | 3 | 24 | 38 (24 + 14) | 25.00% |
+| `social_engagement_and_assertiveness` | `assertiveness_dominance_and_deference` | 3 | 24 | 38 (24 + 14) | 25.00% |
+| `social_engagement_and_assertiveness` | `engagement_cue_dissociation` | 3 | 24 | 44 (24 + 20) | 25.00% |
 
-## Family: `social_engagement_and_assertiveness` (96 scenes, 148 pairs)
+## Family: `social_engagement_and_assertiveness` (96 scenes, 159 pairs)
 
 ### SE01a (skill=`sociability_and_solitude` | sub=`invitations_and_hosting` | `maya_sunday_cycling` | design=`trait_swap__concept_swap` | dir=`forward` | review=`unreviewed` | words=C:11/11, T:5/4 | tier=`simple_baseline` | setting=`sport_recreation` | regularity_id=`se_group_cycling` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`1` | valence_alignment=`neutral` | cross_direction_pair_id=`SE03a`)
 
@@ -305,7 +305,7 @@ Review: 12w / 12w; 6w / 6w. Matched clause-order control of SE02b preserving exa
 
 Review: 13w / 13w; 5w / 6w. Matched past-tense control of SE02c updating both contexts and targets.
 
-### SE02l (skill=`sociability_and_solitude` | sub=`spontaneous_conversation_and_lingering` | `jude_mia_hallway_walk` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:5/5 | control=`mention_order` | mention_order=`secondary_first` | setting=`workplace` | regularity_id=`se_walk_together` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`2` | valence_alignment=`neutral` | matched=`SE02e` | parent=`SE02e`)
+### SE02l (skill=`sociability_and_solitude` | sub=`spontaneous_conversation_and_lingering` | `jude_mia_hallway_walk` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:5/5 | control=`mention_order` | mention_order=`secondary_first` | setting=`workplace` | regularity_id=`se_walk_together` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`2` | valence_alignment=`neutral` | order_source=SE02e | matched=`SE02e` | parent=`SE02e`)
 
 **Context1:** Mia is reserved and Jude is outgoing as colleagues stroll to the lot.
 
@@ -725,7 +725,7 @@ Review: 12w / 12w; 6w / 5w. Approaching unfamiliar craftsperson at market booth.
 
 Review: 11w / 11w; 6w / 6w. Matched past-tense control of SE05a updating both contexts and targets.
 
-### SE05j (skill=`social_boldness` | sub=`approaching_strangers_and_new_groups` | `kate_mia_running_club` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:4/4 | control=`mention_order` | mention_order=`secondary_first` | setting=`sport_recreation` | regularity_id=`se_running_club` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`2` | valence_alignment=`neutral` | matched=`SE05b` | parent=`SE05b`)
+### SE05j (skill=`social_boldness` | sub=`approaching_strangers_and_new_groups` | `kate_mia_running_club` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:4/4 | control=`mention_order` | mention_order=`secondary_first` | setting=`sport_recreation` | regularity_id=`se_running_club` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`2` | valence_alignment=`neutral` | order_source=SE05b | matched=`SE05b` | parent=`SE05b`)
 
 **Context1:** Mia is bashful and Kate is confident beside an unfamiliar running club.
 
@@ -1169,7 +1169,7 @@ Review: 12w / 12w; 6w / 5w. Leaderless kayak launch at dock.
 
 Review: 12w / 12w; 7w / 6w. Matched synonym-predicate control replacing stall with pause.
 
-### SE08j (skill=`assertiveness_dominance_and_deference` | sub=`taking_charge_and_directing_peers` | `rosa_owen_study_split` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:5/5 | control=`mention_order` | mention_order=`secondary_first` | setting=`school_study` | regularity_id=`se_study_assign` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`2` | valence_alignment=`neutral` | matched=`SE08b` | parent=`SE08b`)
+### SE08j (skill=`assertiveness_dominance_and_deference` | sub=`taking_charge_and_directing_peers` | `rosa_owen_study_split` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:12/12, T:5/5 | control=`mention_order` | mention_order=`secondary_first` | setting=`school_study` | regularity_id=`se_study_assign` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`2` | valence_alignment=`neutral` | order_source=SE08b | matched=`SE08b` | parent=`SE08b`)
 
 **Context1:** Owen is deferential and Rosa is assertive in a leaderless study group.
 
@@ -1517,7 +1517,7 @@ Review: 12w / 12w; 3w / 3w. Grid SE11 aligned cell, correct agent first; parent 
 
 Review: 12w / 12w; 3w / 3w. Grid SE11 conflicting cell, correct agent first; parent for SE11d.
 
-### SE11c (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `leo_ben_aligned` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | cue_alignment=`aligned` | setting=`workplace` | regularity_id=`se_rank_vs_assert` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`aligned` | grid=`SE11` | row_factor=`aligned` | column_factor=`correct_second` | matched=`SE11a` | parent=`SE11a`)
+### SE11c (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `leo_ben_aligned` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | cue_alignment=`aligned` | setting=`workplace` | regularity_id=`se_rank_vs_assert` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`aligned` | grid=`SE11` | row_factor=`aligned` | column_factor=`correct_second` | order_source=SE11a | matched=`SE11a` | parent=`SE11a`)
 
 **Context1:** Intern Ben yields quietly, while director Leo voices strong objections off duty.
 
@@ -1529,7 +1529,7 @@ Review: 12w / 12w; 3w / 3w. Grid SE11 conflicting cell, correct agent first; par
 
 Review: 12w / 12w; 3w / 3w. Grid SE11 aligned cell, correct agent second preserving exact word bags.
 
-### SE11d (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `leo_ben_conflicting` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | cue_alignment=`conflicting` | setting=`workplace` | regularity_id=`se_rank_vs_assert` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | grid=`SE11` | row_factor=`conflicting` | column_factor=`correct_second` | matched=`SE11b` | parent=`SE11b`)
+### SE11d (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `leo_ben_conflicting` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | cue_alignment=`conflicting` | setting=`workplace` | regularity_id=`se_rank_vs_assert` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | grid=`SE11` | row_factor=`conflicting` | column_factor=`correct_second` | order_source=SE11b | matched=`SE11b` | parent=`SE11b`)
 
 **Context1:** Director Ben yields quietly, while intern Leo voices strong objections off duty.
 
@@ -1613,7 +1613,7 @@ Review: 12w / 12w; 3w / 3w. Conflicting junior vs veteran calling transit detour
 
 Review: 12w / 12w; 3w / 3w. Conflicting guest vs host setting game rules.
 
-### SE11k (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `hana_zara_rookie` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | setting=`sport_recreation` | regularity_id=`se_rank_pickup` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | matched=`SE11e` | parent=`SE11e`)
+### SE11k (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `hana_zara_rookie` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`secondary_first` | setting=`sport_recreation` | regularity_id=`se_rank_pickup` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | order_source=SE11e | matched=`SE11e` | parent=`SE11e`)
 
 **Context1:** Senior Zara follows along quietly, while rookie Hana steers the pickup huddle.
 
@@ -1792,3 +1792,135 @@ Review: 12w / 12w; 3w / 3w. Matched target-synonym control of SE12e.
 **Target2:** Nora is confident.
 
 Review: 13w / 13w; 3w / 3w. Matched irrelevant-change control adding a blue binder.
+
+### SE01n (skill=`sociability_and_solitude` | sub=`invitations_and_hosting` | `leo_nora_festival_carpool` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:4/4 | control=`mention_order` | mention_order=`reversed` | setting=`street_transit` | regularity_id=`se_festival_carpool` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`2` | valence_alignment=`neutral` | order_source=SE01c | matched=`SE01c` | parent=`SE01c`)
+
+**Context1:** Nora is solitary and Leo is sociable as coworkers plan a festival carpool.
+
+**Context2:** Leo is solitary and Nora is sociable as coworkers plan a festival carpool.
+
+**Target1:** Leo joins the carpool.
+
+**Target2:** Nora joins the carpool.
+
+Review: 13w / 13w; 4w / 4w. Reverse the order of the two people in SE01c with the same targets.
+
+### SE01o (skill=`sociability_and_solitude` | sub=`invitations_and_hosting` | `leo_nora_festival_carpool` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:15/15, T:4/4 | control=`mention_order` | context_voice=`passive` | mention_order=`reversed` | setting=`street_transit` | regularity_id=`se_festival_carpool` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`2` | valence_alignment=`neutral` | order_source=SE01m | matched=`SE01c` | parent=`SE01c`)
+
+**Context1:** Nora is solitary and Leo is sociable as a festival carpool is planned by coworkers.
+
+**Context2:** Leo is solitary and Nora is sociable as a festival carpool is planned by coworkers.
+
+**Target1:** Leo joins the carpool.
+
+**Target2:** Nora joins the carpool.
+
+Review: 15w / 15w; 4w / 4w. Reverse the order of the two people in SE01m with the same targets.
+
+### SE04n (skill=`social_boldness` | sub=`speaking_and_performing_before_groups` | `rosa_kate_demo_swap` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:5/5 | control=`mention_order` | mention_order=`reversed` | setting=`school_study` | regularity_id=`se_live_demo` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`2` | valence_alignment=`neutral` | order_source=SE04h | matched=`SE04h` | parent=`SE04h`)
+
+**Context1:** Kate is timid and Rosa is bold as both know the debate case.
+
+**Context2:** Rosa is timid and Kate is bold as both know the debate case.
+
+**Target1:** Rosa leads the live debate.
+
+**Target2:** Kate leads the live debate.
+
+Review: 13w / 13w; 5w / 5w. Reverse the order of the two people in SE04h with the same targets.
+
+### SE07n (skill=`assertiveness_dominance_and_deference` | sub=`voicing_dissent_and_standing_ground` | `leo_sam_deadline_swap` | design=`role_swap__variable_swap` | dir=`forward` | review=`unreviewed` | words=C:13/13, T:5/5 | control=`mention_order` | mention_order=`reversed` | setting=`workplace` | regularity_id=`se_deadline_dissent` | queried_property=`social_behavior` | inference_strength=`expected` | antecedent_type=`trait_disposition` | agent_count=`2` | valence_alignment=`neutral` | order_source=SE07h | matched=`SE07h` | parent=`SE07h`)
+
+**Context1:** Sam is deferential and Leo is assertive when peers float an impossible deadline.
+
+**Context2:** Leo is deferential and Sam is assertive when peers float an impossible deadline.
+
+**Target1:** Leo pushes back right away.
+
+**Target2:** Sam pushes back right away.
+
+Review: 13w / 13w; 5w / 5w. Reverse the order of the two people in SE07h with the same targets.
+
+### SE11n (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `maya_rosa_school` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`reversed` | cue_alignment=`conflicting` | setting=`school_study` | regularity_id=`se_rank_club` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | order_source=SE11f | matched=`SE11f` | parent=`SE11f`)
+
+**Context1:** Chair Rosa nods quietly off duty, while freshman Maya challenges weak plans.
+
+**Context2:** Chair Maya nods quietly off duty, while freshman Rosa challenges weak plans.
+
+**Target1:** Maya is assertive.
+
+**Target2:** Rosa is assertive.
+
+Review: 12w / 12w; 3w / 3w. Reverse the order of the two people in SE11f with the same targets.
+
+### SE11o (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `eli_owen_trail` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`reversed` | cue_alignment=`conflicting` | setting=`outdoor_nature` | regularity_id=`se_rank_hike` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | order_source=SE11g | matched=`SE11g` | parent=`SE11g`)
+
+**Context1:** Guide Owen trails behind quietly, while newcomer Eli picks the group fork.
+
+**Context2:** Guide Eli trails behind quietly, while newcomer Owen picks the group fork.
+
+**Target1:** Eli is assertive.
+
+**Target2:** Owen is assertive.
+
+Review: 12w / 12w; 3w / 3w. Reverse the order of the two people in SE11g with the same targets.
+
+### SE11p (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `priya_clara_cafe` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`reversed` | cue_alignment=`conflicting` | setting=`shop_cafe` | regularity_id=`se_rank_cafe` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | order_source=SE11h | matched=`SE11h` | parent=`SE11h`)
+
+**Context1:** Manager Clara yields off shift, while trainee Priya corrects the group order.
+
+**Context2:** Manager Priya yields off shift, while trainee Clara corrects the group order.
+
+**Target1:** Priya is assertive.
+
+**Target2:** Clara is assertive.
+
+Review: 12w / 12w; 3w / 3w. Reverse the order of the two people in SE11h with the same targets.
+
+### SE11q (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `kenji_jude_transit` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`reversed` | cue_alignment=`conflicting` | setting=`street_transit` | regularity_id=`se_rank_transit` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | order_source=SE11i | matched=`SE11i` | parent=`SE11i`)
+
+**Context1:** Veteran Jude follows quietly behind, while junior Kenji calls the detour route.
+
+**Context2:** Veteran Kenji follows quietly behind, while junior Jude calls the detour route.
+
+**Target1:** Kenji is assertive.
+
+**Target2:** Jude is assertive.
+
+Review: 12w / 12w; 3w / 3w. Reverse the order of the two people in SE11i with the same targets.
+
+### SE11r (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `nora_amina_home` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`reversed` | cue_alignment=`conflicting` | setting=`household` | regularity_id=`se_rank_home` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | order_source=SE11j | matched=`SE11j` | parent=`SE11j`)
+
+**Context1:** Host Amina goes along silently, while guest Nora sets the game rules.
+
+**Context2:** Host Nora goes along silently, while guest Amina sets the game rules.
+
+**Target1:** Nora is assertive.
+
+**Target2:** Amina is assertive.
+
+Review: 12w / 12w; 3w / 3w. Reverse the order of the two people in SE11j with the same targets.
+
+### SE11s (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `maya_rosa_school` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:12/12, T:3/3 | control=`mention_order` | mention_order=`reversed` | tense=`past` | setting=`school_study` | regularity_id=`se_rank_club` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | order_source=SE11l | matched=`SE11f` | parent=`SE11f`)
+
+**Context1:** Chair Rosa nodded quietly off duty, while freshman Maya challenged weak plans.
+
+**Context2:** Chair Maya nodded quietly off duty, while freshman Rosa challenged weak plans.
+
+**Target1:** Maya was assertive.
+
+**Target2:** Rosa was assertive.
+
+Review: 12w / 12w; 3w / 3w. Reverse the order of the two people in SE11l with the same targets.
+
+### SE11t (skill=`engagement_cue_dissociation` | sub=`formal_authority_vs_assertiveness` | `eli_owen_trail` | design=`role_swap__variable_swap` | dir=`reverse_diagnostic` | review=`unreviewed` | words=C:14/14, T:3/3 | control=`mention_order` | context_voice=`passive` | mention_order=`reversed` | setting=`outdoor_nature` | regularity_id=`se_rank_hike` | queried_property=`assertiveness` | inference_strength=`expected` | antecedent_type=`social_cue_conflict` | agent_count=`2` | valence_alignment=`conflicting` | order_source=SE11m | matched=`SE11g` | parent=`SE11g`)
+
+**Context1:** Guide Owen trails behind quietly, while the group fork is picked by newcomer Eli.
+
+**Context2:** Guide Eli trails behind quietly, while the group fork is picked by newcomer Owen.
+
+**Target1:** Eli is assertive.
+
+**Target2:** Owen is assertive.
+
+Review: 14w / 14w; 3w / 3w. Reverse the order of the two people in SE11m with the same targets.

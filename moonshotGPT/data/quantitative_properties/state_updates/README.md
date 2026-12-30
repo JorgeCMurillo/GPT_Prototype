@@ -163,8 +163,8 @@ pair's accuracy is the average of its two context judgments. Ties are incorrect.
 Each greater/less or directional equality row therefore has weight **1/96**;
 each equal/unequal row has weight **1/192**. Raw pooling would overweight the
 equal/unequal block. The headline is one balanced accuracy. No 50/50 numeric versus
-structural split applies to this numeric-only core; a combined quantitative-domain
-score has not been defined. Repeated target variants are not independent situations,
+structural split applies to this numeric-only core. Additive updates receive
+1/6 of the [domain score](../README.md#domain-score). Repeated target variants are not independent situations,
 and no confidence interval is defined.
 
 From the repository root, using Python 3 standard library only:

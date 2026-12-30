@@ -36,6 +36,7 @@ SOCIAL_PROP_SLICE_FIELDS = (
 SOCIAL_PROP_ITEM_FIELDS = (
     *SOCIAL_PROP_SLICE_FIELDS,
     "cross_direction_pair_id",
+    "order_source_id",
 )
 
 
@@ -61,6 +62,16 @@ def load_dataset(category: str = "all", pairs_path: Path | None = None):
     return rows, weights, pair_bytes
 
 
+def balanced_core(rows: list[dict]) -> list[dict]:
+    """Keep the core, its order counterparts and all cells of the eight grids."""
+    core = {r["pair_id"] for r in rows if not r.get("control")}
+    subset = [r for r in rows if not r.get("control") or r.get("grid") or (
+        r.get("control") == "mention_order" and r.get("order_source_id", r["parent_pair_id"]) in core
+    )]
+    controls.validate_order_pairs(subset)
+    return subset
+
+
 def hierarchical_weights(rows: list[dict]) -> dict[str, float]:
     return rel_report.hierarchical_weights(rows, generate.HIERARCHY_LEVELS)
 
@@ -73,7 +84,8 @@ def matched_control_diagnostics(rows: list[dict], decisions: dict[str, tuple[int
         ctrl = row.get("control")
         if not ctrl:
             continue
-        parent_id = row["parent_pair_id"]
+        # A tense or voice variant can itself have a reversed counterpart.
+        parent_id = row.get("order_source_id", row["parent_pair_id"])
         p_ok = decisions[parent_id] == (1, 1)
         c_ok = decisions[row["pair_id"]] == (1, 1)
         bucket = by_type.setdefault(

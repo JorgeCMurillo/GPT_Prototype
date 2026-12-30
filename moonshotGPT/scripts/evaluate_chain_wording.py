@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from evaluation import precision
 from data.quantitative_properties import report
 from data.quantitative_properties.comparison_chains import generate as chains
 from scripts.evaluate_quantitative_properties import likelihood_records
@@ -73,6 +74,7 @@ def completion_diagnostics(records, rows, weights):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    precision.add_dtype_argument(parser)
     parser.add_argument("--model", required=True)
     parser.add_argument("--model-id", required=True)
     parser.add_argument("--revision", required=True)
@@ -110,14 +112,14 @@ def main():
             raise ValueError("Invalid context/target token boundary")
     bos = ewok.resolve_bos_token_id(tokenizer)
     model = AutoModelForCausalLM.from_pretrained(args.model, local_files_only=True, trust_remote_code=False,
-                                               torch_dtype=torch.float32, attn_implementation="eager")
+                                               torch_dtype=precision.weight_dtype(args), attn_implementation="eager")
     model.to(args.device).eval()
     model.config.use_cache = False
     model.config.pad_token_id = tokenizer.pad_token_id
     out = args.out_dir
     out.mkdir(parents=True, exist_ok=False)
     metadata = dict(model_id=args.model_id, model_path=str(Path(args.model).resolve()), revision=args.revision,
-                    created_utc=datetime.now(timezone.utc).isoformat(), device=args.device, dtype="float32",
+                    created_utc=datetime.now(timezone.utc).isoformat(), device=args.device, **precision.metadata(args),
                     attention="eager", tf32=False, batch_size=args.batch_size, unique_sequences=len(keys),
                     torch=torch.__version__, transformers=transformers.__version__,
                     bos_token_id=bos, styles=STYLES, changed_factor="equality-premise wording only",
@@ -125,6 +127,7 @@ def main():
     (out / "run_metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
     (out / "evaluator.py").write_bytes(Path(__file__).read_bytes())
     (out / "benchmark_reporter.py").write_bytes(Path(report.__file__).read_bytes())
+    (out / "precision.py").write_bytes(Path(precision.__file__).read_bytes())
     (out / "shared_likelihood_evaluator.py").write_bytes(Path(ewok.__file__).read_bytes())
     model.config.to_json_file(out / "model_config.json")
     for name, data in source_bytes.items():
@@ -185,7 +188,7 @@ def main():
         validation="token reductions reconstructed; direct likelihood sanity check passed; exact matched targets and gold retained"), indent=2) + "\n")
     lines = [f"# Chain wording diagnostic: {args.model_id}", "",
              "Only equality premises change. Conclusions and all gold answers are held fixed.",
-             "Mean full-target likelihood; float32/eager; no PMI; ties incorrect.", "",
+             f"Mean full-target likelihood with {args.dtype} weights, eager attention and float32 log-softmax. No PMI. Ties count as incorrect.", "",
              "| Equality premise wording | Comparison context sensitivity | Comparison choice | Determinacy context sensitivity | Determinacy choice |",
              "| --- | ---: | ---: | ---: | ---: |"]
     for style in STYLES:

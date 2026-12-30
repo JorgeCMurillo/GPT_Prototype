@@ -93,8 +93,8 @@
     "context_openers": {
       "in": 16,
       "at": 7,
+      "for": 7,
       "during": 6,
-      "for": 6,
       "hana": 6,
       "before": 5,
       "entering": 5,
@@ -110,7 +110,6 @@
       "once": 2,
       "preparing": 2,
       "priya": 2,
-      "running": 2,
       "though": 2,
       "arguing": 1,
       "because": 1,
@@ -123,6 +122,7 @@
       "nora": 1,
       "playing": 1,
       "reaching": 1,
+      "running": 1,
       "spotting": 1,
       "submitting": 1,
       "two": 1,
@@ -232,7 +232,7 @@
     "oppose": 11,
     "enter": 10,
     "play": 10,
-    "dislike": 7,
+    "dislike": 8,
     "face": 6,
     "spot": 6,
     "submit": 6,
@@ -269,7 +269,6 @@
     "reach": 2,
     "resent": 2,
     "ride": 2,
-    "run": 2,
     "see": 2,
     "shield": 2,
     "visit": 2,
@@ -321,6 +320,7 @@
     "reinforce": 1,
     "report": 1,
     "rule": 1,
+    "run": 1,
     "send": 1,
     "set": 1,
     "sible": 1,
@@ -425,7 +425,7 @@
   "subscenario_verbs": {
     "positive_vs_negative_outcome_linkage": {
       "core_pairs": 8,
-      "distinct_context_verbs": 10,
+      "distinct_context_verbs": 9,
       "distinct_target_verbs": 10,
       "target_verbs": {
         "win": 3,
@@ -658,10 +658,10 @@
     "unreviewed": 159
   },
   "review_labels_sha256": "",
-  "pairs_sha256": "3c0a99aa211424dc8d550bf1e3f7f3f67f2b9fbee17e9b05e55c9ff8d8f6caba",
-  "generator_sha256": "4505ef3d8c9339eb374f5e584cfea509df0bbe83034bffdd152db95e60ef1dfc",
+  "pairs_sha256": "848e433fc47f4456415eed5a0f986ea10f570600dfb3d0aeabf0d511571e1f66",
+  "generator_sha256": "3f75acfd8cdf2506468861121247762abf4036013c42515a3bc6594df827d3d6",
   "source_drafts_sha256": {
-    "goal_interdependence": "814f124dff0a73fa262df97a293e40881add6e9503dc15ef73b3175bcc147e6d"
+    "goal_interdependence": "401cad641467d3a91571e540ac25ee1109bff4cf097fcfa49ec0d256a1eafb3c"
   },
   "skill_summary": {
     "outcome_linkage_and_independence": {

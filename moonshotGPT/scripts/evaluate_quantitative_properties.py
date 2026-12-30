@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from evaluation import aggregation, precision
 from data.quantitative_properties import report
 
 
@@ -27,6 +28,7 @@ def likelihood_records(rows, scores):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    precision.add_dtype_argument(parser)
     parser.add_argument("--model", required=True, help="Downloaded model directory")
     parser.add_argument("--model-id", help="Original Hugging Face repository ID for provenance")
     parser.add_argument("--revision", help="Downloaded repository commit for provenance")
@@ -63,9 +65,10 @@ def main():
     cached_tokens = {}
     if args.reuse_run is not None:
         previous = json.loads((args.reuse_run / "run_metadata.json").read_text())
+        precision.require_matching_precision(args, previous)
         if (Path(previous["model_path"]).resolve() != Path(args.model).resolve()
                 or previous["revision"] != args.revision
-                or previous["dtype"] != "float32" or previous["attention"] != "eager" or previous["tf32"]):
+                or previous["attention"] != "eager" or previous["tf32"]):
             raise ValueError("Reused scores must come from the same checkpoint and numerical settings")
         for name, data in source_bytes.items():
             if name in previous["pair_sha256"] and previous["pair_sha256"][name] != hashlib.sha256(data).hexdigest():
@@ -106,7 +109,7 @@ def main():
             raise ValueError("Context/target token boundary changed under concatenation")
     bos_id = resolve_bos_token_id(tokenizer)
     model = AutoModelForCausalLM.from_pretrained(args.model, local_files_only=True, trust_remote_code=False,
-                                               torch_dtype=torch.float32, attn_implementation="eager")
+                                               torch_dtype=precision.weight_dtype(args), attn_implementation="eager")
     model.to(args.device).eval()
     model.config.use_cache = False
     model.config.pad_token_id = tokenizer.pad_token_id
@@ -116,7 +119,7 @@ def main():
                     revision=args.revision, created_utc=datetime.now(timezone.utc).isoformat(),
                     include_event_pairs=args.include_event_pairs,
                     subcategories=args.subcategories, include_controls=args.include_controls,
-                    device=args.device, dtype="float32", attention="eager", tf32=False,
+                    device=args.device, **precision.metadata(args), attention="eager", tf32=False,
                     torch=torch.__version__, transformers=transformers.__version__,
                     tokenizer_class=type(tokenizer).__name__, bos_token_id=bos_id,
                     parameter_count=sum(p.numel() for p in model.parameters()),
@@ -135,6 +138,8 @@ def main():
     if args.include_event_pairs:
         (out / "event_pairs.py").write_bytes(Path(report.event_pairs.__file__).read_bytes())
     import evaluation.ewok as shared_likelihood
+    (out / "aggregation.py").write_bytes(Path(aggregation.__file__).read_bytes())
+    (out / "precision.py").write_bytes(Path(precision.__file__).read_bytes())
     (out / "shared_likelihood_evaluator.py").write_bytes(Path(shared_likelihood.__file__).read_bytes())
     model.config.to_json_file(out / "model_config.json")
     for name, data in source_bytes.items():
@@ -203,17 +208,29 @@ def main():
             raise ValueError("Saved aggregate score failed reconstruction")
         summaries[name] = summary
     result = dict(**metadata, results=summaries, validation="all token reductions and aggregate scores reconstructed; direct target-token likelihood sanity check passed")
+    if set(report.DEFAULT_SUBCATEGORIES) <= summaries.keys():
+        result["quantitative_properties"] = {
+            "accuracy": aggregation.quantitative_score({k: v["accuracy"] for k, v in summaries.items()}),
+            "paired_rows": sum(summaries[k]["paired_rows"] for k in report.DEFAULT_SUBCATEGORIES),
+            "aggregation": "Equal weight per ability. Chain comparison and determinacy split one ability equally.",
+        }
     (out / "summary.json").write_text(json.dumps(result, indent=2) + "\n")
     text = [f"# Quantitative properties: {metadata['model_id']}", "",
             "Context sensitivity; mean full-target conditional log likelihood; both target directions averaged; ties incorrect.",
             f"Fixed-inventory event contrasts: {'included where available' if args.include_event_pairs else 'off'}.", "",
             f"Controls: {'included' if args.include_controls else 'off'}. Model revision: `{args.revision}`.", "",
-            "| Ability | Pairs | Balanced accuracy | Target 1 direction | Target 2 direction |",
+            "| Score group | Pairs | Balanced accuracy | Target 1 direction | Target 2 direction |",
             "| --- | ---: | ---: | ---: | ---: |"]
     for name, summary in summaries.items():
         text.append(f"| {name} | {summary['paired_rows']} | {summary['accuracy']:.2%} | "
                     f"{summary['accuracy_direction1']:.2%} | {summary['accuracy_direction2']:.2%} |")
-    text += ["", "Each ability uses its own design weights. No combined-domain score is defined.",
+    if "quantitative_properties" in result:
+        domain = result["quantitative_properties"]
+        text[2:2] = [f"**Quantitative Properties accuracy {domain['accuracy']:.2%}** "
+                     f"({domain['paired_rows']:,} pairs). {domain['aggregation']}", ""]
+    else:
+        text += ["", "The domain score requires all seven score groups."]
+    text += ["", "Each score group retains its own design weights.",
              "Authored contexts and reused variants are not independent samples; no confidence intervals are reported.",
              "", result["validation"], ""]
     if args.include_controls:

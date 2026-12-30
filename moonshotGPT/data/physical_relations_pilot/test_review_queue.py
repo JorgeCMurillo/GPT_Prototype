@@ -6,7 +6,7 @@ from data.physical_dynamics_pilot import review_labels as reviews
 
 class ReviewQueueTests(TestCase):
     def test_coverage_and_saved_queue(self):
-        rows, _, original = report.load_dataset("all")
+        rows, _, original = report.load_base_dataset("all")
         labels = review_queue.read_labels()
         self.assertEqual(len(rows), len(labels))
         self.assertEqual({r["pair_id"] for r in rows}, set(labels))
@@ -23,7 +23,7 @@ class ReviewQueueTests(TestCase):
                              reviews.needs_review(entry) and not entry["human_grade"], pid)
 
     def test_second_opinion_and_changed_text(self):
-        rows, _, _ = report.load_dataset("all")
+        rows, _, _ = report.load_base_dataset("all")
         row = rows[0]
         pid = row["pair_id"]
         entry = review_queue.read_labels()[pid]

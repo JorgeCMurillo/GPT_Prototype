@@ -1,13 +1,13 @@
 {
-  "version": "social_properties_v0_1",
+  "version": "social_properties_v0_2",
   "domain": "social-properties",
   "category": "social_properties",
   "families": [
     "integrity_and_humility"
   ],
-  "pairs": 148,
+  "pairs": 165,
   "core_pairs": 96,
-  "control_pairs": 52,
+  "control_pairs": 69,
   "skills": 4,
   "subscenarios": 12,
   "scenes": 96,
@@ -654,7 +654,7 @@
     "clause_order": 10,
     "context_voice": 4,
     "irrelevant_change": 7,
-    "mention_order": 7,
+    "mention_order": 24,
     "synonym_predicate": 2,
     "target_form": 3,
     "target_synonym": 7,
@@ -662,49 +662,51 @@
   },
   "grids": 2,
   "review_grades": {
-    "unreviewed": 148
+    "unreviewed": 165
   },
   "review_labels_sha256": "",
-  "pairs_sha256": "2a8605e7faedddc43d52a10ec268bb00eb9b86326fae87ed69150d6280b3166e",
-  "generator_sha256": "efb056120b0cc40a442d0b5fc0b08f1a4fc645592abf887961fb691b2b4745eb",
+  "pairs_sha256": "a03917a1e8d515116bbf6a684cdd7aab74a2e5cf2cdde29c2c490650f346b0b3",
+  "generator_sha256": "8efc2423287f860ba658928df0c7270267c388bb18c96feca69dfa66a004270c",
   "source_drafts_sha256": {
     "integrity_and_humility": "a0961afe9c3758df7eff8eefb7ad2953f0276cc2b25db41b4029c06b23795a7e"
   },
+  "order_controls_sha256": "cdeff2a2c3158a3963c6c4fc4447212fb59922bf2da14c93db57d5ed9c32a8af",
+  "two_person_pairs": 48,
   "skill_summary": {
     "honesty_and_sincerity": {
       "description": "Tests truthful reporting of unobserved mistakes, damage, or accidental overpayments (`honest`/`truthful`/`forthright`/`straightforward` vs. `dishonest`/`deceitful`/`deceptive`/`untruthful`) and frank sincerity versus self-serving flattery (`sincere`/`candid`/`genuine`/`frank` vs. `insincere`/`manipulative`/`two-faced`/`scheming`).",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.25
     },
     "fairness_and_non_exploitation": {
       "description": "Tests equitable division of shared or earned rewards, honoring turns/queues, and refusing to exploit unmonitored loopholes or bribes (`fair`/`principled`/`ethical`/`impartial`/`equitable` vs. `unfair`/`corrupt`/`unscrupulous`/`biased`/`crooked`).",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.25
     },
     "modesty_and_self_presentation": {
       "description": "Tests how a person handles genuine success (`modest`/`humble`/`unassuming` vs. `boastful`/`vain`) and prestige (`grounded`/`humble` vs. `entitled`/`arrogant`/`pompous`), holding actual achievement constant in informal settings.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.25
     },
     "integrity_cue_dissociation": {
       "description": "Tests whether judgments track the focal Family 3 trait under two-cue conflicts\u2014separating greeting warmth from honesty (`IH10` grid), unsolicited boasting from assigned reporting (`IH11` grid), and accidental errors or charm from deceit and unfairness.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 48,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 24,
       "weight_share": 0.25
     }
   }

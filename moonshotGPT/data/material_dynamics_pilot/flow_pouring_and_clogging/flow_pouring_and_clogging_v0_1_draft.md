@@ -72,11 +72,11 @@ Each control shares its parent scene's weight so adding controls never distorts 
 - **Notes:** 10w / 11w; 5w / 5w. Curbside paint-tin contrast between water vs wet paint.
 
 ### FP01e (`pouring_from_tilted_vessels` | `jug_iced_tea_vs_corn_syrup` | `substance_swap__concept_swap` | `forward` | `tier=simple_baseline` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=playground_sport`)
-- **C1:** Beside the bleachers, Nora angles a jug of iced tea.
-- **C2:** Beside the bleachers, Nora angles a jug of corn syrup.
+- **C1:** Nora angles a jug of iced tea.
+- **C2:** Nora angles a jug of corn syrup.
 - **T1:** The mouth clears right away.
 - **T2:** The mouth trickles for minutes.
-- **Notes:** 10w / 10w; 5w / 5w. Bleacher jug contrast between iced tea vs corn syrup.
+- **Notes:** 7w / 7w; 5w / 5w. Jug contrast between iced tea vs corn syrup.
 
 ### FP01f (`pouring_from_tilted_vessels` | `jars_milk_vs_maple_syrup_swap` | `role_swap__variable_swap` | `forward` | `tier=binding_control` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=household`)
 - **C1:** Tipped sideways, the left jar pours milk and the right jar pours maple syrup.
@@ -126,18 +126,18 @@ Each control shares its parent scene's weight so adding controls never distorts 
 - **Notes:** 8w / 9w; 5w / 5w. Workshop dipstick dripping contrast between water vs motor oil; zero context negation, parent for `FP02h`.
 
 ### FP02c (`dripping_and_draining_through_openings` | `spout_cranberry_vs_maple_syrup` | `substance_swap__concept_swap` | `forward` | `tier=simple_baseline` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=nature`)
-- **C1:** On a trail, Eli opens a spout holding cranberry juice.
-- **C2:** On a trail, Eli opens a spout holding maple syrup.
+- **C1:** Eli opens a spout holding cranberry juice.
+- **C2:** Eli opens a spout holding maple syrup.
 - **T1:** The spout shoots a lively jet.
 - **T2:** The spout trails a heavy ribbon.
-- **Notes:** 10w / 10w; 6w / 6w. Trail canteen spout contrast between cranberry juice vs maple syrup.
+- **Notes:** 7w / 7w; 6w / 6w. Spout contrast between cranberry juice vs maple syrup.
 
 ### FP02d (`dripping_and_draining_through_openings` | `tap_vinegar_vs_molasses` | `substance_swap__concept_swap` | `forward` | `tier=simple_baseline` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=street_transit`)
-- **C1:** At a repair bay, a tap releases vinegar from a tank.
-- **C2:** At a repair bay, a tap releases molasses from a tank.
+- **C1:** A tap releases vinegar from a tank.
+- **C2:** A tap releases molasses from a tank.
 - **T1:** The outlet spurts freely.
 - **T2:** The outlet drips sluggishly.
-- **Notes:** 11w / 11w; 4w / 4w. Repair-bay tap contrast between vinegar vs molasses.
+- **Notes:** 7w / 7w; 4w / 4w. Tap contrast between vinegar vs molasses.
 
 ### FP02e (`dripping_and_draining_through_openings` | `ladle_orange_juice_vs_corn_syrup` | `substance_swap__concept_swap` | `forward` | `tier=simple_baseline` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=playground_sport`)
 - **C1:** By a field cooler, Dana raises a ladle from orange juice.
@@ -348,18 +348,18 @@ Each control shares its parent scene's weight so adding controls never distorts 
 - **Notes:** 9w / 9w; 4w / 4w. Bakery measuring-cup contrast between heated vs refrigerated molasses.
 
 ### FP05d (`warm_vs_chilled_syrup_and_honey` | `truck_warm_vs_chilled_corn_syrup` | `temperature_swap__concept_swap` | `forward` | `tier=simple_baseline` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=street_transit`)
-- **C1:** Inside a food truck, a cook ladles warm corn syrup.
-- **C2:** Inside a food truck, a cook ladles chilled corn syrup.
+- **C1:** A cook ladles warm corn syrup.
+- **C2:** A cook ladles chilled corn syrup.
 - **T1:** The ladle sheds thin drops.
 - **T2:** The ladle pulls heavy ribbons.
-- **Notes:** 10w / 10w; 5w / 5w. Food-truck ladle contrast between warm vs chilled corn syrup.
+- **Notes:** 6w / 6w; 5w / 5w. Ladle contrast between warm vs chilled corn syrup.
 
 ### FP05e (`warm_vs_chilled_syrup_and_honey` | `stand_heated_vs_cold_honey` | `temperature_swap__concept_swap` | `forward` | `tier=simple_baseline` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=playground_sport`)
-- **C1:** At a snack stand, Luis tips heated honey onto waffles.
-- **C2:** At a snack stand, Luis tips cold honey onto waffles.
+- **C1:** Luis tips heated honey onto waffles.
+- **C2:** Luis tips cold honey onto waffles.
 - **T1:** The glaze rushes over every ridge.
 - **T2:** The glaze oozes over each ridge.
-- **Notes:** 10w / 10w; 6w / 6w. Snack-stand waffle pour contrasting heated vs cold honey.
+- **Notes:** 6w / 6w; 6w / 6w. Waffle pour contrasting heated vs cold honey.
 
 ### FP05f (`warm_vs_chilled_syrup_and_honey` | `jars_warm_vs_cold_molasses_swap` | `role_swap__variable_swap` | `forward` | `tier=binding_control` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=household`)
 - **C1:** Tilted equally, the left jar holds warm molasses and the right jar holds cold molasses.
@@ -409,11 +409,11 @@ Each control shares its parent scene's weight so adding controls never distorts 
 - **Notes:** 9w / 9w; 5w / 5w. Skillet-tilting contrast between warm vs chilled cooking oil; zero context negation, parent for `FP06h`.
 
 ### FP06c (`warm_vs_cold_oil_and_thick_fluids` | `garage_pump_warm_vs_cold_motor_oil` | `temperature_swap__concept_swap` | `forward` | `tier=simple_baseline` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=street_transit`)
-- **C1:** At a bus garage, a pump moves warm motor oil.
-- **C2:** At a bus garage, a pump moves cold motor oil.
+- **C1:** A pump moves warm motor oil.
+- **C2:** A pump moves cold motor oil.
 - **T1:** The line flows with ease.
 - **T2:** The line strains under drag.
-- **Notes:** 10w / 10w; 5w / 5w. Bus-garage pump line contrast between warm vs cold motor oil.
+- **Notes:** 6w / 6w; 5w / 5w. Pump line contrast between warm vs cold motor oil.
 
 ### FP06d (`warm_vs_cold_oil_and_thick_fluids` | `stove_warm_vs_cold_cooking_oil` | `temperature_swap__concept_swap` | `forward` | `tier=simple_baseline` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=nature`)
 - **C1:** By a camp stove, Omar pours warm cooking oil.
@@ -706,11 +706,11 @@ Each control shares its parent scene's weight so adding controls never distorts 
 - **Notes:** 12w / 12w; 5w / 6w. Cafe-van sifter contrast between dry vs damp cocoa powder.
 
 ### FP10e (`damp_clumping_vs_dry_free_flow` | `spout_dry_vs_damp_baking_soda` | `condition_swap__concept_swap` | `forward` | `tier=simple_baseline` | `matter_class=granular` | `material_evidence=named_substance` | `setting=nature`)
-- **C1:** At a camp table, Finn tilts dry baking soda from an open spout.
-- **C2:** At a camp table, Finn tilts damp baking soda from an open spout.
+- **C1:** Finn tilts dry baking soda from an open spout.
+- **C2:** Finn tilts damp baking soda from an open spout.
 - **T1:** The powder streams out smoothly.
 - **T2:** The lumps hang inside the spout.
-- **Notes:** 13w / 13w; 5w / 6w. Camp-table contrast between dry vs damp baking soda.
+- **Notes:** 9w / 9w; 5w / 6w. Contrast between dry vs damp baking soda.
 
 ### FP10f (`damp_clumping_vs_dry_free_flow` | `jars_dry_vs_damp_sugar_swap` | `role_swap__variable_swap` | `forward` | `tier=binding_control` | `matter_class=granular` | `material_evidence=named_substance` | `setting=workshop_shipping`)
 - **C1:** Shaken equally, the left jar holds dry powdered sugar and the right jar holds damp powdered sugar.
@@ -989,11 +989,11 @@ Each control shares its parent scene's weight so adding controls never distorts 
 - **Notes:** 9w / 10w; 4w / 4w. Conflicting dissociation contrasting non-oily rubbing alcohol vs slick motor oil; parent for `FP14i`.
 
 ### FP14b (`smooth_or_slick_cue_vs_flow_and_jamming` | `spout_rough_sand_vs_smooth_beads` | `substance_swap__concept_swap` | `forward` | `tier=dissociation` | `cue_alignment=conflicting` | `matter_class=granular` | `material_evidence=named_substance` | `setting=playground_sport`)
-- **C1:** Near a court, Cora pours rough dry sand into an open slim spout.
-- **C2:** Near a court, Cora pours smooth plastic beads into an open slim spout.
+- **C1:** Cora pours rough dry sand into an open slim spout.
+- **C2:** Cora pours smooth plastic beads into an open slim spout.
 - **T1:** The load streams right through.
 - **T2:** The load wedges inside fast.
-- **Notes:** 13w / 13w; 5w / 5w. Conflicting granular dissociation contrasting rough dry sand vs smooth plastic beads; zero context negation, parent for `FP14j`.
+- **Notes:** 10w / 10w; 5w / 5w. Conflicting granular dissociation contrasting rough dry sand vs smooth plastic beads; zero context negation, parent for `FP14j`.
 
 ### FP14c (`smooth_or_slick_cue_vs_flow_and_jamming` | `tray_broth_vs_slick_cooking_oil` | `substance_swap__concept_swap` | `forward` | `tier=dissociation` | `cue_alignment=conflicting` | `matter_class=liquid` | `material_evidence=named_substance` | `setting=household`)
 - **C1:** On a tilted tray, clear broth splashes near the top.
@@ -1045,11 +1045,11 @@ Each control shares its parent scene's weight so adding controls never distorts 
 - **Notes:** 9w / 10w; 4w / 4w. Matched target-synonym twin of `FP14a` holding contexts fixed.
 
 ### FP14j (`smooth_or_slick_cue_vs_flow_and_jamming` | `spout_rough_sand_vs_smooth_beads` | `substance_swap__concept_swap` | `forward` | `control=target_form` | `target_form=negated` | `cue_alignment=conflicting` | `matched=FP14b` | `matter_class=granular` | `material_evidence=named_substance` | `setting=playground_sport`)
-- **C1:** Near a court, Cora pours rough dry sand into an open slim spout.
-- **C2:** Near a court, Cora pours smooth plastic beads into an open slim spout.
+- **C1:** Cora pours rough dry sand into an open slim spout.
+- **C2:** Cora pours smooth plastic beads into an open slim spout.
 - **T1:** The load does not wedge inside.
 - **T2:** The load does not stream through.
-- **Notes:** 13w / 13w; 6w / 6w. Matched negated-target twin of `FP14b` with zero negation words in either context.
+- **Notes:** 10w / 10w; 6w / 6w. Matched negated-target twin of `FP14b` with zero negation words in either context.
 
 ### FP14k (`smooth_or_slick_cue_vs_flow_and_jamming` | `spouts_gritty_salt_vs_smooth_lentils_swap` | `role_swap__variable_swap` | `forward` | `control=target_polarity` | `target_polarity=converse` | `cue_alignment=conflicting` | `matched=FP14h` | `matter_class=granular` | `material_evidence=named_substance` | `setting=household`)
 - **C1:** Through open slim spouts, the left gets gritty table salt and the right gets smooth dried lentils.
@@ -1120,11 +1120,11 @@ Each control shares its parent scene's weight so adding controls never distorts 
 - **Notes:** 12w / 14w; 5w / 5w. Conflicting dissociation contrasting dry rice vs fine damp table salt.
 
 ### FP15h (`fine_damp_clumping_vs_dry_pouring` | `jars_cornmeal_vs_damp_cinnamon_swap` | `role_swap__variable_swap` | `forward` | `tier=dissociation` | `cue_alignment=conflicting` | `matter_class=granular` | `material_evidence=named_substance` | `setting=workshop_shipping`)
-- **C1:** Shaken equally, the left jar holds dry cornmeal and the right jar holds fine damp ground cinnamon.
-- **C2:** Shaken equally, the right jar holds dry cornmeal and the left jar holds fine damp ground cinnamon.
+- **C1:** Shaken equally, the left jar holds dry cornmeal and the right jar holds fine damp cinnamon.
+- **C2:** Shaken equally, the right jar holds dry cornmeal and the left jar holds fine damp cinnamon.
 - **T1:** The left jar empties first.
 - **T2:** The right jar empties first.
-- **Notes:** 17w / 17w; 5w / 5w. Exact word-bag swap (`left` ↔ `right`) contrasting dry cornmeal vs fine damp ground cinnamon.
+- **Notes:** 16w / 16w; 5w / 5w. Exact word-bag swap (`left` ↔ `right`) contrasting dry cornmeal vs fine damp cinnamon.
 
 ### FP15i (`fine_damp_clumping_vs_dry_pouring` | `shaker_dry_sand_vs_damp_flour` | `substance_swap__concept_swap` | `forward` | `control=synonym_predicate` | `synonym_predicate=synonym` | `cue_alignment=conflicting` | `matched=FP15a` | `matter_class=granular` | `material_evidence=named_substance` | `setting=nature`)
 - **C1:** Amara tips coarse dry sand from an open wide shaker.

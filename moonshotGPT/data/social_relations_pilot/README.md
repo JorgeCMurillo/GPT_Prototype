@@ -1,5 +1,7 @@
 # Social relations
 
+The default evaluation includes [counterbalanced mention orders](order_controls.csv) via the [shared loader](../../evaluation/mention_order/) and contains **1,587 pairs**. The source release and its review records are documented below.
+
 **1,162 pairs** · 720 core pairs · 442 matched controls · 14 comparison grids
 
 [All examples](generated/review.md) · [Pairs and answer keys](generated/pairs.jsonl) · [Release manifest](generated/manifest.json)

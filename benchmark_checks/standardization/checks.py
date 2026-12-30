@@ -18,7 +18,7 @@ ROOT = (Path(sys.argv[1]) if sys.argv[1:] else Path(__file__).resolve().parents[
 if not (ROOT / "runs/research/mention_order_v1_appraisal_v2/manifest.json").is_file():
     raise SystemExit("This historical check needs the December 27 research export. See README.md under Scope and reproduction, or read evidence.md.")
 sys.path.insert(0, str(ROOT))
-from data.mention_order import first_mention, scene, verify
+from evaluation.mention_order import first_mention, scene, verify
 from data.quantitative_properties import report as quantitative
 from evaluation.aggregation import ABILITIES
 
@@ -168,16 +168,16 @@ def other_designs():
     table(["Quantitative score groups per ability", "Original items", "Distinct context texts within ability"], counts)
     time = json.loads((DATA / "temporal_relations_pilot/generated/manifest.json").read_text())
     print(f"Temporal Relations records {time['binary_pairs']} binary items and {time['boundary_sets']} separate three-way boundary sets.")
-    spatial = json.loads((DATA / "spatial_benchmark/qwen3_step19500_shortened_v2.json").read_text())
+    spatial = json.loads((DATA / "spatial_relations/qwen3_step19500_shortened_v2.json").read_text())
     print(f"\nThe shortened spatial v2 selection expects {sum(s['expected_pairs'] for s in spatial['sources']):,} items. Here are the saved family-balanced above/below rule checks using cutoff 4, with the cutoff-3 sensitivity check in the last column.")
-    scores = json.loads((DATA / "above_below_situation_probe/counterexamples/generated/shortcut_scores.json").read_text())
+    scores = json.loads((DATA / "spatial_relations/above_below_situation_probe/counterexamples/generated/shortcut_scores.json").read_text())
     table(["Selection", "Sole mover or answer subject", "Both correct", "Compare both levels", "Mover or subject at 3"],
           [(k, f"{s['sole mover or subject']['accuracy']:.2%}", f"{s['sole mover or subject']['both_correct']:.2%}",
             f"{s['compare both']['accuracy']:.2%}", f"{s['cutoff_sweep']['3']:.2%}") for k, s in scores.items()])
 
 
 def prior_snapshot():
-    folder = DATA / "neutral_context_prior_probe/generated"
+    folder = ROOT / "diagnostics/neutral_context_prior_probe/generated"
     meta = json.loads((folder / "manifest.json").read_text())
     contents = gzip.decompress((folder / "neutral_probes.jsonl.gz").read_bytes())
     assert sha256(contents).hexdigest() == meta["neutral_probes_sha256"]

@@ -42,7 +42,7 @@ def per_token_log_likelihood(model, tokenizer, input_texts, device=None):
         logits = getattr(outputs, "logits", outputs["logits"])
 
     logits = logits[:, :-1, :]
-    log_probs = torch.log_softmax(logits, dim=-1)
+    log_probs = torch.log_softmax(logits, dim=-1, dtype=torch.float32)
     input_ids = input_ids[:, 1:]
     token_logprobs = log_probs.gather(dim=-1, index=input_ids.unsqueeze(-1)).squeeze(-1)
     return token_logprobs, inputs.attention_mask

@@ -89,24 +89,24 @@
       "aligned": 2
     },
     "context_openers": {
-      "at": 15,
-      "in": 15,
+      "at": 13,
+      "in": 13,
       "inside": 6,
       "maya": 6,
-      "nora": 5,
+      "nora": 6,
       "on": 4,
       "when": 4,
+      "amina": 3,
       "before": 3,
       "during": 3,
+      "jude": 3,
       "kate": 3,
       "though": 3,
       "working": 3,
-      "amina": 2,
       "ben": 2,
       "clara": 2,
       "eli": 2,
       "every": 2,
-      "jude": 2,
       "kenji": 2,
       "as": 1,
       "because": 1,
@@ -117,6 +117,7 @@
       "managing": 1,
       "mia": 1,
       "priya": 1,
+      "ravi": 1,
       "reserve": 1,
       "veteran": 1,
       "within": 1
@@ -532,10 +533,10 @@
     "unreviewed": 156
   },
   "review_labels_sha256": "",
-  "pairs_sha256": "22ccf8b3db9ec9f5dec4f8010efdc731eed94e9cf455c1607e0c744cce76ee2c",
-  "generator_sha256": "4505ef3d8c9339eb374f5e584cfea509df0bbe83034bffdd152db95e60ef1dfc",
+  "pairs_sha256": "2944c4933d810833e7780ea7aa92de7eaa23fcc4b5005f7e819022dc1992b3e6",
+  "generator_sha256": "3f75acfd8cdf2506468861121247762abf4036013c42515a3bc6594df827d3d6",
   "source_drafts_sha256": {
-    "authority": "843c28cb3ca68df61036069eaa512e37085f2ef8b3711cf5cc0f3322cdfb01b1"
+    "authority": "87ad1180c0a1746d957e8db2c1899436866bdfad39bbc5e2c30dbb6fa0979a20"
   },
   "skill_summary": {
     "approvals_and_permissions": {

@@ -1,13 +1,13 @@
 {
-  "version": "social_properties_v0_1",
+  "version": "social_properties_v0_2",
   "domain": "social-properties",
   "category": "social_properties",
   "families": [
     "warmth_temperament_and_prosociality"
   ],
-  "pairs": 148,
+  "pairs": 162,
   "core_pairs": 96,
-  "control_pairs": 52,
+  "control_pairs": 66,
   "skills": 4,
   "subscenarios": 12,
   "scenes": 96,
@@ -682,7 +682,7 @@
     "clause_order": 8,
     "context_voice": 4,
     "irrelevant_change": 8,
-    "mention_order": 8,
+    "mention_order": 22,
     "synonym_predicate": 2,
     "target_form": 3,
     "target_synonym": 7,
@@ -690,31 +690,33 @@
   },
   "grids": 2,
   "review_grades": {
-    "unreviewed": 148
+    "unreviewed": 162
   },
   "review_labels_sha256": "",
-  "pairs_sha256": "626f7810713c0268b89eef112bdfa4f8fc282f1e14f3b2ce60d2e478ecb1f11a",
-  "generator_sha256": "efb056120b0cc40a442d0b5fc0b08f1a4fc645592abf887961fb691b2b4745eb",
+  "pairs_sha256": "02443da69a5e4ad49939aae201c8dd27b61339d5d3967ace6f0f17fbb60c0549",
+  "generator_sha256": "8efc2423287f860ba658928df0c7270267c388bb18c96feca69dfa66a004270c",
   "source_drafts_sha256": {
     "warmth_temperament_and_prosociality": "af64477e7774b5387cf22785e9588b2d52736fdbe53b5ee55a98acca5e562590"
   },
+  "order_controls_sha256": "cdeff2a2c3158a3963c6c4fc4447212fb59922bf2da14c93db57d5ed9c32a8af",
+  "two_person_pairs": 44,
   "skill_summary": {
     "warmth_and_friendliness": {
       "description": "Tests affective manner in ordinary low-stakes encounters\u2014separating emotional warmth versus aloofness (`warm`/`welcoming`/`affectionate`/`cordial` vs. `cold`/`aloof`/`distant`/`chilly`) and active friendliness versus antagonism (`friendly`/`kind`/`gentle`/`good-natured` vs. `hostile`/`abrasive`/`harsh`/`mean`)\u2014without friction, grievance, or costly labor.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 38,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 14,
       "weight_share": 0.25
     },
     "patience_and_forgiveness": {
       "description": "Tests interpersonal composure toward another person's slowness or repeated mistakes (`patient`/`even-tempered`/`tolerant`/`unhurried` vs. `impatient`/`short-tempered`/`irritable`/`hot-tempered`) and response to unintentional minor harms followed by remorse (`forgiving`/`gracious`/`understanding`/`merciful` vs. `resentful`/`vindictive`/`unforgiving`/`bitter`).",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 39,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 15,
       "weight_share": 0.25
     },
     "generosity_and_helping": {
@@ -730,9 +732,9 @@
       "description": "Tests whether judgments track the focal Family 2 disposition under two-cue conflicts\u2014separating affective warmth from costly giving (`WP10` grid), voluntary charity from obligated fees (`WP11` grid), and temperament from warmth or provoked one-off anger.",
       "subscenarios": 3,
       "scenes": 24,
-      "pairs": 37,
+      "pairs": 48,
       "core_pairs": 24,
-      "control_pairs": 13,
+      "control_pairs": 24,
       "weight_share": 0.25
     }
   }

@@ -12,6 +12,7 @@ from statistics import mean
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from evaluation import precision
 
 
 def decisions(row, scores):
@@ -90,6 +91,7 @@ def normalize_link(link):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    precision.add_dtype_argument(parser)
     parser.add_argument('--model', required=True)
     parser.add_argument('--dataset', required=True, choices=('minimal_cardinal', 'front_behind'))
     parser.add_argument('--out-dir', required=True, type=Path)
@@ -99,8 +101,8 @@ def main():
     import transformers
     from transformers import AutoModelForCausalLM, AutoTokenizer
     from evaluation.ewok import per_token_conditional_log_likelihood
-    source = ROOT / 'data' / ('cardinal_situation_probe/minimal_relations' if args.dataset == 'minimal_cardinal'
-                              else 'front_behind_situation_probe')
+    source = ROOT / 'data/spatial_relations' / ('cardinal_situation_probe/minimal_relations' if args.dataset == 'minimal_cardinal'
+                              else 'supplemental/front_behind_situation_probe')
     probes = [json.loads(l) for l in (source / 'generated/probes.jsonl').read_text().splitlines()]
     manifest = json.loads((source / 'generated/manifest.json').read_text())
     assert len(probes) == manifest['paired_rows']
@@ -117,7 +119,7 @@ def main():
     if tokenizer.pad_token_id is None: tokenizer.pad_token = tokenizer.eos_token
     tokenizer.padding_side = 'right'
     model = AutoModelForCausalLM.from_pretrained(args.model, local_files_only=True,
-        torch_dtype=torch.float32, attn_implementation='eager').to('cuda').eval()
+        torch_dtype=precision.weight_dtype(args), attn_implementation='eager').to('cuda').eval()
     model.config.pad_token_id = tokenizer.pad_token_id
     model.config.use_cache = False
     keys = list(dict.fromkeys((r[f'Context{c}'], r[f'Target{t}']) for r in probes for c in (1, 2) for t in (1, 2)))
@@ -177,7 +179,7 @@ def finalize(args, probes, scores, out):
     result = {'model': str(Path(args.model).resolve()), 'dataset': args.dataset,
               'created_utc': datetime.now(timezone.utc).isoformat(), 'score_reduction': 'mean',
               'scoring': 'raw mean full-target conditional token likelihood; no PMI; ties incorrect; sum is secondary',
-              'dtype': 'float32', 'attention': 'eager', 'torch': torch.__version__,
+              **precision.metadata(args), 'attention': 'eager', 'torch': torch.__version__,
               'transformers': transformers.__version__, 'pairs': len(items), 'unique_sequences': len(keys),
               'probe_sha256': hashlib.sha256((out / 'input_probes.jsonl').read_bytes()).hexdigest(),
               'groups': report_groups(items, args.dataset), 'pooled': summary(items), 'diagnostics': grouped,

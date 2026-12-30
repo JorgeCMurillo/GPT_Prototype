@@ -13,7 +13,7 @@ if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
 from data.physical_dynamics_pilot import review_labels
-from data.physical_heuristic_audit.action_verbs import action_verb_inventory
+from diagnostics.physical_heuristic_audit.action_verbs import action_verb_inventory
 from data.physical_relations_pilot import report as rel_report
 from data.social_interactions_pilot import catalog, controls
 
