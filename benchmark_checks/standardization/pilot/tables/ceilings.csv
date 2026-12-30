@@ -1,0 +1,25 @@
+grid,stage,feature,best_hits,decisions
+AD07,original,word multiset,8,8
+AD07,original,word count,4,8
+AD08,original,word multiset,8,8
+AD08,original,word count,4,8
+HH09,original,word multiset,8,8
+HH09,original,word count,4,8
+HH10,original,word multiset,8,8
+HH10,original,word count,8,8
+HH10,refined,word multiset,8,16
+HH10,refined,word count,8,16
+RR07,original,word multiset,8,8
+RR07,original,word count,4,8
+RR07,refined,word multiset,16,16
+RR07,refined,word count,8,16
+RR08,original,word multiset,8,8
+RR08,original,word count,4,8
+TI10,original,word multiset,8,8
+TI10,original,word count,8,8
+TI11,original,word multiset,8,8
+TI11,original,word count,4,8
+TI12,original,word multiset,8,8
+TI12,original,word count,8,8
+TI12,refined,word multiset,8,16
+TI12,refined,word count,8,16

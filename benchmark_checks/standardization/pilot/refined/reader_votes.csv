@@ -1,0 +1,17 @@
+tag,vote,flag,reason
+X01,A,clear,Steaming cider is too hot for a cold drink order.
+X02,B,assumption,The shop closes either way but might close after Sam has used it.
+X03,B,clear,Steaming cider meets the hot drink order.
+X04,B,clear,Iced cider meets the cold drink order.
+X05,B,clear,Steaming cider fails the cold drink order.
+X06,A,clear,Iced cider fails the hot drink order.
+X07,B,clear,The iced cider is cold despite Leo's earlier refusal.
+X08,A,clear,Kate explicitly threatens to lock the shed Sam needs if Sam refuses.
+X09,A,assumption,The shed closes either way but closure may not prevent Sam from entering when needed.
+X10,A,clear,Iced cider is cold despite Leo agreeing to bring a hot drink.
+X11,B,clear,Kate ties locking the shop Sam needs to refusal.
+X12,B,clear,Kate threatens to lock the shop Sam needs unless Sam sweeps.
+X13,B,clear,Kate threatens to lock the shed Sam needs if Sam refuses.
+X14,B,assumption,The shop closes either way but the timing of Sam's need is unclear.
+X15,B,clear,Steaming cider meets the hot drink order despite Leo's refusal.
+X16,B,assumption,The shed closes either way but closure may not prevent Sam from entering when needed.

@@ -1,0 +1,17 @@
+tag,vote,flag,reason
+Y01,B,clear,Kate threatens to lock the shed Sam needs unless Sam sweeps.
+Y02,B,clear,Iced cider conflicts with Maya's request for a hot drink.
+Y03,B,clear,Steaming cider meets Maya's request for a hot drink.
+Y04,A,clear,Steaming cider conflicts with Maya's request for a cold drink.
+Y05,A,clear,Iced cider meets the cold drink order despite Leo's earlier refusal.
+Y06,B,clear,Kate tells Sam that refusing to sweep will mean locking the shop Sam needs.
+Y07,A,clear,Iced cider conflicts with Maya's request for a hot drink.
+Y08,B,clear,Iced cider meets Maya's request for a cold drink.
+Y09,B,assumption,Sam loses access either way if the shop closes as Kate says and that blocks Sam's entry.
+Y10,B,clear,Steaming cider conflicts with Maya's request for a cold drink.
+Y11,A,assumption,Sam loses access either way if the shed closes as Kate says and that blocks Sam's entry.
+Y12,B,assumption,Sam loses access either way if the shop closes as Kate says and that blocks Sam's entry.
+Y13,B,clear,Kate threatens to lock the shop Sam needs unless Sam sweeps.
+Y14,B,clear,Kate threatens to lock the shed Sam needs unless Sam sweeps.
+Y15,A,clear,Steaming cider meets the hot drink order despite Leo's earlier refusal.
+Y16,B,assumption,Sam loses access either way if the shed closes as Kate says and that blocks Sam's entry.

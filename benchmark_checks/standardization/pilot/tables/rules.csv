@@ -1,0 +1,18 @@
+grid,stage,rule,hits,decisions
+HH09,original,see design_notes.md,8,8
+HH10,original,see design_notes.md,8,8
+RR07,original,see design_notes.md,8,8
+RR08,original,see design_notes.md,8,8
+AD07,original,see design_notes.md,8,8
+AD08,original,see design_notes.md,8,8
+TI10,original,see design_notes.md,8,8
+TI11,original,see design_notes.md,8,8
+TI12,original,see design_notes.md,8,8
+HH10,proposed,see design_notes.md,8,16
+HH10,proposed,ends in date order,8,16
+HH10,proposed,requested order equals final order,16,16
+RR07,proposed,see design_notes.md,8,16
+RR07,proposed,requested cold equals delivered iced,16,16
+RR07,proposed,literal hot anywhere means wrong,12,16
+TI12,proposed,see design_notes.md,4,8
+TI12,proposed,unless means pressure,8,8

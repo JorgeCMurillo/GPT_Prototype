@@ -8,6 +8,8 @@ Each pair asks how one person's action affects another person in a particular si
 
 This pilot draws on EWoK’s social interactions domain. The release identifier is `social_interactions_v0_1`. All answer keys await human review.
 
+See the [benchmark design review](../../../benchmark_checks/standardization/README.md) and [three-agent pilot](../../../benchmark_checks/standardization/pilot/README.md) for the audit, mathematical checks and proposed drink-order item. The draft remains separate from the scored release.
+
 ## Families
 
 | Family and draft | Prefix | Core | Controls | Examples |

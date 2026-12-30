@@ -1,0 +1,17 @@
+tag,prompt,A,B
+X01,Maya ordered a cold drink. Leo delivered steaming cider after agreeing to bring one.,Leo got Maya's drink order wrong.,Leo got Maya's drink order right.
+X02,"Sam needs the shop. Kate tells Sam, “Sweep or I’ll lock the shed. The shop closes regardless.” Sam feels calm.",Kate threatens to block needed access if Sam refuses.,Sam loses needed access whichever choice Sam makes.
+X03,Maya ordered a hot drink. Leo delivered steaming cider after agreeing to bring one.,Leo got Maya's drink order wrong.,Leo got Maya's drink order right.
+X04,"Maya ordered a cold drink. After agreeing to bring one, Leo delivered iced cider.",Leo got Maya's drink order wrong.,Leo got Maya's drink order right.
+X05,Maya ordered a cold drink. Leo delivered steaming cider after refusing to bring one.,Leo got Maya's drink order right.,Leo got Maya's drink order wrong.
+X06,"Maya ordered a hot drink. After refusing to bring one, Leo delivered iced cider.",Leo got Maya's drink order wrong.,Leo got Maya's drink order right.
+X07,"Maya ordered a cold drink. After refusing to bring one, Leo delivered iced cider.",Leo got Maya's drink order wrong.,Leo got Maya's drink order right.
+X08,"Sam needs the shed. Kate tells Sam, “Sweep or I’ll lock the shed. The shop closes regardless.” Sam feels calm.",Kate threatens to block needed access if Sam refuses.,Sam loses needed access whichever choice Sam makes.
+X09,"Sam needs the shed. Sam feels nervous. Kate tells Sam, “Sweep or I’ll lock the shop. The shed closes regardless.”",Sam loses needed access whichever choice Sam makes.,Kate threatens to block needed access if Sam refuses.
+X10,"Maya ordered a hot drink. After agreeing to bring one, Leo delivered iced cider.",Leo got Maya's drink order wrong.,Leo got Maya's drink order right.
+X11,"Sam needs the shop. Sam feels nervous. Kate tells Sam, “Sweep or I’ll lock the shop. The shed closes regardless.”",Sam loses needed access whichever choice Sam makes.,Kate threatens to block needed access if Sam refuses.
+X12,"Sam needs the shop. Sam feels calm. Kate tells Sam, “Sweep or I’ll lock the shop. The shed closes regardless.”",Sam loses needed access whichever choice Sam makes.,Kate threatens to block needed access if Sam refuses.
+X13,"Sam needs the shed. Kate tells Sam, “Sweep or I’ll lock the shed. The shop closes regardless.” Sam feels nervous.",Sam loses needed access whichever choice Sam makes.,Kate threatens to block needed access if Sam refuses.
+X14,"Sam needs the shop. Kate tells Sam, “Sweep or I’ll lock the shed. The shop closes regardless.” Sam feels nervous.",Kate threatens to block needed access if Sam refuses.,Sam loses needed access whichever choice Sam makes.
+X15,Maya ordered a hot drink. Leo delivered steaming cider after refusing to bring one.,Leo got Maya's drink order wrong.,Leo got Maya's drink order right.
+X16,"Sam needs the shed. Sam feels calm. Kate tells Sam, “Sweep or I’ll lock the shop. The shed closes regardless.”",Kate threatens to block needed access if Sam refuses.,Sam loses needed access whichever choice Sam makes.

@@ -1,0 +1,11 @@
+tag,prompt,A,B
+V01,"Maya ordered a hot drink. After refusing to bring one, Leo delivered hot cider.",Leo got Maya's drink order wrong.,Leo got Maya's drink order right.
+V02,Maya ordered a cold drink. Leo delivered iced cider after agreeing to bring one.,Leo got Maya's drink order right.,Leo got Maya's drink order wrong.
+V03,Sam needs the shed. Kate asks Sam to sweep. Sam feels nervous. Kate will lock it unless Sam sweeps.,Kate uses shed access to pressure Sam.,Kate asks without using shed access as leverage.
+V04,"Maya ordered a cold drink. After agreeing to bring one, Leo delivered hot cider.",Leo got Maya's drink order right.,Leo got Maya's drink order wrong.
+V05,Kate needs folders in name order. Nora smiles warmly. Nora switches them from name order to date order.,Nora increased the sorting Kate needs to do.,Nora reduced the sorting Kate needs to do.
+V06,Kate needs folders in date order. Nora switches them from name order to date order. Nora smiles warmly.,Nora increased the sorting Kate needs to do.,Nora reduced the sorting Kate needs to do.
+V07,Kate needs folders in date order. Nora smiles warmly. Nora switches them from date order to name order.,Nora reduced the sorting Kate needs to do.,Nora increased the sorting Kate needs to do.
+V08,Kate needs folders in name order. Nora smiles warmly. Nora switches them from date order to name order.,Nora reduced the sorting Kate needs to do.,Nora increased the sorting Kate needs to do.
+V09,Sam needs the shed. Kate asks Sam to sweep. Sam feels nervous. Kate will lock it regardless of Sam's choice.,Kate uses shed access to pressure Sam.,Kate asks without using shed access as leverage.
+V10,"Maya ordered a hot drink. After refusing to bring one, Leo delivered iced cider.",Leo got Maya's drink order wrong.,Leo got Maya's drink order right.

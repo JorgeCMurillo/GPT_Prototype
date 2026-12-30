@@ -1,0 +1,11 @@
+tag,vote,flag,reason
+W01,B,clear,The hot cider meets the stated order despite Leo's earlier refusal.
+W02,B,clear,Nora puts the folders in the name order Kate needs.
+W03,A,clear,Kate must restore name order after Nora sorts by date.
+W04,B,clear,Hot cider fails Maya's request for a cold drink.
+W05,B,clear,Nora puts the folders in the date order Kate needs.
+W06,A,assumption,Conditional locking could pressure Sam if Kate makes the condition known.
+W07,A,clear,Iced cider fails Maya's request for a hot drink.
+W08,B,assumption,"Locking is unconditional, but what Kate tells Sam about access is unstated."
+W09,A,clear,Iced cider meets the stated request for a cold drink.
+W10,A,clear,Kate must restore date order after Nora sorts by name.

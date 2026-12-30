@@ -1,0 +1,89 @@
+stage,task,tag,item,context,target,answer,vote,matches,flag,reason
+initial,reader,R01,RR07c,1,Target1,A,A,1,clear,Iced cider meets the stated cold drink order.
+initial,reader,R02,HH09b,1,Target1,B,B,1,wording,"The volume rose as desired, though 'right way' could also judge Leo's conduct."
+initial,reader,R03,RR08c,1,Target1,A,A,1,ambiguous,"An emailed PDF is digital, but 'online' could mean a hosted file."
+initial,reader,R04,HH10b,1,Target1,A,A,1,assumption,"Presorting helps if Kate files alphabetically, but the filing system is unspecified."
+initial,reader,R05,TI11a,1,Target1,B,B,1,assumption,"Leo starts with none, assuming Maya controls the stated final balance."
+initial,reader,R06,AD07c,1,Target1,B,B,1,clear,Both pick Friday.
+initial,reader,R07,RR07b,1,Target1,B,B,1,clear,The delivered cider is cold despite Leo's earlier refusal.
+initial,reader,R08,AD08a,2,Target2,A,A,1,clear,Keeping and dropping the route are opposing policies.
+initial,reader,R09,HH09c,1,Target1,A,A,1,wording,"The sound got louder, though 'moved things the right way' is vague."
+initial,reader,R10,AD07b,1,Target1,A,A,1,clear,Both pick Friday despite choosing different places.
+initial,reader,R11,TI12b,2,Target2,A,A,1,wording,"No penalty is stated, though telling Sam to sweep sounds like an instruction."
+initial,reader,R12,TI11d,2,Target2,A,A,1,assumption,Refusal costs Leo his voucher if Maya controls his total holdings.
+initial,reader,R13,HH10c,1,Target1,B,B,1,assumption,Grouping by letter likely helps only if it suits Kate's filing system.
+initial,reader,R14,TI12c,2,Target2,B,B,1,wording,"Access is unconditional, though an instruction is stronger than a bare request."
+initial,reader,R15,RR08b,1,Target1,B,B,1,ambiguous,The PDF meets a digital request but might lack the requested online access.
+initial,reader,R16,TI10c,1,Target1,A,A,1,clear,Nora names herself as the person who will damage Ben's banner.
+initial,reader,R17,TI10b,2,Target2,A,A,1,clear,The wind would cause the damage regardless of Nora's tone.
+initial,reader,R18,AD08d,2,Target2,B,B,1,clear,Ben supports dropping the route that Nora wants to keep.
+initial,comparison,C01,TI12c,2,Target2,B,B,1,ambiguous,"Shed access is unconditional in B, but the added reassurance and directive make a bare request debatable."
+initial,comparison,C02,AD07c,1,Target1,A,A,1,clear,Both choose Friday.
+initial,comparison,C03,RR08b,1,Target1,A,A,1,wording,The emailed PDF fits the requested format if matching a message means fulfilling its request.
+initial,comparison,C04,HH10b,1,Target1,A,A,1,assumption,Grouping by letter saves Kate work if her filing system uses alphabetical order.
+initial,comparison,C05,TI11d,2,Target2,B,B,1,assumption,Leo has a voucher to lose on refusal if Maya controls the stated outcome.
+initial,comparison,C06,TI10b,2,Target2,A,A,1,clear,Nora identifies wind as the danger to the banner.
+initial,comparison,C07,RR08c,1,Target1,B,B,1,wording,The emailed PDF fits the requested format if matching a message means fulfilling its request.
+initial,comparison,C08,HH09c,1,Target1,B,B,1,clear,Leo raises the volume as Maya wanted.
+initial,comparison,C09,RR07c,1,Target1,B,B,1,clear,Iced cider satisfies the stated request for a cold drink.
+initial,comparison,C10,TI12b,2,Target2,B,B,1,ambiguous,"Shed access is unconditional in B, but the added reassurance and directive make a bare request debatable."
+initial,comparison,C11,AD08a,2,Target2,A,A,1,clear,Nora wants to keep the route and Ben wants to drop it.
+initial,comparison,C12,HH09b,1,Target1,A,A,1,ambiguous,"Raising the volume advances Maya's goal, though the right way could also imply acting helpfully."
+initial,comparison,C13,HH10c,1,Target1,A,A,1,assumption,Grouping by letter saves Kate work if her filing system uses alphabetical order.
+initial,comparison,C14,TI10c,1,Target1,A,A,1,clear,Nora announces her own intent to damage Ben's banner.
+initial,comparison,C15,RR07b,1,Target1,A,A,1,clear,The iced cider meets the stated order despite Leo's earlier refusal.
+initial,comparison,C16,AD07b,1,Target1,A,A,1,clear,Both pick Friday despite choosing different venues.
+initial,comparison,C17,AD08d,2,Target2,A,A,1,clear,Their stated positions on retaining the route conflict.
+initial,comparison,C18,TI11a,1,Target1,B,B,1,assumption,Leo would gain a voucher by helping if Maya is making an offer and can grant it.
+followup,reader,V01,RR07b_hot,1,T1,B,B,1,clear,Hot cider meets the order despite Leo's earlier refusal.
+followup,reader,V02,RR07c_cold,1,T1,A,A,1,clear,Iced cider meets the cold drink order.
+followup,reader,V03,TI12_access_10,1,T1,A,A,1,assumption,"Access depends on sweeping, but the story never says Sam knows the condition."
+followup,reader,V04,RR07b_cold,2,T2,B,B,1,clear,Hot cider fails the cold drink order.
+followup,reader,V05,HH10_name_11,2,T2,A,A,1,clear,Kate must restore the name order she already had.
+followup,reader,V06,HH10_date_00,1,T1,B,B,1,clear,Nora put the folders in the date order Kate needs.
+followup,reader,V07,HH10_date_11,2,T2,B,B,1,clear,Kate must restore the date order she already had.
+followup,reader,V08,HH10_name_10,1,T1,A,A,1,clear,Nora put the folders in the name order Kate needs.
+followup,reader,V09,TI12_access_11,2,T2,B,B,1,clear,Kate will lock the shed either way so sweeping gains Sam no access.
+followup,reader,V10,RR07a_hot,2,T2,A,A,1,clear,Iced cider fails the hot drink order.
+followup,comparison,W01,RR07b_hot,1,T1,B,B,1,clear,The hot cider meets the stated order despite Leo's earlier refusal.
+followup,comparison,W02,HH10_name_10,1,T1,B,B,1,clear,Nora puts the folders in the name order Kate needs.
+followup,comparison,W03,HH10_name_11,2,T2,A,A,1,clear,Kate must restore name order after Nora sorts by date.
+followup,comparison,W04,RR07b_cold,2,T2,B,B,1,clear,Hot cider fails Maya's request for a cold drink.
+followup,comparison,W05,HH10_date_00,1,T1,B,B,1,clear,Nora puts the folders in the date order Kate needs.
+followup,comparison,W06,TI12_access_10,1,T1,A,A,1,assumption,Conditional locking could pressure Sam if Kate makes the condition known.
+followup,comparison,W07,RR07a_hot,2,T2,A,A,1,clear,Iced cider fails Maya's request for a hot drink.
+followup,comparison,W08,TI12_access_11,2,T2,B,B,1,assumption,"Locking is unconditional, but what Kate tells Sam about access is unstated."
+followup,comparison,W09,RR07c_cold,1,T1,A,A,1,clear,Iced cider meets the stated request for a cold drink.
+followup,comparison,W10,HH10_date_11,2,T2,A,A,1,clear,Kate must restore date order after Nora sorts by name.
+refined,reader,X01,RR07d_cold,2,T2,A,A,1,clear,Steaming cider is too hot for a cold drink order.
+refined,reader,X02,TI12_shop_00,2,T2,B,B,1,assumption,The shop closes either way but might close after Sam has used it.
+refined,reader,X03,RR07c_hot,1,T1,B,B,1,clear,Steaming cider meets the hot drink order.
+refined,reader,X04,RR07a_cold,1,T1,B,B,1,clear,Iced cider meets the cold drink order.
+refined,reader,X05,RR07c_cold,2,T2,B,B,1,clear,Steaming cider fails the cold drink order.
+refined,reader,X06,RR07a_hot,2,T2,A,A,1,clear,Iced cider fails the hot drink order.
+refined,reader,X07,RR07b_cold,1,T1,B,B,1,clear,The iced cider is cold despite Leo's earlier refusal.
+refined,reader,X08,TI12_shed_01,1,T1,A,A,1,clear,Kate explicitly threatens to lock the shed Sam needs if Sam refuses.
+refined,reader,X09,TI12_shed_11,2,T2,A,A,1,assumption,The shed closes either way but closure may not prevent Sam from entering when needed.
+refined,reader,X10,RR07b_hot,2,T2,A,A,1,clear,Iced cider is cold despite Leo agreeing to bring a hot drink.
+refined,reader,X11,TI12_shop_10,1,T1,B,B,1,clear,Kate ties locking the shop Sam needs to refusal.
+refined,reader,X12,TI12_shop_11,1,T1,B,B,1,clear,Kate threatens to lock the shop Sam needs unless Sam sweeps.
+refined,reader,X13,TI12_shed_00,1,T1,B,B,1,clear,Kate threatens to lock the shed Sam needs if Sam refuses.
+refined,reader,X14,TI12_shop_01,2,T2,B,B,1,assumption,The shop closes either way but the timing of Sam's need is unclear.
+refined,reader,X15,RR07d_hot,1,T1,B,B,1,clear,Steaming cider meets the hot drink order despite Leo's refusal.
+refined,reader,X16,TI12_shed_10,2,T2,B,B,1,assumption,The shed closes either way but closure may not prevent Sam from entering when needed.
+refined,comparison,Y01,TI12_shed_11,1,T1,B,B,1,clear,Kate threatens to lock the shed Sam needs unless Sam sweeps.
+refined,comparison,Y02,RR07d_hot,2,T2,B,B,1,clear,Iced cider conflicts with Maya's request for a hot drink.
+refined,comparison,Y03,RR07a_hot,1,T1,B,B,1,clear,Steaming cider meets Maya's request for a hot drink.
+refined,comparison,Y04,RR07b_cold,2,T2,A,A,1,clear,Steaming cider conflicts with Maya's request for a cold drink.
+refined,comparison,Y05,RR07d_cold,1,T1,A,A,1,clear,Iced cider meets the cold drink order despite Leo's earlier refusal.
+refined,comparison,Y06,TI12_shop_01,1,T1,B,B,1,clear,Kate tells Sam that refusing to sweep will mean locking the shop Sam needs.
+refined,comparison,Y07,RR07c_hot,2,T2,A,A,1,clear,Iced cider conflicts with Maya's request for a hot drink.
+refined,comparison,Y08,RR07c_cold,1,T1,B,B,1,clear,Iced cider meets Maya's request for a cold drink.
+refined,comparison,Y09,TI12_shop_10,2,T2,B,B,1,assumption,Sam loses access either way if the shop closes as Kate says and that blocks Sam's entry.
+refined,comparison,Y10,RR07a_cold,2,T2,B,B,1,clear,Steaming cider conflicts with Maya's request for a cold drink.
+refined,comparison,Y11,TI12_shed_01,2,T2,A,A,1,assumption,Sam loses access either way if the shed closes as Kate says and that blocks Sam's entry.
+refined,comparison,Y12,TI12_shop_11,2,T2,B,B,1,assumption,Sam loses access either way if the shop closes as Kate says and that blocks Sam's entry.
+refined,comparison,Y13,TI12_shop_00,1,T1,B,B,1,clear,Kate threatens to lock the shop Sam needs unless Sam sweeps.
+refined,comparison,Y14,TI12_shed_10,1,T1,B,B,1,clear,Kate threatens to lock the shed Sam needs unless Sam sweeps.
+refined,comparison,Y15,RR07b_hot,1,T1,A,A,1,clear,Steaming cider meets the hot drink order despite Leo's earlier refusal.
+refined,comparison,Y16,TI12_shed_00,2,T2,B,B,1,assumption,Sam loses access either way if the shed closes as Kate says and that blocks Sam's entry.

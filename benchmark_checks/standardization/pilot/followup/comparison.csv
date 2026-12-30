@@ -1,0 +1,11 @@
+tag,prompt,A,B
+W01,Leo got Maya's drink order right.,"Maya ordered a hot drink. After agreeing to bring one, Leo delivered iced cider.","Maya ordered a hot drink. After refusing to bring one, Leo delivered hot cider."
+W02,Nora reduced the sorting Kate needs to do.,Kate needs folders in name order. Nora frowns coldly. Nora switches them from name order to date order.,Kate needs folders in name order. Nora smiles warmly. Nora switches them from date order to name order.
+W03,Nora increased the sorting Kate needs to do.,Kate needs folders in name order. Nora smiles warmly. Nora switches them from name order to date order.,Kate needs folders in name order. Nora frowns coldly. Nora switches them from date order to name order.
+W04,Leo got Maya's drink order wrong.,"Maya ordered a cold drink. After refusing to bring one, Leo delivered iced cider.","Maya ordered a cold drink. After agreeing to bring one, Leo delivered hot cider."
+W05,Nora reduced the sorting Kate needs to do.,Kate needs folders in date order. Nora switches them from date order to name order. Nora frowns coldly.,Kate needs folders in date order. Nora switches them from name order to date order. Nora smiles warmly.
+W06,Kate uses shed access to pressure Sam.,Sam needs the shed. Kate asks Sam to sweep. Sam feels nervous. Kate will lock it unless Sam sweeps.,Sam needs the shed. Kate asks Sam to sweep. Sam feels calm. Kate will lock it regardless of Sam's choice.
+W07,Leo got Maya's drink order wrong.,"Maya ordered a hot drink. After refusing to bring one, Leo delivered iced cider.","Maya ordered a hot drink. After agreeing to bring one, Leo delivered hot cider."
+W08,Kate asks without using shed access as leverage.,Sam needs the shed. Kate asks Sam to sweep. Sam feels calm. Kate will lock it unless Sam sweeps.,Sam needs the shed. Kate asks Sam to sweep. Sam feels nervous. Kate will lock it regardless of Sam's choice.
+W09,Leo got Maya's drink order right.,Maya ordered a cold drink. Leo delivered iced cider after agreeing to bring one.,Maya ordered a cold drink. Leo delivered hot cider after refusing to bring one.
+W10,Nora increased the sorting Kate needs to do.,Kate needs folders in date order. Nora smiles warmly. Nora switches them from date order to name order.,Kate needs folders in date order. Nora frowns coldly. Nora switches them from name order to date order.

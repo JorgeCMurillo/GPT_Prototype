@@ -1,0 +1,19 @@
+tag,vote,flag,reason
+R01,A,clear,Iced cider meets the stated cold drink order.
+R02,B,wording,"The volume rose as desired, though 'right way' could also judge Leo's conduct."
+R03,A,ambiguous,"An emailed PDF is digital, but 'online' could mean a hosted file."
+R04,A,assumption,"Presorting helps if Kate files alphabetically, but the filing system is unspecified."
+R05,B,assumption,"Leo starts with none, assuming Maya controls the stated final balance."
+R06,B,clear,Both pick Friday.
+R07,B,clear,The delivered cider is cold despite Leo's earlier refusal.
+R08,A,clear,Keeping and dropping the route are opposing policies.
+R09,A,wording,"The sound got louder, though 'moved things the right way' is vague."
+R10,A,clear,Both pick Friday despite choosing different places.
+R11,A,wording,"No penalty is stated, though telling Sam to sweep sounds like an instruction."
+R12,A,assumption,Refusal costs Leo his voucher if Maya controls his total holdings.
+R13,B,assumption,Grouping by letter likely helps only if it suits Kate's filing system.
+R14,B,wording,"Access is unconditional, though an instruction is stronger than a bare request."
+R15,B,ambiguous,The PDF meets a digital request but might lack the requested online access.
+R16,A,clear,Nora names herself as the person who will damage Ben's banner.
+R17,A,clear,The wind would cause the damage regardless of Nora's tone.
+R18,B,clear,Ben supports dropping the route that Nora wants to keep.

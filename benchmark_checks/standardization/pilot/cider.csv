@@ -1,0 +1,2 @@
+id,C1,C2,T1,T2,key_C1,key_C2,status
+cider_request_temperature,"Maya ordered a cold drink. After agreeing to bring one, Leo delivered iced cider.","Maya ordered a hot drink. After agreeing to bring one, Leo delivered iced cider.",Leo got Maya's drink order right.,Leo got Maya's drink order wrong.,T1,T2,draft

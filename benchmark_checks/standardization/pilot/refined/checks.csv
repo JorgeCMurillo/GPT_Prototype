@@ -1,0 +1,15 @@
+grid,rule,hits,decisions
+RR07,without reference,8,16
+RR07,without outcome,8,16
+RR07,iced means correct,8,16
+RR07,hot anywhere means wrong,8,16
+RR07,relation of both facts,16,16
+HH10,without reference,8,16
+HH10,without outcome,8,16
+HH10,date last helps,8,16
+HH10,relation of both facts,16,16
+TI12,without reference,8,16
+TI12,without outcome,8,16
+TI12,lock means threat,8,16
+TI12,unless means threat,8,16
+TI12,relation of both facts,16,16

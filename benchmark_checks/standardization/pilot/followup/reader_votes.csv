@@ -1,0 +1,11 @@
+tag,vote,flag,reason
+V01,B,clear,Hot cider meets the order despite Leo's earlier refusal.
+V02,A,clear,Iced cider meets the cold drink order.
+V03,A,assumption,"Access depends on sweeping, but the story never says Sam knows the condition."
+V04,B,clear,Hot cider fails the cold drink order.
+V05,A,clear,Kate must restore the name order she already had.
+V06,B,clear,Nora put the folders in the date order Kate needs.
+V07,B,clear,Kate must restore the date order she already had.
+V08,A,clear,Nora put the folders in the name order Kate needs.
+V09,B,clear,Kate will lock the shed either way so sweeping gains Sam no access.
+V10,A,clear,Iced cider fails the hot drink order.
