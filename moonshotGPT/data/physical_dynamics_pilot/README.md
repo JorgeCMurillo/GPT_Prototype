@@ -4,6 +4,19 @@ The default evaluation includes [counterbalanced mention orders](order_controls.
 
 These paired scenes test one-step predictions about motion and reverse inferences from observed motion. The original v0.2 release predates the EWoK comparison. That comparison informed the choice of the new rolling cues in v0.3. The v0.1 draft filenames remain stable. Use the version and manifest hashes to distinguish releases.
 
+## Physical principles
+
+The six families use classical mechanics and fluid mechanics to predict motion or infer the conditions that produced it. The examples assume comparable conditions apart from the stated change.
+
+| Family | Principle and example |
+| --- | --- |
+| Gravity and slopes | **Gravitational acceleration.** A pebble dropped from a high balcony moves faster near the ground than just after release. [GS01a](gravity_and_slopes/gravity_and_slopes_v0_1_draft.md) |
+| Kinematics and inertial frames | **Speed, distance and time.** A ferry crossing the same channel at a higher steady speed takes less time. [KI01a](kinematics_and_inertial_frames/kinematics_and_inertial_frames_v0_1_draft.md) |
+| Rotation, rolling and pivots | **Torque.** The same perpendicular push turns a gate more easily farther from the hinges because the lever arm is longer. [RP01a](rotation_rolling_and_pivots/rotation_rolling_and_pivots_v0_1_draft.md) |
+| Elasticity and restoring motion | **Elastic recovery.** A stretched silicone strip springs back on release. An ordinary strip of soft dough stays stretched. [ER01a](elasticity_and_restoring_motion/elasticity_and_restoring_motion_v0_1_draft.md) |
+| Buoyancy and density | **Relative density.** A solid marker floats if it is less dense than water and sinks if it is denser. [BD01a](buoyancy_and_density/buoyancy_and_density_v0_1_draft.md) |
+| Fluid drag and lift | **Air resistance.** A bedsheet drifts down more slowly spread flat than rolled into a tight bundle. Its mass stays the same while its exposed area changes. [FD01a](fluid_drag_and_lift/fluid_drag_and_lift_v0_1_draft.md) |
+
 ## Fluid drag wording in v0.4
 
 The wording changes cover FD17a/b/g/h and FD20a/b/j/k. Both colors now have the same noun and verb in each comparison. The FD17 contexts say the two blocks drop together. FD20 retains equal speed and the difference in exposed area. The [v0.3 archive](archive/v0_3/pairs.jsonl) and [review history](review_history.csv) preserve the old items and reviews. The eight updated pairs received an editorial check. Their targets, keys and weights are unchanged. Refresh predictions for those eight pairs before comparing releases.

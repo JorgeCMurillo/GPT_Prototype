@@ -4,9 +4,22 @@
 
 [All examples](generated/review.md) · [Pairs and answer keys](generated/pairs.jsonl) · [Release manifest](generated/manifest.json)
 
-Each pair tests how a disposition affects behavior or what an action suggests about a person. These are ordinary expectations about behavior. The design draws on HEXACO facets, correspondent inference theory (Jones & Davis, 1965), the person–situation debate (Mischel, 1968), and research on agency and communion (Abele et al., 2016). Mischel's person–situation critique motivates relying on habitual, voluntary conduct rather than single situationally constrained acts—while requiring shortcut audits (`diagnostics.custom_benchmark_audit.habituality`) to verify that habituality adverbs themselves do not become exploitable lexical cues.
+Each pair asks what a disposition predicts about behavior or what behavior suggests about a person. The keys capture everyday expectations about fictional people.
 
 This pilot draws on EWoK’s social properties domain. The release identifier is `social_properties_v0_2`. The answer keys are proposed judgments pending human review.
+
+## Theoretical foundations
+
+The design uses HEXACO to select traits and correspondent inference theory to decide what evidence supports a trait judgment. Two further sources help separate traits and limit how much we infer from one episode.
+
+| Source | What to look for in the items |
+| --- | --- |
+| [Lee and Ashton, HEXACO personality facets](https://hexaco.org/scaledescriptions) | **Sociability and social boldness.** Nora enjoys hosting neighbors but shies away from crowds. In the other version she speaks confidently in public and spends evenings alone. Use her choice of company to judge sociability. [SE10b](social_engagement_and_assertiveness/social_engagement_and_assertiveness_v0_1_draft.md) |
+| [Jones and Davis (1965), correspondent inference theory](https://www.sciencedirect.com/science/article/abs/pii/S0065260108601070) | **Choice and obligation.** Eli gives a small sum freely while Sam pays a large required fee. The voluntary gift gives stronger evidence of generosity. Swapping who gives freely should reverse the judgment. [WP11b](warmth_temperament_and_prosociality/warmth_temperament_and_prosociality_v0_1_draft.md) |
+| [Mischel (1968), *Personality and Assessment*](https://ci.nii.ac.jp/ncid/BD05213412?l=en) | **Person and situation.** Omar chooses to miss short shifts while floods keep Hana from long ones. The flood explains Hana's absence. Look for repeated choices before inferring a stable disposition. [RD11b](reliability_and_discretion/reliability_and_discretion_v0_1_draft.md) |
+| [Abele et al. (2016), agency and communion](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01810/full) | **Warmth and morality.** Maya greets colleagues stiffly but reports her billing errors. In the other version she greets them cheerfully and hides her errors. Her reporting behavior provides the evidence about honesty. [IH10b](integrity_and_humility/integrity_and_humility_v0_1_draft.md) |
+
+The [habituality audit](../../diagnostics/custom_benchmark_audit/habituality.py) checks whether words such as “usually” or “always” can give away the answer on their own.
 
 ## Families
 

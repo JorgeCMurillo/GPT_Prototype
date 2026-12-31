@@ -8,6 +8,12 @@ The default evaluation includes [counterbalanced mention orders](order_controls.
 
 Each pair changes one fact about a person or their surroundings. The task is to identify which mental state, ability or action should change and which should stay the same. This pilot draws on EWoK’s agent properties domain. See the [authoring guide](AUTHORING_GUIDE.md) for the design rules.
 
+## Related research
+
+The knowledge and belief family includes first-order false belief, a task familiar from theory of mind research. [Wimmer and Perner (1983)](https://pubmed.ncbi.nlm.nih.gov/6681741/) provide a useful comparison. The design brief identifies [EWoK](https://aclanthology.org/2025.tacl-1.57/) as the starting point and makes no claim of direct adaptation from that study.
+
+**What did Hana see?** Hana thinks a report is on the desk. Sam moves it to the shelf. If Hana watches, she now thinks it is on the shelf. If she is outside during the move, she still thinks it is on the desk. The report ends up in the same place in both stories. Only Hana's access to the move changes. [KB05a](knowledge_and_belief/knowledge_and_belief_v0_1_draft.md)
+
 ## Families
 
 | Family | Pairs | Prefix | Skills |

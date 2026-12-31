@@ -4,6 +4,18 @@ The default evaluation includes [counterbalanced mention orders](order_controls.
 
 Compiled minimal-pair benchmark covering five equal-weight physical-interaction families (**719 pairs** with 370 core pairs and 349 matched controls across 26 skills, 89 sub-scenarios and 367 scenes). Official EWoK physical-interactions items were not consulted.
 
+## Physical principles
+
+The family drafts use qualitative predictions from physics. When reviewing a pair, identify which interaction changes and which object the question asks about.
+
+| Family | Principle and example |
+| --- | --- |
+| Applied forces | **Newton's first and second laws.** A stationary cart starts moving away when Maya pushes it and toward her when she pulls it. Once moving, it needs no continuing push to maintain a steady velocity if the net force is zero. [AF01a](applied_forces/applied_forces_v0_1_draft.md) |
+| Collisions and reciprocity | **Newton's third law, momentum and impulse.** Maya pushes against a railing from a rolling chair. The railing pushes back on Maya, so she rolls away. Pulling on the railing reverses her motion. [CR01a](collisions_and_reciprocity/collisions_and_reciprocity_v0_1_draft.md) |
+| Friction | **Sliding friction.** The same wooden block slows sooner on thick rough carpet than on smooth polished tile under comparable starting conditions. [FR01a](friction/friction_v0_1_draft.md) |
+| Thermal interactions | **Heat transfer.** A lukewarm jar warms in hot water and cools in cold water. The temperature difference determines the direction of heat flow. [TH01a](thermal_interactions/thermal_interactions_v0_1_draft.md) |
+| Attraction and repulsion | **Magnetism and electrostatics.** Bring two bar magnets close together. Opposite poles attract and matching poles repel. [AR01a](attraction_and_repulsion/attraction_and_repulsion_v0_1_draft.md) |
+
 ## Compiled releases
 
 | Family | Skills | Sub-scenarios | Scenes | Pairs (core + ctrl) | Weight share | Release |

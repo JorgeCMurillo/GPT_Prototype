@@ -2,6 +2,16 @@
 
 The default evaluation includes [counterbalanced mention orders](order_controls.csv) via the [shared loader](../../evaluation/mention_order/) and contains **609 pairs**. The source release and its review records are documented below.
 
+## Theoretical foundations
+
+The Size and Support and Coupling drafts draw on developmental research. The examples below translate physical questions into written contrasts. [Fit](fit/) uses geometric constraints such as clearance.
+
+| Research background | What to look for in the items |
+| --- | --- |
+| [Piaget, *The Child's Conception of Number* (1952), chapter 1](https://books.google.com/books/about/The_child_s_conception_of_number.html?id=gEJsvgAACAAJ) | **Conservation of liquid quantity.** Maya pours all the milk into a narrower straight-sided jar without spilling. Ask about volume and the answer is “unchanged.” Ask about depth and the answer is “greater.” [S11c](size/volume_v0_1_draft.md) |
+| [Hespos and Baillargeon (2008), physical support](https://pubmed.ncbi.nlm.nih.gov/17825814/) | **Support and contact.** Eva releases a block on top of a post or against its smooth side. The block touches the post in both versions. Only the top supports it after release. [G03a](support_and_coupling/gravity_support_v0_1_draft.md) |
+| [Hespos and Baillargeon (2001), containment](https://pubmed.ncbi.nlm.nih.gov/11340923/) | **Containment and transport.** Ana lifts a cup or a bottomless tube surrounding a marble. The cup carries the marble up. The tube leaves it on the table. The paper studied how much of an object a container hides. The lifting example is the benchmark's own application. [C02a](support_and_coupling/containment_transport_v0_1_draft.md) |
+
 ## Active review
 
 The [review queue](generated/review_queue.md) groups flags by scene and includes both reviewers’ reasons, suggested edits and the original keyed outcomes. Record decisions in `human_grade` and `human_note` in the [label sheet](review_labels.csv). To refresh the queue from the active releases, run `python -m data.physical_relations_pilot.review_queue` from the repository root.

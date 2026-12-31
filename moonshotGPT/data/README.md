@@ -1,6 +1,6 @@
 # Benchmark files
 
-Each folder is one of the **12 scored domains**. See the [design catalog](../README.md) for examples. The [overall score](../evaluation/aggregation.py) averages the domains with equal weight.
+Each folder is one of the **12 scored domains**. See the [theoretical foundations](../../README.md#theoretical-foundations) for sources and the [design catalog](../README.md) for examples. The [overall score](../evaluation/aggregation.py) averages the domains with equal weight.
 
 | Area | Domain folders |
 | --- | --- |

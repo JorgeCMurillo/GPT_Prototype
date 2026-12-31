@@ -2,6 +2,8 @@
 
 The [data directory](data/) has one folder for each of the 12 domains. The [overall score](evaluation/aggregation.py) weights each domain equally. See [diagnostics](diagnostics/) for separate tests of wording and shortcut use.
 
+Start with the [theoretical foundations](../README.md#theoretical-foundations) for the papers, physical principles and examples behind individual contrasts.
+
 Seven domains load [counterbalanced mention orders](evaluation/mention_order/) from their own `order_controls.csv` files. Social Properties already includes its controls in the compiled release. The examples and counts below refer to the source releases.
 
 | Design | What the design varies | Examples |

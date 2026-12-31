@@ -10,6 +10,18 @@ Each pair tests how a relationship affects behavior or what an action suggests a
 
 This pilot draws on EWoK’s social relations domain. The release identifier is `social_relations_v0_1`. The answer keys are proposed judgments pending human review.
 
+## Theoretical foundations
+
+A relationship can tell us who has authority, who owes whom money or whether two people can succeed together. These sources motivated specific comparisons. The seven families are the benchmark authors' own grouping.
+
+| Source | What to look for in the items |
+| --- | --- |
+| [Bugental (2000), social domains](https://pubmed.ncbi.nlm.nih.gov/10748640/) | **Hierarchy and reciprocity.** Maya is Leo's boss, so Maya approves Leo's time off. When Nora lends Ben money, Ben owes Nora repayment. Swapping roles reverses who acts in each case. [AU01a](authority/authority_v0_1_draft.md) · [EX01a](exchange_and_obligation/exchange_and_obligation_v0_1_draft.md) |
+| [Earp et al. (2021), relational norms](https://www.nature.com/articles/s41467-021-26067-4) | **Multiple functions of a relationship.** Ask which aspect of the relationship matters here. Sharing an office for years supports recognizing a colleague by name. Getting along well supports choosing to sit together at lunch. These are different predictions. [FM01a](familiarity/familiarity_v0_1_draft.md) · [AF01a](affiliation/affiliation_v0_1_draft.md) |
+| [Roseth, Johnson and Johnson (2008), social interdependence theory](https://pubmed.ncbi.nlm.nih.gov/18298270/) | **Shared goals and personal feelings.** In a soccer final with no draws, Maya and Leo are enemies on the same team or friends on opposing teams. If Maya wins, Leo wins in the first case and loses in the second. [GI11b](goal_interdependence/goal_interdependence_v0_1_draft.md) |
+
+The soccer rules determine the result. The lunch choice is a plausible expectation that admits exceptions. The same distinction matters when reviewing the two remaining families. A tutor would usually explain a proof to a learner ([IN01a](instruction_and_guidance/instruction_and_guidance_v0_1_draft.md)), and a babysitter would usually check on a crying child ([CG01a](caregiving/caregiving_v0_1_draft.md)).
+
 ## Families
 
 | Family and draft | Prefix | Core | Controls | Examples |
